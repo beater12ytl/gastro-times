@@ -1,0 +1,22 @@
+{
+  "lang":"ru",
+  "name":"Gastro Times",
+  "short_name":"Gastro Times",
+  "description":"Гид по ресторанам, кафе и пекарням в 20 городах. Избранное, отзывы и гастрономический паспорт.",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#fbf8ef",
+  "theme_color":"#fbf8ef",
+  "categories":["food","travel"],
+  "icons":[
+    {"src":"assets/brand/app-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"assets/brand/app-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"assets/brand/mask-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ],
+  "shortcuts":[
+    {"name":"Все места","url":"./?page=catalog"},
+    {"name":"Мой паспорт","url":"./?page=passport"},
+    {"name":"Избранное","url":"./?page=favorites"}
+  ]
+}

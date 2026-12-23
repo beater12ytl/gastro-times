@@ -45,7 +45,7 @@ const gnav=()=>`<div class="city-menu"><button aria-expanded="false" data-action
 const telegram=()=>G.telegram?ext(G.telegram,icon('telegram',18)+'Telegram','textlink'):'';
 function header(){
  $('header').innerHTML=`<div class="wrap mast">${brand()}<nav aria-label="Основное меню">${gnav()}</nav><div class="utilities">${btn('search',icon('search',24),'ico','','Поиск')}${link('favorites',icon('heart',24)+'<span class="sr">Избранное</span><i class="badge"></i>','ico saved-link')}${link('passport',icon('passport',21)+'Паспорт','passport-link')}${Account.head()}${btn('menu',icon('menu',24),'ico mobile-nav','','Меню')}</div></div>`;
- $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about','О гиде')}${btn('account',Account.logged()?'Мой профиль':'Войти','foot-profile')}${link('catalog','Все места')}${link('passport','Гастрономический паспорт')}${telegram()}${G.collaboration?ext(G.collaboration,'Сотрудничество'):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>Авторские иллюстрации</div></div>`;
+ $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about','О гиде')}${btn('account',Account.logged()?'Мой профиль':'Войти','foot-profile')}${link('catalog','Все места')}${link('passport','Гастрономический паспорт')}${Install.link()}${telegram()}${G.collaboration?ext(G.collaboration,'Сотрудничество'):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>Авторские иллюстрации</div></div>`;
 
  updateBadges()
 }
@@ -67,7 +67,7 @@ function popup(html,cl=''){
  dialog.innerHTML=btn('close',icon('close'),'ico x','','Закрыть')+html;
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;updateBadges();
- const field=$('input',dialog);if(field)field.focus();else $('.x',dialog).focus({preventScroll:true})
+ const field=$('input:not([type=file]):not([type=hidden]):not([type=radio]):not([type=range])',dialog);if(field)field.focus();else $('.x',dialog).focus({preventScroll:true})
 }
 const shareBtn=(path,text='Поделиться')=>btn('share',icon('share',18)+text,'textlink',path,text);
 function selection(key){
@@ -129,6 +129,5 @@ function detail(p){
  <dl>${[['Зачем идти',p.reason],['Что попробовать',p.dish],['Когда идти',p.occasions.map(n=>occasions[n]).join(' · ')],['Особенности',p.features.join(' · ')]].filter(([k,v])=>k!=='Зачем идти'||normalize(v)!==normalize(p.dish)).map(([k,v])=>`<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')}</dl>
  ${p.uncertain?`<p class="aside">${safe(p.uncertain)}</p>`:''}
  </div>
- <aside>${ext(p.site, (p.site.includes('://t.me/')||p.site.includes('yandex.'))?'Страница заведения':'Сайт или меню','btn primary')}${link('map/'+p.city,icon('map')+'На карте гида','btn',{pin:p.id})}${ext(mapUrl,'Яндекс Карты','btn')}${book?ext(book.url,safe(book.disclosure)+' · Забронировать','sponsor'):''}</aside></article>${nearbySection(p)}`
+ <aside>${ext(p.site, (p.site.includes('://t.me/')||p.site.includes('yandex.'))?'Страница заведения':'Сайт или меню','btn primary')}${link('map/'+p.city,icon('map')+'На карте гида','btn',{pin:p.id})}${ext(mapUrl,'Яндекс Карты','btn')}${book?ext(book.url,safe(book.disclosure)+' · Забронировать','sponsor'):''}</aside></article>${Reviews.container(p)}${nearbySection(p)}`
 }
-

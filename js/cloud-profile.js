@@ -3,7 +3,7 @@
 window.GTCloud = (() => {
   const config = window.GT_CLOUD;
   if (!config || location.protocol !== 'https:') return null;
-  const endpoint = config.base + '/rest/v1/rpc/gt_profile';
+  const endpoint = config.base + '/rest/v1/rpc/';
   const sessionKey = 'gt.cloud.v1.'+config.base;
   const known = new Set(window.PLACES.map(p => p.id));
   const encoder = new TextEncoder(), decoder = new TextDecoder();
@@ -19,7 +19,9 @@ window.GTCloud = (() => {
   const errors = {
     invalid:[400,'Не удалось сохранить данные. Обновите страницу.'],
     taken:[409,'Этот логин уже занят. Выберите другой или войдите в свой аккаунт.'],
-    denied:[401,'Неверный логин или пароль. Для переноса старого профиля сначала зарегистрируйтесь.'],
+    denied:[401,'Неверный логин или пароль.'],
+    visit:[409,'Сначала отметьте в карточке, что уже были здесь.'],
+    moderated:[409,'Этот отзыв скрыт модератором.'],
     rate:[429,'Много попыток входа. Попробуйте через 10 минут.'],
     expired:[401,'Сеанс завершён. Войдите в профиль снова.']
   };
@@ -35,11 +37,11 @@ window.GTCloud = (() => {
        || typeof session.secret!=='string') forget();
     return session;
   }
-  async function rpc(p){
+  async function rpc(p,method='gt_profile'){
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),p.op==='read'?9000:20000);
     try {
-      const res=await fetch(endpoint,{method:'POST',credentials:'omit',cache:'no-store',redirect:'error',
+      const res=await fetch(endpoint+method,{method:'POST',credentials:'omit',cache:'no-store',redirect:'error',
         referrerPolicy:'no-referrer',signal:controller.signal,
         headers:{'Content-Type':'application/json','apikey':config.key},body:JSON.stringify({p})});
       if(!res.ok) throw new Error();
@@ -52,7 +54,7 @@ window.GTCloud = (() => {
       return data;
     } catch(e) {
       if(e.status)throw e;
-      fail(503,'Синхронизация недоступна. Проверьте подключение и повторите попытку.');
+      fail(503,method==='gt_reviews'?'Отзывы временно недоступны. Проверьте подключение.':'Синхронизация недоступна. Проверьте подключение и повторите попытку.');
     } finally {clearTimeout(timer)}
   }
   // Independent halves of PBKDF2 output for encryption and authentication.
@@ -115,21 +117,60 @@ window.GTCloud = (() => {
     if(!cache||reply.revision!==cache.revision)cache=await unpack(s,reply);
     return cache.profile;
   }
+  // The key stays inside the encrypted profile. Reveal only the receipt for the place being reviewed.
+  async function signingKey(profile) {
+    return crypto.subtle.importKey('raw',from64(profile.reviewKey),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  }
+  async function receipt(key,id) {
+    return hex(await crypto.subtle.sign('HMAC',key,encoder.encode(id)));
+  }
+  async function stamps(profile) {
+    if(!profile.been.length)return [];
+    const key=await signingKey(profile);
+    return (await Promise.all(profile.been.map(async id=>{
+      const token=await receipt(key,id);
+      return hex(await crypto.subtle.digest('SHA-256',encoder.encode(id+':'+token)));
+    }))).sort();
+  }
+  async function reviews(s,body) {
+    const {op,venue}=body;
+    if(op==='list'||op==='mine'){
+      if(op==='mine'&&!s)expired();
+      return rpc({op,venue,offset:body.offset||0,token:s?.token},'gt_reviews');
+    }
+    if(!s||!known.has(venue))expired();
+    const q={op,venue,token:s.token};
+    if(op==='save'){
+      let profile=await sync(s);
+      if(!profile.been.includes(venue))fail(...errors.visit);
+      if(!profile.reviewKey)profile=await save(s,'initStamps',{userId:profile.user.id});
+      if(!profile.been.includes(venue))fail(...errors.visit);
+      q.receipt=await receipt(await signingKey(profile),venue);
+      q.body=body.body;q.stars=body.stars;q.signature=body.signature;
+    }else if(op==='report')q.id=body.id;
+    else if(op!=='delete') fail(...errors.invalid);
+    return rpc(q,'gt_reviews');
+  }
   async function save(s,action,body){
     if(!cache)await sync(s);
     for(let attempt=0;attempt<5;attempt++){
       const {revision,profile}=cache;
       if(profile.user.id!==body.userId)expired();
-      const next={user:profile.user,saved:[...profile.saved],been:[...profile.been]};
-      if(action==='import'){
+      const next={user:{...profile.user},saved:[...profile.saved],been:[...profile.been],
+        reviewKey:profile.reviewKey||to64(crypto.getRandomValues(new Uint8Array(32)))};
+      if(action==='avatar'){
+        if(body.image && !/^(?:art:(?:[0-9]|1[0-7])|data:image\/jpeg;base64,[A-Za-z0-9+/=]{32,28500})$/.test(body.image))fail(...errors.invalid);
+        if(body.image)next.user.avatar=body.image;
+        else delete next.user.avatar;
+      }else if(action==='import'){
         for(const k of ['saved','been'])next[k]=[...new Set([...next[k],...body[k].filter(id=>known.has(id))])];
       }else if(action==='marks' && ['saved','been'].includes(body.kind) && known.has(body.id)){
         const values=new Set(next[body.kind]);
         if(body.active)values.add(body.id);else values.delete(body.id);
         next[body.kind]=[...values];
-      }else fail(...errors.invalid);
+      }else if(action!=='initStamps')fail(...errors.invalid);
       const payload=await seal(s,revision+1,next);
-      const reply=await rpc({op:'write',token:s.token,revision,payload});
+      const reply=await rpc({op:'write',token:s.token,revision,payload,stamps:await stamps(next)},'gt_write');
       if(reply.ok && reply.revision===revision+1){
         cache={revision:reply.revision,profile:next};
         return next;
@@ -143,6 +184,7 @@ window.GTCloud = (() => {
   async function handle(action,body){
     if(action==='login'||action==='register')return authenticate(action,body);
     const s=currentSession();
+    if(action==='reviews')return reviews(s,body);
     if(action==='logout'){
       forget();
       if(s)await rpc({op:'logout',token:s.token}).catch(()=>{});

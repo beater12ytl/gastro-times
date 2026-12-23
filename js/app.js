@@ -30,12 +30,15 @@ function render(scroll=0){
  else if(kind==='collection'&&s)content=collectionPage(s);
  else if(kind==='about')content=about();
  else if(kind==='passport')content=passport();
+ else if(kind==='achievements')content=heading(G.title,'Мои штампы','Достижения зависят от отметок в паспорте.',link('passport','Мой паспорт','textlink'))+Awards.list();
+ else if(kind==='install')content=Install.page();
  else if(kind==='favorites')content=Account.favorites();
  else if(kind==='profile')content=Account.page();
  else if(kind==='near')content=Geo.page();
  else content=heading(G.title,'Страница не найдена')+link('','На главную','btn');
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
  if(kind==='place'&&place)Gallery.mount(place);
+ Reviews.mount();
  refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:'Гастрономический гид')+' · '+G.title;
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
 }
@@ -52,11 +55,13 @@ function switchPage(){
 function handleAction(b){
  const v=b.dataset.value,action=b.dataset.action;
  if(action.startsWith('geo-'))return Geo.action(action,v);
- if(['account','auth-login','auth-register','reveal','logout','account-import','account-sync','account-legacy'].includes(action))return Account.action(action);
+ if(['account','auth-login','auth-register','reveal','logout','account-avatar','account-sync'].includes(action))return Account.action(action);
+ if(action.startsWith('review-'))return Reviews.action(action,v,b);
+ if(action.startsWith('install-'))return Install.action(action);
  switch(action){
   case 'cities': {let list=b.nextElementSibling;list.hidden=!list.hidden;b.setAttribute('aria-expanded',!list.hidden);break}
   case 'close':dialog.close();break;
-  case 'menu':popup(`<nav class="phone">${brand()}<div class="gt-phone-tools">${nearButton()}${btn('account',Account.logged()?'Мой профиль':'Войти','textlink')}</div><div class=phone-cities>${cityLinks()}</div>${link('catalog','Все места')}${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}${link('passport','Гастрономический паспорт')}${link('about','О гиде')}${telegram()}</nav>`);break;
+  case 'menu':popup(`<nav class="phone">${brand()}<div class="gt-phone-tools">${nearButton()}${btn('account',Account.logged()?'Мой профиль':'Войти','textlink')}</div>${Install.link()}<div class=phone-cities>${cityLinks()}</div>${link('catalog','Все места')}${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}${link('passport','Гастрономический паспорт')}${link('about','О гиде')}${telegram()}</nav>`);break;
   case 'search':search();break;
   case 'filters':$('#filters').classList.toggle('expanded');b.setAttribute('aria-expanded',$('#filters').classList.contains('expanded'));break;
   case 'switch':switchPage();break;
@@ -85,6 +90,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideMenu()});
 document.addEventListener('submit',e=>{
  e.preventDefault();
+ if(e.target.id==='gt-review-form')return Reviews.submit(e.target);
  if(e.target.id==='gt-auth')return Account.submit(e.target);
  if(e.target.id==='roll')roll();
  if(e.target.id==='global')navigate('catalog',{q:$('#global input').value})
@@ -112,7 +118,6 @@ document.addEventListener('change',e=>{
    pool()
  }
 });
-dialog.addEventListener('click',e=>{if(e.target===dialog&&!Account.locked()){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}});
+dialog.addEventListener('click',e=>{if(e.target===dialog&&!Account.locked()&&!Reviews.locked()){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}});
 dialog.addEventListener('close',()=>{if(!dialog.open){clearTimeout(timer);dialog.replaceChildren()}});
 Account.boot().then(()=>render());
-

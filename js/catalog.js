@@ -122,8 +122,10 @@ function routesPage(key,r){
  cityTabs('routes',key)+`<div class="itineraries ${r?'single':''}">${(r?[r]:routes.filter(v=>v.city===key)).map(routeDetail).join('')}</div>`
 }
 function passport(){
+ const result=Awards.stats();
  return heading(G.title,'Гастрономический паспорт','Ставьте отметку «Уже был здесь» в карточке. ' + (Account.logged()?'Штампы сохраняются в вашем профиле.':'Штампы сохраняются в этом браузере.'))+Account.nudge()+
- `<div class="passports">${cities.map(c=>{
+ Awards.preview(result)+
+ `<div class="passports">${result.groups.map(({city:c})=>{
   const list=places.filter(p=>p.city===c.key),hits=list.filter(p=>been.has(p.id));
   return `<article>${picture(c.art)}<h3>${c.name}</h3><div>Посещено ${hits.length} из ${list.length} мест</div>
   <div class="stamps">${[...hits,...list.filter(p=>!been.has(p.id))].map(p=>link('place/'+p.id,`<span class="sr">${safe(p.name)}</span>${been.has(p.id)?icon('check',16):''}`,been.has(p.id)?'stamp':'')).join('')}</div>
@@ -136,4 +138,3 @@ function collectionPage(s){
  cityTabs(current,key,current,true)+
  (items.some(p=>!key||p.city===key)?cards(items.filter(p=>!key||p.city===key)):'<p class="empty">В этом городе пока нет мест из подборки. '+link('city/'+key,'Посмотреть весь город','textlink')+'</p>')
 }
-
