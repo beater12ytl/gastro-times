@@ -1,0 +1,119 @@
+/* Вход и личные отметки */
+.account-access,.gt-nudge,.gt-nudge span,.gt-tabs,.gt-tab,.gt-phone-tools,.gt-visited,.gt-switch{display:flex;align-items:center}
+.account-access{gap:7px;min-height:44px;min-width:36px;color:var(--red);justify-content:center;white-space:nowrap;margin-left:10px}
+.account-access:hover,.foot-profile:hover{color:var(--deep);text-decoration:underline;text-underline-offset:5px}
+.account-access span{max-width:9ch;overflow:hidden;text-overflow:ellipsis}
+.account-access b,.gt-stamp{display:grid;place-items:center;flex:none;border-radius:49% 53% 50% 46%;background:var(--red) var(--noise);color:var(--sheet);font:italic 600 1.15rem/1 var(--serif);width:32px;height:32px}
+.foot-profile{text-align:left}
+.hero .gt-locate{margin-top:12px;min-height:44px;font-size:1.04rem;gap:7px}
+.gt-locate .icon{stroke-width:1.9}
+.city-menu .gt-city-near{grid-column:1/-1;color:var(--red);padding:10px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+.city-menu .gt-city-near:after{display:none}
+.city-menu a:nth-child(3){border-top:0}
+.gt-phone-tools{justify-content:space-between;margin-top:12px}
+.gt-phone-tools .textlink{min-height:44px}
+.gt-phone-tools+.phone-cities{margin-top:6px}
+.gt-nudge{gap:10px 20px;flex-wrap:wrap;border-block:1px solid var(--line);padding:15px 0;margin:20px auto;color:var(--muted)}
+.gt-nudge span{gap:9px;margin-right:auto}
+.gt-nudge button{min-height:32px}
+dialog.gt-auth-dialog{width:min(440px,93vw);padding:36px 32px 26px;box-shadow:0 12px 80px #23170536}
+.gt-auth-dialog h2{margin:14px 0 10px;font-size:2.55rem}
+.gt-auth-dialog .eyebrow{font-size:.73rem;margin-right:14px}
+.gt-auth-dialog .account-explain{color:var(--muted);font-size:.94rem;line-height:1.5}
+#gt-auth label{display:block;font-size:.95rem;margin:16px 0 6px}
+#gt-auth input:not([type=checkbox]){width:100%;height:46px;background:#fffdf6aa;border:1px solid #b7ad9a;padding:9px 13px;border-radius:4px;font-size:16px;color:var(--ink)}
+#gt-auth input#gt-pass{padding-right:48px}
+.gt-password{position:relative}
+.gt-password .ico{position:absolute;top:0;right:2px;height:46px;width:44px;color:var(--muted)}
+#gt-auth small{display:block;margin-top:6px;font-size:.825rem}
+#gt-auth .gt-transfer{display:flex;align-items:flex-start;gap:10px}
+.gt-transfer input{width:17px;height:17px;flex:none;accent-color:var(--red);margin:2px 0 0}
+#gt-auth .gt-transfer small{margin-top:2px}
+.gt-error:not(:empty){font-size:.94rem;color:var(--red);margin-top:14px}
+#gt-auth .primary{margin-top:20px;width:100%}
+.gt-switch{justify-content:center;gap:2px 9px;flex-wrap:wrap;color:var(--muted);font-size:.93rem;margin-top:14px}
+.gt-switch button{min-height:36px;font-size:.94rem}
+.gt-userhead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:20px}
+.gt-userhead h1{font-size:clamp(2rem,4vw,3.8rem);margin-top:5px;overflow-wrap:anywhere}
+.gt-userhead button{min-height:44px}
+.gt-stamp{width:82px;height:82px;font-size:2.9rem;transform:rotate(-5deg);outline:1px solid var(--red);outline-offset:4px;margin:6px}
+.gt-tabs{gap:12px 32px;margin:32px 0 24px;border-block:1px solid var(--line);flex-wrap:wrap}
+.gt-tab{gap:8px;align-self:stretch;border-bottom:2px solid transparent;color:var(--muted);min-height:60px}
+.gt-tab span{font-size:.84rem;font-variant-numeric:tabular-nums}
+.gt-tab.active,.gt-tab:hover{color:var(--red);border-color:var(--red)}
+.gt-tabs .textlink{margin-left:auto;min-height:42px}
+.gt-empty .row{justify-content:center}
+.gt-managed{display:flex;flex-direction:column}
+.gt-managed>a{flex:1}
+.gt-visited{justify-content:center;gap:8px;margin:0 20px 8px;min-height:44px;border-top:1px dashed var(--line);font-size:.94rem;color:var(--muted)}
+.gt-visited[aria-pressed=true]{color:var(--olive)}
+.gt-visited:hover{color:var(--red)}
+[data-action="save"]:disabled,[data-action="visit"]:disabled{opacity:.6;cursor:progress}
+@media(min-width:951px) and (max-width:1179px){
+ .mast .passport-link{display:none}
+ .mast nav{gap:18px}
+ .mast .utilities{gap:6px}
+ .mast .account-access{margin-left:4px}
+}
+@media(min-width:1180px) and (max-width:1270px){
+ .mast nav{gap:22px}
+ .mast .utilities{gap:7px}
+ .mast .passport-link{margin-left:0;padding-left:13px}
+}
+@media(max-width:950px){
+ .account-access{margin:0}
+ .citytools .row{gap:8px 18px}
+}
+@media(max-width:760px){
+ .hero .gt-locate{margin:5px 0 0;min-height:44px;font-size:.98rem}
+ .citytools .row{gap:5px 14px}
+ .citytools .row .textlink{min-height:40px}
+ .gt-nudge{font-size:.91rem;gap:7px 16px}
+ .gt-tabs{gap:0 20px;margin-top:20px;justify-content:flex-start}
+ .gt-tab{min-height:50px;gap:6px}
+ .gt-userhead{gap:13px}
+ .gt-stamp{width:54px;height:54px;font-size:2rem;margin:4px;outline-offset:3px}
+ .gt-userhead .eyebrow{font-size:.66rem;letter-spacing:.08em}
+ .gt-userhead .eyebrow:before{display:none}
+ .gt-userhead .textlink{font-size:.92rem;gap:5px}
+ .gt-empty{padding:10px 0}
+}
+@media(max-width:600px){
+ .account-access span{display:none}
+ .account-access .icon{width:22px}
+ .account-access b{width:28px;height:28px}
+ .gt-tabs .textlink{width:100%;justify-content:flex-start;margin:0;border-top:1px dotted var(--line);font-size:.92rem}
+ .gt-tab{font-size:.92rem;gap:6px}
+ .citytools .row .textlink{font-size:.9rem;gap:5px}
+ .citytools .row .textlink[data-action=share]{font-size:0;gap:0}
+ .citytools .row .icon{width:17px}
+ .citytools .row{gap:2px 14px}
+ .citytools .row .gt-locate{order:-1}
+}
+@media(max-width:470px){
+ .mast .utilities{gap:1px}
+ .mast .brand{gap:7px}
+ .mast .logotype{width:clamp(100px,34vw,152px)}
+ .mast .utilities>*{min-width:36px}
+ .gt-userhead{gap:10px}
+ .gt-userhead h1{font-size:1.85rem}
+ dialog.gt-auth-dialog{padding:34px 20px 20px}
+ .gt-auth-dialog h2{font-size:2.1rem}
+ .gt-auth-dialog .eyebrow{font-size:.68rem}
+ .gt-tabs{gap:0 15px}
+ .gt-tabs .gt-tab{font-size:.9rem}
+ .citytools .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4px;justify-items:start}
+ .citytools .row .textlink:last-child{font-size:.9rem;gap:5px}
+ .citytools .row .textlink{justify-content:start;padding:4px 0}
+ .citytools .row .textlink:nth-child(3):nth-last-child(2){order:0}
+}
+@media(max-width:360px){
+ .mast .monogram{width:27px}
+ .mast .logotype{width:30vw}
+ .mast .brand{gap:4px}
+ .gt-tabs{gap:0 8px}
+ .gt-tab{gap:5px}
+ .gt-tab>.icon{width:16px}
+ .gt-switch{font-size:.9rem}
+ .citytools .row .textlink{font-size:.84rem}
+}

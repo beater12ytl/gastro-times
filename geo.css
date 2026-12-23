@@ -1,0 +1,48 @@
+/* Список ближайших заведений */
+.geo-controls,.geo-radii,.geo-privacy,.geo-address,.geo-address b{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.geo-controls,.geo-privacy{
+  justify-content:space-between;
+  gap:12px 20px;
+  padding:18px 0;
+  border-top:1px solid var(--line);
+}
+.geo-controls{border-bottom:1px solid var(--line)}
+.geo-radii{gap:8px}
+.geo-radii .btn{min-height:44px;padding:8px 17px;font-size:.95rem;white-space:nowrap;border-color:#b9ad99}
+.geo-radii .btn[aria-pressed=true]{color:var(--sheet);background:var(--red);border-color:var(--red)}
+.geo-controls .city-jump,.geo-empty .city-jump{margin:0;width:min(245px,100%)}
+.geo-controls .city-jump select,.geo-empty .city-jump select{font:1rem Arial,sans-serif}
+.geo-summary{margin:22px 0 0;color:var(--muted)}
+.geo-address{gap:5px 12px;line-height:1.35;color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.geo-address b{color:var(--olive);gap:4px;flex-shrink:0;white-space:nowrap}
+.geo-address span{overflow-wrap:anywhere}
+.geo-empty{display:grid;grid-template-columns:30% 1fr;gap:5%;align-items:center;padding:clamp(28px,5vw,65px) 0;border-top:1px solid var(--line)}
+.geo-empty h2{font-size:clamp(1.9rem,3vw,2.56rem)}
+.geo-empty p{max-width:570px;color:var(--muted);margin:14px 0 24px}
+.geo-empty .geo-sketch{width:100%}
+.geo-beyond{padding:24px 0}
+.geo-beyond .btn{margin-top:16px}
+.geo-privacy{margin-top:24px}
+.geo-privacy .textlink{font-size:.9rem;min-height:38px}
+main[data-page="near"] .titlebar>.btn{flex-shrink:0}
+@media(max-width:980px){
+  .geo-radii{flex-grow:1}
+  .geo-radii .btn{padding-inline:13px}
+}
+@media(max-width:760px){
+  .geo-empty{display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:24px 0 0}
+  .geo-empty .geo-sketch{width:clamp(155px,46vw,230px);align-self:center;order:2}
+  .geo-empty>div{width:100%}
+  .geo-controls .city-jump,.geo-empty .city-jump{width:100%}
+  .geo-radii{display:grid;grid-template-columns:repeat(6,1fr)}
+  .geo-radii .btn{padding-inline:5px;font-size:.92rem}
+  .geo-summary{margin-top:17px}
+}
+@media(max-width:500px){
+  .geo-radii{grid-template-columns:repeat(3,1fr)}
+  .geo-empty .row>.btn{width:100%}
+}
