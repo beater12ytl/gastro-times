@@ -14,8 +14,24 @@
 .geo-radii{gap:8px}
 .geo-radii .btn{min-height:44px;padding:8px 17px;font-size:.95rem;white-space:nowrap;border-color:#b9ad99}
 .geo-radii .btn[aria-pressed=true]{color:var(--sheet);background:var(--red);border-color:var(--red)}
-.geo-controls .city-jump,.geo-empty .city-jump{margin:0;width:min(245px,100%)}
-.geo-controls .city-jump select,.geo-empty .city-jump select{font:1rem Arial,sans-serif}
+.city-jump[data-geo-city]{margin:0;width:min(245px,100%);flex-shrink:0}
+.city-jump[data-geo-city] select{font:1rem Arial,sans-serif}
+.geo-methods{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.geo-methods .btn{min-height:44px;padding:8px 14px;font-size:.95rem;white-space:nowrap;gap:7px}
+.geo-notice{margin:0 0 18px;padding:12px 16px;border-left:3px solid var(--red);background:#eee3cf80}
+.geo-dialog{width:min(94vw,640px);padding-top:28px}
+.geo-dialog h2{margin:6px 0;font-size:clamp(1.7rem,5vw,2.2rem)}
+.geo-dialog p{color:var(--muted);font-size:.96rem;line-height:1.45}
+.geo-dialog .btn{margin-top:16px;width:100%}
+.geo-dialog #geo-map-note:not(:empty){margin-top:8px;color:var(--red)}
+#geo-map{height:clamp(190px,42dvh,410px);margin:14px 0;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+#geo-map .pvmap-status{max-width:calc(100% - 74px)}
+#geo-map .pvmap-coords{display:none}
+#geo-map .pvmap-stage{background-color:#eadfc9}
+.geo-crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;width:18px;height:18px;border:3px solid white;border-radius:50%;background:var(--red);box-shadow:0 0 0 9px #a13d2528,0 1px 6px #4e322aaa}
+.geo-crosshair::before{content:"";position:absolute;inset:4px;background:white;border-radius:50%}
+.geo-dialog .field select{font-size:1rem}
+.geo-dialog .field{max-width:100%}
 .geo-summary{margin:22px 0 0;color:var(--muted)}
 .geo-address{gap:5px 12px;line-height:1.35;color:var(--muted);font-size:.92rem;margin:0 0 12px}
 .geo-address b{color:var(--olive);gap:4px;flex-shrink:0;white-space:nowrap}
@@ -37,7 +53,7 @@ main[data-page="near"] .titlebar>.btn{flex-shrink:0}
   .geo-empty{display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:24px 0 0}
   .geo-empty .geo-sketch{width:clamp(155px,46vw,230px);align-self:center;order:2}
   .geo-empty>div{width:100%}
-  .geo-controls .city-jump,.geo-empty .city-jump{width:100%}
+  .city-jump[data-geo-city]{width:100%}
   .geo-radii{display:grid;grid-template-columns:repeat(6,1fr)}
   .geo-radii .btn{padding-inline:5px;font-size:.92rem}
   .geo-summary{margin-top:17px}
@@ -45,4 +61,10 @@ main[data-page="near"] .titlebar>.btn{flex-shrink:0}
 @media(max-width:500px){
   .geo-radii{grid-template-columns:repeat(3,1fr)}
   .geo-empty .row>.btn{width:100%}
+  .geo-methods{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .geo-methods .btn{padding-inline:6px;white-space:normal;line-height:1.15;font-size:.9rem}
+  .geo-methods .btn svg{flex-shrink:0}
+  .geo-dialog{padding:24px 14px 16px}
+  .geo-dialog .eyebrow{padding-right:36px}
+  .geo-dialog .field select{padding-left:8px}
 }

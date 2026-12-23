@@ -30,7 +30,7 @@
     }
     return groups;
   }
-  window.makeMap = function makeMap(container, places, selectedId, onOpen) {
+  window.makeMap = function makeMap(container, places, selectedId, onOpen, picker=null) {
     const root = node('div','pvmap');
     container.replaceChildren(root);
     const points = places.filter(p => p.lat!=null && p.lng!=null && Number.isFinite(+p.lat) && Number.isFinite(+p.lng))
@@ -56,7 +56,7 @@
     const hint = node('span','pvmap-hint'), coords = node('span','pvmap-coords');
     stage.tabIndex = 0;
     stage.setAttribute('role','region');
-    stage.setAttribute('aria-label','Карта заведений. Стрелки перемещают карту, плюс и минус меняют масштаб.');
+    stage.setAttribute('aria-label',(picker?'Укажите точку поиска.':'Карта заведений.')+' Стрелки перемещают карту, плюс и минус меняют масштаб.');
     tiles.setAttribute('aria-hidden','true');
     attribution.href='https://www.openstreetmap.org/copyright';
     attribution.target='_blank';
@@ -69,6 +69,11 @@
     fitBtn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><circle cx="12" cy="12" r="2.6"/></svg>';
     controls.append(plus,minus,fitBtn);
     stage.append(tiles,markers);
+    if(picker){
+      const target=node('span','geo-crosshair');
+      target.setAttribute('aria-hidden','true');
+      stage.append(target);
+    }
     status.append(hint,coords);
     root.append(stage,controls,status,scale,panel,attribution);
 
@@ -79,11 +84,20 @@
     let failed = false;
     const images = new Map(), symbols = new Map(), fingers = new Map();
     const schedule = () => { if (!frame && !dead) frame=requestAnimationFrame(draw); };
+    if(picker){
+      picker.point=()=>({lat:yLat(cy),lng:cx*360-180});
+      picker.center=point=>{
+        fitted=false;z=15;
+        cx=(point.lng+180)/360;cy=latY(point.lat);
+        schedule();
+      };
+      picker.center(picker.origin);
+    }
     const updateStatus = () => {
       const offline = !web || !navigator.onLine || failed;
       status.hidden = !offline;
       attribution.hidden = offline;
-      hint.textContent = 'Схема без подложки';
+      hint.textContent = picker?'Нет карты. Выберите адрес ниже.':'Схема без подложки';
       return offline;
     };
     function removeImage(img) {
@@ -128,7 +142,7 @@
       const hash=z+':'+(active?.i??'');
       if(grouping!==hash) {
         grouping=hash;
-        groups=groupPoints(active?points.filter(q=>q!==active):points,s);
+        groups=picker?[]:groupPoints(active?points.filter(q=>q!==active):points,s);
         if(active) groups.push({x:active.x,y:active.y,items:[active]});
       }
       const keys = new Set();
@@ -263,6 +277,11 @@
     listen(window,'pointercancel',endGesture);
     listen(stage,'click',e=>{
       if(dragged && e.detail){e.preventDefault();e.stopPropagation();return;}
+      if(picker && e.detail){
+        const p=local(e);
+        fitted=false;cx+=(p.x-w/2)/world(z);cy+=(p.y-h/2)/world(z);
+        schedule();return;
+      }
       if(!e.target.closest('button'))hide();
     },{capture:true});
     listen(stage,'wheel',e=>{

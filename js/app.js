@@ -16,6 +16,7 @@ function render(scroll=0){
  if(dialog.open)dialog.close();
  if(destroyMap){destroyMap();destroyMap=null}
  pageLimit=Math.max(12,history.state?.limit||12);params=new URLSearchParams(location.search);current=startPath();
+ Geo.prepare();
  let [kind,id]=current.split('/'),content,route=routes.find(r=>r.id===id),s=G.selections.find(c=>c.id===id),place=find(id);
  activeCity=kind==='near'?Geo.city():cityOf(id)?.key||place?.city||route?.city||cityOf(params.get('city'))?.key||'';
  header();
@@ -84,7 +85,17 @@ function handleAction(b){
 document.addEventListener('click',e=>{
  const a=e.target.closest('a[data-nav]'),b=e.target.closest('button[data-action]');
  if(!e.target.closest('.city-menu'))hideMenu();
- if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();go(a.href)}
+ if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+  e.preventDefault();
+  if(current==='near'&&a.closest('.city-menu,.phone-cities')){
+   const path=new URL(a.href).searchParams.get('page');
+   if(path?.startsWith('city/')){
+    if(dialog.open)dialog.close();
+    return Geo.select(path.slice(5));
+   }
+  }
+  go(a.href)
+ }
  else if(b)handleAction(b)
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideMenu()});
@@ -103,6 +114,7 @@ document.addEventListener('change',e=>{
  const jump=e.target.closest('.city-jump');
  if(jump){
   const key=e.target.value,{path,all,collection}=jump.dataset;
+  if(jump.hasAttribute('data-geo-city'))return key?Geo.select(key):Geo.action('geo-clear');
   if(collection==='1')navigate(path,{city:key});
   else navigate(key?path+'/'+key:all);
   return;
