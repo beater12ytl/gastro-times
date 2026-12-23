@@ -65,13 +65,16 @@
     panel.setAttribute('aria-live','polite');
     const plus = button('Приблизить','pvmap-zoom','+',()=>zoomAt(z+1));
     const minus = button('Отдалить','pvmap-zoom','−',()=>zoomAt(z-1));
-    const fitBtn = button('Показать все места','pvmap-fit',null,()=>fit(points));
+    const fitBtn = button(picker?'К обзору города':'Показать все места','pvmap-fit',null,()=>fit(points));
     fitBtn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><circle cx="12" cy="12" r="2.6"/></svg>';
     controls.append(plus,minus,fitBtn);
     stage.append(tiles,markers);
-    if(picker){
-      const target=node('span','geo-crosshair');
+    const target=picker?node('span','geo-crosshair'):null;
+    const fix=picker?.device?node('span','geo-fix'):null;
+    if(target){
       target.setAttribute('aria-hidden','true');
+      target.hidden=!picker.origin||!!fix;
+      if(fix){fix.setAttribute('aria-hidden','true');stage.append(fix)}
       stage.append(target);
     }
     status.append(hint,coords);
@@ -84,14 +87,26 @@
     let failed = false;
     const images = new Map(), symbols = new Map(), fingers = new Map();
     const schedule = () => { if (!frame && !dead) frame=requestAnimationFrame(draw); };
+    function selected(on=true){
+      if(!picker)return;
+      target.hidden=!on;
+      picker.changed(on);
+    }
     if(picker){
       picker.point=()=>({lat:yLat(cy),lng:cx*360-180});
       picker.center=point=>{
         fitted=false;z=15;
         cx=(point.lng+180)/360;cy=latY(point.lat);
+        target.hidden=false;
         schedule();
       };
-      picker.center(picker.origin);
+      if(picker.origin){
+        picker.center(picker.origin);
+        if(fix){
+          target.hidden=true;
+          if(picker.origin.accuracy>200)z=13;
+        }
+      }
     }
     const updateStatus = () => {
       const offline = !web || !navigator.onLine || failed;
@@ -168,6 +183,12 @@
       for (const [k,v] of symbols) if (!keys.has(k)) {v.remove();symbols.delete(k);}
       plus.disabled=z>=maxZ; minus.disabled=z<=minZ;
       const lat=yLat(cy), mpp=40075016.686*Math.cos(lat*Math.PI/180)/s;
+      if(fix){
+        const point=picker.origin;
+        fix.style.left=Math.round((point.lng+180)/360*s-ox)+'px';
+        fix.style.top=Math.round(latY(point.lat)*s-oy)+'px';
+        fix.style.setProperty('--diameter',Math.max(20,Math.min(3000,2*point.accuracy/mpp))+'px');
+      }
       const target=mpp*Math.min(95,w*.22), power=10**Math.floor(Math.log10(target));
       const distance=power*[5,2,1].find(n=>n*power<=target);
       scale.style.width=Math.round(distance/mpp)+'px';
@@ -182,6 +203,7 @@
     }
     function fit(arr, expand=false) {
       hide();
+      selected(false);
       fitted=arr===points;
       const xs=arr.map(q=>q.x), ys=arr.map(q=>q.y);
       const l=Math.min(...xs), r=Math.max(...xs), t=Math.min(...ys), b=Math.max(...ys);
@@ -262,7 +284,7 @@
       fingers.set(e.pointerId,local(e));
       const cur=touches(), prev=gesture;
       if(!dragged && Math.hypot(cur.x-prev.x,cur.y-prev.y)<5 && !cur.d)return;
-      if(!dragged){hide();dragged=true;fitted=false;stage.classList.add('pvmap-panning');}
+      if(!dragged){hide();dragged=true;fitted=false;stage.classList.add('pvmap-panning');selected()}
       if(cur.d && prev.d)z=clamp(prev.z+Math.round(Math.log2(cur.d/prev.d)),minZ,maxZ);
       cx=prev.cx+(prev.x-w/2)/world(prev.z)-(cur.x-w/2)/world(z);
       cy=prev.cy+(prev.y-h/2)/world(prev.z)-(cur.y-h/2)/world(z);
@@ -280,6 +302,7 @@
       if(picker && e.detail){
         const p=local(e);
         fitted=false;cx+=(p.x-w/2)/world(z);cy+=(p.y-h/2)/world(z);
+        selected();
         schedule();return;
       }
       if(!e.target.closest('button'))hide();
@@ -290,13 +313,14 @@
       if(e.timeStamp-lastWheel<95)return;
       lastWheel=e.timeStamp;
       const p=local(e);
-      zoomAt(z-Math.sign(e.deltaY),p.x,p.y);
+      if(picker)zoomAt(z-Math.sign(e.deltaY));
+      else zoomAt(z-Math.sign(e.deltaY),p.x,p.y);
     },{passive:false});
     listen(root,'keydown',e=>{
       if(e.key==='Escape'&&!panel.hidden){e.stopPropagation();hide(true);return;}
       if(!stage.contains(e.target) || e.altKey || e.ctrlKey || e.metaKey)return;
       const step={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
-      if(step){hide();fitted=false;cx+=step[0]*65/world(z);cy+=step[1]*65/world(z);}
+      if(step){hide();fitted=false;cx+=step[0]*65/world(z);cy+=step[1]*65/world(z);selected()}
       else if(['+','=','-'].includes(e.key))zoomAt(z+(e.key==='-'?-1:1));
       else if(e.key==='Home')fit(points);
       else return;

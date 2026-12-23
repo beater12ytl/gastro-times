@@ -8,8 +8,9 @@ const Geo = (() => {
   const cityKey=key=>cityOf(key)?.key||'';
   let preferred='';
   try{preferred=cityKey(localStorage.getItem(preference))}catch{}
-  let state='idle', source='', scope='', notice='', accuracy=0, results=[], nearest=null;
-  let radius=3000, limit=pageSize, pending=null, manual=null, candidate=null;
+  const maxAccuracy=100, maxAge=5*60*1000;
+  let state='idle', source='', scope='', notice='', origin=null, results=[], nearest=null;
+  let radius=3000, limit=pageSize, pending=null, expiry=0;
   const city=()=>scope;
   const byDistance=(a,b)=>a.metres-b.metres;
   function distance(m) {
@@ -24,9 +25,10 @@ const Geo = (() => {
     clearTimeout(job.timer);clearTimeout(job.grace);
     if(job.watch!=null)navigator.geolocation.clearWatch(job.watch);
   }
-  function clear(){
-    stop();state='idle';scope='';source='';notice='';manual=null;candidate=null;
-    results=[];nearest=null;accuracy=0;limit=pageSize;radius=3000;
+  function clear(key='',message=''){
+    stop();clearTimeout(expiry);
+    state='idle';scope=key;source='';notice=message;origin=null;
+    results=[];nearest=null;limit=pageSize;radius=3000;
   }
   function remember(key){
     preferred=cityKey(key);
@@ -39,37 +41,33 @@ const Geo = (() => {
       params=new URLSearchParams(location.search);
     }
   }
-  // Use an actual street address near the middle of the guide's selection.
-  // Never treat that address as the visitor's location.
-  function landmark(key){
-    const group=byCity(key);
-    const median=k=>group.map(p=>p[k]).sort((a,b)=>a-b)[Math.floor(group.length/2)];
-    const middle={lat:median('lat'),lng:median('lng')};
-    return group.sort((a,b)=>metresBetween(middle,a)-metresBetween(middle,b))[0];
-  }
+  // A city limits the search. Only a fresh fix or a user's point can start it.
   const ranked=(point,group)=>group.map(place=>({place,metres:metresBetween(point,place)})).sort(byDistance);
-  function show(key,items,kind,note='',precision=0){
-    stop();
-    scope=key;source=kind;state='ready';notice=note;accuracy=precision;candidate=null;
-    if(kind==='device')manual=null;
+  function show(key,point,kind){
+    clear(key);
+    origin=point;source=kind;state='ready';
+    const items=ranked(point,byCity(key));
     nearest=items[0];results=items.filter(s=>s.metres<=maxRadius);
     radius=radii.find(r=>r>=3000&&r>=nearest.metres)||maxRadius;
-    limit=pageSize;
-  }
-  function reference(key,point=null,note=''){
-    manual=point||landmark(key);
-    show(key,ranked(manual,byCity(key)),manual.address?'landmark':'pin',note);
+    if(kind==='device')expireLater();
   }
   function draw(){
     if(current!=='near')return;
     if(!dialog.open)return render();
     activeCity=city();header();main.innerHTML=page();updateBadges();
   }
+  function expireLater(){
+    const snapshot=origin;
+    expiry=setTimeout(()=>{
+      if(snapshot!==origin)return;
+      clear(scope,'Данные о местоположении устарели. Запросите геопозицию ещё раз.');
+      draw();
+    },Math.max(1,snapshot.time+maxAge-Date.now()));
+  }
   function select(key){
     if(current!=='near'||!cityKey(key))return;
-    stop();remember(key);
-    if(candidate?.key===key&&candidate.precision<=1000)show(key,candidate.items,'device','',candidate.precision);
-    else if(scope!==key||state!=='ready')reference(key);
+    remember(key);
+    if(scope!==key||state!=='ready')clear(key);
     draw();
   }
   function prepare(){
@@ -78,7 +76,8 @@ const Geo = (() => {
       return;
     }
     const key=cityKey(params.get('city'))||preferred;
-    if(key&&(scope!==key||state==='idle'))reference(key);
+    if(key&&scope!==key)clear(key);
+    if(origin?.time&&Date.now()-origin.time>maxAge)clear(scope,'Обновите геопозицию, чтобы увидеть места рядом.');
   }
   const errors={
     denied:'Браузер не разрешил доступ к геопозиции.',
@@ -88,8 +87,7 @@ const Geo = (() => {
     insecure:'Для геолокации откройте сайт через HTTPS.'
   };
   function locate(key){
-    const previous=scope===key?manual:null;
-    clear();scope=key;state='loading';
+    clear(key);state='loading';
     const job={};
     pending=job;
     if(current==='near'){if(dialog.open)dialog.close();render()}
@@ -100,48 +98,57 @@ const Geo = (() => {
       if(current!=='near')return clear();
       const fix=job.best;
       if(!fix){
-        if(key)reference(key,previous,errors[failure]||errors.unavailable);
-        else state=failure||'unavailable';
-        return draw();
-      }
-      const {items,precision}=fix, closest=items[0], guessed=closest.place.city;
-      const far=closest.metres>maxRadius, imprecise=precision>1000;
-      const different=key&&guessed!==key;
-      if(key&&(different||imprecise||far)){
-        const warning=far?'Браузер указал точку вне выбранного города.':
-          different?'Браузер указал другой город ('+cityOf(guessed).name+'). Продолжаем поиск '+cityOf(key).in+'.':
-          'Браузер определил местоположение слишком приблизительно.';
-        reference(key,previous,warning);
-      }else if(!key&&(imprecise||far||closest.metres>10000)){
-        // A very rough position or a distant cluster is not a reliable city.
-        state='check';
-        if(!far)candidate={key:guessed,items:items.filter(i=>i.place.city===guessed),precision};
-        notice=far?'В пределах 25 км от точки браузера нет мест из гида.':
-          imprecise?'Сигнал слишком неточный. Выберите город и укажите точку на карте.':
-          'Ближайшее место в гиде находится в '+distance(closest.metres)+' от точки, которую определил браузер. Это ваш город?';
+        clear(key,errors[failure]||errors.unavailable);
+      }else if(fix.outside){
+        const note=fix.distance>maxRadius?'В радиусе 25 км от точки браузера нет мест из гида.':
+          'Браузер указал другой город ('+cityOf(fix.city).name+').';
+        clear(key,note);
+      }else if(fix.accuracy>maxAccuracy||fix.distance>10000){
+        // An approximate fix may guide the map, never the list of distances.
+        const rough=fix.accuracy>maxAccuracy;
+        const note=rough?(Number.isFinite(fix.accuracy)?
+          'Погрешность по данным браузера — около '+distance(fix.accuracy)+'.':'Браузер не сообщил точность геопозиции.'):
+          'Браузер определил точку далеко от заведений. Проверьте город и положение метки.';
+        clear(key||fix.city,note);
+        if(fix.accuracy<=1000){origin=fix;source='estimate';expireLater()}
       }else{
-        const chosen=key||guessed;
-        show(chosen,items.filter(i=>i.place.city===chosen),'device','',precision);
+        show(key||fix.city,fix,'device');
       }
       draw();
     }
     function sample(pos){
       if(pending!==job)return;
       const {latitude:lat,longitude:lng,accuracy:metres}=pos?.coords||{};
-      if(!Number.isFinite(lat)||!Number.isFinite(lng)||Math.abs(lat)>90||Math.abs(lng)>180)return finish('unavailable');
-      const precision=Number.isFinite(metres)&&metres>=0?Math.round(metres):Infinity;
-      // Retain distances, never the device coordinates.
-      if(!job.best||precision<job.best.precision)job.best={precision,items:ranked({lat,lng},located)};
-      if(precision<=100||job.once)return finish();
-      if(!job.grace)job.grace=setTimeout(()=>finish(),2200);
+      const now=Date.now(), time=Number.isFinite(pos?.timestamp)?pos.timestamp:now;
+      if(!Number.isFinite(lat)||!Number.isFinite(lng)||Math.abs(lat)>90||Math.abs(lng)>180||
+         time<now-30000||time>now+5000){
+        if(job.once)return finish('unavailable');
+        return;
+      }
+      const accuracy=Number.isFinite(metres)&&metres>0?Math.ceil(metres):Infinity;
+      const closest=ranked({lat,lng},located)[0];
+      const city=closest.place.city;
+      const outside=closest.metres>maxRadius||!!(key&&city!==key);
+      const old=job.best;
+      if(!old||(old.outside&&!outside)||(old.outside===outside&&accuracy<=old.accuracy)){
+        job.best={lat,lng,accuracy,time,city,outside,distance:closest.metres};
+      }
+      if(job.once||(!outside&&accuracy<=35))return finish();
+      // Give a coarse first reading time to improve. Stop the watch on every exit.
+      if(!outside&&accuracy<=maxAccuracy){
+        if(!job.refining){
+          job.refining=true;clearTimeout(job.grace);
+          job.grace=setTimeout(()=>finish(),1400);
+        }
+      }else if(!job.grace)job.grace=setTimeout(()=>finish(),outside?3500:6000);
     }
     const fail=err=>finish(({1:'denied',2:'unavailable',3:'timeout'})[err?.code]||'unavailable');
-    const opts={enableHighAccuracy:true,maximumAge:0,timeout:12000};
+    const opts={enableHighAccuracy:true,maximumAge:0,timeout:14000};
     try{
       if(window.isSecureContext===false)return finish('insecure');
       const geo=navigator.geolocation;
       if(!geo?.getCurrentPosition)return finish('unsupported');
-      job.timer=setTimeout(()=>finish('timeout'),13000);
+      job.timer=setTimeout(()=>finish('timeout'),15000);
       if(geo.watchPosition&&geo.clearWatch){
         job.watch=geo.watchPosition(sample,fail,opts);
         if(pending!==job)geo.clearWatch(job.watch);
@@ -154,67 +161,80 @@ const Geo = (() => {
     const context=/^(city\/|map\/|catalog$|category\/)/.test(current)?cityKey(activeCity):'';
     const key=context||(current==='near'?cityKey(params.get('city')):'')||preferred;
     if(context)remember(context);
-    if(key&&scope===key&&manual&&state==='ready'){
-      if(current!=='near')navigate('near',{city:key});
-      else{if(dialog.open)dialog.close();render()}
-      return;
-    }
     locate(key);
   }
   function choosePoint(){
-    if(!scope||state!=='ready')return;
-    const key=scope, group=byCity(key), picker={origin:manual||landmark(key)};
+    if(!scope)return;
+    const key=scope,group=byCity(key);
+    if(pending){clear(key);draw()}
+    const initial=origin;
+    const fromDevice=source==='device'||source==='estimate';
     const addresses=group.slice().sort((a,b)=>a.address.localeCompare(b.address,'ru',{numeric:true}));
-    popup('<div class="eyebrow">'+safe(cityOf(key).name)+'</div><h2>Точка на карте</h2>'+
-      '<p>Коснитесь карты или сдвиньте её под меткой. Отсюда посчитаем расстояния.</p>'+
-      '<div id="geo-map"></div>'+
+    const title=fromDevice?'Проверьте геопозицию':'Где начать поиск?';
+    const tip=fromDevice?'Синяя точка — позиция по данным браузера. Если она неверна, коснитесь нужного места или сдвиньте карту.':
+      'Коснитесь нужного места или сдвиньте карту. Красная метка покажет точку отсчёта.';
+    popup('<div class="eyebrow">'+safe(cityOf(key).name)+'</div><h2>'+title+'</h2>'+
+      '<p>'+tip+'</p><div id="geo-map"></div>'+
       factor('geoAddress','Или выберите знакомый адрес',[['','Адрес из гида'],...addresses.map(p=>[p.id,p.address+' · '+p.name])])+
       '<p role="status" id="geo-map-note"></p>'+btn('geo-apply',icon('locate',19)+'Искать отсюда','btn primary'),'geo-dialog');
+    const options=$('[name=geoAddress]',dialog);
+    const apply=$('[data-action=geo-apply]',dialog);
+    const message=$('#geo-map-note',dialog);
+    apply.disabled=!initial;
+    const picker={
+      origin:initial,device:fromDevice,
+      changed(hasPoint){
+        options.value='';
+        message.textContent='';
+        apply.disabled=!hasPoint;
+      }
+    };
     const dispose=window.makeMap($('#geo-map',dialog),group,null,null,picker);
     dialog.addEventListener('close',dispose,{once:true});
-    const options=$('[name=geoAddress]',dialog);
     options.onchange=()=>{
       const p=group.find(item=>item.id===options.value);
-      if(p)picker.center(p);
+      if(p){picker.center(p);message.textContent='';apply.disabled=false}
+      else apply.disabled=true;
     };
-    $('[data-action=geo-apply]',dialog).onclick=()=>{
+    apply.onclick=()=>{
+      if(apply.disabled||current!=='near'||key!==scope)return;
       const point=picker.point();
-      const closest=ranked(point,group)[0];
-      if(closest.metres>maxRadius){
-        $('#geo-map-note',dialog).textContent='В радиусе 25 км нет мест из гида. Переместите метку ближе к заведениям выбранного города.';
+      if(ranked(point,group)[0].metres>maxRadius){
+        message.textContent='В радиусе 25 км нет мест из гида. Проверьте город и переместите метку.';
         return;
       }
       const known=group.find(p=>p.id===options.value&&metresBetween(p,point)<1);
-      remember(key);reference(key,known||point);dialog.close();draw();
+      remember(key);
+      if(known)show(key,known,'address');
+      else if(initial&&metresBetween(initial,point)<1&&initial===origin&&source!=='estimate')show(key,initial,source);
+      else show(key,point,'pin');
+      dialog.close();draw();
     };
   }
   const chooser=()=>'<div class="city-jump" data-geo-city>'+
     factor('chooseCity','Город',[['','Выбрать город'],...cities.map(c=>[c.key,c.name])],scope)+'</div>';
-  const refreshButton=(text='Моя геопозиция')=>btn('geo-locate',icon('locate',19)+text,'btn');
+  const refreshButton=(text='Моя геопозиция',cls='btn')=>btn('geo-locate',icon('locate',19)+text,cls);
   function placeholder(){
-    const texts={
-      idle:['Где будем искать?','Включите геопозицию или выберите город и задайте точку на карте.'],
-      loading:['Уточняем местоположение…','Разрешите доступ к геопозиции. Можно сразу выбрать город вручную.'],
-      check:['Проверьте город',notice]
-    };
-    const [title,description]=texts[state]||[errors[state],'Выберите город вручную или повторите поиск.'];
-    const action=state==='loading'?btn('geo-clear','Отменить','textlink'):
-      state==='idle'?refreshButton('Определить геопозицию'):
-      ['unsupported','insecure'].includes(state)?'':refreshButton('Повторить');
-    const confirm=candidate?btn('geo-confirm',(candidate.precision<=1000?'Искать по геопозиции · ':'Выбрать город · ')+safe(cityOf(candidate.key).name),'btn primary',candidate.key):
-      state==='loading'&&scope?btn('geo-confirm','Выбрать точку вручную','btn primary',scope):'';
+    const loading=state==='loading';
+    const title=loading?'Уточняем местоположение…':notice?'Проверьте точку отсчёта':'Откуда считать расстояния?';
+    const description=loading?'Разрешите браузеру определить вашу геопозицию. Если это займёт время, можно указать точку вручную.':
+      notice?safe(notice)+' Чтобы увидеть расстояния, '+(scope?'уточните точку на карте или повторите поиск.':'выберите город и точку на карте или повторите поиск.'):
+      scope?'Город выбран. Для поиска рядом нужна ваша геопозиция или точка на карте.':
+      'Разрешите доступ к геопозиции или выберите город и укажите точку на карте.';
+    const manual=scope?btn('geo-point',icon('pin',18)+(origin?'Проверить на карте':'Указать на карте'),'btn'):'';
+    const action=loading?btn('geo-cancel','Отменить','textlink'):refreshButton(notice?'Повторить поиск':'Моя геопозиция','btn primary');
     return '<section class="geo-empty">'+picture('cafe','geo-sketch','',false)+
-      '<div><div role="status"><h2>'+safe(title)+'</h2><p>'+safe(description)+'</p></div>'+
-      '<div class="row">'+confirm+chooser()+action+'</div></div></section>';
+      '<div><div role="status"><h2>'+title+'</h2><p>'+description+'</p></div>'+
+      '<div class="row">'+action+manual+'</div></div></section>';
   }
   function caption(){
-    if(source==='device')return 'Расстояния по прямой от вас. Точность геопозиции — около '+Math.max(1,accuracy).toLocaleString('ru-RU')+' м.';
-    if(source==='landmark')return 'Считаем от ориентира «'+safe(manual.address)+'». Для своего адреса выберите точку на карте.';
-    return 'Расстояния по прямой от вашей метки на карте.';
+    if(source==='device')return 'Геопозиция устройства · точность около '+origin.accuracy.toLocaleString('ru-RU')+'&nbsp;м.';
+    if(source==='address')return 'От выбранного адреса «'+safe(origin.address)+'».';
+    return 'От вашей метки на карте.';
   }
   function list() {
     const subset = results.filter(x => x.metres <= radius);
-    const info = '<div class="geo-summary" role="status">'+count(subset.length)+' в радиусе '+distance(radius)+'</div>';
+    const info = '<div class="geo-summary" role="status">'+count(subset.length)+' в радиусе '+distance(radius)+'. Пеший путь может быть длиннее.</div>';
     if (!subset.length) {
       const next = radii.find(r => r >= nearest.metres);
       return info+'<div class="geo-beyond"><p>Ближайшее место из гида — '+safe(nearest.place.name)+', '+distance(nearest.metres)+' по прямой.</p>'+
@@ -224,35 +244,33 @@ const Geo = (() => {
     const metres = new Map(chunk.map(x => [x.place.id,x.metres]));
     const more = subset.length - chunk.length;
     return info+cards(chunk.map(x => x.place),p=>
-      '<div class="geo-address"><b>'+icon('pin',17)+(source==='landmark'&&manual.id===p.id?'Ориентир':distance(metres.get(p.id)))+'</b><span>'+safe(p.address)+'</span></div>')+
+      '<div class="geo-address"><b>'+icon('pin',17)+(source==='address'&&origin.id===p.id?'Точка отсчёта':distance(metres.get(p.id))+' по прямой')+'</b><span>'+safe(p.address)+'</span></div>')+
       (more ? '<div class="center">'+btn('geo-more','Показать ещё · '+more,'btn')+'</div>' : '');
   }
   function page(){
     const showResults=state==='ready'&&results.length;
     let html=heading(scope?safe(cityOf(scope).name):'По геопозиции','Рядом со мной',
-      showResults?caption():'',showResults?chooser():'');
+      showResults?caption():'',chooser());
     if(showResults){
-      if(notice)html+='<p class="geo-notice" role="status">'+safe(notice)+'</p>';
       html+='<div class="geo-controls"><div role="group" aria-label="Радиус поиска" class="geo-radii">'+radii.map(r=>
         '<button type="button" class="btn" aria-pressed="'+(radius===r)+'" data-action="geo-radius" data-value="'+r+'">'+distance(r)+'</button>'
       ).join('')+'</div><div class="geo-methods">'+
-        btn('geo-point',icon('pin',18)+(source==='pin'?'Сдвинуть метку':'Точка на карте'),'btn')+
+        btn('geo-point',icon('pin',18)+(source==='device'?'Проверить точку':'Изменить точку'),'btn')+
         refreshButton(source==='device'?'Обновить':'Моя геопозиция')+
       '</div></div><div id="geo-results">'+list()+'</div>';
     }else html+=placeholder();
     return html+'<div class="geo-privacy"><small>Браузер запоминает выбранный город. Координаты в профиль не записываются.</small>'+
-      (showResults?btn('geo-clear','Сбросить выбор','textlink'):'')+'</div>';
+      (scope||showResults?btn('geo-clear','Сбросить выбор','textlink'):'')+'</div>';
   }
   function action(name,value){
     if(name==='geo-start')return start();
     if(current!=='near')return;
-    if(name==='geo-locate')return locate(cityKey(params.get('city'))||preferred);
-    if(name==='geo-confirm'){
-      const manualChoice=state==='loading';
-      select(value);
-      if(manualChoice)choosePoint();
-      return;
+    if(name==='geo-locate'){
+      const key=cityKey(params.get('city'))||preferred;
+      if(key)remember(key);
+      return locate(key);
     }
+    if(name==='geo-cancel'){clear(scope);render();return}
     if(name==='geo-point')return choosePoint();
     if(name==='geo-clear'){clear();remember('');render();return}
     const target=$('#geo-results');

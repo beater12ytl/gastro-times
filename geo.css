@@ -18,11 +18,11 @@
 .city-jump[data-geo-city] select{font:1rem Arial,sans-serif}
 .geo-methods{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .geo-methods .btn{min-height:44px;padding:8px 14px;font-size:.95rem;white-space:nowrap;gap:7px}
-.geo-notice{margin:0 0 18px;padding:12px 16px;border-left:3px solid var(--red);background:#eee3cf80}
 .geo-dialog{width:min(94vw,640px);padding-top:28px}
 .geo-dialog h2{margin:6px 0;font-size:clamp(1.7rem,5vw,2.2rem)}
 .geo-dialog p{color:var(--muted);font-size:.96rem;line-height:1.45}
 .geo-dialog .btn{margin-top:16px;width:100%}
+.geo-dialog .btn:disabled{opacity:.5;cursor:default}
 .geo-dialog #geo-map-note:not(:empty){margin-top:8px;color:var(--red)}
 #geo-map{height:clamp(190px,42dvh,410px);margin:14px 0;border:1px solid var(--line);border-radius:4px;overflow:hidden}
 #geo-map .pvmap-status{max-width:calc(100% - 74px)}
@@ -30,11 +30,13 @@
 #geo-map .pvmap-stage{background-color:#eadfc9}
 .geo-crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;width:18px;height:18px;border:3px solid white;border-radius:50%;background:var(--red);box-shadow:0 0 0 9px #a13d2528,0 1px 6px #4e322aaa}
 .geo-crosshair::before{content:"";position:absolute;inset:4px;background:white;border-radius:50%}
+.geo-fix{position:absolute;pointer-events:none;transform:translate(-50%,-50%);width:18px;height:18px;border:3px solid white;border-radius:50%;background:#1266bf;box-shadow:0 1px 5px #14265085}
+.geo-fix::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:var(--diameter);height:var(--diameter);border:1px solid #1266bf75;background:#1266bf20;border-radius:50%}
 .geo-dialog .field select{font-size:1rem}
 .geo-dialog .field{max-width:100%}
 .geo-summary{margin:22px 0 0;color:var(--muted)}
 .geo-address{gap:5px 12px;line-height:1.35;color:var(--muted);font-size:.92rem;margin:0 0 12px}
-.geo-address b{color:var(--olive);gap:4px;flex-shrink:0;white-space:nowrap}
+.geo-address b{color:var(--olive);gap:4px;white-space:nowrap}
 .geo-address span{overflow-wrap:anywhere}
 .geo-empty{display:grid;grid-template-columns:30% 1fr;gap:5%;align-items:center;padding:clamp(28px,5vw,65px) 0;border-top:1px solid var(--line)}
 .geo-empty h2{font-size:clamp(1.9rem,3vw,2.56rem)}
