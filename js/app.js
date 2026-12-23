@@ -52,7 +52,7 @@ function switchPage(){
 function handleAction(b){
  const v=b.dataset.value,action=b.dataset.action;
  if(action.startsWith('geo-'))return Geo.action(action,v);
- if(['account','auth-login','auth-register','reveal','logout','account-import'].includes(action))return Account.action(action);
+ if(['account','auth-login','auth-register','reveal','logout','account-import','account-sync','account-legacy'].includes(action))return Account.action(action);
  switch(action){
   case 'cities': {let list=b.nextElementSibling;list.hidden=!list.hidden;b.setAttribute('aria-expanded',!list.hidden);break}
   case 'close':dialog.close();break;

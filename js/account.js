@@ -1,6 +1,10 @@
 "use strict";
 const Account=(()=>{
- const online=window.GT_SERVER===true;
+ const cloud=window.GTCloud;
+ const online=!!cloud || window.GT_SERVER===true;
+ const hasEarlierProfile=()=>{
+   try{return Object.keys(localStorage).some(k=>k.startsWith('gt.profile.v1.'))}catch{return false}
+ };
  let user=null, busy=false, loading=true, revision=0, refreshInProgress=false;
  const personal=()=>current==='profile'||current==='favorites'||current==='passport';
  const validIds=a=>new Set(Array.isArray(a)?a.filter(id=>typeof id==='string'&&find(id)):[]);
@@ -15,6 +19,7 @@ const Account=(()=>{
   been=validIds(source.been);
  }
  async function request(action,body={}){
+  if(cloud)return cloud.request(action,body);
   if(!online)return window.LocalProfile.request(action,body);
   if(!window.isSecureContext)throw new Error('Для входа откройте сайт через HTTPS или на localhost.');
   const session=action==='session',controller=new AbortController();
@@ -49,15 +54,15 @@ const Account=(()=>{
   if(user){navigate('profile');return}
   const marks={saved:[...saved],been:[...been]};
   const transfer=size(marks)>0;
-  const msg=online?'Избранное и посещения будут доступны после входа с любого устройства.':'Этот профиль работает только в текущем браузере. После очистки данных он исчезнет.';
+  const msg=online?'Войдите с тем же логином на телефоне и компьютере, чтобы видеть общее избранное и посещения.':'Этот профиль работает только в текущем браузере. После очистки данных он исчезнет.';
   popup('<div class="eyebrow">'+mode()+'</div><h2>'+(register?'Регистрация':'Вход')+'</h2>'+
-   '<p class="account-explain">'+msg+'</p>'+
+   '<p class="account-explain">'+msg+(cloud&&hasEarlierProfile()?' Для переноса старых отметок сначала создайте аккаунт, затем выберите «Перенести из старого профиля».':'')+'</p>'+
    '<form id="gt-auth" method="post" autocomplete="on" data-kind="'+(register?'register':'login')+'">'+
    '<label for="gt-login">Логин</label><input id="gt-login" name="login" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="32" required placeholder="Например, lesya_24">'+
    (register?'<small>От 3 до 32 символов. Можно использовать буквы, цифры, точку, дефис и подчёркивание.</small>':'')+
    '<label for="gt-pass">Пароль</label><div class="gt-password"><input id="gt-pass" name="password" type="password" autocomplete="'+(register?'new-password':'current-password')+'" required maxlength="256" placeholder="От 8 символов">'+
     btn('reveal',icon('eye',21),'ico','','Показать пароль')+'</div>'+
-    (register?'<small>Сохраните пароль. Восстановить его по почте пока нельзя.</small>':'')+
+   (register?'<small>Используйте отдельный пароль и сохраните его. Восстановления по почте нет.</small>'+(cloud?'<small>Зашифрованные отметки хранятся в Supabase. Пароль остаётся на устройстве.</small>':''):'')+
     (transfer?'<label class="gt-transfer"><input name="transfer" type="checkbox" '+(register?'checked':'')+'><span>Перенести отметки гостя в этот профиль<small>Избранное · '+marks.saved.length+' &nbsp; Посещения · '+marks.been.length+'</small></span></label>':'')+
     '<p class="gt-error" role="alert"></p><button class="btn primary" type="submit">'+(register?'Создать аккаунт':'Войти')+'</button></form>'+
     '<div class="gt-switch">'+(register?'Уже есть аккаунт? '+btn('auth-login','Войти','textlink'):'Впервые здесь? '+btn('auth-register','Зарегистрироваться','textlink'))+'</div>',
@@ -81,8 +86,19 @@ const Account=(()=>{
   if((personal()||current==='near')&&!dialog.open)render(scrollY);
   else{header();updateBadges()}
  }
+ function importOld(){
+  if(!user||!cloud||busy)return;
+  popup('<div class="eyebrow">На этом устройстве</div><h2>Старый профиль</h2>'+
+   '<p class="account-explain">Добавим избранное и посещения в аккаунт «'+safe(user.login)+'». Прежний профиль останется в этом браузере.</p>'+
+   '<form id="gt-auth" method="post" data-kind="legacy" autocomplete="off">'+
+   '<label for="gt-login">Старый логин</label><input id="gt-login" name="login" type="text" autocapitalize="none" spellcheck="false" maxlength="32" required>'+
+   '<label for="gt-pass">Пароль старого профиля</label><input id="gt-pass" name="password" type="password" maxlength="256" required>'+
+   '<p class="gt-error" role="alert"></p><button class="btn primary" type="submit">Перенести отметки</button></form>',
+   'gt-auth-dialog');
+ }
  async function submit(form){
-  if(busy||user)return;
+  const legacy=form.dataset.kind==='legacy';
+  if(busy||(legacy?(!user||!cloud):!!user))return;
   const login=form.elements.login.value.trim(),password=form.elements.password.value;
   const error=$('.gt-error',form),go=$('button[type=submit]',form);
   if(!/^[a-zA-Zа-яА-ЯёЁ0-9._-]{3,32}$/.test(login)){
@@ -98,6 +114,13 @@ const Account=(()=>{
   error.textContent='';go.textContent='Секунду…';
   for(const el of $$('button,input',dialog))el.disabled=true;
   try{
+   if(legacy){
+    const old=await window.LocalProfile.request('login',{login,password});
+    await window.LocalProfile.request('logout');
+    apply(await request('import',{userId:user.id,saved:old.saved,been:old.been}));
+    form.reset();dialog.close();redraw();toast('Отметки из старого профиля добавлены');
+    return;
+   }
    let data=await request(form.dataset.kind,{login,password});
    let warning='';
    if(transfer&&size(marks)){
@@ -121,6 +144,8 @@ const Account=(()=>{
   const g=guest();
   const intro='<section class="gt-profile"><div class="gt-userhead"><div class="gt-stamp" aria-hidden="true">'+safe(user.login[0].toUpperCase())+'</div>'+
     '<div><div class="eyebrow">'+mode()+'</div><h1>'+safe(user.login)+'</h1></div>'+btn('logout',icon('leave',19)+'Выйти','textlink')+'</div>'+
+    (cloud?'<div class="gt-nudge gt-sync"><span>Избранное и посещения доступны на всех устройствах после входа.</span>'+btn('account-sync','Обновить','textlink')+'</div>':'')+
+    (cloud&&hasEarlierProfile()?'<div class="gt-nudge"><span>В браузере есть профиль прежней версии.</span>'+btn('account-legacy','Перенести из старого профиля','textlink')+'</div>':'')+
     (size(g)?'<div class="gt-nudge"><span>В браузере остались отметки гостя. Избранное · '+g.saved.length+', посещения · '+g.been.length+'.</span>'+btn('account-import','Перенести в профиль','textlink')+'</div>':'')+
     '<div class="gt-tabs" role="navigation" aria-label="Мои места">'+tab(false,'Избранное','heart',saved.size)+tab(true,'Посещённые','visit',been.size)+link('passport',icon('passport',18)+'Мой паспорт','textlink')+'</div></section>';
   const empty='<section class="empty gt-empty">'+picture(visits?10:'cafe')+'<h2>'+(visits?'Пока нет посещений':'Пока нет избранных мест')+'</h2><p>'+
@@ -134,6 +159,7 @@ const Account=(()=>{
    (saved.size?cards([...saved].reverse().map(find)):'<div class="empty">'+picture(10)+'<h2>Пока здесь пусто</h2><p>Нажмите на сердечко в карточке, чтобы сохранить место.</p>'+link('catalog','Смотреть все места','btn primary')+'</div>');
  }
  function banner(){
+  if(cloud)return 'После входа избранное и посещения синхронизируются на ваших устройствах. Профиль и отметки шифруются в браузере и хранятся в Supabase. Пароль остаётся на устройстве. После закрытия вкладки может потребоваться повторный вход. Гостевые отметки остаются в текущем браузере.';
   return online?'Войдите в аккаунт, чтобы видеть свои отметки на других устройствах. Без входа они остаются в текущем браузере.':
    'В этой версии профили и гостевые отметки хранятся в текущем браузере. При очистке данных сайта они исчезнут.';
  }
@@ -185,7 +211,7 @@ const Account=(()=>{
   pending++;revision++;button.disabled=true;
   queue=queue.then(run,run);
  }
- async function restore(initial=false){
+ async function restore(initial=false,manual=false){
   if(busy||pending||refreshInProgress)return;
   const stamp=revision;
   refreshInProgress=true;
@@ -196,7 +222,11 @@ const Account=(()=>{
    if(result.user||user||initial)apply(result);
    loading=false;
    if(!initial&&before!==[user?.id,...saved,'|',...been].join(','))redraw();
-  }catch(e){if(initial&&online)toast('Сервер временно недоступен. Открыт гостевой режим.')}
+   if(manual)toast(result.user?'Отметки обновлены':'Сеанс завершён. Войдите снова.');
+  }catch(e){
+   if(initial&&online)toast('Сервер временно недоступен. Открыт гостевой режим.');
+   else if(manual)toast('Не удалось обновить отметки. Повторите попытку.');
+  }
   finally{loading=false;refreshInProgress=false}
  }
  function action(k){
@@ -208,6 +238,8 @@ const Account=(()=>{
    case 'auth-register':switchMode(true);break;
    case 'logout':logout();break;
    case 'account-import':importGuest();break;
+   case 'account-legacy':importOld();break;
+   case 'account-sync':restore(false,true);break;
    case 'reveal':{
     const input=$('#gt-pass');if(!input)return;
     const show=input.type==='password';input.type=show?'text':'password';
@@ -221,6 +253,10 @@ const Account=(()=>{
  dialog.addEventListener('cancel',e=>{if(busy&&$('#gt-auth',dialog))e.preventDefault()});
  window.addEventListener('pageshow',e=>{if(e.persisted&&!loading)restore()});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!loading&&online)restore()});
+ if(cloud){
+  window.addEventListener('online',()=>{if(!loading&&!dialog.open)restore()});
+  setInterval(()=>{if(user&&!document.hidden&&!loading&&!dialog.open&&navigator.onLine)restore()},45000);
+ }
  window.addEventListener('storage',e=>{
   if(loading||busy||pending)return;
   if(!user&&['pv.v1.saved','pv.v1.been'].includes(e.key)){apply({user:null});redraw()}
