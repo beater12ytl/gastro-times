@@ -78,10 +78,10 @@ const Reviews=(()=>{
     ${[1,2,3,4,5].map(i=>`<label><input class="sr" type="radio" name="stars" required value="${i}" aria-label="${i} из 5, ${starLabels[i]}" ${r?.stars===i?'checked':''}>${icon('star',32)}</label>`).join('')}
    </div><span class="rv-caption" aria-live="polite"></span></fieldset>
    <label for="rv-body">Впечатления</label><textarea id="rv-body" name="body" rows="4" required maxlength="1200" placeholder="Что вы заказали? Ради чего вернулись бы?">${safe(r?.body||'')}</textarea>
-   <small class="rv-counter"></small>
-   <label for="rv-by">Подпись к отзыву</label>
-   <input id="rv-by" type="text" name="signature" maxlength="32" autocomplete="off" placeholder="Гость" value="${safe(r?.signature==='Гость'?'':r?.signature||'')}">
-   <small>Оценку, текст и подпись увидят все. Не указывайте личные данные.</small>
+   <div class="rv-form-meta">
+    <small>Все увидят отзыв от имени <strong>${safe(Account.authorName())}</strong></small>
+    <small class="rv-counter"></small>
+   </div>
    <p role="alert" class="gt-error"></p>
    <button type="submit" class="btn primary">${r?'Сохранить изменения':'Опубликовать'}</button>
    </form>`,'gt-review-dialog');
@@ -117,14 +117,12 @@ const Reviews=(()=>{
  }
  async function submit(form){
    const body=form.elements.body.value.trim();
-   const signature=form.elements.signature.value.trim();
    const error=$('.gt-error',form);
    if(!body){error.textContent='Напишите несколько слов о месте.';return}
-   if(signature&&!/^[а-яёa-z0-9 ._-]{1,32}$/i.test(signature)){error.textContent='В подписи можно использовать буквы, цифры, пробел, точку, дефис и подчёркивание.';return}
    const stars=Number(form.elements.stars.value);
    if(!stars){error.textContent='Выберите оценку от 1 до 5.';return}
    if(!been.has(form.dataset.id)){error.textContent='Отметьте посещение перед публикацией.';return}
-   await send({op:'save',venue:form.dataset.id,signature,body,stars},'Отзыв опубликован',form);
+   await send({op:'save',venue:form.dataset.id,body,stars},'Отзыв опубликован',form);
  }
  function action(k,id){
    if(busy||!active)return;

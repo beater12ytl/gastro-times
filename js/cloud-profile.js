@@ -21,6 +21,7 @@ window.GTCloud = (() => {
     taken:[409,'Этот логин уже занят. Выберите другой или войдите в свой аккаунт.'],
     denied:[401,'Неверный логин или пароль.'],
     visit:[409,'Сначала отметьте в карточке, что уже были здесь.'],
+    author:[409,'Не удалось подтвердить имя автора. Обновите страницу и войдите в профиль снова.'],
     moderated:[409,'Этот отзыв скрыт модератором.'],
     rate:[429,'Много попыток входа. Попробуйте через 10 минут.'],
     expired:[401,'Сеанс завершён. Войдите в профиль снова.']
@@ -146,7 +147,7 @@ window.GTCloud = (() => {
       if(!profile.reviewKey)profile=await save(s,'initStamps',{userId:profile.user.id});
       if(!profile.been.includes(venue))fail(...errors.visit);
       q.receipt=await receipt(await signingKey(profile),venue);
-      q.body=body.body;q.stars=body.stars;q.signature=body.signature;
+      q.body=body.body;q.stars=body.stars;q.author=profile.user.login;
     }else if(op==='report')q.id=body.id;
     else if(op!=='delete') fail(...errors.invalid);
     return rpc(q,'gt_reviews');

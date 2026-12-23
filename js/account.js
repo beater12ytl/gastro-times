@@ -55,7 +55,7 @@ const Account=(()=>{
   popup('<div class="eyebrow">'+mode()+'</div><h2>'+(register?'Регистрация':'Вход')+'</h2>'+
    '<form id="gt-auth" method="post" autocomplete="on" data-kind="'+(register?'register':'login')+'">'+
    '<label for="gt-login">Логин</label><input id="gt-login" name="login" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="32" required placeholder="Например, lesya_24">'+
-   (register?'<small>От 3 до 32 символов. Можно использовать буквы, цифры, точку, дефис и подчёркивание.</small>':'')+
+   (register?'<small>От 3 до 32 символов. Можно использовать буквы, цифры, точку, дефис и подчёркивание. Логин будет виден рядом с вашими отзывами.</small>':'')+
    '<label for="gt-pass">Пароль</label><div class="gt-password"><input id="gt-pass" name="password" type="password" autocomplete="'+(register?'new-password':'current-password')+'" required maxlength="256" placeholder="От 8 символов">'+
     btn('reveal',icon('eye',21),'ico','','Показать пароль')+'</div>'+
    (register?'<small>Используйте отдельный пароль и сохраните его. Восстановления по почте нет.</small>'+(cloud?'<small>Зашифрованные отметки хранятся в Supabase. Пароль остаётся на устройстве.</small>':''):'')+
@@ -151,7 +151,7 @@ const Account=(()=>{
    (saved.size?cards([...saved].reverse().map(find)):'<div class="empty">'+picture(10)+'<h2>Пока здесь пусто</h2><p>Нажмите на сердечко в карточке, чтобы сохранить место.</p>'+link('catalog','Смотреть все места','btn primary')+'</div>');
  }
  function banner(){
-  if(cloud)return 'После входа избранное и посещения синхронизируются на ваших устройствах. Профиль, аватарка и отметки шифруются в браузере и хранятся в Supabase. Публикуя отзыв, вы открываете другим читателям оценку, текст и подпись. Логин и фото остаются в профиле. Пароль остаётся на устройстве. После закрытия вкладки может потребоваться повторный вход. Гостевые отметки остаются в текущем браузере.';
+  if(cloud)return 'После входа избранное и посещения синхронизируются на ваших устройствах. Профиль, аватарка и отметки шифруются в браузере и хранятся в Supabase. Когда вы публикуете отзыв, все читатели видят ваш логин, оценку и текст. Аватарка остаётся в профиле. Пароль остаётся на устройстве. После закрытия вкладки может потребоваться повторный вход. Гостевые отметки остаются в текущем браузере.';
   return online?'Войдите в аккаунт, чтобы видеть свои отметки на других устройствах. Без входа они остаются в текущем браузере.':
    'В этой версии профили и гостевые отметки хранятся в текущем браузере. При очистке данных сайта они исчезнут.';
  }
@@ -249,5 +249,5 @@ const Account=(()=>{
   if(!user&&['pv.v1.saved','pv.v1.been'].includes(e.key)){apply({user:null});redraw()}
   else if(user&&!online)restore()
  });
- return {page,head,nudge,action,submit,change,banner,favorites,boot:()=>restore(true),locked:()=>busy,logged:()=>!!user};
+ return {page,head,nudge,action,submit,change,banner,favorites,boot:()=>restore(true),locked:()=>busy,logged:()=>!!user,authorName:()=>user?.login||''};
 })();
