@@ -1,7 +1,7 @@
 'use strict';
 const appRoot = new URL('./',self.registration.scope);
 const prefix = 'gastro-times:'+appRoot.pathname+':';
-const shell=prefix+'shell-v3d',images=prefix+'images-v1';
+const shell=prefix+'shell-v3e',images=prefix+'images-v1';
 const local=path=>new URL(path,appRoot).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(shell);
