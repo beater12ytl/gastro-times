@@ -87,11 +87,12 @@ function compile(output){
 <section class="section">${section('Подборки редакции')}${groups()}</section>${categoriesNav()}`;
   }
   const paperByline=story=>`<div class="pp-byline"><strong>${escape(guide.title)}</strong><time datetime="${story.published}">${escape(story.date)}</time></div>`;
+  const guideLinks=story=>story.links.length?'<div class="pp-guide-links">'+story.links.map(l=>link(l.path,l.label)).join('')+'</div>':'';
   function paperContents(meta){
     if(!meta.story){
       const entries=posts.map(entry=>`<article class="pp-story">${paperByline(entry.story)}
         <h2>${link(entry.path,entry.name)}</h2>${entry.name===entry.description?'':'<p class="pp-copy">'+escape(entry.description)+'</p>'}
-        ${link(entry.path,'Читать публикацию','textlink')}</article>`).join('');
+        ${guideLinks(entry.story)}${link(entry.path,'Читать публикацию','textlink')}</article>`).join('');
       return `<section class="pp">${head(guide.title,'Газета','Официальный канал редакции с гастрономическими заметками, фотографиями и видео.')}
         ${entries||'<noscript><p>Для загрузки свежих публикаций и комментариев включите JavaScript в браузере.</p></noscript>'}
         <p>${link('collections','Подборки редакции','textlink')}</p></section>`;
@@ -108,7 +109,7 @@ function compile(output){
     }).join('');
     return `<article class="pp pp-story">${paperByline(story)}
       <div class="titlebar"><div><h1>${escape(meta.name)}</h1></div></div>
-      ${paragraphs}${media}<p class="pp-copy">${link('paper','Другие публикации газеты','textlink')}</p></article>`;
+      ${paragraphs}${guideLinks(story)}${media}<p class="pp-copy">${link('paper','Другие публикации газеты','textlink')}</p></article>`;
   }
   function contents(meta){
     const [kind,key]=meta.path.split('/');

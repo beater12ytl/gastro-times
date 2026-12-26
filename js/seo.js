@@ -67,6 +67,8 @@
     return descriptions.find(v=>v.length<=167)||descriptions.at(-1);
   }
   const paperRoute=/^paper\/[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
+  const paper=typeof module==='object'&&module.exports?require('./paper.js'):
+    typeof Paper!=='undefined'?Paper:null;
   const isPost=key=>paperRoute.test(normalizePath(key));
   const asISO=stamp=>stamp&&Number.isFinite(Date.parse(stamp))?new Date(stamp).toISOString():'';
   const shortDate=stamp=>new Date(stamp).toLocaleDateString('ru-RU',{year:'numeric',month:'long',day:'numeric',timeZone:'Europe/Moscow'});
@@ -87,7 +89,9 @@
     const media=postMedia(post);
     const photos=media.filter(m=>m.type==='image');
     const video=media.find(m=>m.type==='video');
-    const body=String(post.body||'').trim();
+    const raw=String(post.body||'');
+    const {text,links}=paper?.splitBody?.(raw,places,routes,categories)||{text:raw,links:[]};
+    const body=text.trim();
     const heading=clean(post.title);
     const label=video?'Видео':photos.length?'Фотографии':'Заметка';
     const paragraphs=body.split(/\n+/).map(clean).filter(Boolean);
@@ -110,7 +114,7 @@
     if(photos.length)entity.image=photos.map(m=>m.url);
     if(video)entity.video={'@type':'VideoObject',name:video.caption||name,description,contentUrl:video.url,
       encodingFormat:video.mime,uploadDate:published};
-    return {name,title:trim(name,72),description,entity,image,alt,media,video,published,modified,date};
+    return {name,title:trim(name,72),description,entity,image,alt,media,video,published,modified,date,links};
   }
   function inCollection(id){
     if(editorial.selections[id])return editorial.selections[id].map(k=>placeById.get(k)).filter(Boolean);

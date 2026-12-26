@@ -1,5 +1,29 @@
 'use strict';
 const Paper=(()=>{
+  // Only a final, separate paragraph of one or two known guide URLs is navigation.
+  // Keep the original body for the editor and snapshots, including any unrecognised text.
+  function splitBody(value,places,routes,categories){
+    const raw=String(value||''),plain={text:raw,links:[]};
+    const body=raw.replace(/\r\n/g,'\n').replace(/\n+$/,'');
+    const at=body.lastIndexOf('\n\n');
+    if(at<0||!body.slice(0,at).trim())return plain;
+    const lines=body.slice(at+2).split('\n'),links=[];
+    if(lines.length>2)return plain;
+    for(const line of lines){
+      const match=/^https:\/\/gastrotimes\.ru\/(place|route|category)\/([a-z0-9_-]+)\/$/.exec(line);
+      if(!match)return plain;
+      const [,type,id]=match;
+      const name=type==='place'?places.find(p=>p.id===id)?.name:
+        type==='route'?routes.find(r=>r.id===id)?.title:/^[1-9]\d*$/.test(id)&&categories[id];
+      if(!name)return plain;
+      const path=type+'/'+id;
+      const prefix=type==='place'?'В гиде':type==='route'?'Маршрут':'Категория';
+      if(!links.some(l=>l.path===path))links.push({path,label:prefix+' · '+name});
+    }
+    return {text:body.slice(0,at).replace(/\n+$/,''),links};
+  }
+  // The static generator uses the same parser. The Android app does not load seo.js.
+  if(typeof module==='object'&&module.exports){module.exports={splitBody};return}
   let active;
   const marks={
     seal:'<path fill="currentColor" stroke="none" d="M12 1l3 2 4-.1 1 4 3 2-1 4 1 3-4 2-1 4-4-.5-2 2-3-2-4 .2-1-4-3-2 1-4-1-3 4-2 1-4 4 .5z"/><path stroke="white" d="m7.7 12.2 2.8 2.8 5.7-6"/>',
@@ -21,7 +45,8 @@ const Paper=(()=>{
     return Number.isNaN(+d)?'':`<time datetime="${d.toISOString()}">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${d.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})}</time>`;
   };
   const count=n=>Math.max(0,Number(n)||0);
-  const bodyOf=p=>String(p.body||'');
+  const bodyOf=p=>splitBody(p.body,places,routes,categories);
+  const guideLinks=links=>links.length?'<div class="pp-guide-links">'+links.map(l=>link(l.path,safe(l.label))).join('')+'</div>':'';
   const isVideo=p=>p.media?.[0]?.type==='video';
   const postPath=p=>'paper/'+p.id;
   const postTitle=p=>p.title||window.GTSeo?.forPath?.(postPath(p),p)?.name||(isVideo(p)?'Видео Gastro Times':'Публикация Gastro Times');
@@ -61,7 +86,7 @@ const Paper=(()=>{
     </section>`;
   }
   function article(p,owner,single=false,readOnly=false){
-    const text=bodyOf(p),long=!single&&(text.length>650||text.split('\n').length>10);
+    const {text,links}=bodyOf(p),long=!single&&(text.length>650||text.split('\n').length>10);
     const blocks=p.media||[];
     const date=timestamp(p.created);
     const title=single?'<h1 id="paper-title">'+safe(postTitle(p))+'</h1>':
@@ -84,7 +109,7 @@ const Paper=(()=>{
       ${title}
       ${text?'<div class="pp-copy'+(long?' pp-fold':'')+'">'+safe(text)+'</div>':''}
       ${long?action('expand','Читать целиком','textlink','aria-expanded="false"'):''}
-      ${media}${actions(p,readOnly)}<div class="pp-note" role="status"></div>
+      ${guideLinks(links)}${media}${actions(p,readOnly)}<div class="pp-note" role="status"></div>
     </article>`;
   }
   function mount(path='paper',restoreY=0){
@@ -434,10 +459,11 @@ const Paper=(()=>{
         if(!stories.has(p.id))stories.set(p.id,p);
         p=stories.get(p.id);sequence.push(p);ids.add(p.id);
         const m=p.media[0];
+        const {text,links}=bodyOf(p);
         const node=document.createElement('article');
         node.className='pp-frame';node.dataset.pid=p.id;
         node.innerHTML=`<div class="pp-player"><video controls playsinline loop muted preload="none" aria-label="${safe(p.title||m.caption||'Видео Gastro Times')}"></video><span class="pp-video-error"></span></div>
-          <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||'К публикации'),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${p.body?'<p>'+safe(p.body)+'</p>':''}</div>
+          <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||'К публикации'),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${text?'<p>'+safe(text)+'</p>':''}${guideLinks(links)}</div>
             ${actions(p)}<p class="pp-note" role="alert"></p></div>`;
         rail.append(node);
       }
@@ -658,5 +684,5 @@ const Paper=(()=>{
     finally{URL.revokeObjectURL(src)}
   }
   function destroy(){const state=active;active=null;state?.drop()}
-  return {page,mount,destroy,back:()=>active?.back()||false};
+  return {page,mount,destroy,splitBody,back:()=>active?.back()||false};
 })();
