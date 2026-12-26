@@ -55,6 +55,6 @@ self.addEventListener('fetch',event=>{
  const r=event.request,u=new URL(r.url);
  if(r.method!=='GET'||u.origin!==appRoot.origin||!u.pathname.startsWith(appRoot.pathname))return;
  const path=u.pathname.slice(appRoot.pathname.length);
- if(r.mode==='navigate'&&(path===''||path==='index.html'||/^(?:(?:catalog|install|about|collections)|(?:city|place|routes|route|collection|category)\/[^/]+)\/(?:index\.html)?$/.test(path)))event.respondWith(documentPage(r));
+ if(r.mode==='navigate'&&(path===''||path==='index.html'||/^(?:(?:catalog|install|about|collections|paper)|(?:city|place|routes|route|collection|category|paper)\/[^/]+)\/(?:index\.html)?$/.test(path)))event.respondWith(documentPage(r));
  else if(/^(?:assets\/|js\/|[a-z-]+\.css$|site\.webmanifest$)/.test(path))event.respondWith(asset(r));
 });

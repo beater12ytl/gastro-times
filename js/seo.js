@@ -2,8 +2,8 @@
 // This is the single source of metadata for the HTML generator and in-app navigation.
 (function(factory){
   if(typeof module==='object'&&module.exports)module.exports=factory;
-  else window.GTSeo=factory(window.GUIDE,window.PLACES,window.EDITORIAL,window.PHOTOS);
-})(function createGuideSeo(guide,places,editorial,photos){
+  else window.GTSeo=factory(window.GUIDE,window.PLACES,window.EDITORIAL,window.PHOTOS,window.GT_CLOUD?.base);
+})(function createGuideSeo(guide,places,editorial,photos,cloudBase){
   const origin='https://gastrotimes.ru/';
   const brand=guide.title;
   const {cities,categories,selections}=guide;
@@ -18,7 +18,8 @@
   const plural=(n,one,few,many)=>n%100>=11&&n%100<=14?many:n%10===1?one:n%10>=2&&n%10<=4?few:many;
   const count=n=>number(n)+' '+plural(n,'место','места','мест');
   const cityCount=number(cities.length)+' '+plural(cities.length,'городе','городах','городах');
-  const pathFor=key=>key?'/'+key+'/':'/';
+  const normalizePath=key=>String(key||'').replace(/^\/+|\/+$/g,'');
+  const pathFor=key=>normalizePath(key)?'/'+normalizePath(key)+'/':'/';
   const url=key=>origin+pathFor(key).slice(1);
   const cityPath=c=>'city/'+c.key;
   const cityIn=c=>c.key==='petersburg'?'в Санкт-Петербурге':c.in;
@@ -32,15 +33,58 @@
     return cut.replace(/\s+\S*$/,'').replace(/[,.\s·—]+$/,'')+'…';
   };
   const website={'@type':'WebSite','@id':origin+'#site',name:brand,url:origin,inLanguage:'ru'};
+  const paperRoute=/^paper\/[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
+  const isPost=key=>paperRoute.test(normalizePath(key));
+  const asISO=stamp=>stamp&&Number.isFinite(Date.parse(stamp))?new Date(stamp).toISOString():'';
+  const shortDate=stamp=>new Date(stamp).toLocaleDateString('ru-RU',{year:'numeric',month:'long',day:'numeric',timeZone:'Europe/Moscow'});
+  const postMedia=post=>{
+    if(!Array.isArray(post.media)||!/^https:\/\/[a-z0-9.-]+$/i.test(cloudBase))return [];
+    return post.media.filter(m=>m&&(m.type==='image'?/^[a-f0-9]{32}\.(jpg|png|webp)$/.test(m.key):
+      m.type==='video'&&/^[a-f0-9]{32}\.(mp4|webm)$/.test(m.key))).map(m=>({
+        type:m.type,url:cloudBase+'/storage/v1/object/public/paper-media/'+m.key,
+        caption:clean(m.caption),mime:m.type==='video'?'video/'+m.key.split('.').pop():''
+      }));
+  };
+  function article(post,urlHere){
+    const published=asISO(post.created);
+    if(!published)return null;
+    const changed=asISO(post.changed);
+    const modified=changed&&changed>published?changed:published;
+    const date=shortDate(published);
+    const media=postMedia(post);
+    const photos=media.filter(m=>m.type==='image');
+    const video=media.find(m=>m.type==='video');
+    const body=String(post.body||'').trim();
+    const heading=clean(post.title);
+    const label=video?'Видео':photos.length?'Фотографии':'Заметка';
+    const summary=clean(body)||media.map(m=>m.caption).filter(Boolean).join(' · ');
+    const name=heading||trim(summary,82)||label+' от '+date;
+    const description=trim(summary||name+' · '+label+' в газете '+brand+' за '+date+'.');
+    const image=photos[0]?.url||origin+'assets/brand/app-512.png';
+    const alt=photos[0]?.caption||name;
+    const entity={
+      '@type':'Article','@id':urlHere+'#article',url:urlHere,mainEntityOfPage:{'@id':urlHere+'#page'},
+      headline:name,description,articleSection:'Газета',inLanguage:'ru',
+      datePublished:published,dateModified:modified,
+      author:{'@type':'Organization',name:brand,url:url('paper')},
+      publisher:{'@type':'Organization',name:brand,url:origin,logo:{'@type':'ImageObject',url:origin+'assets/brand/app-512.png'}}
+    };
+    if(body)entity.articleBody=body;
+    if(photos.length)entity.image=photos.map(m=>m.url);
+    if(video)entity.video={'@type':'VideoObject',name:video.caption||name,description,contentUrl:video.url,
+      encodingFormat:video.mime,uploadDate:published};
+    return {name,title:trim(name,72),description,entity,image,alt,media,video,published,modified,date};
+  }
   function inCollection(id){
     if(editorial.selections[id])return editorial.selections[id].map(k=>placeById.get(k)).filter(Boolean);
     return places.filter(p=>({value:p.price&&p.price<=cityByKey.get(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[id]);
   }
-  function forPath(path){
+  function forPath(rawPath,post){
+    const path=normalizePath(rawPath);
     const [kind,key,extra]=path.split('/');
     if(extra!==undefined)return null;
     const urlHere=url(path);
-    let name,title,description,entity;
+    let name,title,description,entity,story;
     let type='WebPage',image='assets/cafe.webp',alt='Летнее кафе в гиде '+brand;
     const crumbs=[['','Главная']];
     const cityCrumb=city=>crumbs.push([cityPath(city),city.name]);
@@ -128,6 +172,11 @@
       title='Газета — гастрономические заметки и видео';
       description='Официальный канал Gastro Times. Читайте короткие заметки и большие истории редакции, смотрите фотографии и видео, обсуждайте публикации.';
       image='assets/brand/app-512.png';alt='Газета Gastro Times';
+    }else if(isPost(path)&&post?.id===key){
+      story=article(post,urlHere);
+      if(!story)return null;
+      ({name,title,description,entity,image,alt}=story);
+      crumbs.push(['paper','Газета']);
     }else if(path==='about'){
       type='AboutPage';
       name='О гиде';
@@ -143,8 +192,9 @@
     if(path)crumbs.push([path,name]);
     description=trim(description);
     title=clean(title)+' | '+brand;
+    const imageURL=story?image:origin+image;
     const page={'@type':type,'@id':urlHere+'#page',name:title,url:urlHere,description,
-      inLanguage:'ru',isPartOf:{'@id':website['@id']},image:origin+image};
+      inLanguage:'ru',isPartOf:{'@id':website['@id']},image:imageURL};
     const graph=[website,page];
     if(path){
       page.breadcrumb={'@id':urlHere+'#breadcrumbs'};
@@ -152,24 +202,51 @@
         itemListElement:crumbs.map(([k,label],i)=>({'@type':'ListItem',position:i+1,name:label,item:url(k)}))});
     }
     if(entity){page.mainEntity={'@id':entity['@id']};graph.push(entity)}
-    return {path,name,title,description,url:urlHere,image:origin+image,alt,crumbs,
+    return {path,name,title,description,url:urlHere,image:imageURL,alt,crumbs,story,
       schema:{'@context':'https://schema.org','@graph':graph}};
   }
   function tags(meta,indexable=true){
+    const story=meta.story;
     return {
       description:meta.description,
       robots:indexable?'index,follow,max-image-preview:large':'noindex,follow',
       'og:title':meta.title,'og:description':meta.description,'og:url':meta.url,
-      'og:type':'website','og:locale':'ru_RU','og:site_name':brand,
+      'og:type':story?'article':'website','og:locale':'ru_RU','og:site_name':brand,
       'og:image':meta.image,'og:image:alt':meta.alt,
+      ...(story?{author:brand,'article:published_time':story.published,'article:modified_time':story.modified,
+          'article:author':url('paper'),'article:section':'Газета'}:{}),
+      ...(story?.video?{'og:video':story.video.url,'og:video:secure_url':story.video.url,'og:video:type':story.video.mime}:{}),
       'twitter:card':'summary_large_image','twitter:title':meta.title,'twitter:description':meta.description,
       'twitter:image':meta.image,'twitter:image:alt':meta.alt
     };
   }
-  function update(path,params){
+  const attrFor=key=>/^(?:og|article):/.test(key)?'property':'name';
+  const isVariant=params=>Array.from(params.keys()).some(k=>!/^(page|utm_[a-z0-9_]+|gclid|yclid|ysclid|fbclid|igshid)$/i.test(k));
+  let activePath='',activeVariant=false;
+  function update(route,params=new URLSearchParams(location.search)){
     if(location.protocol!=='https:'&&location.protocol!=='http:')return;
-    const meta=forPath(path);
-    const variants=Array.from(params.keys()).some(k=>!/^(page|utm_[a-z0-9_]+|gclid|yclid|ysclid|fbclid|igshid)$/i.test(k));
+    activePath=normalizePath(route);
+    activeVariant=isVariant(params);
+    if(isPost(activePath)){
+      // Keep the published article while a fresh copy is loading, including on slow connections.
+      if(document.head.querySelector('link[rel="canonical"]')?.href===url(activePath)&&document.getElementById('gt-seo-json')){
+        document.title=document.head.querySelector('meta[property="og:title"]')?.content||document.title;
+        const robots=document.head.querySelector('meta[name="robots"]');
+        if(robots)robots.content=tags({},!activeVariant).robots;
+        return;
+      }
+      document.title='Публикация газеты | '+brand;
+    }
+    apply(forPath(activePath),activeVariant);
+  }
+  function paperPost(post){
+    const meta=post?forPath('paper/'+post.id,post):null;
+    if(typeof document==='undefined')return meta;
+    if(!isPost(activePath)||(post&&meta?.path!==activePath))return;
+    if(!meta)document.title='Публикация недоступна | '+brand;
+    apply(meta,activeVariant);
+  }
+  function apply(meta,variants){
     const canonical=document.head.querySelector('link[rel="canonical"]');
     const json=document.getElementById('gt-seo-json');
     if(meta){
@@ -184,8 +261,9 @@
       canonical?.remove();json?.remove();
     }
     const fields=meta?tags(meta,!variants):{robots:'noindex,follow',description:'Гастрономический гид '+brand};
-    for(const key of Object.keys(tags({}))){
-      const attr=key.startsWith('og:')?'property':'name';
+    for(const el of document.head.querySelectorAll('meta[property^="article:"],meta[property^="og:video"],meta[name="author"]'))el.remove();
+    for(const key of new Set([...Object.keys(tags({})),...Object.keys(fields)])){
+      const attr=attrFor(key);
       const previous=document.head.querySelector('meta['+attr+'="'+key+'"]');
       if(!(key in fields)){previous?.remove();continue}
       const el=previous||document.createElement('meta');
@@ -193,5 +271,5 @@
       if(!previous)document.head.append(el);
     }
   }
-  return {forPath,tags,update,pathFor,url,price,count,cityCount,inCollection};
+  return {forPath,tags,attrFor,update,paperPost,isPost,pathFor,url,price,count,cityCount,inCollection};
 });

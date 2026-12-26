@@ -7,7 +7,7 @@ function pathOf(url){
  try{return decodeURIComponent(path)}catch{return path}
 }
 const startPath=()=>pathOf(new URL(location.href));
-if(!window.GTPhone&&qs.has('page')&&publicPaths.has(qs.get('page'))){
+if(!window.GTPhone&&qs.has('page')&&isPublicPath(qs.get('page'))){
  const pretty=linkURL(qs.get('page'),Object.fromEntries(qs));
  history.replaceState(history.state,'',pretty+location.hash);
 }
@@ -24,6 +24,7 @@ function render(scroll=0){
  if(dialog.open)dialog.close();
  if(destroyMap){destroyMap();destroyMap=null}
  pageLimit=Math.max(12,history.state?.limit||12);params=new URLSearchParams(location.search);current=startPath();
+ if(isPaperPost(current))current=current.toLowerCase();
  Geo.prepare();
  let [kind,id]=current.split('/'),content,route=routes.find(r=>r.id===id),s=G.selections.find(c=>c.id===id),place=find(id);
  activeCity=kind==='near'?Geo.city():cityOf(id)?.key||place?.city||route?.city||cityOf(params.get('city'))?.key||'';
@@ -41,17 +42,17 @@ function render(scroll=0){
  else if(kind==='passport')content=passport();
  else if(kind==='achievements')content=heading(G.title,'Мои штампы','Достижения зависят от отметок в паспорте.',link('passport','Мой паспорт','textlink'))+Awards.list();
  else if(kind==='install')content=Install.page();
- else if(kind==='paper')content=Paper.page();
+ else if(kind==='paper')content=Paper.page(current);
  else if(kind==='favorites')content=Account.favorites();
  else if(kind==='profile')content=Account.page();
  else if(kind==='near')content=Geo.page();
  else content=heading(G.title,'Страница не найдена')+link('','На главную','btn');
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
  if(kind==='place'&&place)Gallery.mount(place);
- if(kind==='paper')Paper.mount();
  Reviews.mount();
  refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:'Гастрономический гид')+' · '+G.title;
  if(window.GTSeo)GTSeo.update(current,params);
+ if(kind==='paper')Paper.mount(current,scroll);
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
 }
 window.addEventListener('popstate',e=>render(e.state?.scroll||0));

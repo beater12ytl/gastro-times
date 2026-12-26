@@ -29,9 +29,11 @@ const publicPaths=new Set(['catalog','about','collections','install','paper',
  ...cities.flatMap(c=>['city/'+c.key,'routes/'+c.key]),...places.map(p=>'place/'+p.id),
  ...routes.map(r=>'route/'+r.id),...G.selections.map(s=>'collection/'+s.id),
  ...categories.slice(1).map((_,i)=>'category/'+(i+1))]);
+const isPaperPost=path=>/^paper\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(path);
+const isPublicPath=path=>publicPaths.has(path)||isPaperPost(path);
 const linkURL=(path='',query={},share=false)=>{
  const url=share&&window.GTPhone?new URL('https://gastrotimes.ru/'):new URL(rootURL.href);
- if(publicPaths.has(path)&&(!window.GTPhone||share)&&url.protocol!=='file:')url.pathname+=path+'/';
+ if(isPublicPath(path)&&(!window.GTPhone||share)&&url.protocol!=='file:')url.pathname+=path+'/';
  else if(path)url.searchParams.set('page',path);
  for(let [k,v] of Object.entries({...utm,...query}))if(k!=='page'&&v!==''&&v!=null)url.searchParams.set(k,v);
  return url.href;

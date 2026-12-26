@@ -15,9 +15,29 @@ function stripGenerated(html){
 }
 const escape=s=>String(s??'').replace(/[<>"'&]/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
 const safeJSON=value=>JSON.stringify(value).replace(/</g,'\\u003c');
+function loadPaper(){
+  const file=process.env.GT_PAPER_FILE;
+  if(!file)return [];
+  assert(fs.existsSync(file),'Newspaper snapshot requested but missing');
+  const entries=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''));
+  assert(Array.isArray(entries),'GT_PAPER_FILE must contain a JSON array');
+  return entries.filter(p=>p&&!p.deleted&&!p.deleted_at&&!p.hidden)
+    .sort((a,b)=>Date.parse(b.created)-Date.parse(a.created)||String(b.id).localeCompare(String(a.id)));
+}
 function compile(output){
   const guide=data('config'),places=data('data/places'),editorial=data('data/editorial'),photos=data('data/photos');
-  const seo=createGuideSeo(guide,places,editorial,photos);
+  const cloudBase=read('js/cloud-settings.js').match(/"base"\s*:\s*"(https:\/\/[a-z0-9.-]+)"/i)?.[1];
+  const seo=createGuideSeo(guide,places,editorial,photos,cloudBase);
+  const posts=loadPaper().map(post=>{
+    assert(typeof post.id==='string'&&seo.isPost('paper/'+post.id),'Invalid post identifier');
+    const meta=seo.paperPost(post);
+    assert(meta&&meta.story,'Invalid publication date for '+post.id);
+    assert(meta.story.media.length===(post.media?.length||0),'Invalid paper media for '+post.id);
+    // Whitelist the public fields. Never put session-specific likes, permissions or tokens in HTML.
+    const {id,title,body,media,created,changed}=post;
+    meta.snapshot={id,title,body,created,changed,media:(media||[]).map(({key,type,caption})=>({key,type,caption}))};
+    return meta;
+  });
   const {price,count,pathFor}=seo;
   const {cities,categories,selections,occasions}=guide;
   const {routes}=editorial;
@@ -66,6 +86,30 @@ function compile(output){
 <section class="cities" id="cities">${section('Выберите город')}<div class="postcards">${cities.map(c=>`<a class="postcard" href="/city/${c.key}/"><div class="sketch">${picture(c.art,'')}</div><div class="caption"><h3>${escape(c.name)}</h3><span>${count(cityPlaces(c).length)}</span></div></a>`).join('')}</div></section>
 <section class="section">${section('Подборки редакции')}${groups()}</section>${categoriesNav()}`;
   }
+  const paperByline=story=>`<div class="pp-byline"><strong>${escape(guide.title)}</strong><time datetime="${story.published}">${escape(story.date)}</time></div>`;
+  function paperContents(meta){
+    if(!meta.story){
+      const entries=posts.map(entry=>`<article class="pp-story">${paperByline(entry.story)}
+        <h2>${link(entry.path,entry.name)}</h2>${entry.name===entry.description?'':'<p class="pp-copy">'+escape(entry.description)+'</p>'}
+        ${link(entry.path,'Читать публикацию','textlink')}</article>`).join('');
+      return `<section class="pp">${head(guide.title,'Газета','Официальный канал редакции с гастрономическими заметками, фотографиями и видео.')}
+        ${entries||'<noscript><p>Для загрузки свежих публикаций и комментариев включите JavaScript в браузере.</p></noscript>'}
+        <p>${link('collections','Подборки редакции','textlink')}</p></section>`;
+    }
+    const {story}=meta;
+    const paragraphs=(story.entity.articleBody||'').split(/\r?\n\s*\r?\n/).filter(Boolean)
+      .map(s=>'<p class="pp-copy">'+escape(s).replace(/\r?\n/g,'<br>')+'</p>').join('');
+    const media=story.media.map(m=>{
+      const caption=escape(m.caption),alt=caption||escape(meta.name);
+      const item=m.type==='video'
+        ?`<video src="${escape(m.url)}" controls playsinline preload="metadata" aria-label="${alt}" style="width:100%;max-height:70vh"></video>`
+        :`<img src="${escape(m.url)}" alt="${alt}" decoding="async" style="max-width:100%;height:auto">`;
+      return `<figure class="pp-movie">${item}${caption?'<figcaption>'+caption+'</figcaption>':''}</figure>`;
+    }).join('');
+    return `<article class="pp pp-story">${paperByline(story)}
+      <div class="titlebar"><div><h1>${escape(meta.name)}</h1></div></div>
+      ${paragraphs}${media}<p class="pp-copy">${link('paper','Другие публикации газеты','textlink')}</p></article>`;
+  }
   function contents(meta){
     const [kind,key]=meta.path.split('/');
     const c=byCity.get(key);
@@ -79,8 +123,7 @@ function compile(output){
       case 'category':return head('Категория',categories[key])+rows(places.filter(p=>p.cat===Number(key)));
       case 'place':return venue(byId.get(key));
       case 'collections':return head('Идеи для прогулки','Подборки редакции')+groups();
-      case 'paper':return head('Gastro Times','Газета','Официальный канал редакции с гастрономическими заметками, фотографиями и видео.')+
-        '<div class="article prose"><noscript><p>Для загрузки свежих публикаций и комментариев включите JavaScript в браузере.</p></noscript><p>'+link('collections','Подборки редакции','textlink')+'</p></div>';
+      case 'paper':return paperContents(meta);
       case 'collection':return head('Подборка редакции',meta.name,byCollection.get(key).text)+rows(seo.inCollection(key));
       case 'routes':return head('Гастрономические маршруты',c.name,'Бюджет складывается из примерных чеков. Цены и часы работы лучше уточнить перед прогулкой.')+
         `<div class="itineraries">${cityRoutes(c).map(r=>trip(r)).join('')}</div>`;
@@ -103,10 +146,12 @@ function compile(output){
   const oldBody=/<header><\/header>\s*<main class="wrap"><\/main>\s*<footer><\/footer>/;
   assert(oldHead.test(template)&&oldBody.test(template),'Missing page template in index.html');
   function pageHTML(meta){
-    const items=Object.entries(seo.tags(meta)).map(([k,v])=>`<meta ${k.startsWith('og:')?'property':'name'}="${k}" content="${escape(v)}">`);
+    const items=Object.entries(seo.tags(meta)).map(([k,v])=>`<meta ${seo.attrFor(k)}="${k}" content="${escape(v)}">`);
     const headHtml=['<!--gt-seo-head-->','<base href="/">','<title>'+escape(meta.title)+'</title>',
       '<link rel="canonical" href="'+escape(meta.url)+'">',...items,
-      '<script type="application/ld+json" id="gt-seo-json">'+safeJSON(meta.schema)+'</script>','<!--/gt-seo-head-->'].join('\n');
+      '<script type="application/ld+json" id="gt-seo-json">'+safeJSON(meta.schema)+'</script>',
+      ...(meta.snapshot?['<script type="application/json" id="gt-paper-snapshot">'+safeJSON(meta.snapshot)+'</script>']:[]),
+      '<!--/gt-seo-head-->'].join('\n');
     const bodyHtml=['<!--gt-seo-body-->',mast,'<main class="wrap">'+crumbbar(meta)+contents(meta)+'</main>',foot,'<!--/gt-seo-body-->'].join('\n');
     return template.replace(oldHead,()=>headHtml).replace(oldBody,()=>bodyHtml);
   }
@@ -125,6 +170,22 @@ function compile(output){
     for(const id of route.days.flat())assert(byId.has(id),'Unknown stop '+id);
   }
   const pages=routeKeys.map(key=>seo.forPath(key));
+  const titles=new Set(pages.map(page=>page.title)),descriptions=new Set(pages.map(page=>page.description));
+  for(const entry of posts){
+    // Two image-only posts can have the same title or caption on the same day.
+    const stamp=entry.story.published.slice(0,19).replace('T',' ')+' UTC';
+    const unique=(set,value)=>{
+      if(!set.has(value))return value;
+      const dated=value+' · '+stamp;
+      return set.has(dated)?dated+' · '+entry.path.slice(6):dated;
+    };
+    entry.title=unique(titles,entry.title);titles.add(entry.title);
+    entry.description=unique(descriptions,entry.description);descriptions.add(entry.description);
+    const page=entry.schema['@graph'].find(node=>node['@type']==='WebPage');
+    page.name=entry.title;page.description=entry.description;
+    pages.push(entry);
+  }
+  assert.equal(new Set(pages.map(page=>page.url)).size,pages.length,'Duplicate canonical URL');
   const destination=path.resolve(output);
   function write(file,html){
     const target=path.join(destination,file);
@@ -132,15 +193,35 @@ function compile(output){
     fs.writeFileSync(target,html,'utf8');
   }
   for(const meta of pages)write(meta.path?meta.path+'/index.html':'index.html',pageHTML(meta));
-  const entries=pages.map(meta=>'  <url><loc>'+escape(meta.url)+'</loc></url>');
+  const entries=pages.map(meta=>'  <url><loc>'+escape(meta.url)+'</loc>'+
+    (meta.story?'<lastmod>'+meta.story.modified+'</lastmod>':'')+'</url>');
   write('sitemap.xml',['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...entries,'</urlset>',''].join('\n'));
   write('robots.txt','User-agent: *\nAllow: /\nDisallow: /downloads/\n\nSitemap: '+seo.url('')+'sitemap.xml\n');
   const missing=`<title>Страница не найдена | Gastro Times</title>\n<base href="/">\n<meta name="robots" content="noindex,follow">`;
+  // GitHub Pages serves this document with a 404 for a newly published article until the
+  // next deploy. Load the normal app in place for this route only. Keep the incoming URL.
+  const scripts=/<script\b[^>]*>[\s\S]*?<\/script>\s*/g;
+  const appScripts=template.match(scripts).join('\n');
+  const loadArticle=`<template id="paper-scripts">${appScripts}</template>
+<script>
+if (/^\\/paper\\/[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\\/?$/i.test(location.pathname)) {
+  document.title='Газета Gastro Times';
+  document.querySelector('main').innerHTML='<p role="status">Открываем публикацию…</p><p><a class="textlink" href="/paper/">Перейти в газету</a></p>';
+  for (const original of document.querySelector('#paper-scripts').content.querySelectorAll('script')) {
+    const element=document.createElement('script');
+    element.async=false;
+    if (original.hasAttribute('src')) element.src=original.getAttribute('src');
+    else element.textContent=original.textContent;
+    document.body.append(element);
+  }
+}
+</script>`;
   write('404.html',template.replace(oldHead,()=>missing)
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>\s*/g,'')
+    .replace(scripts,'')
     .replace(oldBody,()=>mast+'<main class="wrap">'+head('Ошибка 404','Страница не найдена','Загляните в каталог или выберите город на главной странице.')+
-      '<div class="row">'+link('','На главную','btn primary')+link('catalog','Все места','btn')+'</div></main>'+foot));
-  console.log('SEO HTML',pages.length,'pages,',places.length,'venues,',routes.length,'routes,',cities.length,'cities, sitemap.xml, robots.txt and 404.html');
+      '<div class="row">'+link('','На главную','btn primary')+link('catalog','Все места','btn')+link('paper','Газета','btn')+'</div></main>'+foot)
+    .replace('</body>',()=>loadArticle+'\n</body>'));
+  console.log('SEO HTML',pages.length,'pages,',posts.length,'posts,',places.length,'venues,',routes.length,'routes,',cities.length,'cities, sitemap.xml, robots.txt and 404.html');
   return pages.length;
 }
 if(require.main===module){

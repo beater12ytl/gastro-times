@@ -109,16 +109,45 @@ async function verifyDeployment(sitemap, revision, request) {
   throw new Error('Live ownership key or sitemap could not be verified');
 }
 
+// Keep just the sitemap and page digests between jobs, never article text.
+// The previous live sitemap lets us report removals even after cache expiry.
+async function pack(root,request){
+  const {sitemap,pages}=scan(root);
+  const response=await request(origin+'/sitemap.xml?before='+Date.now(),{
+    cache:'no-store',redirect:'error',signal:AbortSignal.timeout(20000)
+  });
+  check(response.ok,'Missing previous sitemap');
+  const xml=await response.text();
+  check(/<\/urlset>\s*$/.test(xml),'Incomplete sitemap');
+  const removed=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).filter(u=>validURL(u)&&!pages.has(u));
+  const target=path.resolve('index-data');
+  check(!target.startsWith(root+path.sep)&&target!==root,'Keep snapshot outside artifact');
+  fs.mkdirSync(target,{recursive:true});
+  fs.writeFileSync(path.join(target,'sitemap.xml'),sitemap);
+  fs.writeFileSync(path.join(target,'digests.json'),JSON.stringify({version:1,host,pages:Object.fromEntries(pages)}));
+  fs.writeFileSync(path.join(target,'removed.json'),JSON.stringify(removed));
+  console.log('Prepared',pages.size,'URLs and',removed.length,'removed pages');
+}
 async function run(args, request=globalThis.fetch) {
-  check((args.length===1 || (args.length===2 && args[1]==='--send')) &&
-    args[0] && !args[0].startsWith('-'),'Usage: node tools/indexnow.cjs <deployed-artifact-dir> [--send]');
-  const send = args[1]==='--send';
+  check((args.length===1 || (args.length===2 && ['--send','--pack','--send-packed'].includes(args[1]))) &&
+    args[0] && !args[0].startsWith('-'),'Usage: node tools/indexnow.cjs <dir> [--send|--pack|--send-packed]');
+  const packed=args[1]==='--send-packed',send=args[1]==='--send'||packed;
   const root = path.resolve(args[0]);
+  if(args[1]==='--pack')return pack(root,request);
   const file = path.resolve(process.env.GT_INDEX_STATE || path.join(root,'..','.gt-indexnow-state.json'));
   const relative = path.relative(root,file);
   check(relative.startsWith('..'+path.sep) || path.isAbsolute(relative),'Keep GT_INDEX_STATE outside the deployed artifact');
-  const {sitemap,pages}=scan(root);
+  const {sitemap,pages}=packed?{sitemap:fs.readFileSync(path.join(root,'sitemap.xml')),
+    pages:previous(path.join(root,'digests.json'))}:scan(root);
   const old=previous(file);
+  if(packed){
+    const urls=[...sitemap.toString('utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+    check(pages.has(origin+'/')&&urls.length===pages.size&&new Set(urls).size===urls.length&&urls.every(u=>pages.has(u)),'Incomplete sitemap');
+    for(const url of JSON.parse(fs.readFileSync(path.join(root,'removed.json'),'utf8'))){
+      check(validURL(url)&&!pages.has(url),'Invalid cached removal');
+      if(!old.has(url))old.set(url,'');
+    }
+  }
   const {added,changed,removed}=diff(old,pages);
   const urls=[...added,...changed,...removed];
   const summary={mode:send?'send':'dry-run',pages:pages.size,added:added.length,changed:changed.length,removed:removed.length,batches:Math.ceil(urls.length/10000)};

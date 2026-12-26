@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
 permissions:
   contents: read
 concurrency:
@@ -10,8 +12,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  check:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      needed: ${{ steps.probe.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/paper.cjs
+            /js/cloud-settings.js
+      - id: probe
+        run: node tools/paper.cjs check
+  build:
+    needs: check
+    if: ${{ !cancelled() && (github.event_name != 'schedule' || needs.check.outputs.needed == 'true') }}
+    runs-on: ubuntu-latest
+    env:
+      GT_PAPER_FILE: .gt-public-paper.json
     steps:
       - uses: actions/checkout@v5
         with:
@@ -19,6 +41,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
+      - name: Read public posts at one revision
+        run: node tools/paper.cjs fetch
       - name: Build website, structured data and sitemap
         run: node tools/site.cjs public
       - name: Sign the offline Android guide
@@ -29,11 +53,21 @@ jobs:
         env:
           GASTRO_VENUES_SYNC: ${{ secrets.GASTRO_VENUES_SYNC }}
         run: node tools/venues.cjs
+      - name: Check revision and prepare indexing snapshot
+        run: |
+          node tools/paper.cjs seal
+          node tools/indexnow.cjs public --pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: index-data
+          path: index-data/
+          retention-days: 1
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -46,6 +80,7 @@ jobs:
         uses: actions/deploy-pages@v4
   index:
     needs: deploy
+    if: ${{ !cancelled() && needs.deploy.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -64,11 +99,12 @@ jobs:
           path: .gt-index-state.json
           key: gt-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: gt-index-v1-
+      - uses: actions/download-artifact@v4
+        with:
+          name: index-data
+          path: index-data
       - name: Notify IndexNow of changed pages
-        run: |
-          node tools/seo.cjs --out public
-          cp 0dfaa895efdd7997248e670cd8fe3f70.txt public/
-          node tools/indexnow.cjs public --send
+        run: node tools/indexnow.cjs index-data --send-packed
       - name: Save accepted URL list
         uses: actions/cache/save@v4
         with:

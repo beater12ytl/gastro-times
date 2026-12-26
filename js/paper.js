@@ -23,6 +23,8 @@ const Paper=(()=>{
   const count=n=>Math.max(0,Number(n)||0);
   const bodyOf=p=>String(p.body||'');
   const isVideo=p=>p.media?.[0]?.type==='video';
+  const postPath=p=>'paper/'+p.id;
+  const postTitle=p=>p.title||window.GTSeo?.forPath?.(postPath(p),p)?.name||(isVideo(p)?'Видео Gastro Times':'Публикация Gastro Times');
   const mediaURL=m=>/^[a-f0-9]{32}\.(jpg|webp|png|mp4|webm)$/.test(m.key)?window.GT_CLOUD.base+'/storage/v1/object/public/paper-media/'+m.key:'';
   const request=(op,data={})=>{
     if(!window.GTCloud)throw Error('Для загрузки газеты нужно подключение к интернету.');
@@ -30,17 +32,25 @@ const Paper=(()=>{
   };
   const problem=e=>e?.status===403?'Недостаточно прав для этого действия.':e?.status===401?'Сеанс завершён. Войдите в профиль снова.':e?.message||'Проверьте соединение и попробуйте ещё раз.';
   const editControls=()=>`<div class="pp-admin">${compact('edit','pen','Изменить публикацию')}${compact('delete','trash','Удалить публикацию')}</div>`;
-  const actions=p=>`<div class="pp-actions">
-    ${action('like',glyph('heart',21)+'<span>'+count(p.likes)+'</span>','pp-like',`aria-pressed="${!!p.liked}" aria-label="Нравится · ${count(p.likes)}"`)}
-    ${action('comments',glyph('review',21)+'<span>'+count(p.comments)+'</span>','pp-comment',`aria-label="Комментарии · ${count(p.comments)}"`)}
+  const actions=(p,readOnly=false)=>`<div class="pp-actions">
+    ${readOnly?'':action('like',glyph('heart',21)+'<span>'+count(p.likes)+'</span>','pp-like',`aria-pressed="${!!p.liked}" aria-label="Нравится · ${count(p.likes)}"`)}
+    ${readOnly?'':action('comments',glyph('review',21)+'<span>'+count(p.comments)+'</span>','pp-comment',`aria-label="Комментарии · ${count(p.comments)}"`)}
+    ${action('share',glyph('share',20)+'<span>Поделиться</span>','pp-share','aria-label="Поделиться" title="Поделиться"')}
   </div>`;
-  function page(){
+  const channel=`<div class="pp-channel"><img src="assets/brand/gt.webp" alt="" width="44" height="42">
+    <div><strong>Gastro Times ${glyph('seal',18)}</strong><small>Официальный канал</small></div>
+  </div>`;
+  const placeholder='<h1 id="paper-title" class="sr">Публикация Gastro Times</h1>';
+  function page(path='paper'){
+    if(path!=='paper')return `<section class="pp pp-single" aria-labelledby="paper-title">
+      <div class="pp-heading">${link('paper',glyph('prev',17)+'К ленте газеты','textlink pp-back')}${channel}</div>
+      <div class="pp-feed">${placeholder}</div>
+      <div class="pp-foot" role="status">Загружаем публикацию…</div>
+    </section>`;
     return `<section class="pp" aria-labelledby="paper-title">
       <div class="pp-heading">
         <h1 id="paper-title">Газета</h1>
-        <div class="pp-channel"><img src="assets/brand/gt.webp" alt="" width="44" height="42">
-          <div><strong>Gastro Times ${glyph('seal',18)}</strong><small>Официальный канал</small></div>
-        </div>
+        ${channel}
       </div>
       <div class="pp-tools">
        <div role="group" aria-label="Публикации">${action('all','Лента','','aria-pressed="true"')}${action('videos',glyph('video',18)+'Видео','','aria-pressed="false"')}</div>
@@ -50,13 +60,19 @@ const Paper=(()=>{
       <div class="pp-feed"></div><div class="pp-foot" role="status">Загружаем публикации…</div>
     </section>`;
   }
-  function article(p,owner){
-    const text=bodyOf(p),long=text.length>650||text.split('\n').length>10;
+  function article(p,owner,single=false,readOnly=false){
+    const text=bodyOf(p),long=!single&&(text.length>650||text.split('\n').length>10);
     const blocks=p.media||[];
+    const date=timestamp(p.created);
+    const title=single?'<h1 id="paper-title">'+safe(postTitle(p))+'</h1>':
+      p.title?'<h2>'+link(postPath(p),safe(p.title),'pp-link')+'</h2>':'';
     let media='';
     if(isVideo(p)){
       const video=blocks[0];
-      media=`<figure class="pp-movie">${action('watch',`<video muted playsinline preload="metadata" src="${safe(mediaURL(video))}#t=0.1"></video><b>${glyph('play',26)}</b>`,'pp-play','aria-label="Смотреть видео"')}${video.caption?'<figcaption>'+safe(video.caption)+'</figcaption>':''}</figure>`;
+      const src=safe(mediaURL(video));
+      const player=readOnly?`<video class="pp-play" controls playsinline preload="none" src="${src}"></video>`:
+        action('watch',`<video muted playsinline preload="metadata" src="${src}#t=0.1"></video><b>${glyph('play',26)}</b>`,'pp-play','aria-label="Смотреть видео"');
+      media=`<figure class="pp-movie">${player}${video.caption?'<figcaption>'+safe(video.caption)+'</figcaption>':''}</figure>`;
     }else if(blocks.length){
       media=`<div class="pp-gallery pp-gallery-${blocks.length}">${blocks.map((m,i)=>
         action('photo',`<img loading="lazy" decoding="async" src="${safe(mediaURL(m))}" alt="${safe(m.caption||p.title||'Фотография '+(i+1))}">`,'',`data-index="${i}" aria-label="Открыть фотографию ${i+1}"`)
@@ -64,14 +80,14 @@ const Paper=(()=>{
       if(blocks.some(m=>m.caption))media+='<p class="pp-captions">'+blocks.map((m,i)=>m.caption?(blocks.length>1?(i+1)+'. ':'')+safe(m.caption):'').filter(Boolean).join('<br>')+'</p>';
     }
     return `<article class="pp-story" data-pid="${safe(p.id)}">
-      <div class="pp-byline">${timestamp(p.created)}${owner?editControls():''}</div>
-      ${p.title?'<h2>'+safe(p.title)+'</h2>':''}
+      <div class="pp-byline">${single?date:link(postPath(p),date,'pp-link')}${owner?editControls():''}</div>
+      ${title}
       ${text?'<div class="pp-copy'+(long?' pp-fold':'')+'">'+safe(text)+'</div>':''}
       ${long?action('expand','Читать целиком','textlink','aria-expanded="false"'):''}
-      ${media}${actions(p)}<div class="pp-note" role="status"></div>
+      ${media}${actions(p,readOnly)}<div class="pp-note" role="status"></div>
     </article>`;
   }
-  function mount(){
+  function mount(path='paper',restoreY=0){
     destroy();
     const root=$('.pp',main);
     if(!root)return;
@@ -79,6 +95,11 @@ const Paper=(()=>{
     const state=active={drop,back};
     const live=()=>active===state&&root.isConnected;
     const feed=$('.pp-feed',root),foot=$('.pp-foot',root);
+    const single=path!=='paper';
+    const id=single?path.slice(6):'';
+    function restoreScroll(){
+      if(restoreY>0){window.scrollTo(0,restoreY);restoreY=0}
+    }
     let listVersion=0,owner=false,videoOnly=false,offset=0;
     function drop(){
       while(stack.length)close(stack.at(-1),true);
@@ -147,6 +168,7 @@ const Paper=(()=>{
         }
         case 'new':if(owner)composer();break;
         case 'more':load(false);break;
+        case 'retry':loadPost();break;
         case 'login':
           while(stack.length)close(stack.at(-1),true);
           Account.action('account');break;
@@ -156,6 +178,10 @@ const Paper=(()=>{
           confirmAction('Удалить публикацию?','Исчезнут и все комментарии к ней.','Удалить',async()=>{
             await request('delete',{id:p.id});
             if(!live())return;
+            if(single){
+              history.replaceState({scroll:0},'',linkURL('paper'));
+              render();toast('Публикация удалена');return;
+            }
             stories.delete(p.id);card.remove();offset=Math.max(0,offset-1);
             if(!feed.childElementCount)load(true);
             toast('Публикация удалена');
@@ -168,9 +194,92 @@ const Paper=(()=>{
         }
         case 'like':if(p)like(p,card);break;
         case 'comments':if(p)comments(p);break;
+        case 'share':if(p)sharePost(p);break;
         case 'watch':if(p)stream(p);break;
         case 'photo':if(p)gallery(p,+button.dataset.index);break;
       }
+    }
+    async function sharePost(p){
+      const path=postPath(p);
+      if(!isPaperPost(path))return;
+      // Share a stable public address, including from the local Android origin.
+      const url='https://gastrotimes.ru/'+path+'/';
+      if(window.GTPhone?.request){
+        try{if(window.GTPhone.request('share',url)!=null)return}catch{}
+      }
+      if(typeof navigator.share==='function'){
+        try{await navigator.share({title:postTitle(p),url});return}
+        catch(e){if(e?.name==='AbortError'||!live())return}
+      }
+      const d=overlay('pp-confirm pp-share-dialog','Поделиться публикацией',`
+        <div class="pp-top"><h2>Поделиться</h2>${closeButton}</div>
+        <label>Ссылка на публикацию<textarea rows="3" readonly spellcheck="false">${safe(url)}</textarea></label>
+        <button type="button" class="btn primary" data-copy>${glyph('copy',18)}Скопировать ссылку</button>
+        <p class="pp-progress" role="status"></p>`);
+      const field=$('textarea',d),notice=$('[role=status]',d);
+      const select=()=>{field.focus();field.select()};
+      field.addEventListener('click',select);
+      select();
+      $('[data-copy]',d).onclick=async()=>{
+        let copied=false;
+        try{await navigator.clipboard.writeText(url);copied=true}catch{}
+        if(!d.open)return;
+        if(!copied){
+          select();
+          try{copied=document.execCommand('copy')}catch{}
+        }
+        notice.textContent=copied?'Ссылка скопирована':'Скопируйте выделенную ссылку вручную.';
+      };
+    }
+    // The generated article contains only public fields. Never reuse it once
+    // the server has returned the current post or confirmed its removal.
+    function snapshot(discard){
+      const source=document.getElementById('gt-paper-snapshot');
+      if(!source)return;
+      try{
+        const p=JSON.parse(source.textContent);
+        if(p.id!==id)return;
+        if(discard)source.remove();
+        else if(typeof p.body==='string'&&Array.isArray(p.media))return p;
+      }catch{}
+    }
+    function postError(missing){
+      const copy=snapshot(missing);
+      if(copy){
+        stories.set(id,copy);
+        feed.innerHTML=article(copy,false,true,true);
+        foot.innerHTML='<p>Показана сохранённая копия. Для обновления и комментариев нужен интернет.</p>'+action('retry','Повторить','btn');
+        restoreScroll();return;
+      }
+      const title=missing?'Публикация не найдена':'Не удалось открыть публикацию';
+      feed.innerHTML=`<div class="pp-empty">${glyph('sheet',36)}
+        <h1 id="paper-title">${title}</h1>
+        <p>${missing?'Возможно, публикацию удалили или в ссылке есть ошибка.':'Проверьте подключение к интернету и попробуйте ещё раз.'}</p>
+        ${missing?link('paper','Открыть газету','textlink'):action('retry','Повторить','btn')}</div>`;
+      foot.textContent='';
+      document.title=title+' · '+G.title;
+      if(missing)window.GTSeo?.paperPost?.(null);
+    }
+    function showPost(p){
+      snapshot(true);
+      stories.set(p.id,p);
+      feed.innerHTML=article(p,owner,true);
+      foot.textContent='';
+      document.title=postTitle(p)+' · '+G.title;
+      window.GTSeo?.paperPost?.(p);
+      restoreScroll();
+    }
+    async function loadPost(){
+      if(!isPaperPost(path))return postError(true);
+      feed.innerHTML=placeholder;
+      foot.textContent='Загружаем публикацию…';
+      let data;
+      try{data=await request('get',{id})}
+      catch(e){if(live())postError(e.status===404);return}
+      if(!live())return;
+      if(data?.item?.id!==id)return postError(true);
+      owner=!!data.owner&&Account.logged();
+      showPost(data.item);
     }
     async function load(reset){
       const ticket=++listVersion;
@@ -194,6 +303,7 @@ const Paper=(()=>{
             <p>${videoOnly?'В этом разделе будут все видео канала.':owner?'Напишите заметку, добавьте фотографии или видео.':'Вы подписаны на Gastro Times. Новые истории редакции будут появляться в этой ленте.'}</p>
             ${videoOnly?action('all','Ко всем публикациям','textlink'):owner?action('new','Создать публикацию','btn primary'):link('collections','Подборки редакции','textlink')}</div>`;
         }else foot.innerHTML=offset<data.total?action('more','Показать ещё','btn'):'';
+        restoreScroll();
       }catch(e){
         if(ticket===listVersion&&live())foot.innerHTML=`<p>${safe(problem(e))}</p>${action('more','Повторить','btn')}`;
       }
@@ -327,7 +437,7 @@ const Paper=(()=>{
         const node=document.createElement('article');
         node.className='pp-frame';node.dataset.pid=p.id;
         node.innerHTML=`<div class="pp-player"><video controls playsinline loop muted preload="none" aria-label="${safe(p.title||m.caption||'Видео Gastro Times')}"></video><span class="pp-video-error"></span></div>
-          <div class="pp-film-info"><div class="pp-film-text">${p.title?'<strong>'+safe(p.title)+'</strong>':''}${m.caption?'<small>'+safe(m.caption)+'</small>':''}${p.body?'<p>'+safe(p.body)+'</p>':''}</div>
+          <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||'К публикации'),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${p.body?'<p>'+safe(p.body)+'</p>':''}</div>
             ${actions(p)}<p class="pp-note" role="alert"></p></div>`;
         rail.append(node);
       }
@@ -384,7 +494,9 @@ const Paper=(()=>{
         rail.scrollTo({top:rail.clientHeight*next,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
       }
       const loaded=Array.from(feed.querySelectorAll('.pp-story')).map(card=>stories.get(card.dataset.pid)).filter(p=>p&&isVideo(p));
-      loaded.forEach(append);fetched=sequence.length;
+      loaded.forEach(append);
+      // A linked video can be anywhere in the feed. Start paging from the newest.
+      fetched=single?0:sequence.length;
       const start=Math.max(0,sequence.findIndex(p=>p.id===first.id));
       rail.scrollTop=start*rail.clientHeight;
       focus(start);
@@ -504,6 +616,7 @@ const Paper=(()=>{
           toast(previous?'Изменения сохранены':'Публикация добавлена');
           if(previous){
             const entry={...previous,id:result.id||previous.id,title,body,media};
+            if(single){showPost(entry);return}
             const node=Array.from(feed.children).find(c=>c.dataset.pid===previous.id);
             stories.set(entry.id,entry);
             if(videoOnly&&!isVideo(entry)){await load(true);return}
@@ -523,7 +636,7 @@ const Paper=(()=>{
     }
     root.addEventListener('click',dispatch);
     root.addEventListener('error',mediaError,true);
-    load(true);
+    if(single)loadPost();else load(true);
   }
 
   async function compress(file){
