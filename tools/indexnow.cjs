@@ -9,7 +9,7 @@ const host = 'gastrotimes.ru';
 const origin = 'https://' + host;
 const publicKey = '0dfaa895efdd7997248e670cd8fe3f70';
 const keyLocation = origin + '/' + publicKey + '.txt';
-const endpoint = 'https://api.indexnow.org/indexnow';
+const endpoint = 'https://yandex.com/indexnow';
 const hash = data => createHash('sha256').update(data).digest('hex');
 const validURL = url => typeof url === 'string' && url.length <= 2048 &&
   url.startsWith(origin + '/') && /^\/(?:[a-z0-9_-]+\/)*$/.test(url.slice(origin.length));

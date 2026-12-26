@@ -25,6 +25,10 @@ jobs:
         env:
           GASTRO_CONTENT_KEY: ${{ secrets.GASTRO_CONTENT_KEY }}
         run: node tools/android.cjs "$RUNNER_TEMP/phone" public
+      - name: Enable reviews for new venue IDs
+        env:
+          GASTRO_VENUES_SYNC: ${{ secrets.GASTRO_VENUES_SYNC }}
+        run: node tools/venues.cjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
