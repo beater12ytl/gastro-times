@@ -8,9 +8,5 @@
   body:has(#gt-nav) #toast{bottom:calc(72px + env(safe-area-inset-bottom))}
   body:has(input:focus,textarea:focus) #gt-nav{display:none}
 }
-@media(min-width:981px){
-  #gt-nav{display:block;position:fixed;bottom:22px;right:24px;z-index:28}
-  #gt-nav .gt-dock-item{display:none}
-  #gt-nav a[href*="/paper/"]{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;background:var(--sheet);color:var(--red);border-radius:24px;box-shadow:0 3px 20px #2c23171f;border:1px solid var(--line);font-size:15px}
-  #gt-nav a[href*="/paper/"]:hover,#gt-nav a.selected{background:var(--red);color:var(--paper)}
-}
+.mast nav .gt-paper-tab[aria-current]{color:var(--red)}
+.mast nav .gt-paper-tab[aria-current]:after{transform:scaleX(1) rotate(-1deg)}

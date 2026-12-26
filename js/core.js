@@ -51,12 +51,13 @@ function venuePicture(p,lazy=true){
 }
 const nearButton=(cl='textlink gt-locate')=>btn('geo-start',icon('locate',20)+'Рядом со мной',cl);
 const cityLinks=()=>cities.map(c=>link('city/'+c.key,c.name)).join('');
-const gnav=()=>`<div class="city-menu"><button aria-expanded="false" data-action="cities">Города ${icon('down',15)}</button><div hidden>${nearButton('gt-city-near')}${cityLinks()}${link('catalog','Все места')}</div></div>${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}`;
+const gnav=()=>`<div class="city-menu"><button aria-expanded="false" data-action="cities">Города ${icon('down',15)}</button><div hidden>${nearButton('gt-city-near')}${cityLinks()}${link('catalog','Все места')}</div></div>${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}${link('paper','Газета','gt-paper-tab')}`;
 const telegram=()=>G.telegram?ext(G.telegram,icon('telegram',18)+'Telegram','textlink'):'';
 function header(){
  $('header').innerHTML=`<div class="wrap mast">${brand()}<nav aria-label="Основное меню">${gnav()}</nav><div class="utilities">${btn('search',icon('search',24),'ico','','Поиск')}${link('favorites',icon('heart',24)+'<span class="sr">Избранное</span><i class="badge"></i>','ico saved-link')}${link('passport',icon('passport',21)+'Паспорт','passport-link')}${Account.head()}${btn('menu',icon('menu',24),'ico mobile-nav','','Меню')}</div></div>`;
  $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about','О гиде')}${btn('account',Account.logged()?'Мой профиль':'Войти','foot-profile')}${link('catalog','Все места')}${link('passport','Гастрономический паспорт')}${Install.link()}${telegram()}${G.collaboration?ext(G.collaboration,'Сотрудничество'):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>Авторские иллюстрации</div></div>`;
 
+ if(current==='paper'||isPaperPost(current))$('.mast .gt-paper-tab').setAttribute('aria-current',current==='paper'?'page':'location');
  $('footer .foot').insertAdjacentHTML('beforeend',link('paper','Газета','gt-paper-footer'));
  if(!window.GTPhone){
    let bar=document.getElementById('gt-nav');
@@ -127,6 +128,7 @@ function home(){
 }
 function about(){
  return heading(G.title,'О гиде')+`<div class="article prose">
+ <p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p>
  <h2>Газета Gastro Times</h2><p>${link('paper','Официальный канал','textlink')} можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.</p>
  <p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.</p>
  <h2>Как собран гид</h2><p>Для карточек мы изучили меню, сайты ресторанов, карты, гастрономические издания и отзывы. В каждом городе можно найти 50 мест. Загляните в галерею, чтобы рассмотреть блюда и интерьер. Под каждым снимком есть ссылка на страницу, откуда он взят.</p>

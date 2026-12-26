@@ -196,6 +196,13 @@
     const page={'@type':type,'@id':urlHere+'#page',name:title,url:urlHere,description,
       inLanguage:'ru',isPartOf:{'@id':website['@id']},image:imageURL};
     const graph=[website,page];
+    if(!path){
+      const publisher={'@type':'Organization','@id':origin+'#publisher',name:brand,url:origin,
+        alternateName:['GastroTimes','Гастротаймс'],logo:origin+'assets/brand/app-512.png',
+        description:'Редакция гастрономического гида по ресторанам, кафе и пекарням.'};
+      graph[0]={...website,alternateName:publisher.alternateName,publisher:{'@id':publisher['@id']}};
+      graph.push(publisher);
+    }
     if(path){
       page.breadcrumb={'@id':urlHere+'#breadcrumbs'};
       graph.push({'@type':'BreadcrumbList','@id':page.breadcrumb['@id'],
