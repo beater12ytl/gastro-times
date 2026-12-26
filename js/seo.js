@@ -33,6 +33,39 @@
     return cut.replace(/\s+\S*$/,'').replace(/[,.\s·—]+$/,'')+'…';
   };
   const website={'@type':'WebSite','@id':origin+'#site',name:brand,url:origin,inLanguage:'ru'};
+  const aboutLanguages={ru:url('about'),en:url('en/about'),'x-default':url('about')};
+  const categoryTitles={
+    1:'Рестораны высокой кухни и дегустационные сеты',
+    2:'Необычные рестораны и кафе',
+    3:'Куда пойти на свидание или праздничный ужин',
+    4:'Где позавтракать — кафе и рестораны',
+    5:'Где вкусно и недорого поесть',
+    6:'Кухни мира — рестораны и кафе',
+    7:'Местная кухня — что попробовать в поездке',
+    8:'Где выпить кофе и попробовать десерты',
+    9:'Малоизвестные кафе и рестораны',
+    10:'Рестораны с красивым видом или интерьером'
+  };
+  // Keep the address and the actual dish together whenever possible. A price
+  // is never inferred from the city, category or a different venue.
+  function venueSummary(p,c,cost,topic){
+    const where=p.name+' '+cityIn(c);
+    const address=clean(p.address).replace(/[.]+$/,'');
+    const full=where+', '+address+'.';
+    const dish=clean(p.dish).replace(/[.]+$/,'')+'.';
+    const pick=({4:'Что взять на завтрак?',6:'Что попробовать?',7:'Что попробовать из местного меню?',8:'Что попробовать?'})[p.cat]||'Что заказать?';
+    const order=pick+' '+dish;
+    const kind=topic&&/кухня$|^кофейня$|^пекарня$|^кафе$|^кондитерская$/.test(topic)?topic:'';
+    const intro=kind?p.name+' — '+kind+' '+cityIn(c)+', '+address+'.':full;
+    const bill=cost?'Средний чек около '+cost+' на человека.':'';
+    const shorter=cost?'Чек около '+cost+'.':'';
+    const variants=[
+      [intro,order,bill],[full,order,bill],[full,order,shorter],
+      [full,'Что заказать?',dish,shorter]
+    ];
+    const descriptions=variants.map(v=>v.filter(Boolean).join(' '));
+    return descriptions.find(v=>v.length<=167)||descriptions.at(-1);
+  }
   const paperRoute=/^paper\/[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
   const isPost=key=>paperRoute.test(normalizePath(key));
   const asISO=stamp=>stamp&&Number.isFinite(Date.parse(stamp))?new Date(stamp).toISOString():'';
@@ -57,9 +90,13 @@
     const body=String(post.body||'').trim();
     const heading=clean(post.title);
     const label=video?'Видео':photos.length?'Фотографии':'Заметка';
-    const summary=clean(body)||media.map(m=>m.caption).filter(Boolean).join(' · ');
-    const name=heading||trim(summary,82)||label+' от '+date;
-    const description=trim(summary||name+' · '+label+' в газете '+brand+' за '+date+'.');
+    const paragraphs=body.split(/\n+/).map(clean).filter(Boolean);
+    if(heading&&paragraphs.length>1&&paragraphs[0]===heading)paragraphs.shift();
+    const summary=paragraphs.join(' ')||media.map(m=>m.caption).filter(Boolean).join(' · ');
+    const firstSentence=summary.match(/^(.{12,72}?[.!?…])(?:\s|$)/u)?.[1];
+    const name=heading||firstSentence?.replace(/\.$/,'')||trim(summary,82)||label+' от '+date;
+    const description=trim(summary&&summary!==heading&&summary.length>=65?summary:
+      [summary||heading,label+' в газете '+brand+' за '+date+'.'].filter(Boolean).join(' · '));
     const image=photos[0]?.url||origin+'assets/brand/app-512.png';
     const alt=photos[0]?.caption||name;
     const entity={
@@ -90,9 +127,9 @@
     const cityCrumb=city=>crumbs.push([cityPath(city),city.name]);
     const art=(c)=>{image='assets/'+c.art+'.webp';alt='Городской набросок · '+c.name};
     if(!path){
-      name='Гастрономический гид';
-      title='Где поесть — гид по ресторанам, кафе и пекарням';
-      description=`${count(places.length)} в ${cityCount}. Выбирайте, где позавтракать или поужинать, что заказать и сколько потратить. Подборки редакции и маршруты на один день и выходные.`;
+      name='Ресторанный гид';
+      title=brand+' — ресторанный гид по '+number(cities.length)+' '+plural(cities.length,'городу','городам','городам');
+      description=`Где поесть и что заказать? В гиде «Гастротаймс» ${count(places.length)} в ${cityCount}. Сравните средние чеки, выберите кафе для завтрака или маршрут на выходные.`;
     }else if(path==='catalog'){
       type='CollectionPage';
       name='Все места';
@@ -110,14 +147,13 @@
       const cost=price(p);
       name=p.name;
       title=p.name+', '+c.name;
-      const suffix=cost?' — адрес и средний чек':' — адрес и блюда';
-      if(title.length+suffix.length<55)title+=suffix;
-      const location=`${p.name} ${cityIn(c)}, ${p.address}.`;
-      const dish=' Что заказать? '+p.dish+'.';
-      const bill=cost?' Средний чек около '+cost+' на человека.':'';
-      description=location+dish+bill;
-      if(description.length>167&&cost)description=location+dish+' Чек около '+cost+'.';
-      if(description.length>167)description=location+dish;
+      const feature=clean(p.features?.[0]);
+      const topic=/кухня$|^завтраки|^пекарня$|^кондитерская$|^кофейня$|^кафе$|^дегустационный сет$/i.test(feature)
+        && !p.name.toLowerCase().includes(feature.toLowerCase())?feature.toLowerCase():'';
+      const suffix=[topic,cost?'адрес и средний чек':'что заказать']
+        .find(s=>s&&title.length+s.length<=48);
+      if(suffix)title+=' — '+suffix;
+      description=venueSummary(p,c,cost,topic);
       cityCrumb(c);
       const photo=photos?.[key]?.[0];
       image=photo?.file||'assets/venues/'+key+'.webp';
@@ -131,8 +167,8 @@
       type='CollectionPage';
       name=categories[key];
       const list=places.filter(p=>p.cat===Number(key));
-      title=name+' — места и блюда';
-      description=name+' в гиде '+brand+'. '+count(list.length)+' с адресами и советами редакции о том, что заказать и когда идти.';
+      title=categoryTitles[key]||name;
+      description=count(list.length)+' в подборке. '+(guide.categoryIntro?.[key]||name+' в гиде '+brand+'.');
       crumbs.push(['catalog','Все места']);
       if(list[0]){image='assets/venues/'+list[0].id+'.webp';alt='Акварель · '+list[0].name}
     }else if(path==='collections'){
@@ -143,7 +179,8 @@
     }else if(kind==='collection'&&collections.has(key)){
       type='CollectionPage';
       const s=collections.get(key);
-      name=title=s.title;
+      name=s.title;
+      title=({editors:'Выбор редакции — где поесть в поездке',travel:'Рестораны и кафе, ради которых стоит путешествовать'})[key]||s.title;
       description=s.text+' В подборке '+count(inCollection(key).length)+' с адресами, фотографиями и заметками о блюдах.';
       crumbs.push(['collections','Подборки редакции']);
       image='assets/'+s.art+'.webp';alt=s.title;
@@ -152,14 +189,23 @@
       const c=cityByKey.get(key);
       name='Гастрономические маршруты '+cityIn(c);
       title=name;
-      description=`Куда заглянуть на прогулке ${cityIn(c)}. Готовые маршруты на день и выходные с остановками в кафе и ресторанах, расстояниями и примерными расходами.`;
+      const trips=routes.filter(r=>r.city===key);
+      const example=trips.find(r=>r.days.length===1)||trips[0];
+      description=example?`Где поесть на прогулке ${cityIn(c)}? Начните с маршрута «${example.title}». В гиде есть адреса, расстояния между остановками и примерный бюджет.`:
+        'Идеи для прогулок '+cityIn(c)+' с остановками в кафе и ресторанах.';
       cityCrumb(c);
       art(c);
     }else if(kind==='route'&&routeById.has(key)){
       const r=routeById.get(key),c=cityByKey.get(r.city);
       name=r.title;
       title=r.title+' — маршрут '+cityIn(c);
-      description=r.kind+' · '+c.name+'. '+r.text;
+      if(title.length>51)title=r.title+' — '+c.name;
+      const lead=r.kind+' · '+c.name+'. ';
+      const text=clean(r.text);
+      const first=text.match(/^.*?[.!?](?=\s|$)/)?.[0];
+      description=lead+text;
+      if(description.length>167)description=first&&first.length+lead.length<=167?lead+first:
+        text.length<=167?text:lead+r.days.flat().map(id=>placeById.get(id).name).slice(0,3).join(' → ')+'.';
       cityCrumb(c);
       crumbs.push(['routes/'+c.key,'Маршруты']);
       art(c);
@@ -180,7 +226,7 @@
     }else if(path==='about'){
       type='AboutPage';
       name='О гиде';
-      title='Как мы выбираем заведения для гида';
+      title='О гиде «Гастротаймс» — как мы выбираем заведения';
       description='Как редакция Gastro Times подбирает места, проверяет адреса и оценивает средний чек. Источники, гастрономический паспорт и поиск заведений поблизости.';
     }else if(path==='install'){
       name='Гид на телефоне';
@@ -190,15 +236,15 @@
     }else return null;
 
     if(path)crumbs.push([path,name]);
-    description=trim(description);
-    title=clean(title)+' | '+brand;
+    description=kind==='place'?clean(description):trim(description);
+    title=clean(title)+(path?' | '+brand:'');
     const imageURL=story?image:origin+image;
     const page={'@type':type,'@id':urlHere+'#page',name:title,url:urlHere,description,
       inLanguage:'ru',isPartOf:{'@id':website['@id']},image:imageURL};
     const graph=[website,page];
     if(!path){
       const publisher={'@type':'Organization','@id':origin+'#publisher',name:brand,url:origin,
-        alternateName:['GastroTimes','Гастротаймс'],logo:origin+'assets/brand/app-512.png',
+        alternateName:['GastroTimes','Гастротаймс','Гастро Таймс'],logo:origin+'assets/brand/app-512.png',
         description:'Редакция гастрономического гида по ресторанам, кафе и пекарням.'};
       graph[0]={...website,alternateName:publisher.alternateName,publisher:{'@id':publisher['@id']}};
       graph.push(publisher);
@@ -254,6 +300,11 @@
     apply(meta,activeVariant);
   }
   function apply(meta,variants){
+    for(const node of document.querySelectorAll('head link[rel="alternate"][hreflang]'))node.remove();
+    if(meta?.path==='about')for(const [lang,href] of Object.entries(aboutLanguages)){
+      const node=document.createElement('link');
+      node.rel='alternate';node.hreflang=lang;node.href=href;document.head.append(node);
+    }
     const canonical=document.head.querySelector('link[rel="canonical"]');
     const json=document.getElementById('gt-seo-json');
     if(meta){
@@ -278,5 +329,5 @@
       if(!previous)document.head.append(el);
     }
   }
-  return {forPath,tags,attrFor,update,paperPost,isPost,pathFor,url,price,count,cityCount,inCollection};
+  return {forPath,tags,attrFor,update,paperPost,isPost,pathFor,url,price,count,cityCount,inCollection,aboutLanguages};
 });

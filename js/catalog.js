@@ -47,7 +47,7 @@ function catPage(city,category,isMap){
  let set=places.filter(p=>!cityKey||p.city===cityKey);
  const opts=(arr,v)=>[['','Все'],...unique([...arr,...(v?[v]:[])]).map(e=>[e,e])];
  const expanded=!isMap&&(['budget','tag','mood','cuisine','city'].some(k=>f.get(k))||cat);
- return `${c&&!isMap?`<section class="city-cover">${heading(count(set.length)+' в гиде',c.name,c.text, '')}${picture(c.art,'','Городской набросок',false)}</section>`:heading(isMap?'Карта':category?'Категория':G.title,isMap?c.name:category?categories[category]:'Все места')}
+ return `${c&&!isMap?`<section class="city-cover">${heading(count(set.length)+' в гиде',c.name,c.text, '')}${picture(c.art,'','Городской набросок',false)}</section>`:heading(isMap?'Карта':category?'Категория':G.title,isMap?c.name:category?categories[category]:'Все места',category&&!isMap?safe(G.categoryIntro?.[category]||''):'')}
  <div class="citytools">${isMap||city?cityTabs(isMap?'map':'city',city,isMap?false:'catalog'):'<span></span>'}
  <div class="row">${nearButton()}${city?link('routes/'+city,icon('route',19)+'Маршруты','textlink'):''}${btn('roll',icon('random',19)+'Куда пойдём?','textlink')}${shareBtn(current)}</div></div>
  ${city==='sochi'?'<nav class="coast" aria-label="Районы Сочи">'+[['','Все места'],['coast','Побережье'],['mountain','Красная Поляна']].map(([area,title])=>link(current,title,(f.get('area')||'')===area?'on':'',{...Object.fromEntries(f),page:undefined,area})).join('')+'</nav>':''}

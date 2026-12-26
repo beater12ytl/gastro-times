@@ -116,7 +116,7 @@ function collectionGrid(){
  return `<div class="collections">${G.selections.map(c=>link('collection/'+c.id,`${picture(c.art)}<div><h3>${c.title}</h3><p>${c.text}</p></div>`)).join('')}${btn('roll',picture(0)+'<div><h3>Случайное открытие</h3><p>Выберите город и чек. Остальное доверьте случаю.</p></div>')}</div>`
 }
 function home(){
- return `<section class="hero"><div class="copy"><div class="eyebrow">Гастрономический гид</div>
+ return `<section class="hero"><div class="copy"><div class="eyebrow">Ресторанный гид</div>
  <h1>У каждого города<br><em>свой вкус${underline}</em></h1>
  <p>${places.length.toLocaleString("ru-RU")} мест в ${cities.length} городах. От завтрака до ужина.</p>
  <div class="row">${btn('roll',icon('random',23)+'Куда пойдём?','btn primary')}${btn('quiz',icon('quiz')+'По настроению','btn')}</div>${nearButton()}</div>
@@ -128,6 +128,7 @@ function home(){
 }
 function about(){
  return heading(G.title,'О гиде')+`<div class="article prose">
+ <a class="textlink" lang="en" hreflang="en" href="https://gastrotimes.ru/en/about/">Read about Gastro Times in English</a>
  <p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p>
  <h2>Газета Gastro Times</h2><p>${link('paper','Официальный канал','textlink')} можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.</p>
  <p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.</p>

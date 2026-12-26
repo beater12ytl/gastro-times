@@ -82,7 +82,7 @@ function compile(output){
       (gallery?`<section class="section">${section('Фотографии')}<div class="cards">${gallery}</div></section>`:'');
   }
   function home(){
-    return `<section class="hero"><div class="copy"><div class="eyebrow">Гастрономический гид</div><h1>У каждого города<br><em>свой вкус</em></h1><p>${count(places.length)} в ${seo.cityCount}. От завтрака до ужина.</p><div class="row">${link('catalog','Все места','btn primary')}${link('collections','Подборки','btn')}</div></div><div class="scene">${picture('cafe','Летнее кафе с красным навесом','',false)}</div></section>
+    return `<section class="hero"><div class="copy"><div class="eyebrow">Ресторанный гид</div><h1>У каждого города<br><em>свой вкус</em></h1><p>${count(places.length)} в ${seo.cityCount}. От завтрака до ужина.</p><div class="row">${link('catalog','Все места','btn primary')}${link('collections','Подборки','btn')}</div></div><div class="scene">${picture('cafe','Летнее кафе с красным навесом','',false)}</div></section>
 <section class="cities" id="cities">${section('Выберите город')}<div class="postcards">${cities.map(c=>`<a class="postcard" href="/city/${c.key}/"><div class="sketch">${picture(c.art,'')}</div><div class="caption"><h3>${escape(c.name)}</h3><span>${count(cityPlaces(c).length)}</span></div></a>`).join('')}</div></section>
 <section class="section">${section('Подборки редакции')}${groups()}</section>${categoriesNav()}`;
   }
@@ -120,7 +120,7 @@ function compile(output){
       case 'city':return `<section class="city-cover">${head(count(cityPlaces(c).length)+' в гиде',c.name,c.text)}${picture(c.art,'Городской набросок · '+c.name,'',false)}</section>`+
         `<nav class="citytools">${link('routes/'+c.key,'Маршруты '+c.in,'textlink')}${link('catalog','Все места','textlink')}</nav>`+
         rows(cityPlaces(c))+categoriesNav();
-      case 'category':return head('Категория',categories[key])+rows(places.filter(p=>p.cat===Number(key)));
+      case 'category':return head('Категория',categories[key],guide.categoryIntro?.[key])+rows(places.filter(p=>p.cat===Number(key)));
       case 'place':return venue(byId.get(key));
       case 'collections':return head('Идеи для прогулки','Подборки редакции')+groups();
       case 'paper':return paperContents(meta);
@@ -131,7 +131,7 @@ function compile(output){
         const r=byRoute.get(key);
         return head(r.kind+' · '+byCity.get(r.city).name,r.title,r.text)+`<div class="itineraries single">${trip(r,true)}</div>`;
       }
-      case 'about':return head(guide.title,'О гиде')+`<div class="article prose"><p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p><p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе.</p><h2>Как собран гид</h2><p>Для карточек мы изучили меню, сайты ресторанов, карты, гастрономические издания и отзывы. В галереях есть ссылки на источники снимков.</p><h2>Чеки и адреса</h2><p>Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Сезонные позиции, цены и часы работы стоит выяснить перед поездкой. Метки указывают на здание или комплекс.</p><h2>Гастрономический паспорт</h2><p>Для сохранения отметок и публикации отзывов включите JavaScript в браузере. Читать гид можно без регистрации.</p><p>${link('catalog','Открыть каталог','textlink')}</p></div>`;
+      case 'about':return head(guide.title,'О гиде')+`<div class="article prose"><a class="textlink" lang="en" hreflang="en" href="/en/about/">Read about Gastro Times in English</a><p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p><p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе.</p><h2>Как собран гид</h2><p>Для карточек мы изучили меню, сайты ресторанов, карты, гастрономические издания и отзывы. В галереях есть ссылки на источники снимков.</p><h2>Чеки и адреса</h2><p>Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Сезонные позиции, цены и часы работы стоит выяснить перед поездкой. Метки указывают на здание или комплекс.</p><h2>Гастрономический паспорт</h2><p>Для сохранения отметок и публикации отзывов включите JavaScript в браузере. Читать гид можно без регистрации.</p><p>${link('catalog','Открыть каталог','textlink')}</p></div>`;
       case 'install':{
         const apk=read('js/install.js').match(/downloads\/[A-Za-z0-9._-]+\.apk/)?.[0];
         return head(guide.title,'Гид на телефоне','Каталог заведений и описания доступны без интернета. Для фотографий, отзывов и синхронизации нужен интернет.')+
@@ -149,6 +149,8 @@ function compile(output){
     const items=Object.entries(seo.tags(meta)).map(([k,v])=>`<meta ${seo.attrFor(k)}="${k}" content="${escape(v)}">`);
     const headHtml=['<!--gt-seo-head-->','<base href="/">','<title>'+escape(meta.title)+'</title>',
       '<link rel="canonical" href="'+escape(meta.url)+'">',...items,
+      ...(meta.path==='about'?Object.entries(seo.aboutLanguages).map(([lang,href])=>
+        '<link rel="alternate" hreflang="'+lang+'" href="'+escape(href)+'">'):[]),
       '<script type="application/ld+json" id="gt-seo-json">'+safeJSON(meta.schema)+'</script>',
       ...(meta.snapshot?['<script type="application/json" id="gt-paper-snapshot">'+safeJSON(meta.snapshot)+'</script>']:[]),
       '<!--/gt-seo-head-->'].join('\n');
@@ -193,6 +195,9 @@ function compile(output){
     fs.writeFileSync(target,html,'utf8');
   }
   for(const meta of pages)write(meta.path?meta.path+'/index.html':'index.html',pageHTML(meta));
+  const {aboutEnglish}=require('./english.cjs');
+  write('en/about/index.html',aboutEnglish({guide,places,template}));
+  pages.push({url:seo.aboutLanguages.en});
   const entries=pages.map(meta=>'  <url><loc>'+escape(meta.url)+'</loc>'+
     (meta.story?'<lastmod>'+meta.story.modified+'</lastmod>':'')+'</url>');
   write('sitemap.xml',['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...entries,'</urlset>',''].join('\n'));
