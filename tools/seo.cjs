@@ -5,6 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const assert=require('node:assert/strict');
 const createGuideSeo=require('../js/seo.js');
+const {photoMarkup}=require('../js/paper.js');
 const root=path.resolve(__dirname,'..');
 const read=f=>fs.readFileSync(path.join(root,f),'utf8').replace(/\r\n/g,'\n');
 const data=f=>JSON.parse(read('js/'+f+'.js').replace(/^\s*window\.[A-Z]+\s*=\s*/,'').replace(/;\s*$/,''));
@@ -101,9 +102,10 @@ function compile(output){
     const paragraphs=(story.entity.articleBody||'').split(/\r?\n\s*\r?\n/).filter(Boolean)
       .map(s=>'<p class="pp-copy">'+escape(s).replace(/\r?\n/g,'<br>')+'</p>').join('');
     const media=story.media.map(m=>{
-      const caption=escape(m.caption),alt=caption||escape(meta.name);
+      const caption=m.photo?photoMarkup(m.photo,escape):escape(m.caption);
+      const alt=escape(m.photo?.alt||m.caption||meta.name);
       const item=m.type==='video'
-        ?`<video src="${escape(m.url)}" controls playsinline preload="metadata" aria-label="${alt}" style="width:100%;max-height:70vh"></video>`
+        ?`<video class="pp-play" src="${escape(m.url)}" controls playsinline preload="metadata" aria-label="${alt}"></video>`
         :`<img src="${escape(m.url)}" alt="${alt}" decoding="async" style="max-width:100%;height:auto">`;
       return `<figure class="pp-movie">${item}${caption?'<figcaption>'+caption+'</figcaption>':''}</figure>`;
     }).join('');

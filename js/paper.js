@@ -17,13 +17,43 @@ const Paper=(()=>{
         type==='route'?routes.find(r=>r.id===id)?.title:/^[1-9]\d*$/.test(id)&&categories[id];
       if(!name)return plain;
       const path=type+'/'+id;
-      const prefix=type==='place'?'В гиде':type==='route'?'Маршрут':'Категория';
+      const prefix=type==='place'?'Открыть в гиде':type==='route'?'Открыть маршрут':'Открыть категорию';
       if(!links.some(l=>l.path===path))links.push({path,label:prefix+' · '+name});
     }
     return {text:body.slice(0,at).replace(/\n+$/,''),links};
   }
+  // Keep the original caption in the editor. Only turn known HTTPS file and licence
+  // addresses into links, and never read a URL aloud as the image description.
+  function parsePhoto(value,fallback){
+    const urls=/(?:[a-z][a-z0-9+.-]*:\/\/|www\.)\S+/gi;
+    let original='',license='',licenseUrl='',credit='';
+    let caption=String(value||'').replace(urls,url=>{
+      if(/^https:\/\/commons\.wikimedia\.org\/wiki\/File(?::|%3[Aa])(?:[\p{L}\p{N}_.()~-]|%[a-fA-F0-9]{2})+$/u.test(url))original=url;
+      const cc=url.match(/^https:\/\/creativecommons\.org\/licenses\/(by(?:-nc)?(?:-sa|-nd)?)\/(2\.0|2\.5|3\.0|4\.0)\/$/);
+      if(cc){license='CC '+cc[1].toUpperCase()+' '+cc[2];licenseUrl=url}
+      return '';
+    }).replace(/\s+/g,' ').replace(/[\s·|]+$/,'').trim();
+    if(license&&caption.endsWith(license))caption=caption.slice(0,-license.length).trimEnd();
+    const maps=caption.match(/(?:^|\s)(Фото .+?, Яндекс Карты\.?)$/u);
+    if(maps){
+      credit=maps[1];caption=caption.slice(0,maps.index).trimEnd();
+    }else if(original||license){
+      const parts=caption.match(/^(.+?[.!?…])\s+(.+)$/u);
+      if(parts){caption=parts[1];credit=parts[2]}
+    }
+    const alt=caption||String(fallback||'').replace(urls,'').trim()||'Фотография';
+    return {caption,alt,credit,original,license,licenseUrl};
+  }
+  function photoMarkup(photo,escape){
+    const {caption,credit,original,license,licenseUrl}=photo;
+    const links=[];
+    if(original)links.push(`<a href="${escape(original)}" target="_blank" rel="noopener noreferrer">Оригинал</a>`);
+    if(licenseUrl)links.push(`<a href="${escape(licenseUrl)}" target="_blank" rel="license noopener noreferrer">${escape(license)}</a>`);
+    const info=[escape(credit),links.join(' · ')].filter(Boolean).join(' ');
+    return escape(caption)+(info?'<details class="pp-source"><summary>Об источнике</summary><div>'+info+'</div></details>':'');
+  }
   // The static generator uses the same parser. The Android app does not load seo.js.
-  if(typeof module==='object'&&module.exports){module.exports={splitBody};return}
+  if(typeof module==='object'&&module.exports){module.exports={splitBody,parsePhoto,photoMarkup};return}
   let active;
   const marks={
     seal:'<path fill="currentColor" stroke="none" d="M12 1l3 2 4-.1 1 4 3 2-1 4 1 3-4 2-1 4-4-.5-2 2-3-2-4 .2-1-4-3-2 1-4-1-3 4-2 1-4 4 .5z"/><path stroke="white" d="m7.7 12.2 2.8 2.8 5.7-6"/>',
@@ -95,14 +125,19 @@ const Paper=(()=>{
     if(isVideo(p)){
       const video=blocks[0];
       const src=safe(mediaURL(video));
-      const player=readOnly?`<video class="pp-play" controls playsinline preload="none" src="${src}"></video>`:
+      const player=readOnly?`<video class="pp-play" controls playsinline preload="metadata" src="${src}"></video>`:
         action('watch',`<video muted playsinline preload="metadata" src="${src}#t=0.1"></video><b>${glyph('play',26)}</b>`,'pp-play','aria-label="Смотреть видео"');
       media=`<figure class="pp-movie">${player}${video.caption?'<figcaption>'+safe(video.caption)+'</figcaption>':''}</figure>`;
     }else if(blocks.length){
+      const photos=blocks.map((m,i)=>parsePhoto(m.caption,p.title||'Фотография '+(i+1)));
       media=`<div class="pp-gallery pp-gallery-${blocks.length}">${blocks.map((m,i)=>
-        action('photo',`<img loading="lazy" decoding="async" src="${safe(mediaURL(m))}" alt="${safe(m.caption||p.title||'Фотография '+(i+1))}">`,'',`data-index="${i}" aria-label="Открыть фотографию ${i+1}"`)
+        action('photo',`<img loading="lazy" decoding="async" src="${safe(mediaURL(m))}" alt="${safe(photos[i].alt)}">`,'',`data-index="${i}" aria-label="Открыть фотографию ${i+1}"`)
       ).join('')}</div>`;
-      if(blocks.some(m=>m.caption))media+='<p class="pp-captions">'+blocks.map((m,i)=>m.caption?(blocks.length>1?(i+1)+'. ':'')+safe(m.caption):'').filter(Boolean).join('<br>')+'</p>';
+      const captions=photos.map((photo,i)=>{
+        const content=photoMarkup(photo,safe);
+        return content?'<div class="pp-caption">'+(blocks.length>1?(i+1)+'. ':'')+content+'</div>':'';
+      }).join('');
+      if(captions)media+='<div class="pp-captions">'+captions+'</div>';
     }
     return `<article class="pp-story" data-pid="${safe(p.id)}">
       <div class="pp-byline">${single?date:link(postPath(p),date,'pp-link')}${owner?editControls():''}</div>
@@ -363,14 +398,15 @@ const Paper=(()=>{
 
     function gallery(p,start){
       const d=overlay('pp-photos','Фотографии',`<div class="pp-top"><b aria-live="polite"></b>${closeButton}</div>
-        <div class="pp-photo-stage"><img alt="">${p.media.length>1?compact('prev','prev','Предыдущее фото')+compact('next','next','Следующее фото'):''}</div><p></p>`);
+        <div class="pp-photo-stage"><img alt="">${p.media.length>1?compact('prev','prev','Предыдущее фото')+compact('next','next','Следующее фото'):''}</div><div class="pp-caption"></div>`);
       let i=start,touch;
       function show(delta){
         i=(i+p.media.length+delta)%p.media.length;
         const m=p.media[i],img=$('img',d);
         $('b',d).textContent=(i+1)+' / '+p.media.length;
-        $('p',d).textContent=m.caption||'';
-        img.alt=m.caption||p.title||'Фотография';img.src=mediaURL(m);
+        const photo=parsePhoto(m.caption,p.title||'Фотография '+(i+1));
+        $('.pp-caption',d).innerHTML=photoMarkup(photo,safe);
+        img.alt=photo.alt;img.src=mediaURL(m);
       }
       d.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(1);if(e.key==='ArrowLeft')show(-1)});
       d.addEventListener('click',e=>{
@@ -684,5 +720,5 @@ const Paper=(()=>{
     finally{URL.revokeObjectURL(src)}
   }
   function destroy(){const state=active;active=null;state?.drop()}
-  return {page,mount,destroy,splitBody,back:()=>active?.back()||false};
+  return {page,mount,destroy,splitBody,parsePhoto,back:()=>active?.back()||false};
 })();

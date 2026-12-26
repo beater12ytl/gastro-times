@@ -30,10 +30,12 @@
 .pp-copy{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:16px;font:1.26rem/1.56 var(--serif)}
 .pp-fold{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:8;overflow:hidden}
 .pp-story [data-paper=expand]{margin-top:10px;min-height:35px}
-.pp-guide-links{display:grid;justify-items:start;gap:3px;margin:12px 0 6px}
-.pp-guide-links a{display:block;max-width:100%;padding:8px 0;color:var(--red);font-weight:600;line-height:1.35;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
-.pp-guide-links a:hover,.pp-guide-links a:focus-visible{text-decoration-thickness:2px}
-.pp-film-text .pp-guide-links a{color:#ffaea1}
+.pp-guide-links{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 10px}
+.pp-guide-links a{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;max-width:100%;padding:10px 15px;border:1px solid var(--red);border-radius:5px;background:rgb(161 47 33/.045);color:var(--red);font-weight:600;font-size:.95rem;line-height:1.4;overflow-wrap:anywhere;text-decoration:none}
+.pp-guide-links a::after{content:'';flex:none;width:8px;height:8px;border-top:2px solid;border-right:2px solid;transform:rotate(45deg);margin-right:2px}
+.pp-guide-links a:is(:hover,:focus-visible,:active){background:var(--red);color:var(--sheet);text-decoration:none}
+.pp-film-text .pp-guide-links a{color:#fff;border-color:#ffaea1}
+@media(max-width:540px){.pp-guide-links a{width:100%}}
 .pp-icon{flex:0 0 auto;display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;color:inherit}
 .pp-icon:hover,.pp-icon:focus-visible{background:rgb(140 100 72/.09)}
 .pp-admin{margin:-8px -8px -8px auto}
@@ -47,9 +49,12 @@
 .pp-gallery button{background:var(--sheet);cursor:zoom-in}
 .pp-gallery-1 button,.pp-gallery-1 img{height:auto;max-height:min(72vh,780px);object-fit:contain}
 .pp-movie figcaption,.pp-captions{font-size:.88rem;color:var(--muted);line-height:1.5;margin:9px 0 0;text-align:left;overflow-wrap:anywhere}
-.pp-play{position:relative;display:grid;place-items:center;width:100%;background:#221e1c;overflow:hidden;border-radius:4px}
-.pp-play video{display:block;max-height:min(65vh,700px);width:100%;min-height:210px;object-fit:contain}
-.pp-play b{position:absolute;width:62px;height:62px;display:grid;place-items:center;background:rgb(28 19 14/.72);color:white;border:1px solid #fff9;border-radius:50%}
+.pp-movie{width:fit-content;max-width:100%;margin-inline:auto}
+/* Let the video set the width, even when its caption spans several lines. */
+.pp-movie figcaption{width:0;min-width:100%}
+.pp-play{position:relative;display:block;width:auto;max-width:100%;overflow:hidden;border-radius:4px}
+.pp-play video,video.pp-play{display:block;width:auto;height:auto;max-width:100%;max-height:min(65vh,700px);object-fit:contain}
+.pp-play b{position:absolute;inset:0;margin:auto;width:62px;height:62px;display:grid;place-items:center;background:rgb(28 19 14/.72);color:white;border:1px solid #fff9;border-radius:50%}
 .pp-play:hover b{background:var(--red)}
 .pp-actions{gap:18px;margin:14px 0 -6px -9px}
 .pp-actions button{min-height:44px;gap:9px;color:inherit;padding:5px 9px;border-radius:4px;font-size:.96rem;font-variant-numeric:tabular-nums}
@@ -100,7 +105,14 @@
 .pp-photo-stage button{position:absolute;top:50%;transform:translateY(-50%);background:rgb(0 0 0/.6)}
 .pp-photo-stage [data-paper=prev]{left:0}
 .pp-photo-stage [data-paper=next]{right:0}
-.pp-photos p{max-width:780px;margin:12px auto 0;text-align:center}
+.pp-photos p,.pp-photos>.pp-caption{max-width:min(780px,100%);margin:12px auto 0;text-align:center;overflow-wrap:anywhere}
+.pp-caption+.pp-caption{margin-top:4px}
+.pp-source{font:normal .84rem/1.5 var(--sans,Arial,sans-serif);overflow-wrap:anywhere;border:0;padding:0;margin:0}
+.pp-source summary{display:list-item;cursor:pointer;width:fit-content;color:var(--red);padding:4px 0}
+.pp-source a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.pp-source a:hover,.pp-source summary:hover{text-decoration:underline}
+.pp-photos .pp-source summary{margin:auto}
+.pp-photos .pp-source :is(summary,a){color:#ffbcb2}
 .pp-reels .pp-film-head{position:absolute;inset:0 0 auto;z-index:2;pointer-events:none;padding:max(10px,env(safe-area-inset-top)) 18px 22px;background:linear-gradient(to bottom,#161310bb,transparent)}
 .pp-film-head span{font-weight:400;font-size:1.5rem}
 .pp-film-head button,.pp-direction button{pointer-events:auto;background:rgb(0 0 0/.5);color:white}

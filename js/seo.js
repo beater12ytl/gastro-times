@@ -75,10 +75,13 @@
   const postMedia=post=>{
     if(!Array.isArray(post.media)||!/^https:\/\/[a-z0-9.-]+$/i.test(cloudBase))return [];
     return post.media.filter(m=>m&&(m.type==='image'?/^[a-f0-9]{32}\.(jpg|png|webp)$/.test(m.key):
-      m.type==='video'&&/^[a-f0-9]{32}\.(mp4|webm)$/.test(m.key))).map(m=>({
-        type:m.type,url:cloudBase+'/storage/v1/object/public/paper-media/'+m.key,
-        caption:clean(m.caption),mime:m.type==='video'?'video/'+m.key.split('.').pop():''
-      }));
+      m.type==='video'&&/^[a-f0-9]{32}\.(mp4|webm)$/.test(m.key))).map(m=>{
+        const photo=m.type==='image'?paper?.parsePhoto?.(m.caption,post.title):null;
+        return {
+          type:m.type,url:cloudBase+'/storage/v1/object/public/paper-media/'+m.key,
+          photo,caption:photo?.caption??clean(m.caption),mime:m.type==='video'?'video/'+m.key.split('.').pop():''
+        };
+      });
   };
   function article(post,urlHere){
     const published=asISO(post.created);
@@ -102,7 +105,7 @@
     const description=trim(summary&&summary!==heading&&summary.length>=65?summary:
       [summary||heading,label+' в газете '+brand+' за '+date+'.'].filter(Boolean).join(' · '));
     const image=photos[0]?.url||origin+'assets/brand/app-512.png';
-    const alt=photos[0]?.caption||name;
+    const alt=photos[0]?.photo?.alt||photos[0]?.caption||name;
     const entity={
       '@type':'Article','@id':urlHere+'#article',url:urlHere,mainEntityOfPage:{'@id':urlHere+'#page'},
       headline:name,description,articleSection:'Газета',inLanguage:'ru',
