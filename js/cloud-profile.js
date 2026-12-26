@@ -17,6 +17,8 @@ window.GTCloud = (() => {
   const fail = (status,message) => { throw Object.assign(new Error(message), {status}); };
   const expired = () => fail(401,'Сеанс завершён. Войдите в профиль снова.');
   const errors = {
+    forbidden:[403,'У этого аккаунта нет прав на действие.'],
+    missing:[404,'Публикация или комментарий уже удалены.'],
     invalid:[400,'Не удалось сохранить данные. Обновите страницу.'],
     taken:[409,'Этот логин уже занят. Выберите другой или войдите в свой аккаунт.'],
     denied:[401,'Неверный логин или пароль.'],
@@ -55,7 +57,7 @@ window.GTCloud = (() => {
       return data;
     } catch(e) {
       if(e.status)throw e;
-      fail(503,method==='gt_reviews'?'Отзывы временно недоступны. Проверьте подключение.':'Синхронизация недоступна. Проверьте подключение и повторите попытку.');
+      fail(503,method==='gt_paper'?'Для загрузки газеты нужен интернет. Попробуйте ещё раз.':method==='gt_reviews'?'Отзывы временно недоступны. Проверьте подключение.':'Синхронизация недоступна. Проверьте подключение и повторите попытку.');
     } finally {clearTimeout(timer)}
   }
   // Independent halves of PBKDF2 output for encryption and authentication.
@@ -89,7 +91,8 @@ window.GTCloud = (() => {
       const profile=JSON.parse(decoder.decode(plain));
       if(!/^[a-f0-9]{32}$/.test(profile.user.id)||
          !/^[a-zA-Zа-яА-ЯёЁ0-9._-]{3,32}$/.test(profile.user.login))throw new Error();
-      for (const k of ['saved','been']) profile[k]=[...new Set(profile[k].filter(id=>known.has(id)))];
+      // Older catalogs must preserve marks synced by a newer device. Account.apply filters the visible items.
+      for (const k of ['saved','been']) profile[k]=[...new Set(profile[k].filter(id=>typeof id==='string'&&id.length>0&&id.length<=180))];
       return {revision:result.revision,profile};
     } catch {
       fail(409,'Не удалось открыть сохранённые отметки. Они не изменены. Войдите снова.');
@@ -185,6 +188,14 @@ window.GTCloud = (() => {
   async function handle(action,body){
     if(action==='login'||action==='register')return authenticate(action,body);
     const s=currentSession();
+    if(action==='paper'){
+      const q={...body,token:s?.token};
+      if(body.op==='comment'){
+        if(!s)expired();
+        q.author=(cache?.profile||await sync(s)).user.login;
+      }
+      return rpc(q,'gt_paper');
+    }
     if(action==='reviews')return reviews(s,body);
     if(action==='logout'){
       forget();
@@ -206,5 +217,10 @@ window.GTCloud = (() => {
     queue=p.catch(()=>{});
     return p;
   }
-  return Object.freeze({request});
+  async function upload(file){
+    const s=currentSession();
+    if(!s)expired();
+    return uploadPaperMedia(file,s.token);
+  }
+  return Object.freeze({request,upload});
 })();

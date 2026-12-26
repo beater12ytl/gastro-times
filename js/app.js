@@ -1,9 +1,16 @@
 "use strict";
 history.scrollRestoration='manual';
-const startPath=()=>{
- const q=new URLSearchParams(location.search);
- return local?q.get('page')||window.START_PATH||'':decodeURIComponent(location.pathname.slice(rootURL.pathname.length)).replace(/(\/?index\.html|\/)$/,'')
-};
+function pathOf(url){
+ if(url.searchParams.has('page'))return url.searchParams.get('page');
+ if(window.GTPhone||url.protocol==='file:')return window.START_PATH||'';
+ const path=url.pathname.slice(rootURL.pathname.length).replace(/(?:index\.html)?\/?$/,'').replace(/\/$/,'');
+ try{return decodeURIComponent(path)}catch{return path}
+}
+const startPath=()=>pathOf(new URL(location.href));
+if(!window.GTPhone&&qs.has('page')&&publicPaths.has(qs.get('page'))){
+ const pretty=linkURL(qs.get('page'),Object.fromEntries(qs));
+ history.replaceState(history.state,'',pretty+location.hash);
+}
 function navigate(path='',query={}){go(linkURL(path,query))}
 function go(href){
  if(dialog.open)dialog.close();
@@ -12,6 +19,7 @@ function go(href){
  render()
 }
 function render(scroll=0){
+ Paper.destroy();
  Gallery.destroy();
  if(dialog.open)dialog.close();
  if(destroyMap){destroyMap();destroyMap=null}
@@ -33,14 +41,17 @@ function render(scroll=0){
  else if(kind==='passport')content=passport();
  else if(kind==='achievements')content=heading(G.title,'Мои штампы','Достижения зависят от отметок в паспорте.',link('passport','Мой паспорт','textlink'))+Awards.list();
  else if(kind==='install')content=Install.page();
+ else if(kind==='paper')content=Paper.page();
  else if(kind==='favorites')content=Account.favorites();
  else if(kind==='profile')content=Account.page();
  else if(kind==='near')content=Geo.page();
  else content=heading(G.title,'Страница не найдена')+link('','На главную','btn');
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
  if(kind==='place'&&place)Gallery.mount(place);
+ if(kind==='paper')Paper.mount();
  Reviews.mount();
  refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:'Гастрономический гид')+' · '+G.title;
+ if(window.GTSeo)GTSeo.update(current,params);
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
 }
 window.addEventListener('popstate',e=>render(e.state?.scroll||0));
@@ -88,7 +99,7 @@ document.addEventListener('click',e=>{
  if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
   e.preventDefault();
   if(current==='near'&&a.closest('.city-menu,.phone-cities')){
-   const path=new URL(a.href).searchParams.get('page');
+   const path=pathOf(new URL(a.href));
    if(path?.startsWith('city/')){
     if(dialog.open)dialog.close();
     return Geo.select(path.slice(5));
@@ -97,6 +108,7 @@ document.addEventListener('click',e=>{
   go(a.href)
  }
  else if(b)handleAction(b)
+ if(b?.dataset.action==='menu')$('.phone .gt-phone-tools')?.insertAdjacentHTML('afterend',link('paper',icon('paper',20)+'Газета','gt-install-link'));
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideMenu()});
 document.addEventListener('submit',e=>{

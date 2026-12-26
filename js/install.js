@@ -12,10 +12,10 @@ const Install=(()=>{
  }
  function page(){
    const home=link('','На главную','btn primary');
-   const apk='downloads/Gastro-Times-1.0.0.apk';
+   const apk='downloads/Gastro-Times-1.1.0.apk';
    const direct=ios?'':`<div class="gt-apk">
-    <a class="btn primary" href="${apk}" download="Gastro-Times-1.0.0.apk">${icon('install',20)}Скачать APK для Android</a>
-    <small>Android 8.0 и новее · 1.0.0 · 19,3 МБ</small>
+    <a class="btn primary" href="${apk}" download="Gastro-Times-1.1.0.apk">${icon('install',20)}Скачать APK для Android</a>
+    <small>Android 8.0 и новее · 1.1.0 · 19,4 МБ</small>
    </div>`;
    const methods=`<button type="button" class="btn ${ios?'primary':''}" data-action="install-go" ${promptEvent?'':'hidden'}>${icon('install',20)}${ios?'Установить':'На главный экран'}</button>${btn('install-copy',icon('copy',18)+'Скопировать ссылку','btn')}`;
    const iPhone=`<article><h2>iPhone и iPad</h2><ol>
@@ -35,7 +35,8 @@ const Install=(()=>{
    <p role="status" id="install-status"></p></div></div>
    ${ios?'':`<div class="gt-apk-help"><h2>Как установить APK</h2>
     <p>Откройте скачанный файл на телефоне и нажмите «Установить». Если Android запросит разрешение, дайте его только для этого браузера или файлового менеджера. После установки разрешение можно отключить.</p>
-    <p>Для синхронизации войдите в свой аккаунт Gastro Times. Новые версии можно будет скачать на этой странице.</p></div>`}
+    <p>Если у вас версия 1.0.0, установите этот файл поверх неё. Удалять приложение не нужно.</p>
+    <p>Начиная с 1.1.0 приложение само проверяет обновления каталога и интерфейса при запуске. Они загружаются в фоне. Без сети останется последняя рабочая версия. Для синхронизации отметок войдите в свой аккаунт.</p></div>`}
    ${installed()?'':`<div class="install-hint"><b>Открыли из Telegram?</b> Перейдите в браузер через меню сообщения или скопируйте ссылку и откройте её в Safari либо Chrome.</div>
    ${ios?'':'<h2 class="gt-web-heading">Добавить сайт на главный экран</h2>'}
    <div class="install-platforms">${ios&&!android?iPhone+google:google+iPhone}</div>`}

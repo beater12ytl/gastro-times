@@ -3,6 +3,9 @@ const G=window.GUIDE, places=window.PLACES, {routes,selections}=window.EDITORIAL
 const cities=G.cities, categories=G.categories, occasions=G.occasions;
 const $=(s,el=document)=>el.querySelector(s), $$=(s,el=document)=>Array.from(el.querySelectorAll(s));
 const main=$('main'), dialog=$('dialog'), local=true, rootURL=new URL('.',document.baseURI);
+if(!window.GTPhone&&!document.querySelector('base')){
+ const anchor=document.createElement('base');anchor.href=rootURL.href;document.head.prepend(anchor);
+}
 const safe=s=>String(s??'').replace(/[<>"'&]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ext=(url,content,cl='')=>/^https?:\/\//.test(url)?`<a class="${cl}" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${content}</a>`:'';
 const currency=key=>cityOf(key)?.currency||'RUB';
@@ -22,10 +25,15 @@ let saved=storage.get('saved'), been=storage.get('been'), current='',params,acti
 let qs=new URLSearchParams(location.search);
 const utm=Object.fromEntries([...qs].filter(([k])=>/^utm_[a-z0-9_]+$/i.test(k)));
 if(Object.keys(utm).length)try{sessionStorage.setItem('pv.campaign',JSON.stringify(utm))}catch{}
+const publicPaths=new Set(['catalog','about','collections','install','paper',
+ ...cities.flatMap(c=>['city/'+c.key,'routes/'+c.key]),...places.map(p=>'place/'+p.id),
+ ...routes.map(r=>'route/'+r.id),...G.selections.map(s=>'collection/'+s.id),
+ ...categories.slice(1).map((_,i)=>'category/'+(i+1))]);
 const linkURL=(path='',query={},share=false)=>{
- const url=new URL(rootURL.href);
- if(path)url.searchParams.set('page',path);
- for(let [k,v] of Object.entries({...utm,...query}))if(v!==''&&v!=null)url.searchParams.set(k,v);
+ const url=share&&window.GTPhone?new URL('https://gastrotimes.ru/'):new URL(rootURL.href);
+ if(publicPaths.has(path)&&(!window.GTPhone||share)&&url.protocol!=='file:')url.pathname+=path+'/';
+ else if(path)url.searchParams.set('page',path);
+ for(let [k,v] of Object.entries({...utm,...query}))if(k!=='page'&&v!==''&&v!=null)url.searchParams.set(k,v);
  return url.href;
 };
 function link(path,text,cl='',q={}){return `<a href="${safe(linkURL(path,q))}" data-nav class="${cl}">${text}</a>`}
@@ -47,6 +55,18 @@ function header(){
  $('header').innerHTML=`<div class="wrap mast">${brand()}<nav aria-label="Основное меню">${gnav()}</nav><div class="utilities">${btn('search',icon('search',24),'ico','','Поиск')}${link('favorites',icon('heart',24)+'<span class="sr">Избранное</span><i class="badge"></i>','ico saved-link')}${link('passport',icon('passport',21)+'Паспорт','passport-link')}${Account.head()}${btn('menu',icon('menu',24),'ico mobile-nav','','Меню')}</div></div>`;
  $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about','О гиде')}${btn('account',Account.logged()?'Мой профиль':'Войти','foot-profile')}${link('catalog','Все места')}${link('passport','Гастрономический паспорт')}${Install.link()}${telegram()}${G.collaboration?ext(G.collaboration,'Сотрудничество'):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>Авторские иллюстрации</div></div>`;
 
+ $('footer .foot').insertAdjacentHTML('beforeend',link('paper','Газета','gt-paper-footer'));
+ if(!window.GTPhone){
+   let bar=document.getElementById('gt-nav');
+   if(!bar){bar=document.createElement('nav');bar.id='gt-nav';bar.setAttribute('aria-label','Разделы гида');document.body.append(bar)}
+   const section=current.split('/')[0];
+   const tab=(path,label,pic,selected)=>link(path,icon(pic,21)+label,'gt-dock-item'+(selected?' selected':''));
+   bar.innerHTML=tab('','Гид','guideHome',!section)+tab('catalog','Места','guideList',['catalog','category','city','place','map'].includes(section))+
+      btn('geo-start',icon('locate',21)+'Рядом','gt-dock-item'+(section==='near'?' selected':''))+
+      tab('paper','Газета','paper',section==='paper')+tab('passport','Паспорт','passport',['passport','achievements'].includes(section))+
+      tab('profile','Профиль','person',['profile','favorites'].includes(section));
+   bar.querySelector('.selected')?.setAttribute('aria-current','page');
+ }
  updateBadges()
 }
 function updateBadges(){
@@ -105,6 +125,7 @@ function home(){
 }
 function about(){
  return heading(G.title,'О гиде')+`<div class="article prose">
+ <h2>Газета Gastro Times</h2><p>${link('paper','Официальный канал','textlink')} можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.</p>
  <p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.</p>
  <h2>Как собран гид</h2><p>Для карточек мы изучили меню, сайты ресторанов, карты, гастрономические издания и отзывы. В каждом городе можно найти 50 мест. Загляните в галерею, чтобы рассмотреть блюда и интерьер. Под каждым снимком есть ссылка на страницу, откуда он взят.</p>
  <h2>Чеки и адреса</h2><p>Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Когда данных мало, чек пропускаем. Для кофеен это может быть кофе и десерт, для гастротеатра — стоимость программы. Сезонные позиции, цены и часы работы лучше сверить перед поездкой. Метки указывают на здание или комплекс. В маршрутах указаны расстояния по прямой.</p>

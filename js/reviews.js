@@ -13,6 +13,7 @@ const Reviews=(()=>{
    const byline=personal?link('place/'+place.id,safe(place.name),'rv-venue'):safe(r.signature);
    const actions=r.mine?
      (been.has(place.id)&&!r.hidden?btn('review-edit','Изменить','textlink',r.id):'')+btn('review-delete','Удалить','textlink',r.id):
+     active?.moderator?btn('review-moderate','Удалить отзыв','textlink',r.id):
      Account.logged()?(r.reported?'<small>Жалоба отправлена</small>':btn('review-report','Пожаловаться','textlink',r.id)):'';
    return `<article class="rv-card">
     ${personal?link('place/'+place.id,venuePicture(place),'rv-sketch'):'<span class="rv-initial" aria-hidden="true">'+safe(r.signature[0].toUpperCase())+'</span>'}
@@ -63,6 +64,12 @@ const Reviews=(()=>{
    const id=root.dataset.place;
    active={root,id,personal:!id,items:[],loaded:false,logged:Account.logged()};
    load(active);
+   if(id&&active.logged&&cloud){
+     const target=active;
+     cloud.request('paper',{op:'status'}).then(status=>{
+       if(target===active&&status.owner){target.moderator=true;draw(target)}
+     }).catch(()=>{});
+   }
  }
  function update(){
    if(active?.logged!==Account.logged())mount();
@@ -104,7 +111,7 @@ const Reviews=(()=>{
    const buttons=$$('button, input, textarea',dialog);
    buttons.forEach(el=>el.disabled=true);
    try{
-     await cloud.request('reviews',q);
+     await cloud.request(q.op==='moderateReview'?'paper':'reviews',q);
      if(active===target){
        if(dialog.open)dialog.close();
        toast(success);
@@ -131,6 +138,14 @@ const Reviews=(()=>{
    if(k==='review-add')return edit(id);
    const r=[active.own,...active.items].find(x=>x?.id===id);
    if(!r)return;
+   if(active.moderator&&!r.mine&&k==='review-moderate'){
+     return popup(`<div class="eyebrow">Модерация · ${safe(find(r.venue).name)}</div>
+       <h2>Удалить отзыв?</h2><p>${safe(r.signature)} · ${safe(r.body)}</p>
+       <p>Текст и оценка исчезнут у всех читателей. Отменить удаление нельзя.</p>
+       <div class="row">${btn('review-remove','Удалить','btn primary',r.id)}${btn('close','Отмена','btn')}</div>
+       <p role="alert" class="gt-error"></p>`,'gt-review-dialog');
+   }
+   if(active.moderator&&!r.mine&&k==='review-remove')return send({op:'moderateReview',id:r.id},'Отзыв удалён',dialog);
    if(k==='review-edit'&&r.mine)return edit(r.venue,r);
    if(k==='review-confirm'&&r.mine)return send({op:'delete',venue:r.venue},'Отзыв удалён',dialog);
    if(k==='review-flag'&&!r.mine)return send({op:'report',venue:r.venue,id:r.id},'Жалоба отправлена',dialog);

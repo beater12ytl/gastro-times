@@ -1,0 +1,72 @@
+name: Gastro Times
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gastro-times-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Build website, structured data and sitemap
+        run: node tools/site.cjs public
+      - name: Sign the offline Android guide
+        env:
+          GASTRO_CONTENT_KEY: ${{ secrets.GASTRO_CONTENT_KEY }}
+        run: node tools/android.cjs "$RUNNER_TEMP/phone" public
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
+  index:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      GT_INDEX_STATE: .gt-index-state.json
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Restore last accepted URL list
+        uses: actions/cache/restore@v4
+        with:
+          path: .gt-index-state.json
+          key: gt-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: gt-index-v1-
+      - name: Notify IndexNow of changed pages
+        run: |
+          node tools/seo.cjs --out public
+          cp 0dfaa895efdd7997248e670cd8fe3f70.txt public/
+          node tools/indexnow.cjs public --send
+      - name: Save accepted URL list
+        uses: actions/cache/save@v4
+        with:
+          path: .gt-index-state.json
+          key: gt-index-v1-${{ github.run_id }}-${{ github.run_attempt }}

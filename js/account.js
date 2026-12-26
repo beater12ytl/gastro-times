@@ -119,7 +119,7 @@ const Account=(()=>{
    if(dialog.open)dialog.close();
    if(current.startsWith('place/')){
     header();updateBadges();Reviews.mount();
-   }else if(current==='profile')render();else navigate('profile');
+   }else if(current==='profile'||current==='paper')render();else navigate('profile');
    if(warning)toast(warning);
   }catch(e){error.textContent=e.message;go.textContent=label}
   finally{busy=false;for(const el of $$('button,input',dialog))el.disabled=false}

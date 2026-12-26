@@ -1,7 +1,7 @@
 'use strict';
 const appRoot = new URL('./',self.registration.scope);
 const prefix = 'gastro-times:'+appRoot.pathname+':';
-const shell=prefix+'shell-v3e',images=prefix+'images-v1';
+const shell=prefix+'shell-v4a',images=prefix+'images-v1';
 const local=path=>new URL(path,appRoot).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(shell);
@@ -20,11 +20,11 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
   for(const name of await caches.keys())if(name.startsWith(prefix)&&![shell,images].includes(name))await caches.delete(name);
   await self.clients.claim();
 })()));
-async function documentPage(){
+async function documentPage(request){
  const cache=await caches.open(shell);
  try{
-   const response=await fetch(local('./'),{cache:'no-cache'});
-   if(response.ok)return response;
+   const response=await fetch(request,{cache:'no-cache'});
+   if(response.ok||response.status===404)return response;
  }catch{}
  return (await cache.match(local('./')))||Response.error();
 }
@@ -55,6 +55,6 @@ self.addEventListener('fetch',event=>{
  const r=event.request,u=new URL(r.url);
  if(r.method!=='GET'||u.origin!==appRoot.origin||!u.pathname.startsWith(appRoot.pathname))return;
  const path=u.pathname.slice(appRoot.pathname.length);
- if(r.mode==='navigate'&&(path===''||path==='index.html'))event.respondWith(documentPage());
+ if(r.mode==='navigate'&&(path===''||path==='index.html'||/^(?:(?:catalog|install|about|collections)|(?:city|place|routes|route|collection|category)\/[^/]+)\/(?:index\.html)?$/.test(path)))event.respondWith(documentPage(r));
  else if(/^(?:assets\/|js\/|[a-z-]+\.css$|site\.webmanifest$)/.test(path))event.respondWith(asset(r));
 });

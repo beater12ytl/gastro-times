@@ -1,4 +1,7 @@
 const paths = {
+  guideHome:'<path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/>',
+  guideList:'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>',
+  paper:'<path d="M5 6H2v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V3H6v15a3 3 0 0 1-1 3M10 7h8M10 11h8M10 15h3m3 0h2"/>',
   renew:'<path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M4 13a8 8 0 0 0 15 3"/>',
   install:'<path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/>',
   award:'<path d="M7 14 5 22l7-4 7 4-2-8"/><circle cx="12" cy="9" r="7"/><path d="m9 9 2 2 4-4"/>',

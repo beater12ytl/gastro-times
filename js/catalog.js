@@ -74,6 +74,7 @@ function refresh(updateURL=false){
   const query={...f};if(current.startsWith('category/'))delete query.cat;
   if(map)delete query.city;
   history.replaceState(history.state,'',linkURL(current,query));params=new URLSearchParams(location.search);
+  if(window.GTSeo)GTSeo.update(current,params);
   pageLimit=12
  }
  activeCity=city||'';
