@@ -113,6 +113,7 @@ const GTPhone=window.GTPhone=(()=>{
      ${available?`<div class="gt-apk"><strong>${gtL('Доступна версия','New version')} ${release}</strong>
        ${updateLink()}<small>${steps()}</small></div>`:''}
      <p>${gtL('Городов','Cities')} · ${cities.length} &nbsp; ${gtL('Заведений','Places')} · ${places.length}</p>
+     ${installed&&!newer('1.3.1',installed)?`<button type="button" class="textlink" id="gt-share-app">${icon('share',18)}${gtL('Поделиться приложением','Share app')}</button>`:''}
      <p id="gt-content-state">${safe(state)}</p>
      <p>${gtL('Каталог и оформление обновляются при запуске. Без сети доступна последняя сохранённая версия.','The guide and its interface update when you open the app. You can use the last saved version offline.')}</p>
      <button type="button" class="btn" id="gt-refresh">${gtL('Проверить обновления каталога','Check for catalogue updates')}</button>
@@ -121,6 +122,7 @@ const GTPhone=window.GTPhone=(()=>{
      <p><a class="textlink" href="https://gastrotimes.ru/install/">${gtL('Страница установки','Installation page')} ↗</a></p></section>`;
   }
   document.addEventListener('click',e=>{
+    if(e.target.closest('#gt-share-app'))request('shareApp',window.GTEN?'en':'ru');
     if(e.target.id==='gt-refresh')request('check');
     if(available&&e.target.closest('[data-apk-update]')){
       if(dialog.open)dialog.close();
