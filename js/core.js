@@ -118,7 +118,10 @@ function popup(html,cl=''){
  for(const anchor of $$('a[href]',dialog))anchor.classList.add('ym-disable-tracklink');
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;updateBadges();
- const field=$('input:not([type=file]):not([type=hidden]):not([type=radio]):not([type=range])',dialog);if(field)field.focus();else $('.x',dialog).focus({preventScroll:true})
+ const field=$('input:not([type=file]):not([type=hidden]):not([type=radio]):not([type=range])',dialog);
+ // Opening the navigation drawer should keep its destinations visible above the fold.
+ if(field&&!field.closest('.phone-cities'))field.focus();
+ else $('.x',dialog).focus({preventScroll:true});
 }
 const shareBtn=(path,text=gtL('Поделиться',"Share"))=>btn('share',icon('share',18)+text,'textlink',path,text);
 function selection(key){
