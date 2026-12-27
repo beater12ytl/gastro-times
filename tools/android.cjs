@@ -34,7 +34,13 @@ patch('index.html',[
  ['<link rel="manifest" href="site.webmanifest">',''],
  ['<script>window.PORTABLE=true;window.GALLERY_VARIANT="inline";window.MEDIA={}</script>','<script src="js/mobile.js"></script>']
 ]);
-save('js/mobile.js',fs.readFileSync(path.join(__dirname,'mobile.js')));
+// Ship the version advertised on the install page inside each signed content update.
+// The WebView never fetches a release feed or accepts a download URL from a query.
+const version=read('js/install.js').match(/const apk\s*=\s*['"]downloads\/Gastro-Times-(\d+\.\d+\.\d+)\.apk['"]/);
+assert(version,'Missing versioned Android download on the install page');
+const mobile=read('tools/mobile.js');
+assert(mobile.includes('__GT_APK_VERSION__'));
+save('js/mobile.js',mobile.replace('__GT_APK_VERSION__',version[1]));
 save('js/install.js',"'use strict';const Install={link:()=>'',page:()=>home(),action:()=>{}};\n");
 patch('js/core.js',[
  ['your browser','your phone'], ['This browser','The app'],
@@ -62,7 +68,7 @@ patch('js/cloud-profile.js', [['sessionStorage.', 'GTPhone.session.']]);
 patch('js/app.js', [
  ["case 'search':search();","case 'search':if(GTEN)search();else GTPhone.request('search');"],
  ["case 'share':share(v);","case 'share':{const q=v===current?Object.fromEntries(params):{};delete q.page;GTPhone.request('share',linkURL(v,q,true));}"],
- ["Account.boot().then(()=>render());","Account.boot().then(()=>{render();GTPhone.request('ready',current)});"]
+ ["Account.boot().then(()=>render());","Account.boot().then(()=>{render();GTPhone.request('ready',current);GTPhone.offerUpdate()});"]
 ]);
 patch('js/geo.js',[
   ['Your browser','Your phone'],['This browser','This phone'],

@@ -13,6 +13,33 @@ window.setTimeout(function(){
 },12500);
 const GTPhone=window.GTPhone=(()=>{
   const request=(command,value='')=>window.prompt('gt.'+command,value);
+  const release='__GT_APK_VERSION__';
+  const device=/\bGastroTimes\/(\d+\.\d+(?:\.\d+)?)(?=\s|$)/.exec(navigator.userAgent)?.[1];
+  const installed=device&&device.split('.').length===2?device+'.0':device;
+  const download='https://gastrotimes.ru/downloads/Gastro-Times-'+release+'.apk';
+  function newer(a,b){
+    const left=a.split('.').map(Number),right=b.split('.').map(Number);
+    for(let i=0;i<3;i++)if(left[i]!==right[i])return left[i]>right[i];
+    return false;
+  }
+  const available=!!installed&&newer(release,installed);
+  const updateLink=()=>`<a href="${download}" class="btn primary" data-apk-update>${icon('install',20)}${gtL('Обновить','Update')}</a>`;
+  let offered=false;
+  // Only on startup, never on a rerender or when returning from the browser.
+  function offerUpdate(){
+    if(!available||offered||navigator.onLine===false||document.querySelector('dialog[open]'))return;
+    offered=true;
+    popup(`<div class="gt-app-release">
+      <img src="assets/brand/app-192.png" width="56" height="56" alt="">
+      <div class="eyebrow">${gtL('Новая версия','New version')}</div>
+      <h2 id="gt-release-title" tabindex="-1">Gastro Times ${release}</h2>
+      <p>${gtL('Скачайте APK, откройте файл и подтвердите обновление. Удалять приложение не нужно.','Download and open the APK, then confirm the update. There’s no need to uninstall the app.')}</p>
+      <div class="stack">${updateLink()}${btn('close',gtL('Позже','Later'),'textlink')}</div>
+    </div>`,'gt-app-release-dialog');
+    dialog.setAttribute('aria-labelledby','gt-release-title');
+    dialog.querySelector('#gt-release-title').focus({preventScroll:true});
+    dialog.addEventListener('close',()=>dialog.removeAttribute('aria-labelledby'),{once:true});
+  }
   const session={
     getItem(){return request('restore')||null},
     setItem(key,value){request('save',value)},
@@ -59,8 +86,7 @@ const GTPhone=window.GTPhone=(()=>{
   }
   function about(){
     const state=versionLabel(request('version')||'Встроенный каталог');
-    const version=/GastroTimes\/([\d.]+)/.exec(navigator.userAgent)?.[1]||'1.1';
-    const modern=version!=='1.1'&&version!=='1.1.0';
+    const modern=installed&&!newer('1.2.0',installed);
     const stats=modern&&request('analytics');
     // Both APK releases write the result of a manual check directly into this node.
     if(window.GTEN)requestAnimationFrame(()=>{
@@ -71,19 +97,29 @@ const GTPhone=window.GTPhone=(()=>{
         if(label!==field.textContent)field.textContent=label;
       }).observe(field,{childList:true});
     });
-    return `<section class="install-hint"><b>${gtL('Gastro Times для Android','Gastro Times for Android')} · ${safe(version==='1.1'?'1.1.0':version)}</b>
+    return `<section class="install-hint"><b>${gtL('Gastro Times для Android','Gastro Times for Android')}${installed?' · '+safe(installed):''}</b>
+     ${available?`<div class="gt-apk"><strong>${gtL('Доступна версия','New version')} ${release}</strong>
+       ${updateLink()}<small>${gtL('Откройте скачанный APK и подтвердите обновление.','Open the downloaded APK and confirm the update.')}</small></div>`:''}
      <p>${gtL('Городов','Cities')} · ${cities.length} &nbsp; ${gtL('Заведений','Places')} · ${places.length}</p>
      <p id="gt-content-state">${safe(state)}</p>
      <p>${gtL('Каталог и оформление обновляются при запуске. Без сети доступна последняя сохранённая версия.','The guide and its interface update when you open the app. You can use the last saved version offline.')}</p>
-     <button type="button" class="btn" id="gt-refresh">${gtL('Проверить обновления','Check for updates')}</button>
-     ${!modern?`<p>${gtL('В версии 1.2.0 каталог обновляется отдельно от иллюстраций. Установите новый APK поверх текущего приложения.','Version 1.2.0 updates the catalogue separately from artwork. Install the new APK over your existing app.')}</p>`:''}
+     <button type="button" class="btn" id="gt-refresh">${gtL('Проверить обновления каталога','Check for catalogue updates')}</button>
      ${stats?`<p>${gtL('Яндекс Метрика учитывает открытия экранов приложения без записи действий в Вебвизоре. Вы можете отключить статистику на этом устройстве.','Yandex Metrica counts screen views in the app. Session Replay is off. You can turn off analytics on this device.')}</p>
         <label><input id="gt-analytics" type="checkbox" ${stats==='on'?'checked':''}> ${gtL('Отправлять статистику приложения','Share app analytics')}</label>`:''}
      <p><a class="textlink" href="https://gastrotimes.ru/install/">${gtL('Страница установки','Installation page')} ↗</a></p></section>`;
   }
-  document.addEventListener('click',e=>{if(e.target.id==='gt-refresh')request('check')});
+  document.addEventListener('click',e=>{
+    if(e.target.id==='gt-refresh')request('check');
+    if(e.target.closest('a[data-apk-update]')){
+      if(dialog.open)dialog.close();
+      if(navigator.onLine===false){
+        e.preventDefault();
+        toast(gtL('Для скачивания APK подключитесь к интернету','Connect to the internet to download the APK'));
+      }
+    }
+  });
   document.addEventListener('change',e=>{
     if(e.target.id==='gt-analytics')e.target.checked=request('analytics',e.target.checked?'on':'off')==='on';
   });
-  return Object.freeze({session,open,back:dismiss,request,about});
+  return Object.freeze({session,open,back:dismiss,request,about,offerUpdate});
 })();

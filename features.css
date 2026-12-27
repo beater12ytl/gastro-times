@@ -129,6 +129,16 @@
 @media(max-width:540px){.gt-apk{justify-items:center}.gt-apk .btn{width:100%}.gt-apk+.row{justify-content:center;gap:10px}}
 #install-status:not(:empty){margin-top:12px;color:var(--olive);overflow-wrap:anywhere}
 .install-hint{margin:24px 0;line-height:1.55;padding:12px 16px;border-left:3px solid var(--red);background:var(--sheet)}
+dialog.gt-app-release-dialog{width:min(92vw,404px);padding:30px 22px 14px}
+.gt-app-release{text-align:center}
+.gt-app-release img{display:block;margin:0 auto;border:1px solid var(--line);border-radius:24%;mix-blend-mode:normal}
+.gt-app-release .eyebrow{justify-content:center;margin:15px 0 0}
+.gt-app-release .eyebrow:after{content:"";width:31px;height:1px;background:currentColor}
+.gt-app-release h2{margin:10px 0 14px;font-size:clamp(1.65rem,7.3vw,2rem)}
+.gt-app-release h2[tabindex="-1"]:focus{outline:none}
+.gt-app-release p{line-height:1.45;margin:0 auto 20px;max-width:31ch}
+.gt-app-release .stack{gap:4px}
+.gt-app-release .textlink{min-height:44px;color:var(--muted)}
 .install-platforms{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:32px 0}
 .install-platforms h2{font-size:2rem}
 .install-platforms ol{counter-reset:step;list-style:none;padding:0}
