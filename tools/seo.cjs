@@ -105,7 +105,7 @@ function compile(output){
     const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext(p.mapUrl||'https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm',p.mapLabel||'Яндекс Карты','btn'):'';
     const aside=`<aside>${ext(p.site,'Страница заведения','btn primary')}${map}${link('city/'+c.key,'Все места '+c.in,'btn')}${link('routes/'+c.key,'Маршруты '+c.in,'btn')}${p.sources.some(url=>url.includes('openstreetmap.org/'))?ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink'):''}</aside>`;
     const gallery=photosOf(p);
-    return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Карандаш и акварель · '+p.name,'venue-art',false)}<figcaption>Карандаш и акварель · Gastro Times</figcaption></figure>${article}${aside}</article>`+
+    return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Карандашный эскиз · '+p.name,'venue-art',false)}<figcaption>Карандашный эскиз · Gastro Times</figcaption></figure>${article}${aside}</article>`+
       (gallery?`<section class="section">${section('Фотографии')}<div class="cards">${gallery}</div></section>`:'');
   }
   function home(){

@@ -55,7 +55,7 @@ const picture=(name,cl='',alt='',lazy=true)=>{
 };
 function venuePicture(p,lazy=true){
  const file='assets/venues/'+p.id+'.webp';
- return '<img draggable="false" class="venue-art" src="'+(window.MEDIA?.[file]||file)+gtL('" alt="Карандаш и акварель · ',"\" alt=\"Pencil and watercolour · ")+safe(p.name)+'" width="366" height="366" '+(lazy?'loading="lazy"':'')+' decoding="async">';
+ return '<img draggable="false" class="venue-art" src="'+(window.MEDIA?.[file]||file)+gtL('" alt="Карандашный эскиз · ',"\" alt=\"Pencil sketch · ")+safe(p.name)+'" width="366" height="366" '+(lazy?'loading="lazy"':'')+' decoding="async">';
 }
 const nearButton=(cl='textlink gt-locate')=>btn('geo-start',icon('locate',20)+gtL('Рядом со мной',"Near me"),cl);
 const regionNames=['ru','en'].map(lang=>typeof Intl.DisplayNames==='function'?new Intl.DisplayNames([lang],{type:'region'}):null);
@@ -191,7 +191,7 @@ function detail(p){
  <p>${icon('pin',18)} ${safe(p.address)}</p>
  ${p.phone&&/^\+[1-9]\d{6,14}$/.test(p.phone)?'<a class="textlink" href="tel:'+p.phone+'">'+p.phone+'</a>':''}
  <div class="row">${saveBtn(p,true)}${btn('visit',icon('visit')+gtL('<span>Уже был здесь</span>',"<span>I’ve been here</span>"),'btn',p.id)}${btn('share',icon('share'),'ico','place/'+p.id,gtL('Поделиться',"Share"))}</div></div>
- <figure>${venuePicture(p,false)}<figcaption>${gtL("Карандаш и акварель ·","Pencil and watercolour ·")} Gastro Times</figcaption></figure>
+ <figure>${venuePicture(p,false)}<figcaption>${gtL("Карандашный эскиз ·","Pencil sketch ·")} Gastro Times</figcaption></figure>
  <div id="venue-photos"></div>
  <div class="article"><p class="lead">${safe(p.review)}</p>
  <dl>${[[gtL('Зачем идти',"Why go"),p.menuTip?p.dish:p.reason],[p.menuTip?gtL('Как выбрать','Choosing a dish'):gtL('Что попробовать',"What to try"),p.dish],[gtL('Когда идти',"When to go"),p.occasions.map(n=>occasions[n]).join(' · ')],[gtL('Особенности',"Features"),p.features.join(' · ')]].filter(([k,v])=>k===gtL('Зачем идти',"Why go")?normalize(v)!==normalize(p.dish):!city.world||p.menuTip||k!==gtL('Что попробовать','What to try')).map(([k,v])=>`<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')}</dl>

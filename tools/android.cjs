@@ -101,8 +101,13 @@ return {payload,id};
 // The old APK waits for every image. Only that client needs compact local sprite sheets.
 async function bundles(site,out,web){
  const {payload}=prepare(site,out);
- fs.writeFileSync(path.join(out,'v2.json'),payload);
  const legacy=JSON.parse(payload);
+ const {compact,changedImages}=require('./compact.cjs');
+ compact(legacy.files);
+ const current={...legacy,images:changedImages(legacy.images)};
+ const packed=Buffer.from(JSON.stringify(current));
+ fs.writeFileSync(path.join(out,'v2.json'),packed);
+ fs.writeFileSync(path.join(out,'assets','baseline.json'),JSON.stringify({id:digest(packed),images:legacy.images}));
  await require('./legacy-art.cjs')(legacy.files,legacy.images,path.join(out,'assets'),web);
  new (require('node:vm').Script)(legacy.files['site/js/mobile.js']);
  fs.writeFileSync(path.join(out,'v1.json'),JSON.stringify(legacy));

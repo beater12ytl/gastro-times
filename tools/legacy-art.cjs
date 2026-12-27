@@ -7,7 +7,7 @@ const crypto = require('node:crypto');
 // Android 1.1 fetches each asset serially. A <view> fragment makes each cell
 // of one local, self-contained SVG usable as an independent <img> source.
 // The 1.1 client downloads all covers on first sync, within a 64 MiB limit.
-const side = 228;
+const side = 188;
 const maxGroups = 40;
 const mobile = 'site/js/mobile.js';
 const source = /^site\/assets\/venues\/[A-Za-z0-9_-]+\.webp$/;
@@ -58,7 +58,7 @@ async function legacyArt(files, images, dir, web) {
     // Reserve room for the rest of the artwork below the client's 64 MiB cap.
     const limit = Math.min(5_900_000, Math.floor(43_000_000 * group.length / covers.length));
     let bytes;
-    for (const quality of [78, 64, 50, 36, 27]) {
+    for (const quality of [63, 48, 36, 27, 21, 16]) {
       bytes = await sheet(sharp, group, dir, quality);
       if (bytes.length <= limit) break;
     }
