@@ -2,6 +2,19 @@
 // Hand-translated editions. Only the matching revision is used for display.
 // Links, image credits and the editor continue to use the published originals.
 window.GTPaperEnglish = {
+  'fa68212f-f6d9-8463-ab40-b0d7c402ab0c': {
+    changed: '2026-12-27T07:00:00.085048+00:00',
+    title: "Breakfast in Yekaterinburg with a shanga from the Urals",
+    paragraphs: [
+      "For a warm shanga and a cup of tea, head to Shanya at Glavny Food Market, 20 Boevykh Druzhin Street. The bakery opens at 10 am every day.",
+      "A shanga is a round, open-faced bun. It looks a lot like a vatrushka, but where you’d expect sweet curd cheese, you might find a mound of mashed potato. At Shanya, the bakers let the dough rise three times. Try the one with a double helping of potato and sour cream. At 285 grams, it makes a hearty breakfast.",
+      "If you love the smell of wild mushrooms, try the shanga with whipped mushroom butter. Tear off a piece of the warm crust and use it to scoop up the melting butter in the middle."
+    ],
+    captions: [
+      "Shangi served with tea at Shanya in Yekaterinburg.",
+      "Meat and spring onion buns, crisp twists of fried dough and hot drinks."
+    ]
+  },
   'bfefd55c-de6f-4fc9-af31-29afe546f877': {
     changed: '2026-12-26T23:17:34.842+00:00',
     title: "Breakfast in Galitsky Park, Krasnodar",
