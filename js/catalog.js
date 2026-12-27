@@ -48,7 +48,7 @@ const matches=(p,q)=>{
 const affordable=(p,b,city)=>!b||Boolean(p.price&&currency(p.city)===currency(city)&&(b==='over'?p.price>thresholds[currency(city)].at(-1):p.price<=Number(b)));
 const filtered=(list,f)=>list.filter(p=>(!f.city||p.city===f.city)&&(!f.area||p.mountain===(f.area==="mountain"))&&(!f.cat||p.cat===+f.cat)&&affordable(p,f.budget,f.city)&&(!f.cuisine||p.cuisine===f.cuisine||p.alsoCuisine===f.cuisine)&&(!f.mood||p.occasions.includes(+f.mood))&&(!f.tag||p.features.includes(f.tag)||p.alsoFeatures.includes(f.tag))&&matches(p,f.q));
 const filterValues=()=>Object.fromEntries(new FormData($('#filters')));
-const input=(q='')=>`<label class="searchbar">${icon('search')}<input type="search" name="q" aria-label="${gtL("Поиск по названию, блюду, кухне","Search by name, dish or cuisine")}" placeholder="${gtL("Название, блюдо или кухня","Name, dish or cuisine")}" value="${safe(q)}" autocomplete="off"></label>`;
+const input=(q='')=>`<label class="searchbar ym-hide-content">${icon('search')}<input class="ym-disable-keys" type="search" name="q" aria-label="${gtL("Поиск по названию, блюду, кухне","Search by name, dish or cuisine")}" placeholder="${gtL("Название, блюдо или кухня","Name, dish or cuisine")}" value="${safe(q)}" autocomplete="off"></label>`;
 function catPage(city,category,isMap){
  const c=cityOf(city),f=params;
  let cityKey=city||f.get('city')||'',cat=category||f.get('cat')||'';
@@ -67,8 +67,8 @@ function catPage(city,category,isMap){
  return `${c&&!isMap?`<section class="city-cover">${heading(count(set.length)+gtL(' в гиде'," in the guide"),c.name,c.text, '')}${picture(c.art,'',gtL('Городской набросок',"City sketch"),false)}</section>`:heading(isMap?gtL('Карта',"Map"):category?gtL('Категория',"Category"):G.title,isMap?c.name:category?categories[category]:gtL('Все места',"All places"),category&&!isMap?safe(G.categoryIntro?.[category]||''):'')}
  <div class="citytools">${isMap||city?cityTabs(isMap?'map':'city',city,isMap?false:'catalog'):'<span></span>'}
  <div class="row">${nearButton()}${city?link('routes/'+city,icon('route',19)+gtL('Маршруты',"Routes"),'textlink'):''}${btn('roll',icon('random',19)+gtL('Куда пойдём?',"Where shall we go?"),'textlink')}${shareBtn(current)}</div></div>
- ${city==='sochi'?gtL('<nav class="coast" aria-label="Районы Сочи">',"<nav class=\"coast\" aria-label=\"Sochi areas\">")+[['',gtL('Все места',"All places")],['coast',gtL('Побережье',"Coast")],['mountain',gtL('Красная Поляна',"Krasnaya Polyana")]].map(([area,title])=>link(current,title,(f.get('area')||'')===area?'on':'',{...Object.fromEntries(f),page:undefined,area})).join('')+'</nav>':''}
- <form id="filters" data-fixed="${city||''}" class="${expanded?'expanded':''}">${city==='sochi'&&['coast','mountain'].includes(f.get('area'))?'<input type="hidden" name="area" value="'+f.get('area')+'">':''}<div class="filterrow">${input(f.get('q')||'')}${btn('filters',icon('filters',19)+gtL('Фильтры',"Filters"),'btn more-filters')}
+ ${city==='sochi'?gtL('<nav class="coast ym-hide-content" aria-label="Районы Сочи">',"<nav class=\"coast ym-hide-content\" aria-label=\"Sochi areas\">")+[['',gtL('Все места',"All places")],['coast',gtL('Побережье',"Coast")],['mountain',gtL('Красная Поляна',"Krasnaya Polyana")]].map(([area,title])=>link(current,title,(f.get('area')||'')===area?'on':'',{...Object.fromEntries(f),page:undefined,area})).join('')+'</nav>':''}
+ <form id="filters" data-fixed="${city||''}" class="ym-hide-content ym-disable-submit ${expanded?'expanded':''}">${city==='sochi'&&['coast','mountain'].includes(f.get('area'))?'<input type="hidden" name="area" value="'+f.get('area')+'">':''}<div class="filterrow">${input(f.get('q')||'')}${btn('filters',icon('filters',19)+gtL('Фильтры',"Filters"),'btn more-filters')}
  ${btn('switch',icon(isMap?'list':'map',20)+(isMap?gtL('Список',"List"):gtL('На карте',"On the map")),'btn')}</div>
  <div class="fields">
  ${city?'':factor('city',gtL('Город',"City"),cityOptions,cityKey)}

@@ -79,8 +79,10 @@ function header(){
  updateBadges()
 }
 function updateBadges(){
+ $('.badge').classList.add('ym-hide-content');
  $('.badge').textContent=saved.size||'';
  for(let b of $$('[data-action="save"],[data-action="visit"]')){
+  b.classList.add('ym-hide-content','ym-disable-clickmap');
   const isSave=b.dataset.action==='save',on=(isSave?saved:been).has(b.dataset.value);
   const title=isSave?(on?gtL('Убрать из избранного',"Remove from favourites"):gtL('В избранное',"Add to favourites")):(on?gtL('Посещено',"Visited"):gtL('Уже был здесь',"I’ve been here"));
   b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',title);b.title=title;
@@ -92,8 +94,11 @@ function toast(message){
  toastTimer=setTimeout(()=>el.classList.remove('visible'),2700)
 }
 function popup(html,cl=''){
- dialog.className=cl;
+ dialog.className=(cl+' ym-hide-content ym-disable-clickmap').trim();
  dialog.innerHTML=btn('close',icon('close'),'ico x','',gtL('Закрыть',"Close"))+html;
+ for(const field of $$('input,textarea',dialog))field.classList.add('ym-disable-keys');
+ for(const form of $$('form',dialog))form.classList.add('ym-disable-submit');
+ for(const anchor of $$('a[href]',dialog))anchor.classList.add('ym-disable-tracklink');
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;updateBadges();
  const field=$('input:not([type=file]):not([type=hidden]):not([type=radio]):not([type=range])',dialog);if(field)field.focus();else $('.x',dialog).focus({preventScroll:true})
@@ -134,6 +139,7 @@ function home(){
 }
 function about(){
  return heading(G.title,gtL('О гиде',"About the guide"))+`<div class="article prose">
+ ${window.GTPageView?`<p>${gtL('На сайте работает Яндекс Метрика с Вебвизором. Мы используем статистику просмотров, кликов и записи сеансов, чтобы улучшать гид.','We use Yandex Metrica with Session Replay to understand page views, clicks and visits and improve the guide.')} ${ext('https://yandex.ru/support/metrica/'+(GTEN?'en':'ru')+'/general/user-opt-out',gtL('Как отключить сбор статистики','How to opt out'),'textlink')}</p>`:''}
  ${GTEN?'':'<a class="textlink" lang="en" hreflang="en" href="https://gastrotimes.ru/en/about/">Read about Gastro Times in English</a>'}
  <p>Gastro Times ${gtL("(«Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.","is a guide to restaurants, cafés and bakeries. Find a place, decide what to order and plan a route through the city.")}</p>
  <h2>${gtL("Газета Gastro Times","Gastro Times Journal")}</h2><p>${link('paper',gtL('Официальный канал',"Official channel"),'textlink')} ${gtL("можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.","is free to read without an account. Sign in to like a post or leave a comment.")}</p>

@@ -110,7 +110,7 @@ const Paper=(()=>{
   };
   const problem=e=>e?.status===403?t('Недостаточно прав для этого действия.','You don’t have permission to do that.'):e?.status===401?t('Сеанс завершён. Войдите в профиль снова.','Your session expired. Please sign in again.'):e?.message||t('Проверьте соединение и попробуйте ещё раз.','Check your connection and try again.');
   const editControls=()=>`<div class="pp-admin">${compact('edit','pen',t('Изменить публикацию','Edit post'))}${compact('delete','trash',t('Удалить публикацию','Delete post'))}</div>`;
-  const actions=(p,readOnly=false)=>`<div class="pp-actions">
+  const actions=(p,readOnly=false)=>`<div class="pp-actions ym-hide-content">
     ${readOnly?'':action('like',glyph('heart',21)+'<span>'+count(p.likes)+'</span>','pp-like',`aria-pressed="${!!p.liked}" aria-label="${t('Нравится','Like')} · ${count(p.likes)}"`)}
     ${readOnly?'':action('comments',glyph('review',21)+'<span>'+count(p.comments)+'</span>','pp-comment',`aria-label="${t('Комментарии','Comments')} · ${count(p.comments)}"`)}
     ${action('share',glyph('share',20)+`<span>${t('Поделиться','Share')}</span>`,'pp-share',`aria-label="${t('Поделиться','Share')}" title="${t('Поделиться','Share')}"`)}
@@ -202,7 +202,7 @@ const Paper=(()=>{
     }
     function overlay(name,label,html){
       const d=document.createElement('dialog');
-      d.className='pp-modal '+name;d.setAttribute('aria-label',label);
+      d.className='pp-modal ym-hide-content ym-disable-clickmap '+name;d.setAttribute('aria-label',label);
       d.innerHTML=html;
       d.addEventListener('cancel',e=>{e.preventDefault();close(d)});
       d.addEventListener('click',e=>{
@@ -296,7 +296,7 @@ const Paper=(()=>{
       }
       const d=overlay('pp-confirm pp-share-dialog',t('Поделиться публикацией','Share this post'),`
         <div class="pp-top"><h2>${t('Поделиться','Share')}</h2>${closeButton}</div>
-        <label>${t('Ссылка на публикацию','Link to this post')}<textarea rows="3" readonly spellcheck="false">${safe(url)}</textarea></label>
+        <label>${t('Ссылка на публикацию','Link to this post')}<textarea class="ym-disable-keys" rows="3" readonly spellcheck="false">${safe(url)}</textarea></label>
         <button type="button" class="btn primary" data-copy>${glyph('copy',18)}${t('Скопировать ссылку','Copy link')}</button>
         <p class="pp-progress" role="status"></p>`);
       const field=$('textarea',d),notice=$('[role=status]',d);
@@ -451,8 +451,8 @@ const Paper=(()=>{
     function comments(p){
       const d=overlay('pp-comments',t('Комментарии','Comments'),`<div class="pp-top"><h2>${t('Комментарии','Comments')}</h2>${closeButton}</div>
         <div class="pp-thread"></div><div class="pp-comment-foot" role="status"></div>
-        ${currentUser()?`<form class="pp-reply"><label>${t('От имени','Posting as')} <strong>${safe(currentUser())}</strong>
-            <textarea name="body" placeholder="${t('Напишите комментарий','Write a comment')}" maxlength="1200" rows="3" required></textarea></label>
+        ${currentUser()?`<form class="pp-reply ym-disable-submit"><label>${t('От имени','Posting as')} <strong>${safe(currentUser())}</strong>
+            <textarea class="ym-disable-keys" name="body" placeholder="${t('Напишите комментарий','Write a comment')}" maxlength="1200" rows="3" required></textarea></label>
             <p class="pp-note" role="alert"></p><button class="btn primary" type="submit">${t('Отправить','Send')}</button></form>`:
             `<div class="pp-reply">${action('login',t('Войти, чтобы комментировать','Sign in to comment'),'btn')}</div>`}`);
       const thread=$('.pp-thread',d),more=$('.pp-comment-foot',d),form=$('form',d);
@@ -612,9 +612,9 @@ const Paper=(()=>{
     function composer(previous){
       const sendingLabel=previous?t('Сохранить изменения','Save changes'):t('Опубликовать','Publish');
       const d=overlay('pp-editor',previous?t('Редактирование','Edit post'):t('Новая публикация','New post'),`<div class="pp-top"><h2>${previous?t('Изменить пост','Edit post'):t('Новая публикация','New post')}</h2>${closeButton}</div>
-        <form><label>${t('Заголовок','Title')} <small>${t('по желанию','optional')}</small>
-          <input type="text" name="title" maxlength="180" value="${safe(previous?.title)}"></label>
-          <label>${t('Текст','Post')}<textarea name="body" maxlength="12000" rows="7" placeholder="${t('Напишите заметку или добавьте фото и видео','Write a post or add photos or a video')}">${safe(previous?.body)}</textarea></label>
+        <form class="ym-disable-submit"><label>${t('Заголовок','Title')} <small>${t('по желанию','optional')}</small>
+          <input class="ym-disable-keys" type="text" name="title" maxlength="180" value="${safe(previous?.title)}"></label>
+          <label>${t('Текст','Post')}<textarea class="ym-disable-keys" name="body" maxlength="12000" rows="7" placeholder="${t('Напишите заметку или добавьте фото и видео','Write a post or add photos or a video')}">${safe(previous?.body)}</textarea></label>
           <div class="pp-attachments"></div>
           <label class="pp-upload">${glyph('camera')}${t('Добавить фото или видео','Add photos or a video')}
             <input id="paper-upload" class="sr" type="file" multiple accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"></label>
@@ -629,7 +629,7 @@ const Paper=(()=>{
         box.innerHTML=files.map((item,i)=>{
           const url=safe(item.preview||mediaURL(item));
           const thumb=item.type==='video'?`<video muted playsinline preload="metadata" src="${url}#t=0.1"></video>`:`<img src="${url}" alt="">`;
-          return `<div class="pp-attach">${thumb}<label>${t('Подпись','Caption')} ${i+1}<input type="text" maxlength="256" data-caption="${i}" value="${safe(item.caption)}"></label>${compact('removeMedia','close',t('Убрать вложение ','Remove attachment ')+(i+1),'data-index="'+i+'"')}</div>`;
+          return `<div class="pp-attach">${thumb}<label>${t('Подпись','Caption')} ${i+1}<input class="ym-disable-keys" type="text" maxlength="256" data-caption="${i}" value="${safe(item.caption)}"></label>${compact('removeMedia','close',t('Убрать вложение ','Remove attachment ')+(i+1),'data-index="'+i+'"')}</div>`;
         }).join('');
         picker.closest('label').hidden=files.length===3||files[0]?.type==='video';
       }

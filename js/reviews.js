@@ -2,7 +2,7 @@
 const Reviews=(()=>{
  let active=null,busy=false;
  const cloud=window.GTCloud;
- const container=p=>`<section class="gt-reviews" aria-label="${p?gtL('Отзывы посетителей',"Visitor reviews"):gtL('Мои отзывы',"My reviews")}" data-place="${safe(p?.id||'')}"><div class="rv-title"><h2>${p?gtL('Отзывы посетителей',"Visitor reviews"):gtL('Мои отзывы',"My reviews")}</h2></div><div class="rv-content" aria-live="polite"><p class="hint">${gtL("Загружаем отзывы…","Loading reviews…")}</p></div></section>`;
+ const container=p=>`<section class="gt-reviews ym-hide-content" aria-label="${p?gtL('Отзывы посетителей',"Visitor reviews"):gtL('Мои отзывы',"My reviews")}" data-place="${safe(p?.id||'')}"><div class="rv-title"><h2>${p?gtL('Отзывы посетителей',"Visitor reviews"):gtL('Мои отзывы',"My reviews")}</h2></div><div class="rv-content" aria-live="polite"><p class="hint">${gtL("Загружаем отзывы…","Loading reviews…")}</p></div></section>`;
  const starLabels=['',gtL('Не понравилось',"Poor"),gtL('Скорее не понравилось',"Disappointing"),gtL('Неплохо',"Average"),gtL('Хорошо',"Good"),gtL('Отлично',"Excellent")];
  const date=s=>new Date(s).toLocaleDateString(GTLocale,{day:'numeric',month:'long',year:'numeric'});
  const word=n=>GTEN?(n===1?"review":"reviews"):n%100>=11&&n%100<=14?gtL('отзывов',"reviews"):n%10===1?gtL('отзыв',"review"):n%10>=2&&n%10<=4?gtL('отзыва',"reviews"):gtL('отзывов',"reviews");

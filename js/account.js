@@ -40,7 +40,7 @@ const Account=(()=>{
  function head(){
   const name=user?safe(user.login):gtL('Войти',"Sign in");
   return btn('account',user?'<b aria-hidden="true">'+Avatar.pictureOf(user)+'</b><span>'+name+'</span>':icon('person',22)+gtL('<span>Войти</span>',"<span>Sign in</span>"),
-   'account-access'+(user?' signed':''),'',user?gtL('Мой профиль · ',"My profile · ")+user.login:gtL('Войти или зарегистрироваться',"Sign in or create an account"));
+   'account-access'+(user?' signed ym-hide-content':''),'',user?gtL('Мой профиль · ',"My profile · ")+user.login:gtL('Войти или зарегистрироваться',"Sign in or create an account"));
  }
  function nudge(){
   if(user||loading)return '';

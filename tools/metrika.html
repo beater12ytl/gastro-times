@@ -1,0 +1,75 @@
+<!-- Yandex.Metrika counter -->
+<script>
+(() => {
+  'use strict';
+  if (location.protocol !== 'https:' || !['gastrotimes.ru','www.gastrotimes.ru'].includes(location.hostname) || window.GTPageView) return;
+
+  const counter = 115954424;
+  const source = 'https://mc.yandex.ru/metrika/tag.js?id=115954424';
+  const ym = window.ym = window.ym || function () { (ym.a = ym.a || []).push(arguments); };
+  ym.l = ym.l || Date.now();
+  if (!Array.from(document.scripts).some(script => script.src === source)) {
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.referrerPolicy = 'origin';
+    tag.src = source;
+    document.head.appendChild(tag);
+  }
+
+  // Only the route identifies a page. Never forward a search, fragment, token or personal title.
+  const sections = {
+    profile:'Профиль', favorites:'Избранное', passport:'Паспорт',
+    achievements:'Достижения', near:'Рядом со мной'
+  };
+  function page(url) {
+    const path = (url.searchParams.get('page') || url.pathname)
+      .replace(/\/index\.html$/, '').replace(/^\/|\/$/g, '').toLowerCase();
+    const result = new URL('/', location.origin);
+    let title;
+    if (Object.hasOwn(sections, path) || /^map\/[a-z0-9-]+$/.test(path)) {
+      result.searchParams.set('page', path);
+      title = (sections[path] || 'Карта') + ' · Gastro Times';
+    } else if (path && /^(?:catalog|collections|install|about|en\/about|paper|(?:place|city|collection|category|routes?|paper)\/[a-z0-9-]+)$/.test(path)) {
+      result.pathname = '/' + path + '/';
+    } else if (path) {
+      result.pathname = '/404.html';
+      title = '404 · Gastro Times';
+    }
+    return {url:result.href, title};
+  }
+
+  const entry = new URL(location.href);
+  let referer = '';
+  try {
+    const from = new URL(document.referrer);
+    if (from.origin === location.origin) referer = page(from).url;
+    else if (/^https?:$/.test(from.protocol)) referer = from.origin + '/';
+  } catch {}
+  const landing = new URL(page(entry).url);
+  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','yclid','ysclid','gclid']) {
+    const value = entry.searchParams.get(key);
+    if (value && value.length <= 200) landing.searchParams.set(key, value);
+  }
+  // Defer the automatic hit. Use the same path for SSR, hydration and client-side navigation.
+  try {
+    window.ym(counter, 'init', {
+      defer:true, ssr:true, webvisor:true, clickmap:true, ecommerce:'dataLayer',
+      referrer:referer, url:landing.href, accurateTrackBounce:true, trackLinks:true
+    });
+  } catch { return; }
+  let last;
+  window.GTPageView = function () {
+    const current = page(new URL(location.href));
+    if (last === current.url) return;
+    const hit = last ? current.url : landing.href;
+    last = current.url;
+    try {
+      window.ym(counter, 'hit', hit, {title:current.title || document.title, referer});
+    } catch {}
+    referer = current.url;
+  };
+  window.GTPageView();
+})();
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115954424" referrerpolicy="no-referrer" style="position:absolute;left:-9999px" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->

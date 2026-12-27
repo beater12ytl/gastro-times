@@ -47,12 +47,18 @@ function render(scroll=0){
  else if(kind==='profile')content=Account.page();
  else if(kind==='near')content=Geo.page();
  else content=heading(G.title,gtL('Страница не найдена',"Page not found"))+link('',gtL('На главную',"Go home"),'btn');
+ const personal = ['profile','passport','favorites','achievements','near','map'].includes(kind);
+ if(personal)main.classList.add('ym-hide-content','ym-disable-clickmap');
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
+ if(!personal)main.classList.remove('ym-hide-content','ym-disable-clickmap');
  if(kind==='place'&&place)Gallery.mount(place);
  Reviews.mount();
- refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:gtL('Гастрономический гид',"Restaurant guide"))+' · '+G.title;
+ refresh();updateBadges();
+ const headingText=kind==='profile'?gtL('Профиль','Profile'):$('h1',main)?.textContent;
+ document.title=(kind&&headingText?headingText:gtL('Гастрономический гид',"Restaurant guide"))+' · '+G.title;
  if(window.GTSeo&&!GTEN)GTSeo.update(current,params);
  if(kind==='paper')Paper.mount(current,scroll);
+ window.GTPageView?.();
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
 }
 window.addEventListener('popstate',e=>render(e.state?.scroll||0));

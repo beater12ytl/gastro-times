@@ -24,10 +24,16 @@ const versions=new Map(refs.map(([,file,version])=>{
  const stamp=sha(fs.readFileSync(path.join(out,file)));
  return [file+(version||''),file+'?v='+stamp];
 }));
-const release=sha(JSON.stringify([...versions])+read('index.html')+read('tools/seo.cjs'));
+// Inject only in public HTML. The Android WebView and standalone local sources stay offline.
+const counter=read('tools/metrika.html').replace(/\r\n/g,'\n').trim();
+const release=sha(JSON.stringify([...versions])+read('index.html')+read('tools/seo.cjs')+counter);
 const versioned=html=>html.replace(/((?:src|href)=")([^"]+)"/g,(match,pre,url)=>versions.has(url)?pre+versions.get(url)+'"':match);
 for(const file of fs.readdirSync(out,{recursive:true})){
- if(file.endsWith('.html'))emit(file,versioned(fs.readFileSync(path.join(out,file),'utf8')));
+  if(!file.endsWith('.html'))continue;
+  const page=versioned(fs.readFileSync(path.join(out,file),'utf8'));
+  const html=page.replace('<body>',()=>'<body>\n'+counter);
+  assert.equal(html.split('<!-- Yandex.Metrika counter -->').length,2,'Expected one Metrika counter in '+file);
+  emit(file,html);
 }
 emit('sw.js',read('sw.js').replace('shell-v4a','shell-'+release));
 const apk=read('js/install.js').match(/downloads\/[\w.-]+\.apk/)[0];
