@@ -9,14 +9,14 @@ if(!window.GTPhone&&!document.querySelector('base')){
 const safe=s=>String(s??'').replace(/[<>"'&]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ext=(url,content,cl='')=>/^https?:\/\//.test(url)?`<a class="${cl}" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${content}</a>`:'';
 const currency=key=>cityOf(key)?.currency||'RUB';
-const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸',GEL:'₾',AZN:'₼',UZS:'сум',KGS:'сом',TJS:'сомони',MDL:'лей',TMT:'ман.'};
-const price=(v,city)=>v?Number(v).toLocaleString('ru-RU')+' '+units[currency(city)]:'Чек не указан';
-const bill=p=>p.price?'≈ '+price(p.price,p.city):'Чек не указан';
+const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸',GEL:'₾',AZN:'₼',UZS:gtL('сум',"UZS"),KGS:gtL('сом',"KGS"),TJS:gtL('сомони',"TJS"),MDL:gtL('лей',"MDL"),TMT:gtL('ман.',"TMT")};
+const price=(v,city)=>v?Number(v).toLocaleString(GTLocale)+' '+units[currency(city)]:gtL('Чек не указан',"Price unavailable");
+const bill=p=>p.price?'≈ '+price(p.price,p.city):gtL('Чек не указан',"Price unavailable");
 const cityOf=k=>cities.find(c=>c.key===k), find=id=>places.find(p=>p.id===id);
 const normalize=t=>t.toLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zа-я0-9]+/g,' ').trim();
-const noun=n=>n%100>=11&&n%100<=14?'мест':n%10===1?'место':[2,3,4].includes(n%10)?'места':'мест';
-const count=n=>`${n.toLocaleString("ru-RU")} ${noun(n)}`;
-const niceDate=s=>s.split('-').reverse().join('.');
+const noun=n=>GTEN?(n===1?"place":"places"):n%100>=11&&n%100<=14?gtL('мест',"places"):n%10===1?gtL('место',"place"):[2,3,4].includes(n%10)?gtL('места',"places"):gtL('мест',"places");
+const count=n=>`${n.toLocaleString(GTLocale)} ${noun(n)}`;
+const niceDate=s=>GTEN?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):s.split('-').reverse().join('.');
 const storage={
  get(key){try{return new Set(JSON.parse(localStorage.getItem('pv.v1.'+key)||'[]').filter(find))}catch{return new Set()}},
  put(key,set){try{
@@ -53,27 +53,27 @@ const picture=(name,cl='',alt='',lazy=true)=>{
 };
 function venuePicture(p,lazy=true){
  const file='assets/venues/'+p.id+'.webp';
- return '<img draggable="false" class="venue-art" src="'+(window.MEDIA?.[file]||file)+'" alt="Акварельный набросок · '+safe(p.name)+'" width="366" height="366" '+(lazy?'loading="lazy"':'')+' decoding="async">';
+ return '<img draggable="false" class="venue-art" src="'+(window.MEDIA?.[file]||file)+gtL('" alt="Карандаш и акварель · ',"\" alt=\"Pencil and watercolour · ")+safe(p.name)+'" width="366" height="366" '+(lazy?'loading="lazy"':'')+' decoding="async">';
 }
-const nearButton=(cl='textlink gt-locate')=>btn('geo-start',icon('locate',20)+'Рядом со мной',cl);
+const nearButton=(cl='textlink gt-locate')=>btn('geo-start',icon('locate',20)+gtL('Рядом со мной',"Near me"),cl);
 const cityLinks=()=>cities.map(c=>link('city/'+c.key,c.name)).join('');
-const gnav=()=>`<div class="city-menu"><button aria-expanded="false" data-action="cities">Города ${icon('down',15)}</button><div hidden>${nearButton('gt-city-near')}${cityLinks()}${link('catalog','Все места')}</div></div>${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}${link('paper','Газета','gt-paper-tab')}`;
+const gnav=()=>`<div class="city-menu"><button aria-expanded="false" data-action="cities">${gtL("Города","Cities")} ${icon('down',15)}</button><div hidden>${nearButton('gt-city-near')}${cityLinks()}${link('catalog',gtL('Все места',"All places"))}</div></div>${link('collections',gtL('Подборки',"Collections"))}${link('routes/'+(activeCity||cities[0].key),gtL('Маршруты',"Routes"))}${link('map/'+(activeCity||cities[0].key),gtL('Карта',"Map"))}${link('paper',gtL('Газета',"Journal"),'gt-paper-tab')}`;
 const telegram=()=>G.telegram?ext(G.telegram,icon('telegram',18)+'Telegram','textlink'):'';
 function header(){
- $('header').innerHTML=`<div class="wrap mast">${brand()}<nav aria-label="Основное меню">${gnav()}</nav><div class="utilities">${btn('search',icon('search',24),'ico','','Поиск')}${link('favorites',icon('heart',24)+'<span class="sr">Избранное</span><i class="badge"></i>','ico saved-link')}${link('passport',icon('passport',21)+'Паспорт','passport-link')}${Account.head()}${btn('menu',icon('menu',24),'ico mobile-nav','','Меню')}</div></div>`;
- $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about','О гиде')}${btn('account',Account.logged()?'Мой профиль':'Войти','foot-profile')}${link('catalog','Все места')}${link('passport','Гастрономический паспорт')}${Install.link()}${telegram()}${G.collaboration?ext(G.collaboration,'Сотрудничество'):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>Авторские иллюстрации</div></div>`;
+ $('header').innerHTML=`<div class="wrap mast">${brand()}<nav aria-label="${gtL("Основное меню","Main menu")}">${gnav()}</nav><div class="utilities">${btn('search',icon('search',24),'ico','',gtL('Поиск',"Search"))}${link('favorites',icon('heart',24)+gtL('<span class="sr">Избранное</span><i class="badge"></i>',"<span class=\"sr\">Favourites</span><i class=\"badge\"></i>"),'ico saved-link')}${link('passport',icon('passport',21)+gtL('Паспорт',"Passport"),'passport-link')}${Account.head()}${GTPrefs.button('mast')}${btn('menu',icon('menu',24),'ico mobile-nav','',gtL('Меню',"Menu"))}</div></div>`;
+ $('footer').innerHTML=`<div class="wrap foot">${brand()}${link('about',gtL('О гиде',"About the guide"))}${btn('account',Account.logged()?gtL('Мой профиль',"My profile"):gtL('Войти',"Sign in"),'foot-profile')}${link('catalog',gtL('Все места',"All places"))}${link('passport',gtL('Гастрономический паспорт',"Food passport"))}${Install.link()}${GTPrefs.button('foot')}${telegram()}${G.collaboration?ext(G.collaboration,gtL('Сотрудничество',"Partnerships")):''}<div class="credits">© ${G.title} · ${G.updated.slice(0,4)}<br>${gtL("Авторские иллюстрации","Original illustrations")}</div></div>`;
 
  if(current==='paper'||isPaperPost(current))$('.mast .gt-paper-tab').setAttribute('aria-current',current==='paper'?'page':'location');
- $('footer .foot').insertAdjacentHTML('beforeend',link('paper','Газета','gt-paper-footer'));
+ $('footer .foot').insertAdjacentHTML('beforeend',link('paper',gtL('Газета',"Journal"),'gt-paper-footer'));
  if(!window.GTPhone){
    let bar=document.getElementById('gt-nav');
-   if(!bar){bar=document.createElement('nav');bar.id='gt-nav';bar.setAttribute('aria-label','Разделы гида');document.body.append(bar)}
+   if(!bar){bar=document.createElement('nav');bar.id='gt-nav';bar.setAttribute('aria-label',gtL('Разделы гида',"Guide sections"));document.body.append(bar)}
    const section=current.split('/')[0];
    const tab=(path,label,pic,selected)=>link(path,icon(pic,21)+label,'gt-dock-item'+(selected?' selected':''));
-   bar.innerHTML=tab('','Гид','guideHome',!section)+tab('catalog','Места','guideList',['catalog','category','city','place','map'].includes(section))+
-      btn('geo-start',icon('locate',21)+'Рядом','gt-dock-item'+(section==='near'?' selected':''))+
-      tab('paper','Газета','paper',section==='paper')+tab('passport','Паспорт','passport',['passport','achievements'].includes(section))+
-      tab('profile','Профиль','person',['profile','favorites'].includes(section));
+   bar.innerHTML=tab('',gtL('Гид',"Guide"),'guideHome',!section)+tab('catalog',gtL('Места',"Places"),'guideList',['catalog','category','city','place','map'].includes(section))+
+      btn('geo-start',icon('locate',21)+gtL('Рядом',"Nearby"),'gt-dock-item'+(section==='near'?' selected':''))+
+      tab('paper',gtL('Газета',"Journal"),'paper',section==='paper')+tab('passport',gtL('Паспорт',"Passport"),'passport',['passport','achievements'].includes(section))+
+      tab('profile',gtL('Профиль',"Profile"),'person',['profile','favorites'].includes(section));
    bar.querySelector('.selected')?.setAttribute('aria-current','page');
  }
  updateBadges()
@@ -82,9 +82,9 @@ function updateBadges(){
  $('.badge').textContent=saved.size||'';
  for(let b of $$('[data-action="save"],[data-action="visit"]')){
   const isSave=b.dataset.action==='save',on=(isSave?saved:been).has(b.dataset.value);
-  const title=isSave?(on?'Убрать из избранного':'В избранное'):(on?'Посещено':'Уже был здесь');
+  const title=isSave?(on?gtL('Убрать из избранного',"Remove from favourites"):gtL('В избранное',"Add to favourites")):(on?gtL('Посещено',"Visited"):gtL('Уже был здесь',"I’ve been here"));
   b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',title);b.title=title;
-   if($('span',b))$('span',b).textContent=isSave&&on?'В избранном':title;
+   if($('span',b))$('span',b).textContent=isSave&&on?gtL('В избранном',"In favourites"):title;
  }
 }
 function toast(message){
@@ -93,73 +93,73 @@ function toast(message){
 }
 function popup(html,cl=''){
  dialog.className=cl;
- dialog.innerHTML=btn('close',icon('close'),'ico x','','Закрыть')+html;
+ dialog.innerHTML=btn('close',icon('close'),'ico x','',gtL('Закрыть',"Close"))+html;
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;updateBadges();
  const field=$('input:not([type=file]):not([type=hidden]):not([type=radio]):not([type=range])',dialog);if(field)field.focus();else $('.x',dialog).focus({preventScroll:true})
 }
-const shareBtn=(path,text='Поделиться')=>btn('share',icon('share',18)+text,'textlink',path,text);
+const shareBtn=(path,text=gtL('Поделиться',"Share"))=>btn('share',icon('share',18)+text,'textlink',path,text);
 function selection(key){
  if(selections[key])return selections[key].map(find).filter(Boolean);
  return places.filter(p=>({value:p.price&&p.price<=cityOf(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[key])
 }
 function cityTabs(path,active,all=false,collection=false){
  const options=cityOptions.slice(1);
- if(all)options.unshift(['','Все города']);
- return '<div class="city-jump" data-path="'+safe(path)+'" data-all="'+safe(all||'')+'" data-collection="'+(collection?1:0)+'">'+factor('chooseCity','Город',options,active||'')+'</div>';
+ if(all)options.unshift(['',gtL('Все города',"All cities")]);
+ return '<div class="city-jump" data-path="'+safe(path)+'" data-all="'+safe(all||'')+'" data-collection="'+(collection?1:0)+'">'+factor('chooseCity',gtL('Город',"City"),options,active||'')+'</div>';
 }
 const heading=(label,name,sub='',tools='')=>`<div class="titlebar"><div><div class="eyebrow">${label}</div><h1>${name}</h1>${sub?'<p>'+sub+'</p>':''}</div>${tools}</div>`;
-function saveBtn(p,full=false){return btn('save',icon('heart',22)+(full?'<span>В избранное</span>':''),full?'btn':'ico favorite',p.id,'В избранное')}
+function saveBtn(p,full=false){return btn('save',icon('heart',22)+(full?gtL('<span>В избранное</span>',"<span>Add to favourites</span>"):''),full?'btn':'ico favorite',p.id,gtL('В избранное',"Add to favourites"))}
 function cards(items,extra,manage=false){return `<div class="cards">${items.map(p=>`<article class="entry${manage?' gt-managed':''}">
   ${saveBtn(p)}
   ${link('place/'+p.id,`<div class="art">${venuePicture(p)}</div>${typeof extra==='function'?extra(p):''}<div class="meta">${cityOf(p.city).name} · ${safe(p.cuisine)}</div><h3>${safe(p.name)}</h3><p>${safe(p.reason)}</p><div class="card-bot"><span>${bill(p)}</span><span>${safe(categories[p.cat])}</span></div>`)}
-  ${manage?btn('visit',icon('visit',18)+'<span>Уже был здесь</span>','gt-visited',p.id):''}
+  ${manage?btn('visit',icon('visit',18)+gtL('<span>Уже был здесь</span>',"<span>I’ve been here</span>"),'gt-visited',p.id):''}
  </article>`).join('')}</div>`}
 function compact(p){
  return link('place/'+p.id,`${venuePicture(p)}<span><b>${safe(p.name)}</b><small>${cityOf(p.city).name} · ${safe(p.cuisine)} · ${bill(p)}</small></span>`,'compact')
 }
 function collectionGrid(){
- return `<div class="collections">${G.selections.map(c=>link('collection/'+c.id,`${picture(c.art)}<div><h3>${c.title}</h3><p>${c.text}</p></div>`)).join('')}${btn('roll',picture(0)+'<div><h3>Случайное открытие</h3><p>Выберите город и чек. Остальное доверьте случаю.</p></div>')}</div>`
+ return `<div class="collections">${G.selections.map(c=>link('collection/'+c.id,`${picture(c.art)}<div><h3>${c.title}</h3><p>${c.text}</p></div>`)).join('')}${btn('roll',picture(0)+gtL('<div><h3>Случайное открытие</h3><p>Выберите город и чек. Остальное доверьте случаю.</p></div>',"<div><h3>Surprise me</h3><p>Pick a city and a budget. Leave the rest to chance.</p></div>"))}</div>`
 }
 function home(){
- return `<section class="hero"><div class="copy"><div class="eyebrow">Ресторанный гид</div>
- <h1>У каждого города<br><em>свой вкус${underline}</em></h1>
- <p>${count(places.length)} в ${cities.length} ${cities.length%10===1&&cities.length%100!==11?'городе':'городах'}. От завтрака до ужина.</p>
- <div class="row">${btn('roll',icon('random',23)+'Куда пойдём?','btn primary')}${btn('quiz',icon('quiz')+'По настроению','btn')}</div>${nearButton()}</div>
- <div class="scene">${picture('cafe','','Карандашный набросок летнего кафе с красным навесом, кофе и круассаном',false)}</div></section>
- <section class="cities" id="cities"><div class="section-head"><h2>Выберите город</h2><i></i>${link('catalog','Все места','textlink')}</div>
+ return `<section class="hero"><div class="copy"><div class="eyebrow">${gtL("Ресторанный гид","Restaurant guide")}</div>
+ <h1>${gtL("У каждого города","Every city has")}<br><em>${gtL("свой вкус","its own flavour")}${underline}</em></h1>
+ <p>${count(places.length)} ${gtL("в","in")} ${cities.length} ${(GTEN?cities.length===1:cities.length%10===1&&cities.length%100!==11)?gtL('городе',"city"):gtL('городах',"cities")}${gtL(". От завтрака до ужина.",". From breakfast to dinner.")}</p>
+ <div class="row">${btn('roll',icon('random',23)+gtL('Куда пойдём?',"Where shall we go?"),'btn primary')}${btn('quiz',icon('quiz')+gtL('По настроению',"By mood"),'btn')}</div>${nearButton()}</div>
+ <div class="scene">${picture('cafe','',gtL('Карандашный набросок летнего кафе с красным навесом, кофе и круассаном',"Pencil sketch of a café with a red awning, coffee and a croissant"),false)}</div></section>
+ <section class="cities" id="cities"><div class="section-head"><h2>${gtL("Выберите город","Choose a city")}</h2><i></i>${link('catalog',gtL('Все места',"All places"),'textlink')}</div>
  <div class="postcards">${cities.map(c=>link('city/'+c.key,`<div class="sketch">${picture(c.art,'',c.name,cities.indexOf(c)>3)}</div><div class="caption"><h3>${c.name}</h3><span>${count(places.filter(p=>p.city===c.key).length)}</span></div>`,'postcard')).join('')}</div></section>
- <section class="section"><div class="section-head"><h2>Подборки редакции</h2><i></i>${link('collections','Все подборки','textlink')}</div>${collectionGrid()}</section>
- ${G.stories.length?`<section class="section"><h2>Истории</h2>${G.stories.map(s=>ext(s.url,`<span>${safe(s.disclosure||'Редакция')}</span> ${safe(s.title)}`,s.disclosure?'sponsor':'compact')).join('')}</section>`:''}`
+ <section class="section"><div class="section-head"><h2>${gtL("Подборки редакции","Editors’ collections")}</h2><i></i>${link('collections',gtL('Все подборки',"All collections"),'textlink')}</div>${collectionGrid()}</section>
+ ${G.stories.length?`<section class="section"><h2>${gtL("Истории","Stories")}</h2>${G.stories.map(s=>ext(s.url,`<span>${safe(s.disclosure||gtL('Редакция',"From the editors"))}</span> ${safe(s.title)}`,s.disclosure?'sponsor':'compact')).join('')}</section>`:''}`
 }
 function about(){
- return heading(G.title,'О гиде')+`<div class="article prose">
- <a class="textlink" lang="en" hreflang="en" href="https://gastrotimes.ru/en/about/">Read about Gastro Times in English</a>
- <p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p>
- <h2>Газета Gastro Times</h2><p>${link('paper','Официальный канал','textlink')} можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.</p>
- <p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.</p>
- <h2>Как собран гид</h2><p>Изучаем меню, сайты ресторанов, карты, гастрономические издания и отзывы. У каждого города свой список. В карточках с галереей можно рассмотреть блюда и интерьер, а под фотографией открыть её источник. Перед поездкой проверьте часы работы по ссылке на заведение.</p>
- <h2>Чеки и адреса</h2><p>Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Когда данных мало, чек пропускаем. Для кофеен это может быть кофе и десерт, для гастротеатра — стоимость программы. Сезонные позиции, цены и часы работы лучше сверить перед поездкой. Метки указывают на здание или комплекс. В маршрутах указаны расстояния по прямой.</p>
- <p>Последняя сверка по открытым источникам · ${niceDate(G.updated)}</p>
- <h2>Источники по городам</h2>${cities.map(c=>`<details><summary>${c.name}</summary>${places.filter(p=>p.city===c.key).map(p=>`<details><summary>${safe(p.name)}</summary>${sourceList(p)}</details>`).join('')}</details>`).join('')}
- <h2>Ваши отметки</h2><p>${Account.banner()} Можно пользоваться гидом и без регистрации.</p><h2>Рядом со мной</h2><p>Нажмите «Моя геопозиция» или укажите точку на карте. Гид считает расстояния по прямой. Путь пешком может быть длиннее. Кнопка «Проверить точку» показывает на карте, где вас определил браузер. Если точка ошибочная, поставьте метку в нужном месте. Гид запоминает выбранный город в этом браузере. Координаты в профиль не передаются. Кнопка «Сбросить выбор» удаляет сохранённый город.</p></div>`
+ return heading(G.title,gtL('О гиде',"About the guide"))+`<div class="article prose">
+ ${GTEN?'':'<a class="textlink" lang="en" hreflang="en" href="https://gastrotimes.ru/en/about/">Read about Gastro Times in English</a>'}
+ <p>Gastro Times ${gtL("(«Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.","is a guide to restaurants, cafés and bakeries. Find a place, decide what to order and plan a route through the city.")}</p>
+ <h2>${gtL("Газета Gastro Times","Gastro Times Journal")}</h2><p>${link('paper',gtL('Официальный канал',"Official channel"),'textlink')} ${gtL("можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.","is free to read without an account. Sign in to like a post or leave a comment.")}</p>
+ <p>${gtL("В гиде","The guide covers")} ${count(places.length)}${gtL(". Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.",". We choose places for their menus and the stories they tell about the city. A tiny doughnut shop gets as much attention as a restaurant with a long tasting menu.")}</p>
+ <h2>${gtL("Как собран гид","How we choose places")}</h2><p>${gtL("Изучаем меню, сайты ресторанов, карты, гастрономические издания и отзывы. У каждого города свой список. В карточках с галереей можно рассмотреть блюда и интерьер, а под фотографией открыть её источник. Перед поездкой проверьте часы работы по ссылке на заведение.","We study menus, restaurant websites, maps, food publications and reviews. Each city has its own list. Where a gallery is available, you can browse photos of the food and interior and follow the source link under each image. Check the venue’s hours before your trip.")}</p>
+ <h2>${gtL("Чеки и адреса","Prices and addresses")}</h2><p>${gtL("Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Когда данных мало, чек пропускаем. Для кофеен это может быть кофе и десерт, для гастротеатра — стоимость программы. Сезонные позиции, цены и часы работы лучше сверить перед поездкой. Метки указывают на здание или комплекс. В маршрутах указаны расстояния по прямой.","The average bill per person is in local currency. We use the midpoint or lower end of a published range, or the cost of a typical order. Where information is scarce, we leave the price out. A café estimate might cover coffee and dessert. At a dinner show it may cover the whole programme. Check seasonal dishes, prices and opening hours before you visit. Pins indicate buildings or complexes. Route distances are measured in a straight line.")}</p>
+ <p>${gtL("Последняя сверка по открытым источникам ·","Last checked against public sources ·")} ${niceDate(G.updated)}</p>
+ <h2>${gtL("Источники по городам","Sources by city")}</h2>${cities.map(c=>`<details><summary>${c.name}</summary>${places.filter(p=>p.city===c.key).map(p=>`<details><summary>${safe(p.name)}</summary>${sourceList(p)}</details>`).join('')}</details>`).join('')}
+ <h2>${gtL("Ваши отметки","Your saved places")}</h2><p>${Account.banner()} ${gtL("Можно пользоваться гидом и без регистрации.","You can use the guide without an account.")}</p><h2>${gtL("Рядом со мной","Near me")}</h2><p>${gtL("Нажмите «Моя геопозиция» или укажите точку на карте. Гид считает расстояния по прямой. Путь пешком может быть длиннее. Кнопка «Проверить точку» показывает на карте, где вас определил браузер. Если точка ошибочная, поставьте метку в нужном месте. Гид запоминает выбранный город в этом браузере. Координаты в профиль не передаются. Кнопка «Сбросить выбор» удаляет сохранённый город.","Tap “My location” or choose a point on the map. The guide measures straight-line distances, so your walk may be longer. Tap “Check location” to see the position your browser reported. If it’s off, move the pin. This browser remembers your chosen city. Coordinates are never sent to your profile. Tap “Reset selection” to forget the city.")}</p></div>`
 }
 function sourceList(p){
- return `<p>Проверено ${niceDate(p.checked)}</p><ol class="sources">${p.sources.map(url=>`<li>${ext(url,safe(new URL(url).hostname.replace(/^www\./,'')))}</li>`).join('')}</ol>`
+ return `<p>${gtL("Проверено","Checked")} ${niceDate(p.checked)}</p><ol class="sources">${p.sources.map(url=>`<li>${ext(url,safe(new URL(url).hostname.replace(/^www\./,'')))}</li>`).join('')}</ol>`
 }
 function detail(p){
  const city=cityOf(p.city),book=G.booking[p.id];
  const mapUrl=p.mapUrl||`https://yandex.ru/maps/?ll=${p.lng},${p.lat}&z=17&pt=${p.lng},${p.lat},pm2rdm`;
  return `<nav class="crumbs">${link('city/'+p.city,city.name)} / ${link('category/'+p.cat,categories[p.cat],'',{city:p.city})}</nav>
  <article class="detail"><div class="opening"><div class="eyebrow">${safe(p.note)}</div><h1>${safe(p.name)}</h1>
- <div class="info">${safe(p.cuisine)} · ${bill(p)}${p.price?' на человека':''}</div>${p.price?'<small>Ориентировочный чек без алкоголя</small>':''}
+ <div class="info">${safe(p.cuisine)} · ${bill(p)}${p.price?gtL(' на человека'," per person"):''}</div>${p.price?gtL('<small>Ориентировочный чек без алкоголя</small>',"<small>Estimated bill excluding alcohol</small>"):''}
  <p>${icon('pin',18)} ${safe(p.address)}</p>
- <div class="row">${saveBtn(p,true)}${btn('visit',icon('visit')+'<span>Уже был здесь</span>','btn',p.id)}${btn('share',icon('share'),'ico','place/'+p.id,'Поделиться')}</div></div>
- <figure>${venuePicture(p,false)}<figcaption>Акварель · Gastro Times</figcaption></figure>
+ <div class="row">${saveBtn(p,true)}${btn('visit',icon('visit')+gtL('<span>Уже был здесь</span>',"<span>I’ve been here</span>"),'btn',p.id)}${btn('share',icon('share'),'ico','place/'+p.id,gtL('Поделиться',"Share"))}</div></div>
+ <figure>${venuePicture(p,false)}<figcaption>${gtL("Карандаш и акварель ·","Pencil and watercolour ·")} Gastro Times</figcaption></figure>
  <div id="venue-photos"></div>
  <div class="article"><p class="lead">${safe(p.review)}</p>
- <dl>${[['Зачем идти',p.reason],['Что попробовать',p.dish],['Когда идти',p.occasions.map(n=>occasions[n]).join(' · ')],['Особенности',p.features.join(' · ')]].filter(([k,v])=>k!=='Зачем идти'||normalize(v)!==normalize(p.dish)).map(([k,v])=>`<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')}</dl>
+ <dl>${[[gtL('Зачем идти',"Why go"),p.reason],[gtL('Что попробовать',"What to try"),p.dish],[gtL('Когда идти',"When to go"),p.occasions.map(n=>occasions[n]).join(' · ')],[gtL('Особенности',"Features"),p.features.join(' · ')]].filter(([k,v])=>k!==gtL('Зачем идти',"Why go")||normalize(v)!==normalize(p.dish)).map(([k,v])=>`<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')}</dl>
  ${p.uncertain?`<p class="aside">${safe(p.uncertain)}</p>`:''}
  </div>
- <aside>${ext(p.site, (p.site.includes('://t.me/')||p.site.includes('yandex.'))?'Страница заведения':'Сайт или меню','btn primary')}${link('map/'+p.city,icon('map')+'На карте гида','btn',{pin:p.id})}${ext(mapUrl,'Яндекс Карты','btn')}${book?ext(book.url,safe(book.disclosure)+' · Забронировать','sponsor'):''}</aside></article>${Reviews.container(p)}${nearbySection(p)}`
+ <aside>${ext(p.site, (p.site.includes('://t.me/')||p.site.includes('yandex.'))?gtL('Страница заведения',"Venue page"):gtL('Сайт или меню',"Website or menu"),'btn primary')}${link('map/'+p.city,icon('map')+gtL('На карте гида',"Guide map"),'btn',{pin:p.id})}${ext(mapUrl,gtL('Яндекс Карты',"Yandex Maps"),'btn')}${book?ext(book.url,safe(book.disclosure)+gtL(' · Забронировать'," · Book a table"),'sponsor'):''}</aside></article>${Reviews.container(p)}${nearbySection(p)}`
 }

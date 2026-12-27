@@ -28,13 +28,18 @@ function loadPaper(){
 function compile(output){
   const guide=data('config'),places=data('data/places'),editorial=data('data/editorial'),photos=data('data/photos');
   assert(guide.cities.length<=70,'Guide limit exceeded (70 cities)');
+  assert(places.length>=2500,'Guide requires at least 2500 venues');
   assert(places.length<=5000,'Guide limit exceeded (5000 venues)');
+  const major=new Set('moscow petersburg almaty minsk novosibirsk ekaterinburg kazan krasnoyarsk nizhny chelyabinsk ufa krasnodar samara rostov yerevan omsk voronezh perm volgograd dushanbe shymkent tbilisi baku tashkent astana bishkek'.split(' '));
+  const en=JSON.parse(read('js/data/english.js').replace(/^window\.GTEnglish\s*=\s*/,'').replace(/;\s*$/,''));
   assert.equal(new Set(places.map(p=>p.id)).size,places.length,'Duplicate venue ID');
   assert.equal(new Set(guide.cities.map(c=>c.key)).size,guide.cities.length,'Duplicate city ID');
   const cityIds=new Set(guide.cities.map(c=>c.key));
   const active=new Map(places.map(p=>[p.id,p.city]));
   for(const p of places){
     assert(cityIds.has(p.city),'Unknown city for '+p.id);
+    const translated=en.places[p.id];
+    assert(translated&&['name','address','dish','cuisine','reason','review','note'].every(k=>translated[k]?.trim())&&Array.isArray(translated.features),'Missing English venue data for '+p.id);
     assert(fs.existsSync(path.join(root,'assets','venues',p.id+'.webp')),'Missing cover for '+p.id);
   }
   for(const r of editorial.routes)for(const id of r.days.flat()){
@@ -43,7 +48,8 @@ function compile(output){
   for(const id of Object.values(editorial.selections).flat())assert(active.has(id),'Unknown venue in selection '+id);
   for(const city of guide.cities){
     const n=places.filter(p=>p.city===city.key).length;
-    assert(n>0&&n<=100,'Check venue count for '+city.key);
+    assert(n>=(major.has(city.key)?50:20)&&n<=100,'Check venue count for '+city.key);
+    assert(en.cities[city.key]?.name&&en.cities[city.key]?.text,'Missing English city data for '+city.key);
     assert(fs.existsSync(path.join(root,'assets',city.art+'.webp')),'Missing illustration for '+city.key);
   }
   const cloudBase=read('js/cloud-settings.js').match(/"base"\s*:\s*"(https:\/\/[a-z0-9.-]+)"/i)?.[1];
@@ -98,7 +104,7 @@ function compile(output){
     const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext(p.mapUrl||'https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm','Яндекс Карты','btn'):'';
     const aside=`<aside>${ext(p.site,'Страница заведения','btn primary')}${map}${link('city/'+c.key,'Все места '+c.in,'btn')}${link('routes/'+c.key,'Маршруты '+c.in,'btn')}</aside>`;
     const gallery=photosOf(p);
-    return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Акварель · '+p.name,'venue-art',false)}<figcaption>Акварель · Gastro Times</figcaption></figure>${article}${aside}</article>`+
+    return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Карандаш и акварель · '+p.name,'venue-art',false)}<figcaption>Карандаш и акварель · Gastro Times</figcaption></figure>${article}${aside}</article>`+
       (gallery?`<section class="section">${section('Фотографии')}<div class="cards">${gallery}</div></section>`:'');
   }
   function home(){

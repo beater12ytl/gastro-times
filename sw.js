@@ -1,7 +1,7 @@
 'use strict';
 const appRoot = new URL('./',self.registration.scope);
 const prefix = 'gastro-times:'+appRoot.pathname+':';
-const shell=prefix+'shell-v4a',images=prefix+'images-v3';
+const shell=prefix+'shell-v4a',images=prefix+'images-v4';
 const local=path=>new URL(path,appRoot).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(shell);
@@ -37,7 +37,7 @@ async function asset(request){
  const saved=await media.match(request);
  if(saved)return saved;
  try{
-   const file=await fetch(request);
+   const file=await fetch(request,{cache:'no-cache'});
    if(file.ok && file.type==='basic'){
      try{
        await media.put(request,file.clone());

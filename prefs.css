@@ -1,0 +1,90 @@
+/* Settings controls follow the guide's ink, paper and type choices. */
+.foot .gt-prefs-link:hover{color:var(--red)}
+.phone .gt-prefs-link{display:flex;width:100%;justify-content:start;padding:11px 0;min-height:44px}
+@media(min-width:1271px) and (max-width:1370px){
+  .mast nav{gap:26px}
+  .mast .utilities{gap:8px}
+}
+@media(max-width:950px){.mast .gt-prefs-link{display:none}}
+dialog.gt-prefs{width:min(94vw,465px);padding:32px}
+.prefs-sheet h2{margin:10px 0 25px;font-size:clamp(2.1rem,7vw,2.7rem)}
+.prefs-sheet fieldset{padding:0;margin:20px 0 0;border:none;min-width:0}
+.prefs-sheet legend{margin:0 0 9px;padding:0;font-size:.95rem;font-weight:bold}
+.prefs-sheet fieldset>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.prefs-sheet label{position:relative;cursor:pointer}
+.prefs-sheet input{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:pointer;opacity:0}
+.prefs-sheet input+span{display:flex;align-items:center;gap:8px;min-height:51px;border:1px solid var(--line);border-radius:4px;padding:10px 12px;color:var(--ink);background:var(--sheet) var(--noise);font-size:.96rem}
+.prefs-sheet input+span b{font-size:.8rem;letter-spacing:.03em}
+.prefs-sheet input+span svg:last-child{margin-left:auto;visibility:hidden}
+.prefs-sheet input:hover+span{border-color:var(--red)}
+.prefs-sheet input:checked+span{color:var(--red);border-color:currentColor;box-shadow:inset 0 0 0 .5px;background-color:#9c31260c}
+.prefs-sheet input:checked+span svg:last-child{visibility:visible}
+.prefs-sheet input:focus-visible+span{outline:2px solid var(--red);outline-offset:3px}
+.prefs-sheet .btn{width:100%;margin-top:27px}
+@media(max-width:470px){
+  dialog.gt-prefs{padding:27px 19px 21px}
+  .prefs-sheet fieldset>div{gap:8px}
+  .prefs-sheet input+span{font-size:.91rem;gap:6px;padding:10px 8px}
+}
+@media(max-width:355px){
+  .prefs-sheet input+span{font-size:.86rem;gap:4px;padding:9px 5px}
+  .prefs-sheet input+span svg{width:16px}
+}
+
+/* Dark paper. Keep the warm tint and texture of the original stock. */
+:root[data-theme=dark]{
+  --paper:#1d1b19;--sheet:#282522;--ink:#f4ead9;--muted:#c8bdae;
+  --red:#f59982;--deep:#ffc1ab;--line:#574f46;--olive:#becb9d;
+  --edge:#74685c;--raised:#38312b;--shadow:0 4px 12px #100c0955;
+}
+[data-theme=dark] :is(.brand,.scene,img){mix-blend-mode:normal}
+[data-theme=dark] :is(.brand img,.pp-channel img){filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+/* Only white-backed sketches use light ink. Photos and avatars retain their original colours. */
+[data-theme=dark] :is(.scene img,.sketch img,.collections img,.venue-art,.city-cover img,.passports article>img,.empty img,.picking img,.geo-sketch){
+  filter:invert(1) hue-rotate(180deg) saturate(.72) sepia(.18);
+  mix-blend-mode:screen;
+}
+[data-theme=dark] .btn.primary,[data-theme=dark] .badge:not(:empty){border-color:var(--red);color:var(--paper)}
+[data-theme=dark] .hero .btn:not(.primary){border-color:var(--edge)}
+[data-theme=dark] .btn:not(.primary):is(:hover,.active,[aria-pressed=true]){
+  border-color:var(--red);background-color:#f5998214;
+}
+[data-theme=dark] .prefs-sheet input:checked+span{background-color:#f5998214}
+[data-theme=dark] .section-head .textlink{border-color:var(--red)}
+[data-theme=dark] :is(.postcard,.entry,.passports article,.city-menu>div){border-color:var(--line);box-shadow:var(--shadow)}
+[data-theme=dark] .postcard:before{background-color:#b9a7849c}
+[data-theme=dark] :is(.aside,.sponsor,.stamps a:hover,.rv-initial){background-color:var(--raised)}
+[data-theme=dark] :is(.stamps a,.geo-radii .btn,.city-jump select){border-color:var(--edge)}
+[data-theme=dark] dialog:not(.album-full,.pp-photos,.pp-reels){border-color:var(--line);box-shadow:0 12px 70px #0006}
+[data-theme=dark] dialog::backdrop,[data-theme=dark] dialog.album::backdrop{background:rgb(6 5 4/.7)}
+[data-theme=dark] :is(.searchbar,.field select,dialog input[readonly],.pp-modal input[type=text],.pp-modal textarea),
+[data-theme=dark] #gt-auth input:not([type=checkbox]),[data-theme=dark] #gt-review-form textarea{background-color:var(--sheet);border-color:var(--edge)}
+[data-theme=dark] :is(input,textarea)::placeholder{color:var(--muted)}
+[data-theme=dark] input{accent-color:var(--red)}
+[data-theme=dark] .award-preview{box-shadow:2px 3px 0 var(--line)}
+[data-theme=dark] .award-card{background-color:var(--paper)}
+[data-theme=dark] .award-card.earned{background-color:var(--sheet);border-color:var(--edge);box-shadow:var(--shadow)}
+[data-theme=dark] .award-card.earned:before{border-color:var(--line)}
+[data-theme=dark] .award-seal.ink-1.won{color:#abd19e}
+[data-theme=dark] .award-seal.ink-2.won{color:#edb977}
+[data-theme=dark] .award-seal.ink-3.won{color:#93cadf}
+[data-theme=dark] .award-seal.ink-4.won{color:#e9a1bd}
+[data-theme=dark] .award-progress progress{background:var(--line)}
+[data-theme=dark] .award-progress progress::-webkit-progress-bar{background:var(--line)}
+[data-theme=dark] :is(.rv-score,.gold) .star{color:#edb977;fill:#edb977}
+[data-theme=dark] .pvmap{--pvm-red:var(--red);--pvm-paper:var(--sheet);--pvm-ink:var(--ink);--pvm-rule:var(--edge)}
+[data-theme=dark] .pvmap .pvmap-stage,[data-theme=dark] #geo-map .pvmap-stage{background-color:var(--paper)}
+[data-theme=dark] .pvmap .pvmap-tiles{filter:invert(1) hue-rotate(180deg) brightness(1.12) saturate(.72)}
+[data-theme=dark] .pvmap :is(.pvmap-status,.pvmap-attrib,.pvmap-scale){background:var(--sheet)}
+[data-theme=dark] .pvmap :is(.pvmap-tools button:hover:not(:disabled),.pvmap-x:hover,.pvmap-row:hover){background:var(--raised)}
+[data-theme=dark] .pvmap .pvmap-panel{border-color:var(--edge);box-shadow:var(--shadow)}
+[data-theme=dark] .pvmap :is(.pvmap-meta,.pvmap-coords,.pvmap-rowcost){color:var(--muted)}
+[data-theme=dark] .pvmap .pvmap-read:hover{background:var(--deep)}
+[data-theme=dark] .btn.photo-call{background-color:#f5998212}
+[data-theme=dark] .photo-call span{border-color:var(--line)}
+[data-theme=dark] .photo-print{background-color:var(--raised);box-shadow:var(--shadow)}
+[data-theme=dark] :is(.photo-print.pending,.album-stage.loading){
+  background-image:linear-gradient(105deg,var(--sheet) 25%,var(--raised) 45%,var(--sheet) 65%);
+}
+[data-theme=dark] .album-stage{background-color:#151311}
+[data-theme=dark] .album-arrow{border-color:var(--line)}

@@ -1,5 +1,8 @@
 'use strict';
 const Paper=(()=>{
+  // Static rendering imports these parsers from Node, where the locale is Russian.
+  const english=globalThis.GTEN??(globalThis.GTPrefs?.lang==='en');
+  const t=(ru,en)=>english?en:ru;
   // Only a final, separate paragraph of one or two known guide URLs is navigation.
   // Keep the original body for the editor and snapshots, including any unrecognised text.
   function splitBody(value,places,routes,categories){
@@ -17,7 +20,7 @@ const Paper=(()=>{
         type==='route'?routes.find(r=>r.id===id)?.title:/^[1-9]\d*$/.test(id)&&categories[id];
       if(!name)return plain;
       const path=type+'/'+id;
-      const prefix=type==='place'?'Открыть в гиде':type==='route'?'Открыть маршрут':'Открыть категорию';
+      const prefix=type==='place'?t('Открыть в гиде','View in guide'):type==='route'?t('Открыть маршрут','View route'):t('Открыть категорию','View category');
       if(!links.some(l=>l.path===path))links.push({path,label:prefix+' · '+name});
     }
     return {text:body.slice(0,at).replace(/\n+$/,''),links};
@@ -41,16 +44,18 @@ const Paper=(()=>{
       const parts=caption.match(/^(.+?[.!?…])\s+(.+)$/u);
       if(parts){caption=parts[1];credit=parts[2]}
     }
-    const alt=caption||String(fallback||'').replace(urls,'').trim()||'Фотография';
+    if(english)credit=credit.replace(/^Фото (.+?), Яндекс Карты\.?$/u,'Photo by $1 on Yandex Maps.')
+      .replace('Уменьшено, WebP.','Resized and converted to WebP.');
+    const alt=caption||String(fallback||'').replace(urls,'').trim()||t('Фотография','Photo');
     return {caption,alt,credit,original,license,licenseUrl};
   }
   function photoMarkup(photo,escape){
     const {caption,credit,original,license,licenseUrl}=photo;
     const links=[];
-    if(original)links.push(`<a href="${escape(original)}" target="_blank" rel="noopener noreferrer">Оригинал</a>`);
+    if(original)links.push(`<a href="${escape(original)}" target="_blank" rel="noopener noreferrer">${t('Оригинал','Original')}</a>`);
     if(licenseUrl)links.push(`<a href="${escape(licenseUrl)}" target="_blank" rel="license noopener noreferrer">${escape(license)}</a>`);
     const info=[escape(credit),links.join(' · ')].filter(Boolean).join(' ');
-    return escape(caption)+(info?'<details class="pp-source"><summary>Об источнике</summary><div>'+info+'</div></details>':'');
+    return escape(caption)+(info?`<details class="pp-source"><summary>${t('Об источнике','Photo credits')}</summary><div>`+info+'</div></details>':'');
   }
   // The static generator uses the same parser. The Android app does not load seo.js.
   if(typeof module==='object'&&module.exports){module.exports={splitBody,parsePhoto,photoMarkup};return}
@@ -68,51 +73,69 @@ const Paper=(()=>{
   const glyph=(name,n=20)=>marks[name]?`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="${n}" height="${n}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${marks[name]}</svg>`:icon(name,n);
   const action=(key,content,cl='',attrs='')=>`<button type="button" class="${cl}" data-paper="${key}" ${attrs}>${content}</button>`;
   const compact=(key,img,label,extra='')=>action(key,glyph(img),'pp-icon',`aria-label="${label}" title="${label}" ${extra}`);
-  const closeButton=compact('close','close','Закрыть','data-paper-close');
+  const closeButton=compact('close','close',t('Закрыть','Close'),'data-paper-close');
   const currentUser=()=>Account.logged()&&Account.authorName();
+  const locale=globalThis.GTLocale||t('ru-RU','en-GB');
   const timestamp=value=>{
     const d=new Date(value);
-    return Number.isNaN(+d)?'':`<time datetime="${d.toISOString()}">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${d.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})}</time>`;
+    return Number.isNaN(+d)?'':`<time datetime="${d.toISOString()}">${d.toLocaleDateString(locale,{day:'numeric',month:'long',year:'numeric'})} · ${d.toLocaleTimeString(locale,{hour:'2-digit',minute:'2-digit'})}</time>`;
   };
   const count=n=>Math.max(0,Number(n)||0);
   const bodyOf=p=>splitBody(p.body,places,routes,categories);
+  // Keep the originals in the store, including raw captions and links. Only
+  // localize a copy for readers, and never apply an old translation to an edit.
+  function forReader(post){
+    const edition=english&&window.GTPaperEnglish?.[post.id];
+    if(!edition||edition.changed!==post.changed||edition.captions.length!==post.media?.length)return post;
+    const links=bodyOf(post).links.map(item=>'https://gastrotimes.ru/'+item.path+'/');
+    const body=edition.paragraphs.join('\n\n')+(links.length?'\n\n'+links.join('\n'):'');
+    const media=post.media.map((item,index)=>{
+      const translated=edition.captions[index];
+      if(item.type==='video')return {...item,caption:translated};
+      const source=item.caption||'',description=parsePhoto(source,'').caption;
+      // Replace the descriptive sentence only. The byline, licence and source
+      // URL must follow the photo into the gallery and the page metadata.
+      return {...item,caption:description?source.replace(description,()=>translated):translated};
+    });
+    return {...post,title:edition.title,body,media};
+  }
   const guideLinks=links=>links.length?'<div class="pp-guide-links">'+links.map(l=>link(l.path,safe(l.label))).join('')+'</div>':'';
   const isVideo=p=>p.media?.[0]?.type==='video';
   const postPath=p=>'paper/'+p.id;
-  const postTitle=p=>p.title||window.GTSeo?.forPath?.(postPath(p),p)?.name||(isVideo(p)?'Видео Gastro Times':'Публикация Gastro Times');
+  const postTitle=p=>p.title||window.GTSeo?.forPath?.(postPath(p),p)?.name||(isVideo(p)?t('Видео Gastro Times','Gastro Times video'):t('Публикация Gastro Times','Gastro Times article'));
   const mediaURL=m=>/^[a-f0-9]{32}\.(jpg|webp|png|mp4|webm)$/.test(m.key)?window.GT_CLOUD.base+'/storage/v1/object/public/paper-media/'+m.key:'';
   const request=(op,data={})=>{
-    if(!window.GTCloud)throw Error('Для загрузки газеты нужно подключение к интернету.');
+    if(!window.GTCloud)throw Error(t('Для загрузки газеты нужно подключение к интернету.','Connect to the internet to read the Journal.'));
     return window.GTCloud.request('paper',{op,...data});
   };
-  const problem=e=>e?.status===403?'Недостаточно прав для этого действия.':e?.status===401?'Сеанс завершён. Войдите в профиль снова.':e?.message||'Проверьте соединение и попробуйте ещё раз.';
-  const editControls=()=>`<div class="pp-admin">${compact('edit','pen','Изменить публикацию')}${compact('delete','trash','Удалить публикацию')}</div>`;
+  const problem=e=>e?.status===403?t('Недостаточно прав для этого действия.','You don’t have permission to do that.'):e?.status===401?t('Сеанс завершён. Войдите в профиль снова.','Your session expired. Please sign in again.'):e?.message||t('Проверьте соединение и попробуйте ещё раз.','Check your connection and try again.');
+  const editControls=()=>`<div class="pp-admin">${compact('edit','pen',t('Изменить публикацию','Edit post'))}${compact('delete','trash',t('Удалить публикацию','Delete post'))}</div>`;
   const actions=(p,readOnly=false)=>`<div class="pp-actions">
-    ${readOnly?'':action('like',glyph('heart',21)+'<span>'+count(p.likes)+'</span>','pp-like',`aria-pressed="${!!p.liked}" aria-label="Нравится · ${count(p.likes)}"`)}
-    ${readOnly?'':action('comments',glyph('review',21)+'<span>'+count(p.comments)+'</span>','pp-comment',`aria-label="Комментарии · ${count(p.comments)}"`)}
-    ${action('share',glyph('share',20)+'<span>Поделиться</span>','pp-share','aria-label="Поделиться" title="Поделиться"')}
+    ${readOnly?'':action('like',glyph('heart',21)+'<span>'+count(p.likes)+'</span>','pp-like',`aria-pressed="${!!p.liked}" aria-label="${t('Нравится','Like')} · ${count(p.likes)}"`)}
+    ${readOnly?'':action('comments',glyph('review',21)+'<span>'+count(p.comments)+'</span>','pp-comment',`aria-label="${t('Комментарии','Comments')} · ${count(p.comments)}"`)}
+    ${action('share',glyph('share',20)+`<span>${t('Поделиться','Share')}</span>`,'pp-share',`aria-label="${t('Поделиться','Share')}" title="${t('Поделиться','Share')}"`)}
   </div>`;
   const channel=`<div class="pp-channel"><img src="assets/brand/gt.webp" alt="" width="44" height="42">
-    <div><strong>Gastro Times ${glyph('seal',18)}</strong><small>Официальный канал</small></div>
+    <div><strong>Gastro Times ${glyph('seal',18)}</strong><small>${t('Официальный канал','Official channel')}</small></div>
   </div>`;
-  const placeholder='<h1 id="paper-title" class="sr">Публикация Gastro Times</h1>';
+  const placeholder=`<h1 id="paper-title" class="sr">${t('Публикация Gastro Times','Gastro Times article')}</h1>`;
   function page(path='paper'){
     if(path!=='paper')return `<section class="pp pp-single" aria-labelledby="paper-title">
-      <div class="pp-heading">${link('paper',glyph('prev',17)+'К ленте газеты','textlink pp-back')}${channel}</div>
+      <div class="pp-heading">${link('paper',glyph('prev',17)+t('К ленте газеты','Back to the Journal'),'textlink pp-back')}${channel}</div>
       <div class="pp-feed">${placeholder}</div>
-      <div class="pp-foot" role="status">Загружаем публикацию…</div>
+      <div class="pp-foot" role="status">${t('Загружаем публикацию…','Loading article…')}</div>
     </section>`;
     return `<section class="pp" aria-labelledby="paper-title">
       <div class="pp-heading">
-        <h1 id="paper-title">Газета</h1>
+        <h1 id="paper-title">${t('Газета','Journal')}</h1>
         ${channel}
       </div>
       <div class="pp-tools">
-       <div role="group" aria-label="Публикации">${action('all','Лента','','aria-pressed="true"')}${action('videos',glyph('video',18)+'Видео','','aria-pressed="false"')}</div>
-       ${action('new',glyph('pen',17)+'Написать','pp-write','hidden')}
-       <span class="pp-follow">${glyph('check',16)} Вы подписаны</span>
+       <div role="group" aria-label="${t('Публикации','Posts')}">${action('all',t('Лента','Feed'),'','aria-pressed="true"')}${action('videos',glyph('video',18)+t('Видео','Videos'),'','aria-pressed="false"')}</div>
+       ${action('new',glyph('pen',17)+t('Написать','Write'),'pp-write','hidden')}
+       <span class="pp-follow">${glyph('check',16)} ${t('Вы подписаны','Following')}</span>
       </div>
-      <div class="pp-feed"></div><div class="pp-foot" role="status">Загружаем публикации…</div>
+      <div class="pp-feed"></div><div class="pp-foot" role="status">${t('Загружаем публикации…','Loading posts…')}</div>
     </section>`;
   }
   function article(p,owner,single=false,readOnly=false){
@@ -126,12 +149,12 @@ const Paper=(()=>{
       const video=blocks[0];
       const src=safe(mediaURL(video));
       const player=readOnly?`<video class="pp-play" controls playsinline preload="metadata" src="${src}"></video>`:
-        action('watch',`<video muted playsinline preload="metadata" src="${src}#t=0.1"></video><b>${glyph('play',26)}</b>`,'pp-play','aria-label="Смотреть видео"');
+        action('watch',`<video muted playsinline preload="metadata" src="${src}#t=0.1"></video><b>${glyph('play',26)}</b>`,'pp-play',`aria-label="${t('Смотреть видео','Play video')}"`);
       media=`<figure class="pp-movie">${player}${video.caption?'<figcaption>'+safe(video.caption)+'</figcaption>':''}</figure>`;
     }else if(blocks.length){
-      const photos=blocks.map((m,i)=>parsePhoto(m.caption,p.title||'Фотография '+(i+1)));
+      const photos=blocks.map((m,i)=>parsePhoto(m.caption,p.title||t('Фотография ','Photo ')+(i+1)));
       media=`<div class="pp-gallery pp-gallery-${blocks.length}">${blocks.map((m,i)=>
-        action('photo',`<img loading="lazy" decoding="async" src="${safe(mediaURL(m))}" alt="${safe(photos[i].alt)}">`,'',`data-index="${i}" aria-label="Открыть фотографию ${i+1}"`)
+        action('photo',`<img loading="lazy" decoding="async" src="${safe(mediaURL(m))}" alt="${safe(photos[i].alt)}">`,'',`data-index="${i}" aria-label="${t('Открыть фотографию','Open photo')} ${i+1}"`)
       ).join('')}</div>`;
       const captions=photos.map((photo,i)=>{
         const content=photoMarkup(photo,safe);
@@ -143,7 +166,7 @@ const Paper=(()=>{
       <div class="pp-byline">${single?date:link(postPath(p),date,'pp-link')}${owner?editControls():''}</div>
       ${title}
       ${text?'<div class="pp-copy'+(long?' pp-fold':'')+'">'+safe(text)+'</div>':''}
-      ${long?action('expand','Читать целиком','textlink','aria-expanded="false"'):''}
+      ${long?action('expand',t('Читать целиком','Read more'),'textlink','aria-expanded="false"'):''}
       ${guideLinks(links)}${media}${actions(p,readOnly)}<div class="pp-note" role="status"></div>
     </article>`;
   }
@@ -194,16 +217,16 @@ const Paper=(()=>{
     }
     function mediaError(e){
       const m=e.target;
-      if(m.tagName==='IMG')m.alt='Не удалось загрузить фото';
+      if(m.tagName==='IMG')m.alt=t('Не удалось загрузить фото','Couldn’t load the photo');
       if(m.tagName==='VIDEO'&&m.closest('.pp-frame')){
         const msg=$('.pp-video-error',m.closest('.pp-frame'));
-        if(msg)msg.textContent='Видео недоступно. Проверьте подключение или выберите другое видео.';
+        if(msg)msg.textContent=t('Видео недоступно. Проверьте подключение или выберите другое видео.','Video unavailable. Check your connection or choose another video.');
       }
     }
     function confirmAction(question,prompt,yes,run){
       const d=overlay('pp-confirm',question,`<div class="pp-top"><h2>${safe(question)}</h2>${closeButton}</div>
        <p>${safe(prompt)}</p><p class="pp-note" role="alert"></p>
-       <div class="row"><button type="button" class="btn primary" data-accept>${safe(yes)}</button>${action('close','Отмена','btn')}</div>`);
+       <div class="row"><button type="button" class="btn primary" data-accept>${safe(yes)}</button>${action('close',t('Отмена','Cancel'),'btn')}</div>`);
       const button=$('[data-accept]',d);
       d.veto=()=>button.disabled;
       button.onclick=async()=>{
@@ -235,28 +258,28 @@ const Paper=(()=>{
         case 'edit':if(p&&owner)composer(p);break;
         case 'delete':
           if(!owner||!p)return;
-          confirmAction('Удалить публикацию?','Исчезнут и все комментарии к ней.','Удалить',async()=>{
+          confirmAction(t('Удалить публикацию?','Delete this post?'),t('Исчезнут и все комментарии к ней.','This will also delete all comments on this post.'),t('Удалить','Delete'),async()=>{
             await request('delete',{id:p.id});
             if(!live())return;
             if(single){
               history.replaceState({scroll:0},'',linkURL('paper'));
-              render();toast('Публикация удалена');return;
+              render();toast(t('Публикация удалена','Post deleted'));return;
             }
             stories.delete(p.id);card.remove();offset=Math.max(0,offset-1);
             if(!feed.childElementCount)load(true);
-            toast('Публикация удалена');
+            toast(t('Публикация удалена','Post deleted'));
           });break;
         case 'expand':{
           const collapsed=$('.pp-copy',card).classList.toggle('pp-fold');
-          button.textContent=collapsed?'Читать целиком':'Свернуть';button.setAttribute('aria-expanded',!collapsed);
+          button.textContent=collapsed?t('Читать целиком','Read more'):t('Свернуть','Show less');button.setAttribute('aria-expanded',!collapsed);
           if(collapsed&&card.getBoundingClientRect().top<0)card.scrollIntoView({block:'start'});
           break;
         }
         case 'like':if(p)like(p,card);break;
         case 'comments':if(p)comments(p);break;
-        case 'share':if(p)sharePost(p);break;
+        case 'share':if(p)sharePost(forReader(p));break;
         case 'watch':if(p)stream(p);break;
-        case 'photo':if(p)gallery(p,+button.dataset.index);break;
+        case 'photo':if(p)gallery(forReader(p),+button.dataset.index);break;
       }
     }
     async function sharePost(p){
@@ -271,10 +294,10 @@ const Paper=(()=>{
         try{await navigator.share({title:postTitle(p),url});return}
         catch(e){if(e?.name==='AbortError'||!live())return}
       }
-      const d=overlay('pp-confirm pp-share-dialog','Поделиться публикацией',`
-        <div class="pp-top"><h2>Поделиться</h2>${closeButton}</div>
-        <label>Ссылка на публикацию<textarea rows="3" readonly spellcheck="false">${safe(url)}</textarea></label>
-        <button type="button" class="btn primary" data-copy>${glyph('copy',18)}Скопировать ссылку</button>
+      const d=overlay('pp-confirm pp-share-dialog',t('Поделиться публикацией','Share this post'),`
+        <div class="pp-top"><h2>${t('Поделиться','Share')}</h2>${closeButton}</div>
+        <label>${t('Ссылка на публикацию','Link to this post')}<textarea rows="3" readonly spellcheck="false">${safe(url)}</textarea></label>
+        <button type="button" class="btn primary" data-copy>${glyph('copy',18)}${t('Скопировать ссылку','Copy link')}</button>
         <p class="pp-progress" role="status"></p>`);
       const field=$('textarea',d),notice=$('[role=status]',d);
       const select=()=>{field.focus();field.select()};
@@ -288,7 +311,7 @@ const Paper=(()=>{
           select();
           try{copied=document.execCommand('copy')}catch{}
         }
-        notice.textContent=copied?'Ссылка скопирована':'Скопируйте выделенную ссылку вручную.';
+        notice.textContent=copied?t('Ссылка скопирована','Link copied'):t('Скопируйте выделенную ссылку вручную.','Copy the selected link manually.');
       };
     }
     // The generated article contains only public fields. Never reuse it once
@@ -307,15 +330,17 @@ const Paper=(()=>{
       const copy=snapshot(missing);
       if(copy){
         stories.set(id,copy);
-        feed.innerHTML=article(copy,false,true,true);
-        foot.innerHTML='<p>Показана сохранённая копия. Для обновления и комментариев нужен интернет.</p>'+action('retry','Повторить','btn');
+        const view=forReader(copy);
+        feed.innerHTML=article(view,false,true,true);
+        if(english)document.title=postTitle(view)+' · '+G.title;
+        foot.innerHTML=`<p>${t('Показана сохранённая копия. Для обновления и комментариев нужен интернет.','You’re reading a saved copy. Connect to the internet for updates and comments.')}</p>`+action('retry',t('Повторить','Try again'),'btn');
         restoreScroll();return;
       }
-      const title=missing?'Публикация не найдена':'Не удалось открыть публикацию';
+      const title=missing?t('Публикация не найдена','Post not found'):t('Не удалось открыть публикацию','Couldn’t open this post');
       feed.innerHTML=`<div class="pp-empty">${glyph('sheet',36)}
         <h1 id="paper-title">${title}</h1>
-        <p>${missing?'Возможно, публикацию удалили или в ссылке есть ошибка.':'Проверьте подключение к интернету и попробуйте ещё раз.'}</p>
-        ${missing?link('paper','Открыть газету','textlink'):action('retry','Повторить','btn')}</div>`;
+        <p>${missing?t('Возможно, публикацию удалили или в ссылке есть ошибка.','The post may have been deleted, or the link may be incorrect.'):t('Проверьте подключение к интернету и попробуйте ещё раз.','Check your internet connection and try again.')}</p>
+        ${missing?link('paper',t('Открыть газету','Open the Journal'),'textlink'):action('retry',t('Повторить','Try again'),'btn')}</div>`;
       foot.textContent='';
       document.title=title+' · '+G.title;
       if(missing)window.GTSeo?.paperPost?.(null);
@@ -323,16 +348,17 @@ const Paper=(()=>{
     function showPost(p){
       snapshot(true);
       stories.set(p.id,p);
-      feed.innerHTML=article(p,owner,true);
+      const view=forReader(p);
+      feed.innerHTML=article(view,owner,true);
       foot.textContent='';
-      document.title=postTitle(p)+' · '+G.title;
-      window.GTSeo?.paperPost?.(p);
+      document.title=postTitle(view)+' · '+G.title;
+      window.GTSeo?.paperPost?.(view);
       restoreScroll();
     }
     async function loadPost(){
       if(!isPaperPost(path))return postError(true);
       feed.innerHTML=placeholder;
-      foot.textContent='Загружаем публикацию…';
+      foot.textContent=t('Загружаем публикацию…','Loading article…');
       let data;
       try{data=await request('get',{id})}
       catch(e){if(live())postError(e.status===404);return}
@@ -344,7 +370,7 @@ const Paper=(()=>{
     async function load(reset){
       const ticket=++listVersion;
       if(reset){offset=0;feed.replaceChildren();stories.clear()}
-      foot.textContent='Загружаем публикации…';
+      foot.textContent=t('Загружаем публикации…','Loading posts…');
       try{
         const data=await request('list',{offset,video:videoOnly});
         if(ticket!==listVersion||!live())return;
@@ -354,18 +380,18 @@ const Paper=(()=>{
         for(const p of data.items){
           if(Array.from(feed.children).some(node=>node.dataset.pid===p.id))continue;
           if(!stories.has(p.id))stories.set(p.id,p);
-          feed.insertAdjacentHTML('beforeend',article(stories.get(p.id),owner));
+          feed.insertAdjacentHTML('beforeend',article(forReader(stories.get(p.id)),owner));
         }
         offset+=data.items.length;
         if(!feed.childElementCount){
           foot.innerHTML=`<div class="pp-empty">${glyph(videoOnly?'video':'sheet',36)}
-            <h2>${videoOnly?'Видео пока нет':'Здесь появятся первые публикации'}</h2>
-            <p>${videoOnly?'В этом разделе будут все видео канала.':owner?'Напишите заметку, добавьте фотографии или видео.':'Вы подписаны на Gastro Times. Новые истории редакции будут появляться в этой ленте.'}</p>
-            ${videoOnly?action('all','Ко всем публикациям','textlink'):owner?action('new','Создать публикацию','btn primary'):link('collections','Подборки редакции','textlink')}</div>`;
-        }else foot.innerHTML=offset<data.total?action('more','Показать ещё','btn'):'';
+            <h2>${videoOnly?t('Видео пока нет','No videos yet'):t('Здесь появятся первые публикации','The first posts will appear here')}</h2>
+            <p>${videoOnly?t('В этом разделе будут все видео канала.','You’ll find all the channel’s videos here.'):owner?t('Напишите заметку, добавьте фотографии или видео.','Write a post, add photos or share a video.'):t('Вы подписаны на Gastro Times. Новые истории редакции будут появляться в этой ленте.','You’re following Gastro Times. New stories from our editors will appear here.')}</p>
+            ${videoOnly?action('all',t('Ко всем публикациям','All posts'),'textlink'):owner?action('new',t('Создать публикацию','Create a post'),'btn primary'):link('collections',t('Подборки редакции','Editors’ picks'),'textlink')}</div>`;
+        }else foot.innerHTML=offset<data.total?action('more',t('Показать ещё','Show more'),'btn'):'';
         restoreScroll();
       }catch(e){
-        if(ticket===listVersion&&live())foot.innerHTML=`<p>${safe(problem(e))}</p>${action('more','Повторить','btn')}`;
+        if(ticket===listVersion&&live())foot.innerHTML=`<p>${safe(problem(e))}</p>${action('more',t('Повторить','Try again'),'btn')}`;
       }
     }
     function updateActions(p){
@@ -380,8 +406,8 @@ const Paper=(()=>{
     }
     async function like(p,card){
       if(!currentUser()){
-        overlay('pp-confirm','Вход',`<div class="pp-top"><h2>Войдите в профиль</h2>${closeButton}</div>
-          <p>После входа можно ставить лайки и оставлять комментарии от своего имени.</p>${action('login','Войти или зарегистрироваться','btn primary')}`);
+        overlay('pp-confirm',t('Вход','Sign in'),`<div class="pp-top"><h2>${t('Войдите в профиль','Sign in to your account')}</h2>${closeButton}</div>
+          <p>${t('После входа можно ставить лайки и оставлять комментарии от своего имени.','Sign in to like posts and comment under your name.')}</p>${action('login',t('Войти или зарегистрироваться','Sign in or create an account'),'btn primary')}`);
         return;
       }
       if(pendingLikes.has(p.id))return;
@@ -397,14 +423,14 @@ const Paper=(()=>{
     }
 
     function gallery(p,start){
-      const d=overlay('pp-photos','Фотографии',`<div class="pp-top"><b aria-live="polite"></b>${closeButton}</div>
-        <div class="pp-photo-stage"><img alt="">${p.media.length>1?compact('prev','prev','Предыдущее фото')+compact('next','next','Следующее фото'):''}</div><div class="pp-caption"></div>`);
+      const d=overlay('pp-photos',t('Фотографии','Photos'),`<div class="pp-top"><b aria-live="polite"></b>${closeButton}</div>
+        <div class="pp-photo-stage"><img alt="">${p.media.length>1?compact('prev','prev',t('Предыдущее фото','Previous photo'))+compact('next','next',t('Следующее фото','Next photo')):''}</div><div class="pp-caption"></div>`);
       let i=start,touch;
       function show(delta){
         i=(i+p.media.length+delta)%p.media.length;
         const m=p.media[i],img=$('img',d);
         $('b',d).textContent=(i+1)+' / '+p.media.length;
-        const photo=parsePhoto(m.caption,p.title||'Фотография '+(i+1));
+        const photo=parsePhoto(m.caption,p.title||t('Фотография ','Photo ')+(i+1));
         $('.pp-caption',d).innerHTML=photoMarkup(photo,safe);
         img.alt=photo.alt;img.src=mediaURL(m);
       }
@@ -423,19 +449,19 @@ const Paper=(()=>{
       show(0);
     }
     function comments(p){
-      const d=overlay('pp-comments','Комментарии',`<div class="pp-top"><h2>Комментарии</h2>${closeButton}</div>
+      const d=overlay('pp-comments',t('Комментарии','Comments'),`<div class="pp-top"><h2>${t('Комментарии','Comments')}</h2>${closeButton}</div>
         <div class="pp-thread"></div><div class="pp-comment-foot" role="status"></div>
-        ${currentUser()?`<form class="pp-reply"><label>От имени <strong>${safe(currentUser())}</strong>
-            <textarea name="body" placeholder="Напишите комментарий" maxlength="1200" rows="3" required></textarea></label>
-            <p class="pp-note" role="alert"></p><button class="btn primary" type="submit">Отправить</button></form>`:
-            `<div class="pp-reply">${action('login','Войти, чтобы комментировать','btn')}</div>`}`);
+        ${currentUser()?`<form class="pp-reply"><label>${t('От имени','Posting as')} <strong>${safe(currentUser())}</strong>
+            <textarea name="body" placeholder="${t('Напишите комментарий','Write a comment')}" maxlength="1200" rows="3" required></textarea></label>
+            <p class="pp-note" role="alert"></p><button class="btn primary" type="submit">${t('Отправить','Send')}</button></form>`:
+            `<div class="pp-reply">${action('login',t('Войти, чтобы комментировать','Sign in to comment'),'btn')}</div>`}`);
       const thread=$('.pp-thread',d),more=$('.pp-comment-foot',d),form=$('form',d);
       let start=0,version=0,posting=false;
       d.veto=()=>posting;
       async function draw(reset){
         const ticket=++version;
         if(reset){start=0;thread.replaceChildren()}
-        more.textContent='Загружаем комментарии…';
+        more.textContent=t('Загружаем комментарии…','Loading comments…');
         try{
           const data=await request('comments',{post:p.id,offset:start});
           if(!d.open||ticket!==version)return;
@@ -443,8 +469,8 @@ const Paper=(()=>{
             const item=document.createElement('article');
             item.innerHTML=`<div class="pp-byline"><div><strong>${safe(row.author)}</strong> ${timestamp(row.created)}</div></div><p>${safe(row.body)}</p>`;
             if(data.owner||row.mine){
-              const line=$('.pp-byline',item);line.insertAdjacentHTML('beforeend',compact('removeComment','trash','Удалить комментарий'));
-              $('button',line).onclick=()=>confirmAction('Удалить комментарий?','Комментарий исчезнет у всех читателей.','Удалить',async()=>{
+              const line=$('.pp-byline',item);line.insertAdjacentHTML('beforeend',compact('removeComment','trash',t('Удалить комментарий','Delete comment')));
+              $('button',line).onclick=()=>confirmAction(t('Удалить комментарий?','Delete this comment?'),t('Комментарий исчезнет у всех читателей.','This will remove the comment for everyone.'),t('Удалить','Delete'),async()=>{
                 await request('deleteComment',{id:row.id});
                 if(!d.open)return;
                 p.comments=count(p.comments-1);updateActions(p);
@@ -456,9 +482,9 @@ const Paper=(()=>{
           }
           p.comments=count(data.total);updateActions(p);
           start+=data.items.length;
-          more.innerHTML=start<data.total?action('moreComments','Ещё комментарии','textlink'):!start?'<p>Пока нет комментариев.</p>':'';
+          more.innerHTML=start<data.total?action('moreComments',t('Ещё комментарии','More comments'),'textlink'):!start?`<p>${t('Пока нет комментариев.','No comments yet.')}</p>`:'';
         }catch(e){
-          if(d.open&&ticket===version)more.innerHTML='<p>'+safe(problem(e))+'</p>'+action('moreComments','Попробовать ещё раз','textlink');
+          if(d.open&&ticket===version)more.innerHTML='<p>'+safe(problem(e))+'</p>'+action('moreComments',t('Попробовать ещё раз','Try again'),'textlink');
         }
       }
       more.onclick=e=>{if(e.target.closest('button'))draw(false)};
@@ -480,9 +506,9 @@ const Paper=(()=>{
       draw(true);
     }
     function stream(first){
-      const d=overlay('pp-reels','Видео Gastro Times',`<div class="pp-film-head"><span>Gastro Times</span>${closeButton}</div>
-        <div class="pp-stream" tabindex="0" aria-label="Листайте видео вверх и вниз"></div>
-        <div class="pp-direction">${compact('up','up','Предыдущее видео')}${compact('down','down','Следующее видео')}</div>
+      const d=overlay('pp-reels',t('Видео Gastro Times','Gastro Times video'),`<div class="pp-film-head"><span>Gastro Times</span>${closeButton}</div>
+        <div class="pp-stream" tabindex="0" aria-label="${t('Листайте видео вверх и вниз','Scroll up or down to switch videos')}"></div>
+        <div class="pp-direction">${compact('up','up',t('Предыдущее видео','Previous video'))}${compact('down','down',t('Следующее видео','Next video'))}</div>
         <p class="pp-film-status" role="status"></p>`);
       const rail=$('.pp-stream',d),notice=$('.pp-film-status',d);
       const up=$('[data-paper="up"]',d),down=$('[data-paper="down"]',d);
@@ -494,12 +520,13 @@ const Paper=(()=>{
         if(!isVideo(p)||ids.has(p.id))return;
         if(!stories.has(p.id))stories.set(p.id,p);
         p=stories.get(p.id);sequence.push(p);ids.add(p.id);
+        p=forReader(p);
         const m=p.media[0];
         const {text,links}=bodyOf(p);
         const node=document.createElement('article');
         node.className='pp-frame';node.dataset.pid=p.id;
-        node.innerHTML=`<div class="pp-player"><video controls playsinline loop muted preload="none" aria-label="${safe(p.title||m.caption||'Видео Gastro Times')}"></video><span class="pp-video-error"></span></div>
-          <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||'К публикации'),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${text?'<p>'+safe(text)+'</p>':''}${guideLinks(links)}</div>
+        node.innerHTML=`<div class="pp-player"><video controls playsinline loop muted preload="none" aria-label="${safe(p.title||m.caption||t('Видео Gastro Times','Gastro Times video'))}"></video><span class="pp-video-error"></span></div>
+          <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||t('К публикации','View post')),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${text?'<p>'+safe(text)+'</p>':''}${guideLinks(links)}</div>
             ${actions(p)}<p class="pp-note" role="alert"></p></div>`;
         rail.append(node);
       }
@@ -515,12 +542,12 @@ const Paper=(()=>{
       function controls(){
         up.disabled=index<=0;
         down.disabled=!retry&&index===sequence.length-1&&fetched>=total;
-        down.title=retry?'Загрузить ещё раз':'Следующее видео';
+        down.title=retry?t('Загрузить ещё раз','Try again'):t('Следующее видео','Next video');
       }
       async function more(){
         if(fetching||fetched>=total)return;
         fetching=true;retry=false;
-        if(index===sequence.length-1)notice.textContent='Загружаем видео…';
+        if(index===sequence.length-1)notice.textContent=t('Загружаем видео…','Loading videos…');
         try{
           const page=await request('list',{video:true,offset:fetched});
           if(!d.open)return;
@@ -529,7 +556,7 @@ const Paper=(()=>{
           for(const p of page.items)append(p);
           notice.textContent='';
         }catch(e){
-          retry=true;notice.textContent='Не удалось загрузить видео. Нажмите ↓ для повтора.';
+          retry=true;notice.textContent=t('Не удалось загрузить видео. Нажмите ↓ для повтора.','Couldn’t load videos. Press ↓ to try again.');
         }finally{fetching=false;controls()}
       }
       function focus(i){
@@ -583,17 +610,17 @@ const Paper=(()=>{
     }
 
     function composer(previous){
-      const sendingLabel=previous?'Сохранить изменения':'Опубликовать';
-      const d=overlay('pp-editor',previous?'Редактирование':'Новая публикация',`<div class="pp-top"><h2>${previous?'Изменить пост':'Новая публикация'}</h2>${closeButton}</div>
-        <form><label>Заголовок <small>по желанию</small>
+      const sendingLabel=previous?t('Сохранить изменения','Save changes'):t('Опубликовать','Publish');
+      const d=overlay('pp-editor',previous?t('Редактирование','Edit post'):t('Новая публикация','New post'),`<div class="pp-top"><h2>${previous?t('Изменить пост','Edit post'):t('Новая публикация','New post')}</h2>${closeButton}</div>
+        <form><label>${t('Заголовок','Title')} <small>${t('по желанию','optional')}</small>
           <input type="text" name="title" maxlength="180" value="${safe(previous?.title)}"></label>
-          <label>Текст<textarea name="body" maxlength="12000" rows="7" placeholder="Напишите заметку или добавьте фото и видео">${safe(previous?.body)}</textarea></label>
+          <label>${t('Текст','Post')}<textarea name="body" maxlength="12000" rows="7" placeholder="${t('Напишите заметку или добавьте фото и видео','Write a post or add photos or a video')}">${safe(previous?.body)}</textarea></label>
           <div class="pp-attachments"></div>
-          <label class="pp-upload">${glyph('camera')}Добавить фото или видео
+          <label class="pp-upload">${glyph('camera')}${t('Добавить фото или видео','Add photos or a video')}
             <input id="paper-upload" class="sr" type="file" multiple accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"></label>
-          <p class="hint">До трёх фотографий или одно видео MP4 или WebM до 40 МБ.</p>
+          <p class="hint">${t('До трёх фотографий или одно видео MP4 или WebM до 40 МБ.','Up to three photos or one MP4 or WebM video up to 40 MB.')}</p>
           <p class="pp-progress" role="status"></p><p class="pp-note" role="alert"></p>
-          <div class="row"><button type="submit" class="btn primary">${sendingLabel}</button>${action('close','Отмена','btn')}</div>
+          <div class="row"><button type="submit" class="btn primary">${sendingLabel}</button>${action('close',t('Отмена','Cancel'),'btn')}</div>
         </form>`);
       const form=$('form',d),notice=$('.pp-note',d),box=$('.pp-attachments',d),picker=$('#paper-upload',d),progress=$('.pp-progress',d);
       let busy=false,dirty=false;
@@ -602,7 +629,7 @@ const Paper=(()=>{
         box.innerHTML=files.map((item,i)=>{
           const url=safe(item.preview||mediaURL(item));
           const thumb=item.type==='video'?`<video muted playsinline preload="metadata" src="${url}#t=0.1"></video>`:`<img src="${url}" alt="">`;
-          return `<div class="pp-attach">${thumb}<label>Подпись ${i+1}<input type="text" maxlength="256" data-caption="${i}" value="${safe(item.caption)}"></label>${compact('removeMedia','close','Убрать вложение '+(i+1),'data-index="'+i+'"')}</div>`;
+          return `<div class="pp-attach">${thumb}<label>${t('Подпись','Caption')} ${i+1}<input type="text" maxlength="256" data-caption="${i}" value="${safe(item.caption)}"></label>${compact('removeMedia','close',t('Убрать вложение ','Remove attachment ')+(i+1),'data-index="'+i+'"')}</div>`;
         }).join('');
         picker.closest('label').hidden=files.length===3||files[0]?.type==='video';
       }
@@ -613,7 +640,7 @@ const Paper=(()=>{
       d.veto=()=>{
         if(busy)return true;
         if(!dirty)return false;
-        confirmAction('Закрыть редактор?','Изменения не будут сохранены.','Закрыть',()=>close(d,true));
+        confirmAction(t('Закрыть редактор?','Close the editor?'),t('Изменения не будут сохранены.','Your changes will be lost.'),t('Закрыть','Close'),()=>close(d,true));
         return true;
       };
       const clear=file=>{if(file.preview)URL.revokeObjectURL(file.preview)};
@@ -634,18 +661,18 @@ const Paper=(()=>{
         notice.textContent='';
         const video=chosen.some(f=>f.type.startsWith('video/'));
         if(video&&(chosen.length>1||files.length)||files[0]?.type==='video'){
-          notice.textContent='Выберите одно видео без других вложений.';return;
+          notice.textContent=t('Выберите одно видео без других вложений.','Choose one video with no other attachments.');return;
         }
-        if(files.length+chosen.length>3){notice.textContent='В публикации помещается до трёх фотографий.';return}
+        if(files.length+chosen.length>3){notice.textContent=t('В публикации помещается до трёх фотографий.','A post can include up to three photos.');return}
         lock(true);
         try{
           for(const [i,input] of chosen.entries()){
             if(!d.open)return;
-            if(!input.size)throw Error('Файл пуст. Выберите другой.');
-            if(video&&!['video/mp4','video/webm'].includes(input.type))throw Error('Поддерживаются видео MP4 и WebM.');
-            if(video&&input.size>40*1024*1024)throw Error('Выберите видео размером до 40 МБ.');
-            if(!video&&!['image/jpeg','image/webp','image/png'].includes(input.type))throw Error('Поддерживаются фото JPEG, PNG и WebP.');
-            progress.textContent=video?'Готовим видео…':'Готовим фото '+(i+1)+' из '+chosen.length+'…';
+            if(!input.size)throw Error(t('Файл пуст. Выберите другой.','The file is empty. Choose another file.'));
+            if(video&&!['video/mp4','video/webm'].includes(input.type))throw Error(t('Поддерживаются видео MP4 и WebM.','Choose an MP4 or WebM video.'));
+            if(video&&input.size>40*1024*1024)throw Error(t('Выберите видео размером до 40 МБ.','Choose a video up to 40 MB.'));
+            if(!video&&!['image/jpeg','image/webp','image/png'].includes(input.type))throw Error(t('Поддерживаются фото JPEG, PNG и WebP.','Choose a JPEG, PNG or WebP photo.'));
+            progress.textContent=video?t('Готовим видео…','Preparing video…'):t('Готовим фото ','Preparing photo ')+(i+1)+t(' из ',' of ')+chosen.length+'…';
             const file=video?input:await compress(input);
             if(!d.open)return;
             files.push({file,type:video?'video':'image',preview:URL.createObjectURL(file),caption:''});dirty=true;
@@ -657,27 +684,27 @@ const Paper=(()=>{
         e.preventDefault();
         if(busy||!owner)return;
         const title=form.elements.title.value.trim(),body=form.elements.body.value.trim();
-        if(!body&&!files.length){notice.textContent='Добавьте текст, фотографию или видео.';return}
+        if(!body&&!files.length){notice.textContent=t('Добавьте текст, фотографию или видео.','Add text, a photo or a video.');return}
         lock(true);notice.textContent='';
         try{
           const media=[];
           for(const [index,item] of files.entries()){
             if(!d.open||!live())return;
             if(!item.key){
-              progress.textContent=`Загружаем вложение ${index+1} из ${files.length}…`;
+              progress.textContent=`${t('Загружаем вложение','Uploading attachment')} ${index+1}${t(' из ',' of ')}${files.length}…`;
               item.key=await window.GTCloud.upload(item.file);
             }
-            if(!mediaURL(item))throw Error('Не удалось проверить сохранённый файл.');
+            if(!mediaURL(item))throw Error(t('Не удалось проверить сохранённый файл.','Couldn’t verify the saved file.'));
             media.push({type:item.type,key:item.key,caption:(item.caption||'').trim()});
           }
           if(!d.open||!live())return;
-          progress.textContent='Сохраняем публикацию…';
+          progress.textContent=t('Сохраняем публикацию…','Saving post…');
           const result=await request(previous?'update':'create',{...(previous?{id:previous.id}:{}),title,body,media});
           if(!d.open||!live())return;
           close(d,true);
-          toast(previous?'Изменения сохранены':'Публикация добавлена');
+          toast(previous?t('Изменения сохранены','Changes saved'):t('Публикация добавлена','Post published'));
           if(previous){
-            const entry={...previous,id:result.id||previous.id,title,body,media};
+            const entry={...previous,id:result.id||previous.id,title,body,media,changed:null};
             if(single){showPost(entry);return}
             const node=Array.from(feed.children).find(c=>c.dataset.pid===previous.id);
             stories.set(entry.id,entry);
@@ -716,7 +743,7 @@ const Paper=(()=>{
       const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.88));
       if(!blob)throw Error();
       return new File([blob],'photo.jpg',{type:'image/jpeg'});
-    }catch{throw Error('Не удалось обработать фото. Попробуйте другое изображение.')}
+    }catch{throw Error(t('Не удалось обработать фото. Попробуйте другое изображение.','Couldn’t process this photo. Try a different image.'))}
     finally{URL.revokeObjectURL(src)}
   }
   function destroy(){const state=active;active=null;state?.drop()}

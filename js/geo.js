@@ -14,9 +14,9 @@ const Geo = (() => {
   const city=()=>scope;
   const byDistance=(a,b)=>a.metres-b.metres;
   function distance(m) {
-    if (m < 10) return 'менее 10 м';
-    if (m < 995) return Math.round(m / 10) * 10 + ' м';
-    return (m / 1000).toLocaleString('ru-RU', {maximumFractionDigits:m < 10000 ? 1 : 0}) + ' км';
+    if (m < 10) return gtL('менее 10 м',"under 10 m");
+    if (m < 995) return Math.round(m / 10) * 10 + gtL(' м'," m");
+    return (m / 1000).toLocaleString(GTLocale, {maximumFractionDigits:m < 10000 ? 1 : 0}) + gtL(' км'," km");
   }
   function stop(){
     if(!pending)return;
@@ -60,7 +60,7 @@ const Geo = (() => {
     const snapshot=origin;
     expiry=setTimeout(()=>{
       if(snapshot!==origin)return;
-      clear(scope,'Данные о местоположении устарели. Запросите геопозицию ещё раз.');
+      clear(scope,gtL('Данные о местоположении устарели. Запросите геопозицию ещё раз.',"Location data has expired. Request your location again."));
       draw();
     },Math.max(1,snapshot.time+maxAge-Date.now()));
   }
@@ -77,14 +77,14 @@ const Geo = (() => {
     }
     const key=cityKey(params.get('city'))||preferred;
     if(key&&scope!==key)clear(key);
-    if(origin?.time&&Date.now()-origin.time>maxAge)clear(scope,'Обновите геопозицию, чтобы увидеть места рядом.');
+    if(origin?.time&&Date.now()-origin.time>maxAge)clear(scope,gtL('Обновите геопозицию, чтобы увидеть места рядом.',"Refresh your location to see nearby places."));
   }
   const errors={
-    denied:'Браузер не разрешил доступ к геопозиции.',
-    unavailable:'Не удалось определить местоположение.',
-    timeout:'Браузер не успел определить местоположение.',
-    unsupported:'Этот браузер не поддерживает геолокацию.',
-    insecure:'Для геолокации откройте сайт через HTTPS.'
+    denied:gtL('Браузер не разрешил доступ к геопозиции.',"Your browser denied location access."),
+    unavailable:gtL('Не удалось определить местоположение.',"Could not determine your location."),
+    timeout:gtL('Браузер не успел определить местоположение.',"The location request timed out."),
+    unsupported:gtL('Этот браузер не поддерживает геолокацию.',"This browser does not support geolocation."),
+    insecure:gtL('Для геолокации откройте сайт через HTTPS.',"To use geolocation, open the site over HTTPS.")
   };
   function locate(key){
     clear(key);state='loading';
@@ -100,15 +100,15 @@ const Geo = (() => {
       if(!fix){
         clear(key,errors[failure]||errors.unavailable);
       }else if(fix.outside){
-        const note=fix.distance>maxRadius?'В радиусе 25 км от точки браузера нет мест из гида.':
-          'Браузер указал другой город ('+cityOf(fix.city).name+').';
+        const note=fix.distance>maxRadius?gtL('В радиусе 25 км от точки браузера нет мест из гида.',"No places in the guide within 25 km of your reported location."):
+          gtL('Браузер указал другой город (',"Your browser reported a different city (")+cityOf(fix.city).name+').';
         clear(key,note);
       }else if(fix.accuracy>maxAccuracy||fix.distance>10000){
         // An approximate fix may guide the map, never the list of distances.
         const rough=fix.accuracy>maxAccuracy;
         const note=rough?(Number.isFinite(fix.accuracy)?
-          'Погрешность по данным браузера — около '+distance(fix.accuracy)+'.':'Браузер не сообщил точность геопозиции.'):
-          'Браузер определил точку далеко от заведений. Проверьте город и положение метки.';
+          gtL('Погрешность по данным браузера — около ',"Estimated location accuracy is about ")+distance(fix.accuracy)+'.':gtL('Браузер не сообщил точность геопозиции.',"Your browser did not report location accuracy.")):
+          gtL('Браузер определил точку далеко от заведений. Проверьте город и положение метки.',"The reported location is far from the places listed. Check the city and the pin.");
         clear(key||fix.city,note);
         if(fix.accuracy<=1000){origin=fix;source='estimate';expireLater()}
       }else{
@@ -170,13 +170,13 @@ const Geo = (() => {
     const initial=origin;
     const fromDevice=source==='device'||source==='estimate';
     const addresses=group.slice().sort((a,b)=>a.address.localeCompare(b.address,'ru',{numeric:true}));
-    const title=fromDevice?'Проверьте геопозицию':'Где начать поиск?';
-    const tip=fromDevice?'Синяя точка — позиция по данным браузера. Если она неверна, коснитесь нужного места или сдвиньте карту.':
-      'Коснитесь нужного места или сдвиньте карту. Красная метка покажет точку отсчёта.';
+    const title=fromDevice?gtL('Проверьте геопозицию',"Check your location"):gtL('Где начать поиск?',"Where should the search start?");
+    const tip=fromDevice?gtL('Синяя точка — позиция по данным браузера. Если она неверна, коснитесь нужного места или сдвиньте карту.',"The blue dot shows your reported location. If it’s off, tap a point or move the map."):
+      gtL('Коснитесь нужного места или сдвиньте карту. Красная метка покажет точку отсчёта.',"Tap a point or move the map. The red pin marks your starting point.");
     popup('<div class="eyebrow">'+safe(cityOf(key).name)+'</div><h2>'+title+'</h2>'+
       '<p>'+tip+'</p><div id="geo-map"></div>'+
-      factor('geoAddress','Или выберите знакомый адрес',[['','Адрес из гида'],...addresses.map(p=>[p.id,p.address+' · '+p.name])])+
-      '<p role="status" id="geo-map-note"></p>'+btn('geo-apply',icon('locate',19)+'Искать отсюда','btn primary'),'geo-dialog');
+      factor('geoAddress',gtL('Или выберите знакомый адрес',"Or choose a familiar address"),[['',gtL('Адрес из гида',"Address from the guide")],...addresses.map(p=>[p.id,p.address+' · '+p.name])])+
+      '<p role="status" id="geo-map-note"></p>'+btn('geo-apply',icon('locate',19)+gtL('Искать отсюда',"Search from here"),'btn primary'),'geo-dialog');
     const options=$('[name=geoAddress]',dialog);
     const apply=$('[data-action=geo-apply]',dialog);
     const message=$('#geo-map-note',dialog);
@@ -200,7 +200,7 @@ const Geo = (() => {
       if(apply.disabled||current!=='near'||key!==scope)return;
       const point=picker.point();
       if(ranked(point,group)[0].metres>maxRadius){
-        message.textContent='В радиусе 25 км нет мест из гида. Проверьте город и переместите метку.';
+        message.textContent=gtL('В радиусе 25 км нет мест из гида. Проверьте город и переместите метку.',"No places in the guide within 25 km. Check the city and move the pin.");
         return;
       }
       const known=group.find(p=>p.id===options.value&&metresBetween(p,point)<1);
@@ -212,55 +212,55 @@ const Geo = (() => {
     };
   }
   const chooser=()=>'<div class="city-jump" data-geo-city>'+
-    factor('chooseCity','Город',[['','Выбрать город'],...cities.map(c=>[c.key,c.name])],scope)+'</div>';
-  const refreshButton=(text='Моя геопозиция',cls='btn')=>btn('geo-locate',icon('locate',19)+text,cls);
+    factor('chooseCity',gtL('Город',"City"),[['',gtL('Выбрать город',"Choose a city")],...cities.map(c=>[c.key,c.name])],scope)+'</div>';
+  const refreshButton=(text=gtL('Моя геопозиция',"My location"),cls='btn')=>btn('geo-locate',icon('locate',19)+text,cls);
   function placeholder(){
     const loading=state==='loading';
-    const title=loading?'Уточняем местоположение…':notice?'Проверьте точку отсчёта':'Откуда считать расстояния?';
-    const description=loading?'Разрешите браузеру определить вашу геопозицию. Если это займёт время, можно указать точку вручную.':
-      notice?safe(notice)+' Чтобы увидеть расстояния, '+(scope?'уточните точку на карте или повторите поиск.':'выберите город и точку на карте или повторите поиск.'):
-      scope?'Город выбран. Для поиска рядом нужна ваша геопозиция или точка на карте.':
-      'Разрешите доступ к геопозиции или выберите город и укажите точку на карте.';
-    const manual=scope?btn('geo-point',icon('pin',18)+(origin?'Проверить на карте':'Указать на карте'),'btn'):'';
-    const action=loading?btn('geo-cancel','Отменить','textlink'):refreshButton(notice?'Повторить поиск':'Моя геопозиция','btn primary');
+    const title=loading?gtL('Уточняем местоположение…',"Finding your location…"):notice?gtL('Проверьте точку отсчёта',"Check your starting point"):gtL('Откуда считать расстояния?',"Where should we measure distances from?");
+    const description=loading?gtL('Разрешите браузеру определить вашу геопозицию. Если это займёт время, можно указать точку вручную.',"Allow location access. If it’s taking too long, set a point manually."):
+      notice?safe(notice)+gtL(' Чтобы увидеть расстояния, '," To see distances, ")+(scope?gtL('уточните точку на карте или повторите поиск.',"adjust the pin on the map or search again."):gtL('выберите город и точку на карте или повторите поиск.',"choose a city and a point on the map or search again.")):
+      scope?gtL('Город выбран. Для поиска рядом нужна ваша геопозиция или точка на карте.',"City selected. To search nearby, share your location or place a pin on the map."):
+      gtL('Разрешите доступ к геопозиции или выберите город и укажите точку на карте.',"Allow location access or select a city and set a point on the map.");
+    const manual=scope?btn('geo-point',icon('pin',18)+(origin?gtL('Проверить на карте',"Check on map"):gtL('Указать на карте',"Set on map")),'btn'):'';
+    const action=loading?btn('geo-cancel',gtL('Отменить',"Cancel"),'textlink'):refreshButton(notice?gtL('Повторить поиск',"Search again"):gtL('Моя геопозиция',"My location"),'btn primary');
     return '<section class="geo-empty">'+picture('cafe','geo-sketch','',false)+
       '<div><div role="status"><h2>'+title+'</h2><p>'+description+'</p></div>'+
       '<div class="row">'+action+manual+'</div></div></section>';
   }
   function caption(){
-    if(source==='device')return 'Геопозиция устройства · точность около '+origin.accuracy.toLocaleString('ru-RU')+'&nbsp;м.';
-    if(source==='address')return 'От выбранного адреса «'+safe(origin.address)+'».';
-    return 'От вашей метки на карте.';
+    if(source==='device')return gtL('Геопозиция устройства · точность около ',"Device location · accurate to about ")+origin.accuracy.toLocaleString(GTLocale)+gtL('&nbsp;м.',"&nbsp;m.");
+    if(source==='address')return gtL('От выбранного адреса «',"From the selected address “")+safe(origin.address) +gtL('».','”.');
+    return gtL('От вашей метки на карте.',"From your map pin.");
   }
   function list() {
     const subset = results.filter(x => x.metres <= radius);
-    const info = '<div class="geo-summary" role="status">'+count(subset.length)+' в радиусе '+distance(radius)+'. Пеший путь может быть длиннее.</div>';
+    const info = '<div class="geo-summary" role="status">'+count(subset.length)+gtL(' в радиусе '," within ")+distance(radius)+gtL('. Пеший путь может быть длиннее.</div>',". The walk may be longer.</div>");
     if (!subset.length) {
       const next = radii.find(r => r >= nearest.metres);
-      return info+'<div class="geo-beyond"><p>Ближайшее место из гида — '+safe(nearest.place.name)+', '+distance(nearest.metres)+' по прямой.</p>'+
-        btn('geo-radius','Расширить до '+distance(next),'btn',next)+'</div>';
+      return info+gtL('<div class="geo-beyond"><p>Ближайшее место из гида — ',"<div class=\"geo-beyond\"><p>Nearest place in the guide is ")+safe(nearest.place.name)+', '+distance(nearest.metres)+gtL(' по прямой.</p>'," away in a straight line.</p>")+
+        btn('geo-radius',gtL('Расширить до ',"Expand to ")+distance(next),'btn',next)+'</div>';
     }
     const chunk = subset.slice(0,limit);
     const metres = new Map(chunk.map(x => [x.place.id,x.metres]));
     const more = subset.length - chunk.length;
     return info+cards(chunk.map(x => x.place),p=>
-      '<div class="geo-address"><b>'+icon('pin',17)+(source==='address'&&origin.id===p.id?'Точка отсчёта':distance(metres.get(p.id))+' по прямой')+'</b><span>'+safe(p.address)+'</span></div>')+
-      (more ? '<div class="center">'+btn('geo-more','Показать ещё · '+more,'btn')+'</div>' : '');
+      '<div class="geo-address"><b>'+icon('pin',17)+(source==='address'&&origin.id===p.id?gtL('Точка отсчёта',"Starting point"):distance(metres.get(p.id))+gtL(' по прямой'," in a straight line"))+'</b><span>'+safe(p.address)+'</span></div>')+
+      (more ? '<div class="center">'+btn('geo-more',gtL('Показать ещё · ',"Show more · ")+more,'btn')+'</div>' : '');
   }
   function page(){
     const showResults=state==='ready'&&results.length;
-    let html=heading(scope?safe(cityOf(scope).name):'По геопозиции','Рядом со мной',
+    let html=heading(scope?safe(cityOf(scope).name):gtL('По геопозиции',"By location"),gtL('Рядом со мной',"Near me"),
       showResults?caption():'',chooser());
     if(showResults){
-      html+='<div class="geo-controls"><div role="group" aria-label="Радиус поиска" class="geo-radii">'+radii.map(r=>
+      html+=gtL('<div class="geo-controls"><div role="group" aria-label="Радиус поиска" class="geo-radii">',"<div class=\"geo-controls\"><div role=\"group\" aria-label=\"Search radius\" class=\"geo-radii\">")+radii.map(r=>
         '<button type="button" class="btn" aria-pressed="'+(radius===r)+'" data-action="geo-radius" data-value="'+r+'">'+distance(r)+'</button>'
       ).join('')+'</div><div class="geo-methods">'+
-        btn('geo-point',icon('pin',18)+(source==='device'?'Проверить точку':'Изменить точку'),'btn')+
-        refreshButton(source==='device'?'Обновить':'Моя геопозиция')+
+        btn('geo-point',icon('pin',18)+(source==='device'?gtL('Проверить точку',"Check location"):gtL('Изменить точку',"Change location")),'btn')+
+        refreshButton(source==='device'?gtL('Обновить',"Refresh"):gtL('Моя геопозиция',"My location"))+
       '</div></div><div id="geo-results">'+list()+'</div>';
     }else html+=placeholder();
-    return html+'<div class="geo-privacy"><small>Браузер запоминает выбранный город. Координаты в профиль не записываются.</small>'+
-      (scope||showResults?btn('geo-clear','Сбросить выбор','textlink'):'')+'</div>';
+    return html+gtL('<div class="geo-privacy"><small>Браузер запоминает выбранный город. Координаты в профиль не записываются.</small>',"<div class=\"geo-privacy\"><small>Your browser remembers the city. Coordinates are never saved to your profile.</small>")+
+      (scope||showResults?btn('geo-clear',gtL('Сбросить выбор',"Reset selection"),'textlink'):'')+'</div>';
   }
   function action(name,value){
     if(name==='geo-start')return start();

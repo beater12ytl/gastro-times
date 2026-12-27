@@ -15,18 +15,18 @@ window.GTCloud = (() => {
     return btoa(s);
   };
   const fail = (status,message) => { throw Object.assign(new Error(message), {status}); };
-  const expired = () => fail(401,'Сеанс завершён. Войдите в профиль снова.');
+  const expired = () => fail(401,gtL('Сеанс завершён. Войдите в профиль снова.',"Session expired. Sign in again."));
   const errors = {
-    forbidden:[403,'У этого аккаунта нет прав на действие.'],
-    missing:[404,'Публикация или комментарий уже удалены.'],
-    invalid:[400,'Не удалось сохранить данные. Обновите страницу.'],
-    taken:[409,'Этот логин уже занят. Выберите другой или войдите в свой аккаунт.'],
-    denied:[401,'Неверный логин или пароль.'],
-    visit:[409,'Сначала отметьте в карточке, что уже были здесь.'],
-    author:[409,'Не удалось подтвердить имя автора. Обновите страницу и войдите в профиль снова.'],
-    moderated:[409,'Этот отзыв скрыт модератором.'],
-    rate:[429,'Много попыток входа. Попробуйте через 10 минут.'],
-    expired:[401,'Сеанс завершён. Войдите в профиль снова.']
+    forbidden:[403,gtL('У этого аккаунта нет прав на действие.',"This account does not have permission to do that.")],
+    missing:[404,gtL('Публикация или комментарий уже удалены.',"This post or comment has already been deleted.")],
+    invalid:[400,gtL('Не удалось сохранить данные. Обновите страницу.',"Could not save changes. Refresh the page.")],
+    taken:[409,gtL('Этот логин уже занят. Выберите другой или войдите в свой аккаунт.',"This username is taken. Choose another or sign in.")],
+    denied:[401,gtL('Неверный логин или пароль.',"Incorrect username or password.")],
+    visit:[409,gtL('Сначала отметьте в карточке, что уже были здесь.',"Mark this place as visited first.")],
+    author:[409,gtL('Не удалось подтвердить имя автора. Обновите страницу и войдите в профиль снова.',"Could not verify the author. Refresh the page and sign in again.")],
+    moderated:[409,gtL('Этот отзыв скрыт модератором.',"A moderator has hidden this review.")],
+    rate:[429,gtL('Много попыток входа. Попробуйте через 10 минут.',"Too many sign-in attempts. Try again in 10 minutes.")],
+    expired:[401,gtL('Сеанс завершён. Войдите в профиль снова.',"Session expired. Sign in again.")]
   };
   let session, cache;
   function forget(){
@@ -57,7 +57,7 @@ window.GTCloud = (() => {
       return data;
     } catch(e) {
       if(e.status)throw e;
-      fail(503,method==='gt_paper'?'Для загрузки газеты нужен интернет. Попробуйте ещё раз.':method==='gt_reviews'?'Отзывы временно недоступны. Проверьте подключение.':'Синхронизация недоступна. Проверьте подключение и повторите попытку.');
+      fail(503,method==='gt_paper'?gtL('Для загрузки газеты нужен интернет. Попробуйте ещё раз.',"Connect to the internet to load the Journal and try again."):method==='gt_reviews'?gtL('Отзывы временно недоступны. Проверьте подключение.',"Reviews are temporarily unavailable. Check your connection."):gtL('Синхронизация недоступна. Проверьте подключение и повторите попытку.',"Sync is unavailable. Check your connection and try again."));
     } finally {clearTimeout(timer)}
   }
   // Independent halves of PBKDF2 output for encryption and authentication.
@@ -95,12 +95,12 @@ window.GTCloud = (() => {
       for (const k of ['saved','been']) profile[k]=[...new Set(profile[k].filter(id=>typeof id==='string'&&id.length>0&&id.length<=180))];
       return {revision:result.revision,profile};
     } catch {
-      fail(409,'Не удалось открыть сохранённые отметки. Они не изменены. Войдите снова.');
+      fail(409,gtL('Не удалось открыть сохранённые отметки. Они не изменены. Войдите снова.',"Could not open your saved places. They are unchanged. Sign in again."));
     }
   }
   async function authenticate(op,{login,password}){
     if(!/^[a-zA-Zа-яА-ЯёЁ0-9._-]{3,32}$/.test(login)||[...password].length<8||
-       [...password].length>128||!password.trim()) fail(400,'Проверьте логин и пароль.');
+       [...password].length>128||!password.trim()) fail(400,gtL('Проверьте логин и пароль.',"Check your username and password."));
     const {account,proof,secret}=await keys(login,password);
     const auth={account,secret};
     const request={op,account,proof};
@@ -109,7 +109,7 @@ window.GTCloud = (() => {
       request.payload=await seal(auth,1,{user,saved:[],been:[]});
     }
     const reply=await rpc(request);
-    if(!/^[a-f0-9]{64}$/.test(reply.token)) throw new Error('Войдите ещё раз.');
+    if(!/^[a-f0-9]{64}$/.test(reply.token)) throw new Error(gtL('Войдите ещё раз.',"Sign in again."));
     const loaded=await unpack(auth,reply);
     session={...auth,token:reply.token};
     cache=loaded;
@@ -183,7 +183,7 @@ window.GTCloud = (() => {
       // Reapply this one operation over the newest version from the other device.
       cache=await unpack(s,reply);
     }
-    fail(409,'Профиль обновляется на другом устройстве. Повторите действие.');
+    fail(409,gtL('Профиль обновляется на другом устройстве. Повторите действие.',"Your profile is being updated on another device. Try again."));
   }
   async function handle(action,body){
     if(action==='login'||action==='register')return authenticate(action,body);

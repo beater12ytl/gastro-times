@@ -37,17 +37,21 @@ patch('index.html',[
 save('js/mobile.js',fs.readFileSync(path.join(__dirname,'mobile.js')));
 save('js/install.js',"'use strict';const Install={link:()=>'',page:()=>home(),action:()=>{}};\n");
 patch('js/core.js',[
- ["heading(G.title,'О гиде')","heading(G.title,'О гиде')+GTPhone.about()"],
+ ['your browser','your phone'], ['This browser','The app'],
+ ["heading(G.title,gtL('О гиде',\"About the guide\"))","heading(G.title,gtL('О гиде',\"About the guide\"))+GTPhone.about()"],
  ['где вас определил браузер','где вас определил телефон'],
  ['в этом браузере','в приложении']
 ]);
 patch('js/account.js',[
+ ['in this browser','in the app'],['in your browser','on your device'],
+ ['You may need to sign in again after closing the tab.','This device stores an encrypted session. Sign out after use on a shared device.'],
+ ['site data','app data'],
  ['в текущем браузере','в приложении'],['в браузере','на устройстве'],
  ['После закрытия вкладки может потребоваться повторный вход.','Здесь сохраняется зашифрованный сеанс входа. На общем устройстве выйдите из профиля после использования.'],
  ['данных сайта','данных приложения']
 ]);
-patch('js/catalog.js',[['в этом браузере','в приложении']]);
-patch('js/gallery.js',[['Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.','Для загрузки фотографий нужен интернет. Проверьте соединение и попробуйте ещё раз.']]);
+patch('js/catalog.js',[['в этом браузере','в приложении'],['in this browser','in the app']]);
+patch('js/gallery.js',[['Could not open the photos. Try again or view the originals.','You need an internet connection to load photos. Try again or view the originals.'],['Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.','Для загрузки фотографий нужен интернет. Проверьте соединение и попробуйте ещё раз.']]);
 const photos=json('js/data/photos.js');
 for(const img of Object.values(photos).flat()){
  assert(/^assets\/photos\/[^/]+\.webp$/.test(img.file),img.file);
@@ -56,11 +60,12 @@ for(const img of Object.values(photos).flat()){
 save('js/data/photos.js','window.PHOTOS='+JSON.stringify(photos)+';\n');
 patch('js/cloud-profile.js', [['sessionStorage.', 'GTPhone.session.']]);
 patch('js/app.js', [
- ["case 'search':search();","case 'search':GTPhone.request('search');"],
+ ["case 'search':search();","case 'search':if(GTEN)search();else GTPhone.request('search');"],
  ["case 'share':share(v);","case 'share':{const q=v===current?Object.fromEntries(params):{};delete q.page;GTPhone.request('share',linkURL(v,q,true));}"],
  ["Account.boot().then(()=>render());","Account.boot().then(()=>{render();GTPhone.request('ready',current)});"]
 ]);
 patch('js/geo.js',[
+  ['Your browser','Your phone'],['This browser','This phone'],
   ['Браузер не разрешил доступ к геопозиции.','Нет доступа к геопозиции. Разрешите его в настройках приложения или укажите точку вручную.'],
   ['Браузер не успел','Телефон не успел'],['Этот браузер','Этот телефон'],['точки браузера','точки телефона'],
   ['данным браузера','данным телефона'],['Браузер указал','Телефон указал'],['Браузер не сообщил','Телефон не сообщил'],

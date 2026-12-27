@@ -15,10 +15,10 @@ window.LocalProfile = (() => {
     return btoa(text);
   }
   const hex = bytes => Array.from(bytes, b => b.toString(16).padStart(2,'0')).join('');
-  const expired = () => fail(401, 'Сеанс завершён. Войдите в профиль снова.');
-  const denied = () => fail(401, 'Неверный логин или пароль. Проверьте, что профиль создан в этом браузере.');
-  const unavailable = () => fail(503, 'Не удалось сохранить профиль. Проверьте, разрешено ли браузеру хранить данные и есть ли свободное место.');
-  const changed = () => fail(409, 'Профиль изменился в другой вкладке. Повторите действие.');
+  const expired = () => fail(401, gtL('Сеанс завершён. Войдите в профиль снова.',"Session expired. Sign in again."));
+  const denied = () => fail(401, gtL('Неверный логин или пароль. Проверьте, что профиль создан в этом браузере.',"Incorrect username or password. Check that you created the profile in this browser."));
+  const unavailable = () => fail(503, gtL('Не удалось сохранить профиль. Проверьте, разрешено ли браузеру хранить данные и есть ли свободное место.',"Could not save your profile. Check your browser’s storage permissions and free space."));
+  const changed = () => fail(409, gtL('Профиль изменился в другой вкладке. Повторите действие.',"Your profile has changed in another tab. Try again."));
 
   // В localStorage попадают только соль, одноразовый IV и шифротекст.
   // Секрет для повторного открытия профиля живёт в sessionStorage этой вкладки.
@@ -47,15 +47,15 @@ window.LocalProfile = (() => {
   }
   async function authenticate(action, {login,password}) {
     if (typeof login!=='string' || !/^[a-zA-Zа-яА-ЯёЁ0-9._-]{3,32}$/.test(login))
-      fail(400, 'Логин должен содержать от 3 до 32 букв, цифр, точек, дефисов или подчёркиваний.');
+      fail(400, gtL('Логин должен содержать от 3 до 32 букв, цифр, точек, дефисов или подчёркиваний.',"Use 3–32 letters, numbers, periods, hyphens or underscores for your username."));
     const length = typeof password==='string' ? [...password].length : 0;
     if (length<8 || length>128 || !password.trim())
-      fail(400, 'Введите от 8 до 128 символов. Одних пробелов недостаточно.');
+      fail(400, gtL('Введите от 8 до 128 символов. Одних пробелов недостаточно.',"Enter 8–128 characters, including at least one non-space character."));
     const digest = await crypto.subtle.digest('SHA-256', encoder.encode(prefix+login.toLowerCase()));
     const slot = prefix+hex(new Uint8Array(digest));
     const register = action==='register';
     const raw = localStorage.getItem(slot);
-    if (register && raw!==null) fail(409, 'Такой логин уже есть в этом браузере. Войдите или выберите другой.');
+    if (register && raw!==null) fail(409, gtL('Такой логин уже есть в этом браузере. Войдите или выберите другой.',"This username already exists in this browser. Sign in or choose another."));
     if (!register && raw===null) denied();
     const record = register ? {salt:base64(random(16))} : JSON.parse(raw);
     const session = {slot, secret:await derive(password,record.salt)};
@@ -82,9 +82,9 @@ window.LocalProfile = (() => {
       sessionStorage.removeItem(tabKey);
       return {user:null};
     }
-    if (!window.crypto?.subtle) fail(503,'Для профиля откройте гид через HTTPS или в современном браузере с поддержкой Web Crypto.');
+    if (!window.crypto?.subtle) fail(503,gtL('Для профиля откройте гид через HTTPS или в современном браузере с поддержкой Web Crypto.',"To use a profile, open the guide over HTTPS or use a modern browser that supports Web Crypto."));
     if (action==='login'||action==='register') return authenticate(action,body);
-    if (!['session','marks','import'].includes(action)) fail(400,'Неизвестное действие с профилем.');
+    if (!['session','marks','import'].includes(action)) fail(400,gtL('Неизвестное действие с профилем.',"Unknown profile action."));
     const tab = sessionStorage.getItem(tabKey);
     let session, raw, record, state;
     if (tab) {
@@ -105,7 +105,7 @@ window.LocalProfile = (() => {
     if (action==='marks') {
       const {kind,id,active} = body;
       if (!['saved','been'].includes(kind) || !ids.has(id) || typeof active!=='boolean')
-        fail(400,'Проверьте заведение и тип отметки.');
+        fail(400,gtL('Проверьте заведение и тип отметки.',"Check the place and activity type."));
       const group = new Set(state[kind]);
       if (active) group.add(id); else group.delete(id);
       state[kind] = [...group];
@@ -113,7 +113,7 @@ window.LocalProfile = (() => {
       for (const kind of ['saved','been']) {
         const values = body[kind];
         if (!Array.isArray(values) || !values.every(id => ids.has(id)))
-          fail(400,'В списке есть неизвестное заведение.');
+          fail(400,gtL('В списке есть неизвестное заведение.',"The list contains an unknown place."));
         state[kind] = [...new Set([...state[kind], ...values])];
       }
     }

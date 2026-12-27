@@ -26,12 +26,12 @@ const Gallery=(()=>{
    if(viewer){viewer.close();viewer.remove()}
   };
   if(inline){
-   root.innerHTML=`<section class="photo-page" aria-label="Фотографии заведения">
-    <div class="photo-label"><h2>Фотографии</h2><button type="button" data-photo="open" class="photo-all">${icon('focus',17)}<span>Смотреть все</span></button></div>
+   root.innerHTML=`<section class="photo-page" aria-label="${gtL("Фотографии заведения","Venue photos")}">
+    <div class="photo-label"><h2>${gtL("Фотографии","Photos")}</h2><button type="button" data-photo="open" class="photo-all">${icon('focus',17)}<span>${gtL("Смотреть все","View all")}</span></button></div>
     <div class="photo-row"></div></section>`;
   }else{
    $('.opening .row',main).prepend(root);
-   root.innerHTML=`<button class="btn photo-call" type="button" data-photo="open" aria-haspopup="dialog">${icon('camera',21)}Фотографии<span>${photos.length}</span></button>`;
+   root.innerHTML=`<button class="btn photo-call" type="button" data-photo="open" aria-haspopup="dialog">${icon('camera',21)}${gtL("Фотографии","Photos")}<span>${photos.length}</span></button>`;
   }
   const row=$('.photo-row',root);
   function load(){
@@ -43,7 +43,7 @@ const Gallery=(()=>{
     img.alt=p.kind+' · '+place.name;
     img.draggable=false;img.referrerPolicy='no-referrer';img.decoding='async';
     button.type='button';button.className='photo-print pending';button.dataset.index=i;button.style.order=i;
-    button.setAttribute('aria-label','Открыть фото '+(i+1)+' · '+p.kind);
+    button.setAttribute('aria-label',gtL('Открыть фото ',"Open photo ")+(i+1)+' · '+p.kind);
     button.append(img);
     (row||rail).append(button);
     return {p,i,img,button,state:'pending'};
@@ -67,7 +67,7 @@ const Gallery=(()=>{
      if(!ok&&item.p.fallback){
       item.p=item.p.fallback;
       item.img.alt=item.p.kind+' · '+place.name;
-      item.button.setAttribute('aria-label','Открыть фото '+(item.i+1)+' · '+item.p.kind);
+      item.button.setAttribute('aria-label',gtL('Открыть фото ',"Open photo ")+(item.i+1)+' · '+item.p.kind);
       if(item===current)credit.innerHTML=photoLink(item.p);
       fetchPhoto();return;
      }
@@ -89,8 +89,8 @@ const Gallery=(()=>{
   }
   function unavailable(){
    const links=Array.from(new Set(photos.flatMap(p=>p.fallback?[p.source,p.fallback.source]:[p.source]))).map(url=>ext(url,safe(domain(url))+' ↗')).join(' · ');
-   const msg=`<div role="status" class="photo-message">${icon('camera',28)}<p>Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.</p>
-    <div>${links}</div><button class="btn" type="button" data-photo="retry">Загрузить ещё раз</button></div>`;
+   const msg=`<div role="status" class="photo-message">${icon('camera',28)}<p>${gtL("Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.","Could not open the photos. Try again or view the originals.")}</p>
+    <div>${links}</div><button class="btn" type="button" data-photo="retry">${gtL("Загрузить ещё раз","Try again")}</button></div>`;
    if(row){row.classList.add('unavailable');row.innerHTML=msg;$('.photo-all',root).hidden=true}
    if(viewer){
     viewer.classList.add('unavailable');
@@ -202,17 +202,17 @@ const Gallery=(()=>{
     viewer.innerHTML=`<div class="album-top">
       <h2 id="album-title">${safe(place.name)}</h2>
       <span class="album-count" aria-live="polite"></span>
-      ${control('close','Закрыть фотографии',icon('close',23))}
+      ${control('close',gtL('Закрыть фотографии',"Close photos"),icon('close',23))}
      </div>
      <div class="album-error"></div>
      <div class="album-view">
       <div class="album-stage loading"><div class="album-frame"></div></div>
-      ${control('prev','Предыдущее фото',icon('prev',25),'album-arrow')}
-      ${control('next','Следующее фото',icon('next',25),'album-arrow')}
+      ${control('prev',gtL('Предыдущее фото',"Previous photo"),icon('prev',25),'album-arrow')}
+      ${control('next',gtL('Следующее фото',"Next photo"),icon('next',25),'album-arrow')}
      </div>
      <div class="album-bottom">
       <div class="album-rail"></div>
-      <div class="album-zoom">${control('out','Отдалить',icon('minus'))}${control('reset','Сбросить масштаб','100%')}${control('in','Приблизить',icon('plus'))}</div>
+      <div class="album-zoom">${control('out',gtL('Отдалить',"Zoom out"),icon('minus'))}${control('reset',gtL('Сбросить масштаб',"Reset zoom"),'100%')}${control('in',gtL('Приблизить',"Zoom in"),icon('plus'))}</div>
      </div>
      <div class="album-credit"></div>`;
     document.body.append(viewer);

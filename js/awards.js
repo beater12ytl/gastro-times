@@ -18,28 +18,28 @@ const Awards=(()=>{
    byCity.get(p.city).count++;
    categoriesHit.set(p.cat,(categoriesHit.get(p.cat)||0)+1);
   }
-  groups.sort((a,b)=>b.count-a.count || a.city.name.localeCompare(b.city.name,'ru'));
+  groups.sort((a,b)=>b.count-a.count || a.city.name.localeCompare(b.city.name,GTLocale));
   const placesCount=visited.length,towns=groups.filter(g=>g.count>0).length;
   const byCategory=id=>categoriesHit.get(id)||0;
   const matching=routes.filter(r=>r.days.flat().every(id=>been.has(id))).length;
   const solo=towns===1?groups[0].count:0;
   const city=solo>=30?groups[0].city.name:'';
   const values=[
-   ['first','Первый штамп','Посетить первое место','visit',placesCount,1],
-   ['three','Столик на троих','Отметить 3 разных заведения','cloche',placesCount,3],
-   ['five','Пять вкусов','Побывать в 5 заведениях','cutlery',placesCount,5],
-   ['ten','Дегустатор','Посетить 10 разных мест','star',placesCount,10],
-   ['twenty','Своя коллекция','Собрать 25 штампов','passport',placesCount,25],
-   ['hundred','Золотая сотня','Отметить 100 заведений','crown',placesCount,100],
-   ['towns','Три города','Побывать хотя бы в одном месте в каждом из 3 городов','map',towns,3],
-   ['journey','Большое путешествие','Собрать штампы в 10 городах','compass',towns,10],
-   ['world','Весь атлас','Открыть все города гида','planet',towns,cities.length],
-   ['local','Знаток города'+(city?' · '+city:''),'Посетить 30 мест в одном городе и ни одного в других','city',solo,30],
-   ['breakfast','Ранняя пташка','Заглянуть в 3 места из «Лучших завтраков»','sunrise',byCategory(4),3],
-   ['coffee','Кофейный след','Отметить 5 мест в категории «Кофе и десерты»','cup',byCategory(8),5],
-   ['hidden','Тайный адрес','Найти 3 «Скрытые жемчужины»','pin',byCategory(9),3],
-   ['tour','По пути','Пройти все остановки одного маршрута из гида','route',matching,1],
-   ['variety','Всё меню','Отметить хотя бы одно место в каждой категории','quiz',categoriesHit.size,categories.length-1]
+   ['first',gtL('Первый штамп',"First stamp"),gtL('Посетить первое место',"Visit your first place"),'visit',placesCount,1],
+   ['three',gtL('Столик на троих',"Table for three"),gtL('Отметить 3 разных заведения',"Visit 3 different places"),'cloche',placesCount,3],
+   ['five',gtL('Пять вкусов',"Five flavours"),gtL('Побывать в 5 заведениях',"Visit 5 places"),'cutlery',placesCount,5],
+   ['ten',gtL('Дегустатор',"The taster"),gtL('Посетить 10 разных мест',"Visit 10 different places"),'star',placesCount,10],
+   ['twenty',gtL('Своя коллекция',"Collector"),gtL('Собрать 25 штампов',"Collect 25 stamps"),'passport',placesCount,25],
+   ['hundred',gtL('Золотая сотня',"Golden hundred"),gtL('Отметить 100 заведений',"Visit 100 places"),'crown',placesCount,100],
+   ['towns',gtL('Три города',"Three cities"),gtL('Побывать хотя бы в одном месте в каждом из 3 городов',"Visit at least one place in each of 3 cities"),'map',towns,3],
+   ['journey',gtL('Большое путешествие',"Grand tour"),gtL('Собрать штампы в 10 городах',"Collect stamps in 10 cities"),'compass',towns,10],
+   ['world',gtL('Весь атлас',"Across the atlas"),gtL('Открыть все города гида',"Visit every city in the guide"),'planet',towns,cities.length],
+   ['local',gtL('Знаток города',"Local expert")+(city?' · '+city:''),gtL('Посетить 30 мест в одном городе и ни одного в других',"Visit 30 places in one city before visiting any others"),'city',solo,30],
+   ['breakfast',gtL('Ранняя пташка',"Early bird"),gtL('Заглянуть в 3 места из «Лучших завтраков»',"Visit 3 places in Best breakfasts"),'sunrise',byCategory(4),3],
+   ['coffee',gtL('Кофейный след',"Coffee trail"),gtL('Отметить 5 мест в категории «Кофе и десерты»',"Visit 5 places in Coffee & desserts"),'cup',byCategory(8),5],
+   ['hidden',gtL('Тайный адрес',"Secret address"),gtL('Найти 3 «Скрытые жемчужины»',"Find 3 Hidden gems"),'pin',byCategory(9),3],
+   ['tour',gtL('По пути',"Along the way"),gtL('Пройти все остановки одного маршрута из гида',"Visit every stop on a route"),'route',matching,1],
+   ['variety',gtL('Всё меню',"The full menu"),gtL('Отметить хотя бы одно место в каждой категории',"Visit at least one place in every category"),'quiz',categoriesHit.size,categories.length-1]
   ].map(([id,title,desc,mark,n,target],i)=>({id,title,desc,mark,n:Math.min(n,target),target,earned:n>=target,color:i%5}));
   return {values,groups,total:placesCount,towns,earned:values.filter(a=>a.earned)};
  }
@@ -50,14 +50,14 @@ const Awards=(()=>{
    <g transform="translate(22 22) scale(1.5)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${art[a.mark]||paths[a.mark]}</g>
    <path d="m13 40 2-2 2 2-2 2zm50 0 2-2 2 2-2 2z" fill="currentColor"/></svg></span>`;
  }
- const list=({values,earned}=stats())=>`<section class="award-book" aria-label="Достижения"><div class="award-title"><h2>Достижения</h2><strong>${earned.length} из ${values.length}</strong></div>
+ const list=({values,earned}=stats())=>`<section class="award-book" aria-label="${gtL("Достижения","Achievements")}"><div class="award-title"><h2>${gtL("Достижения","Achievements")}</h2><strong>${earned.length} ${gtL("из","of")} ${values.length}</strong></div>
   <div class="award-grid">${[...values].sort((a,b)=>Number(b.earned)-Number(a.earned)).map(a=>`<article class="award-card${a.earned?' earned':''}" data-award="${a.id}">
   ${stamp(a)}<div><h3>${safe(a.title)}</h3><p>${safe(a.desc)}</p>
-  <div class="award-progress"><progress value="${a.n}" max="${a.target}" aria-label="${safe(a.title)}"></progress><span>${a.earned?icon('check',15)+' Получено':a.n+' / '+a.target}</span></div></div></article>`).join('')}</div></section>`;
+  <div class="award-progress"><progress value="${a.n}" max="${a.target}" aria-label="${safe(a.title)}"></progress><span>${a.earned?icon('check',15)+gtL(' Получено'," Unlocked"):a.n+' / '+a.target}</span></div></div></article>`).join('')}</div></section>`;
  function preview(s){
    const sorted=[...s.earned,...s.values.filter(x=>!x.earned)].slice(0,4);
    const target=Account.logged()?'profile':'achievements';
-   return link(target,`<div><div class="eyebrow">Достижения</div><strong>${s.earned.length} из ${s.values.length}</strong></div><div class="award-mini">${sorted.map(stamp).join('')}</div>${icon('next',20)}`,'award-preview',Account.logged()?{tab:'awards'}:{});
+   return link(target,`<div><div class="eyebrow">${gtL("Достижения","Achievements")}</div><strong>${s.earned.length} ${gtL("из","of")} ${s.values.length}</strong></div><div class="award-mini">${sorted.map(stamp).join('')}</div>${icon('next',20)}`,'award-preview',Account.logged()?{tab:'awards'}:{});
  }
  return {stats,list,preview};
 })();

@@ -6,7 +6,7 @@
   const minZ = 3, maxZ = 19;
   const latY = lat => (1 - Math.asinh(Math.tan(clamp(lat, -85.051, 85.051) * Math.PI / 180)) / Math.PI) / 2;
   const yLat = y => Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180 / Math.PI;
-  const rub = new Intl.NumberFormat('ru-RU');
+  const rub = new Intl.NumberFormat(GTLocale);
   const cost = p => bill(p);
   const node = (tag, cls, value) => {
     const el = document.createElement(tag);
@@ -36,7 +36,7 @@
     const points = places.filter(p => p.lat!=null && p.lng!=null && Number.isFinite(+p.lat) && Number.isFinite(+p.lng))
       .map((p,i) => ({p,i,x:(180+Number(p.lng))/360,y:latY(Number(p.lat))}));
     if (!points.length) {
-      root.append(node('p','pvmap-empty','Нет мест с координатами для выбранных фильтров.'));
+      root.append(node('p','pvmap-empty',gtL('Нет мест с координатами для выбранных фильтров.',"No places with coordinates match your filters.")));
       return () => root.remove();
     }
     const controller = new AbortController();
@@ -56,16 +56,16 @@
     const hint = node('span','pvmap-hint'), coords = node('span','pvmap-coords');
     stage.tabIndex = 0;
     stage.setAttribute('role','region');
-    stage.setAttribute('aria-label',(picker?'Укажите точку поиска.':'Карта заведений.')+' Стрелки перемещают карту, плюс и минус меняют масштаб.');
+    stage.setAttribute('aria-label',(picker?gtL('Укажите точку поиска.',"Set a starting point."):gtL('Карта заведений.',"Map of places."))+gtL(' Стрелки перемещают карту, плюс и минус меняют масштаб.'," Use arrow keys to move and plus or minus to zoom."));
     tiles.setAttribute('aria-hidden','true');
     attribution.href='https://www.openstreetmap.org/copyright';
     attribution.target='_blank';
     attribution.rel='noopener';
     panel.hidden = true;
     panel.setAttribute('aria-live','polite');
-    const plus = button('Приблизить','pvmap-zoom','+',()=>zoomAt(z+1));
-    const minus = button('Отдалить','pvmap-zoom','−',()=>zoomAt(z-1));
-    const fitBtn = button(picker?'К обзору города':'Показать все места','pvmap-fit',null,()=>fit(points));
+    const plus = button(gtL('Приблизить',"Zoom in"),'pvmap-zoom','+',()=>zoomAt(z+1));
+    const minus = button(gtL('Отдалить',"Zoom out"),'pvmap-zoom','−',()=>zoomAt(z-1));
+    const fitBtn = button(picker?gtL('К обзору города',"City overview"):gtL('Показать все места',"Show all places"),'pvmap-fit',null,()=>fit(points));
     fitBtn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><circle cx="12" cy="12" r="2.6"/></svg>';
     controls.append(plus,minus,fitBtn);
     stage.append(tiles,markers);
@@ -112,7 +112,7 @@
       const offline = !web || !navigator.onLine || failed;
       status.hidden = !offline;
       attribution.hidden = offline;
-      hint.textContent = picker?'Нет карты. Выберите адрес ниже.':'Схема без подложки';
+      hint.textContent = picker?gtL('Нет карты. Выберите адрес ниже.',"Map unavailable. Choose an address below."):gtL('Схема без подложки',"Pins only");
       return offline;
     };
     function removeImage(img) {
@@ -168,7 +168,7 @@
         keys.add(key);
         let el=symbols.get(key);
         if(!el){
-          const n=g.items.length, label=n===1?g.items[0].p.name:'Показать места рядом ('+n+')';
+          const n=g.items.length, label=n===1?g.items[0].p.name:gtL('Показать места рядом (',"Show nearby places (")+n+')';
           el=button(label,n===1?'pvmap-pin':'pvmap-group',n===1?'':String(n),e=>{
             keyboardOrigin=e.detail===0?el:null;
             n===1?showPlace(g.items[0]):showList(g);
@@ -192,7 +192,7 @@
       const target=mpp*Math.min(95,w*.22), power=10**Math.floor(Math.log10(target));
       const distance=power*[5,2,1].find(n=>n*power<=target);
       scale.style.width=Math.round(distance/mpp)+'px';
-      scale.textContent=distance>=1000?distance/1000+' км':distance+' м';
+      scale.textContent=distance>=1000?distance/1000+gtL(' км'," km"):distance+gtL(' м'," m");
       coords.textContent=lat.toFixed(5)+'°, '+(cx*360-180).toFixed(5)+'°';
     }
     function hide(restore=false) {
@@ -216,7 +216,7 @@
     function reveal(q,title) {
       panel.hidden=false;
       panel.setAttribute('aria-label',title);
-      const close=button('Закрыть','pvmap-x','×',()=>hide(true));
+      const close=button(gtL('Закрыть',"Close"),'pvmap-x','×',()=>hide(true));
       panel.replaceChildren(close,node('h3','pvmap-title',title));
       fitted=false;
       cx=q.x+Math.min(18,w*.04)/world(z);
@@ -228,18 +228,18 @@
       active=q;
       const p=q.p;
       reveal(q,p.name);
-      const action=button('Читать рецензию о '+p.name,'pvmap-read','Читать рецензию',()=>onOpen(p.id));
+      const action=button(gtL('Читать рецензию о ',"Read about ")+p.name,'pvmap-read',gtL('Читать рецензию',"Read review"),()=>onOpen(p.id));
       panel.append(node('p','pvmap-address',p.address),node('p','pvmap-meta',[p.cuisine,cost(p)].filter(Boolean).join(' · ')),action);
       panel.scrollTop=0;
     }
     function showList(g) {
       active=null;
-      reveal(g,'Места рядом · '+g.items.length);
+      reveal(g,gtL('Места рядом · ',"Nearby places · ")+g.items.length);
       if(z<maxZ && g.items.some(q=>q.x!==g.items[0].x || q.y!==g.items[0].y)){
-        panel.append(button('Приблизить эти места','pvmap-near','Приблизить на карте',()=>fit(g.items,true)));
+        panel.append(button(gtL('Приблизить эти места',"Zoom in on these places"),'pvmap-near',gtL('Приблизить на карте',"Zoom in on map"),()=>fit(g.items,true)));
       }
       const list=node('div','pvmap-list');
-      for(const q of [...g.items].sort((a,b)=>a.p.name.localeCompare(b.p.name,'ru'))){
+      for(const q of [...g.items].sort((a,b)=>a.p.name.localeCompare(b.p.name,GTLocale))){
         const row=button(q.p.name,'pvmap-row',q.p.name,()=>showPlace(q));
         row.append(node('span','pvmap-rowcost',cost(q.p)));
         list.append(row);

@@ -36,22 +36,22 @@ function render(scroll=0){
  else if(kind==='category'&&+id>0&&categories[id])content=catPage('',+id);
  else if(kind==='map'&&cityOf(id))content=catPage(id,null,true);
  else if(kind==='routes'||kind==='route'&&route)content=routesPage(activeCity||cities[0].key,route);
- else if(kind==='collections')content=heading('Идеи для прогулки','Подборки редакции')+collectionGrid();
+ else if(kind==='collections')content=heading(gtL('Идеи для прогулки',"Ideas for a walk"),gtL('Подборки редакции',"Editors’ collections"))+collectionGrid();
  else if(kind==='collection'&&s)content=collectionPage(s);
  else if(kind==='about')content=about();
  else if(kind==='passport')content=passport();
- else if(kind==='achievements')content=heading(G.title,'Мои штампы','Достижения зависят от отметок в паспорте.',link('passport','Мой паспорт','textlink'))+Awards.list();
+ else if(kind==='achievements')content=heading(G.title,gtL('Мои штампы',"My stamps"),gtL('Достижения зависят от отметок в паспорте.',"Your passport stamps unlock achievements."),link('passport',gtL('Мой паспорт',"My passport"),'textlink'))+Awards.list();
  else if(kind==='install')content=Install.page();
  else if(kind==='paper')content=Paper.page(current);
  else if(kind==='favorites')content=Account.favorites();
  else if(kind==='profile')content=Account.page();
  else if(kind==='near')content=Geo.page();
- else content=heading(G.title,'Страница не найдена')+link('','На главную','btn');
+ else content=heading(G.title,gtL('Страница не найдена',"Page not found"))+link('',gtL('На главную',"Go home"),'btn');
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
  if(kind==='place'&&place)Gallery.mount(place);
  Reviews.mount();
- refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:'Гастрономический гид')+' · '+G.title;
- if(window.GTSeo)GTSeo.update(current,params);
+ refresh();updateBadges();document.title=(kind?$('h1',main)?.textContent:gtL('Гастрономический гид',"Restaurant guide"))+' · '+G.title;
+ if(window.GTSeo&&!GTEN)GTSeo.update(current,params);
  if(kind==='paper')Paper.mount(current,scroll);
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
 }
@@ -63,7 +63,7 @@ function switchPage(){
  const f=filterValues(),map=current.startsWith('map/');
  const city=activeCity||f.city;delete f.city;
  if(city||map)navigate((map?'city/':'map/')+city,f);
- else popup(`<h2>Какой город показать?</h2><div class="stack">${cities.map(c=>link('map/'+c.key,c.name,'btn',f)).join('')}</div>`)
+ else popup(`<h2>${gtL("Какой город показать?","Which city would you like to see?")}</h2><div class="stack">${cities.map(c=>link('map/'+c.key,c.name,'btn',f)).join('')}</div>`)
 }
 function handleAction(b){
  const v=b.dataset.value,action=b.dataset.action;
@@ -74,7 +74,8 @@ function handleAction(b){
  switch(action){
   case 'cities': {let list=b.nextElementSibling;list.hidden=!list.hidden;b.setAttribute('aria-expanded',!list.hidden);break}
   case 'close':dialog.close();break;
-  case 'menu':popup(`<nav class="phone">${brand()}<div class="gt-phone-tools">${nearButton()}${btn('account',Account.logged()?'Мой профиль':'Войти','textlink')}</div>${Install.link()}<div class=phone-cities>${cityLinks()}</div>${link('catalog','Все места')}${link('collections','Подборки')}${link('routes/'+(activeCity||cities[0].key),'Маршруты')}${link('map/'+(activeCity||cities[0].key),'Карта')}${link('passport','Гастрономический паспорт')}${link('about','О гиде')}${telegram()}</nav>`);break;
+  case 'menu':popup(`<nav class="phone">${brand()}<div class="gt-phone-tools">${nearButton()}${btn('account',Account.logged()?gtL('Мой профиль',"My profile"):gtL('Войти',"Sign in"),'textlink')}</div>${GTPrefs.button('phone')}${Install.link()}<div class=phone-cities>${cityLinks()}</div>${link('catalog',gtL('Все места',"All places"))}${link('collections',gtL('Подборки',"Collections"))}${link('routes/'+(activeCity||cities[0].key),gtL('Маршруты',"Routes"))}${link('map/'+(activeCity||cities[0].key),gtL('Карта',"Map"))}${link('passport',gtL('Гастрономический паспорт',"Food passport"))}${link('about',gtL('О гиде',"About the guide"))}${telegram()}</nav>`);break;
+  case 'prefs':GTPrefs.open();break;
   case 'search':search();break;
   case 'filters':$('#filters').classList.toggle('expanded');b.setAttribute('aria-expanded',$('#filters').classList.contains('expanded'));break;
   case 'switch':switchPage();break;
@@ -82,8 +83,8 @@ function handleAction(b){
   case 'more':pageLimit+=12;history.replaceState({...history.state,limit:pageLimit},'');displayMore();break;
   case 'visit':case 'save':Account.change(b,action,v);break;
   case 'share':share(v);break;
-  case 'copy':{const copy=$('#shareurl');copy.select();const done=()=>{b.textContent=copy.tagName==='TEXTAREA'?'Текст скопирован':'Ссылка скопирована'};
-   const fallback=()=>{try{if(document.execCommand('copy'))return done()}catch{}b.textContent='Скопируйте выделенную ссылку'};
+  case 'copy':{const copy=$('#shareurl');copy.select();const done=()=>{b.textContent=copy.tagName==='TEXTAREA'?gtL('Текст скопирован',"Text copied"):gtL('Ссылка скопирована',"Link copied")};
+   const fallback=()=>{try{if(document.execCommand('copy'))return done()}catch{}b.textContent=gtL('Скопируйте выделенную ссылку',"Copy the selected link")};
    if(navigator.clipboard)navigator.clipboard.writeText(copy.value).then(done,fallback);else fallback();break}
   case 'native':navigator.share({title:document.title,[$('#shareurl').tagName==='TEXTAREA'?'text':'url']:$('#shareurl').value}).catch(()=>{});break;
   case 'roll':roulette(true);break;
@@ -109,7 +110,7 @@ document.addEventListener('click',e=>{
   go(a.href)
  }
  else if(b)handleAction(b)
- if(b?.dataset.action==='menu')$('.phone .gt-phone-tools')?.insertAdjacentHTML('afterend',link('paper',icon('paper',20)+'Газета','gt-install-link'));
+ if(b?.dataset.action==='menu')$('.phone .gt-phone-tools')?.insertAdjacentHTML('afterend',link('paper',icon('paper',20)+gtL('Газета',"Journal"),'gt-install-link'));
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideMenu()});
 document.addEventListener('submit',e=>{
@@ -139,7 +140,7 @@ document.addEventListener('change',e=>{
   }else refresh(true)
  }
  if(e.target.matches('#roll select')){
-   if(e.target.name==='city')$('#roll select[name=budget]').closest('label').outerHTML=factor('budget','Средний чек',budgetOptions(e.target.value));
+   if(e.target.name==='city')$('#roll select[name=budget]').closest('label').outerHTML=factor('budget',gtL('Средний чек',"Average bill"),budgetOptions(e.target.value));
    pool()
  }
 });
