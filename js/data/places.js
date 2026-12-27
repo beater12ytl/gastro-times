@@ -34,7 +34,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/severyane/206562056886/"
   },
   {
     "id": "moscow-velokafe-salyut",
@@ -70,7 +71,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/salyut/96503031608/"
   },
   {
     "id": "moscow-olluco",
@@ -101,11 +103,13 @@ window.PLACES = [
       "https://olluco.ru/contacts/",
       "https://www.restoran.ru/msk/detailed/restaurants/olluco/",
       "https://www.restoclub.ru/msk/place/olluco",
-      "https://yandex.com/maps/213/moscow/house/dayev_pereulok_19/Z04YcARnQEIEQFtvfXt2cX5mbQ%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/dayev_pereulok_19/Z04YcARnQEIEQFtvfXt2cX5mbQ%3D%3D/",
+      "https://yandex.ru/maps/org/olluco/2573741895/"
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/olluco/2573741895/"
   },
   {
     "id": "petersburg-mechtateli",
@@ -136,11 +140,13 @@ window.PLACES = [
       "https://thedreamerscafe.ru/menu/zavtraki/",
       "https://thedreamerscafe.ru/kontakty/",
       "https://www.restoclub.ru/spb/place/mechtateli/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/naberezhnaya_reki_fontanki_11/Z0kYdQNiTk0FQFtjfXVyd3tqYg%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/naberezhnaya_reki_fontanki_11/Z0kYdQNiTk0FQFtjfXVyd3tqYg%3D%3D/",
+      "https://yandex.ru/maps/org/mechtateli/1200023441/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/mechtateli/1200023441/"
   },
   {
     "id": "petersburg-harvest",
@@ -170,11 +176,13 @@ window.PLACES = [
     "sources": [
       "https://harvestduo.ru/",
       "https://www.restoclub.ru/spb/place/Harvest/menu",
-      "https://yandex.md/maps/2/saint-petersburg/house/prospekt_dobrolyubova_11ye/Z0kYdQdhTEYGQFtjfXV1eHpjYQ%3D%3D/"
+      "https://yandex.md/maps/2/saint-petersburg/house/prospekt_dobrolyubova_11ye/Z0kYdQdhTEYGQFtjfXV1eHpjYQ%3D%3D/",
+      "https://yandex.ru/maps/org/harvest/177439196450/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/harvest/177439196450/"
   },
   {
     "id": "petersburg-the-repa",
@@ -204,11 +212,13 @@ window.PLACES = [
     "sources": [
       "https://ginza.ru/spb/restaurant/therepa",
       "https://www.restoclub.ru/spb/place/the-repa/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/teatralnaya_ploshchad_18/Z0kYdA5mTkQBQFtjfXVzdXpjbQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/teatralnaya_ploshchad_18/Z0kYdA5mTkQBQFtjfXVzdXpjbQ%3D%3D/",
+      "https://yandex.ru/maps/org/the_repa/1805323435/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/the_repa/1805323435/"
   },
   {
     "id": "krasnodar-the-pech",
@@ -239,11 +249,13 @@ window.PLACES = [
       "https://the-pech.clients.site/",
       "https://www.restoclub.ru/krd/place/the-pech",
       "https://ru.maps.me/maps/country-rossiyskaya-federaciya/city-krasnodar-27505129/",
-      "https://south.wheretoeat.ru/winners_2026/the-pech/"
+      "https://south.wheretoeat.ru/winners_2026/the-pech/",
+      "https://yandex.ru/maps/org/the_pech/1529984644/"
     ],
     "uncertain": "",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/the_pech/1529984644/"
   },
   {
     "id": "krasnodar-pankiss",
@@ -275,11 +287,13 @@ window.PLACES = [
       "https://restaurantguru.ru/Pankiss-Krasnodar-2/menu",
       "https://edagda.ru/krasnodar/restaurant/pankiss-0",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://yandex.com/maps/35/krasnodar/house/ulitsa_mira_35/Z0EYfwFpQUQCQFpvfXxzcHxnbA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/ulitsa_mira_35/Z0EYfwFpQUQCQFpvfXxzcHxnbA%3D%3D/",
+      "https://yandex.ru/maps/org/pankiss/205754390887/"
     ],
     "uncertain": "",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pankiss/205754390887/"
   },
   {
     "id": "krasnodar-retei",
@@ -315,11 +329,13 @@ window.PLACES = [
       "https://ryotei.ru/rules/",
       "https://www.restoclub.ru/krd/place/rjotej",
       "https://yandex.com/maps/35/krasnodar/house/ulitsa_razvedchika_leonova_7a/Z0AYdgRmS0ACQFpvfXx1dX1jZA%3D%3D/",
-      "https://south.wheretoeat.ru/winners_2026/"
+      "https://south.wheretoeat.ru/winners_2026/",
+      "https://yandex.ru/maps/org/ryotey/44285147668/"
     ],
     "uncertain": "",
     "art": 17,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ryotey/44285147668/"
   },
   {
     "id": "moscow-twins-garden",
@@ -350,11 +366,13 @@ window.PLACES = [
       "https://twinsgarden.ru/",
       "https://www.restoclub.ru/msk/place/twins-garden",
       "https://www.restoclub.ru/msk/place/twins-garden/menu",
-      "https://yandex.com/maps/?text=55.766248%2C37.610736"
+      "https://yandex.com/maps/?text=55.766248%2C37.610736",
+      "https://yandex.ru/maps/org/twins_garden/192990200894/"
     ],
     "uncertain": "",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/twins_garden/192990200894/"
   },
   {
     "id": "petersburg-bourgeois-bohemians",
@@ -389,7 +407,8 @@ window.PLACES = [
     ],
     "uncertain": "С 18 декабря по 10 января действует только рождественский сет. После праздников проверьте меню и цены.",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/bourgeois_bohemians/154210007652/"
   },
   {
     "id": "moscow-white-rabbit",
@@ -421,11 +440,13 @@ window.PLACES = [
       "https://whiterabbitmoscow.ru/",
       "https://files.whiterabbitmoscow.ru/RU/WR_MENU_KITCHEN.pdf",
       "https://www.restoclub.ru/msk/place/white-rabbit",
-      "https://yandex.com/maps/213/moscow/house/smolenskaya_ploshchad_3/Z04Ycw9hSkUAQFtvfXt1dnhrYQ%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/smolenskaya_ploshchad_3/Z04Ycw9hSkUAQFtvfXt1dnhrYQ%3D%3D/",
+      "https://yandex.ru/maps/org/white_rabbit/1281512603/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/white_rabbit/1281512603/"
   },
   {
     "id": "moscow-eggsellent",
@@ -461,7 +482,8 @@ window.PLACES = [
     ],
     "uncertain": "Каша крем-брюле входит в сезонное меню. Перед визитом проверьте наличие.",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/eggsellent/129676436182/"
   },
   {
     "id": "petersburg-cvl-civil",
@@ -492,11 +514,13 @@ window.PLACES = [
       "https://cvlcoffee.ru/about",
       "https://www.restoclub.ru/spb/place/civil-4",
       "https://petersburg24.ru/place/civil-volynsky",
-      "https://yandex.com/maps/2/saint-petersburg/house/volynskiy_pereulok_8/Z0kYdQViSkwHQFtjfXVyeXlhYw%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/volynskiy_pereulok_8/Z0kYdQViSkwHQFtjfXVyeXlhYw%3D%3D/",
+      "https://yandex.ru/maps/org/civil/129408254866/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/civil/129408254866/"
   },
   {
     "id": "petersburg-closer",
@@ -531,7 +555,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/closer/112255163155/"
   },
   {
     "id": "moscow-savva",
@@ -563,11 +588,13 @@ window.PLACES = [
       "https://savvarest.ru/kuhnya",
       "https://www.restoclub.ru/msk/place/savva/menu",
       "https://www.restoclub.ru/msk/place/savva",
-      "https://yandex.by/maps/213/moscow/house/teatralny_proyezd_2/Z04YcAVhT0MOQFtvfXt0eXhnbA%3D%3D/"
+      "https://yandex.by/maps/213/moscow/house/teatralny_proyezd_2/Z04YcAVhT0MOQFtvfXt0eXhnbA%3D%3D/",
+      "https://yandex.ru/maps/org/savva/1399471349/"
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/savva/1399471349/"
   },
   {
     "id": "moscow-the-breakfast-club",
@@ -597,11 +624,13 @@ window.PLACES = [
       "https://the-breakfast-club.ru/",
       "https://www.restoclub.ru/uploads/menufile/9/3/2/d/932dc6938ebe70edc707d37ad1854124.pdf#page=1",
       "https://www.restoclub.ru/msk/place/the-breakfast-club",
-      "https://yandex.com/maps/213/moscow/house/1_y_setunskiy_proyezd_8/Z04YcwNhSEQAQFtvfXtyc3hkbQ%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/1_y_setunskiy_proyezd_8/Z04YcwNhSEQAQFtvfXtyc3hkbQ%3D%3D/",
+      "https://yandex.ru/maps/org/the_breakfast_club/165999836945/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/the_breakfast_club/165999836945/"
   },
   {
     "id": "krasnodar-via-rossa",
@@ -638,7 +667,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/via_rossa/176886570200/"
   },
   {
     "id": "petersburg-frantsuza-bistrot",
@@ -675,7 +705,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/frantsuza_bistrot/186824743252/"
   },
   {
     "id": "krasnodar-open-pipl",
@@ -712,7 +743,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/open_pipl/137303700885/"
   },
   {
     "id": "moscow-friends-forever-botanica",
@@ -743,11 +775,13 @@ window.PLACES = [
       "https://friends-forever.ru/botanica",
       "https://friends-forever-botanica.clients.site/",
       "https://loocl.ru/maps/moskva/restorany/friends-forever-botanica/menu",
-      "https://yandex.com/maps/213/moscow/house/prospekt_mira_26s1/Z04YcARjSEAPQFtvfXt2dnVrZA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/prospekt_mira_26s1/Z04YcARjSEAPQFtvfXt2dnVrZA%3D%3D/",
+      "https://yandex.ru/maps/org/friends_forever_botanica/115273153909/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/friends_forever_botanica/115273153909/"
   },
   {
     "id": "petersburg-meal",
@@ -784,7 +818,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/meal/148665613777/"
   },
   {
     "id": "krasnodar-barin",
@@ -815,11 +850,13 @@ window.PLACES = [
       "https://barin-rest.ru/menu.php",
       "https://www.restoclub.ru/krd/place/barin",
       "https://cp-krd.ru/file/menu-barin.pdf#page=4",
-      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-3237490513488551-barin"
+      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-3237490513488551-barin",
+      "https://yandex.ru/maps/org/barin/236092757975/"
     ],
     "uncertain": "",
     "art": 10,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/barin/236092757975/"
   },
   {
     "id": "moscow-selfie",
@@ -851,11 +888,13 @@ window.PLACES = [
       "https://selfiemoscow.ru/restaurant",
       "https://wrf.su/Selfie_mainmenu_ru_food.pdf",
       "https://www.restoclub.ru/msk/place/selfie/menu",
-      "https://yandex.com/maps/213/moscow/house/novinskiy_bulvar_31/Z04Ycw9iTEcHQFtvfXt0dnRgZA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/novinskiy_bulvar_31/Z04Ycw9iTEcHQFtvfXt0dnRgZA%3D%3D/",
+      "https://yandex.ru/maps/org/selfie/143870666133/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/selfie/143870666133/"
   },
   {
     "id": "moscow-kofemaniya-na-nikitskoi",
@@ -886,11 +925,13 @@ window.PLACES = [
       "https://coffeemania.ru/restaurants/nikitskaya",
       "https://coffeemania.ru/menu",
       "https://www.restoclub.ru/msk/place/kofemanija",
-      "https://yandex.com/maps/213/moscow/house/bolshaya_nikitskaya_ulitsa_13/Z04YcAdkQEAGQFtvfXt0d39rYg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/bolshaya_nikitskaya_ulitsa_13/Z04YcAdkQEAGQFtvfXt0d39rYg%3D%3D/",
+      "https://yandex.ru/maps/org/kofemaniya/1045821788/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/kofemaniya/1045821788/"
   },
   {
     "id": "petersburg-schegol",
@@ -924,7 +965,8 @@ window.PLACES = [
     ],
     "uncertain": "Чек указан за еду. На капучино стоит заложить ещё 250–300 ₽.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/shchegol/107955895841/"
   },
   {
     "id": "krasnodar-pompano",
@@ -955,11 +997,13 @@ window.PLACES = [
       "https://krasnodarmarriott.com/Pompano",
       "https://www.restoclub.ru/krd/place/pompano",
       "https://www.restoclub.ru/krd/place/pompano/menu",
-      "https://yandex.com/web-maps/35/krasnodar/house/Z0EYfwBkS0MFQFpvfXxydXxmYg%3D%3D/"
+      "https://yandex.com/web-maps/35/krasnodar/house/Z0EYfwBkS0MFQFpvfXxydXxmYg%3D%3D/",
+      "https://yandex.ru/maps/org/pompano/140792214870/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pompano/140792214870/"
   },
   {
     "id": "krasnodar-ave-bistro",
@@ -995,7 +1039,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ave_bistro/43618446812/"
   },
   {
     "id": "petersburg-bol-she-kofe",
@@ -1027,11 +1072,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/bolshe-kofe/menu",
       "https://www.restorating.ru/spb/catalogue/bolshe-kofe",
       "https://coffeemap.ru/coffee/spb/bolshe-kofe-397",
-      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQVgTEQFQFtjfXV0dXlnZw%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQVgTEQFQFtjfXV0dXlnZw%3D%3D/",
+      "https://yandex.ru/maps/org/bolshe_kofe/1180828754/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/bolshe_kofe/1180828754/"
   },
   {
     "id": "krasnodar-cafe-krasnodar",
@@ -1062,11 +1109,13 @@ window.PLACES = [
       "https://cafekrasnodar.ru/product-category/%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0/",
       "https://cafekrasnodar.ru/contact/",
       "https://www.interior.ru/place/18462-gde-poesti-v-krasnodare-7-kafe-i-restoranov-s-krasivimi-interierami.html",
-      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-4130397-cafe-krasnodar"
+      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-4130397-cafe-krasnodar",
+      "https://yandex.ru/maps/org/kafe_krasnodar/7152468659/"
     ],
     "uncertain": "",
     "art": 15,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/kafe_krasnodar/7152468659/"
   },
   {
     "id": "moscow-ikra",
@@ -1098,11 +1147,13 @@ window.PLACES = [
       "https://ikra.wrf.su/moscow/afish",
       "https://www.restoclub.ru/msk/place/ikra",
       "https://www.restoclub.ru/msk/place/ikra/menu/26e1344c19c19d959401663aeda470e9",
-      "https://yandex.com/maps/213/moscow/house/bolshaya_nikitskaya_ulitsa_5/Z04YcAdoQEAPQFtvfXt0dH9rZw%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/bolshaya_nikitskaya_ulitsa_5/Z04YcAdoQEAPQFtvfXt0dH9rZw%3D%3D/",
+      "https://yandex.ru/maps/org/ikra/111605106812/"
     ],
     "uncertain": "Чек указан за ужин с программой. Цена билета зависит от сета и даты.",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ikra/111605106812/"
   },
   {
     "id": "moscow-kulinarnaya-lavka-brat-ev-karavaevyh",
@@ -1133,11 +1184,13 @@ window.PLACES = [
       "https://karavaevi.ru/nashi-kafe/",
       "https://loocl.ru/maps/moskva/restorany/kulinarnaya-lavka-bratev-karavaevykh-ulitsa-vozdvizhenka/menu",
       "https://totadres.ru/moskva/org/kulinarnaya_lavka_bratev_karavaevyh/457726",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_vozdvizhenka_10/Z04YcAdmS0IFQFtvfXt0cn9jZQ%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_vozdvizhenka_10/Z04YcAdmS0IFQFtvfXt0cn9jZQ%3D%3D/",
+      "https://yandex.ru/maps/org/kulinarnaya_lavka_bratyev_karavayevykh/73927313845/"
     ],
     "uncertain": "",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/kulinarnaya_lavka_bratyev_karavayevykh/73927313845/"
   },
   {
     "id": "petersburg-bushe",
@@ -1168,11 +1221,13 @@ window.PLACES = [
       "https://bushe.ru/products?category=sloika&cityId=1",
       "https://bushe.ru/contacts",
       "https://www.restoclub.ru/spb/place/bushe-9/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQZjTUIHQFtjfXVyd3xkZA%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQZjTUIHQFtjfXVyd3xkZA%3D%3D/",
+      "https://yandex.ru/maps/org/bushe/1023261511/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/bushe/1023261511/"
   },
   {
     "id": "krasnodar-kubana-toskana",
@@ -1208,7 +1263,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 5,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/kubana_toskana/120908302156/"
   },
   {
     "id": "krasnodar-la-rosee",
@@ -1241,11 +1297,13 @@ window.PLACES = [
       "https://la-rosee.ru/",
       "https://www.restoclub.ru/krd/place/la-rosee",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-70000001110659067-la-rosee"
+      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-70000001110659067-la-rosee",
+      "https://yandex.ru/maps/org/la_ros_e/77501755725/"
     ],
     "uncertain": "Адрес указан по сайту кафе. Некоторые карты используют другую нумерацию строений. Вход ищите у стеклянной сферы в Парке облаков.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/la_ros_e/77501755725/"
   },
   {
     "id": "petersburg-em",
@@ -1277,11 +1335,13 @@ window.PLACES = [
       "https://emrestaurant.ru/",
       "https://emrestaurant.ru/en",
       "https://www.restoclub.ru/spb/place/em",
-      "https://yandex.com/maps/2/saint-petersburg/house/naberezhnaya_reki_moyki_84/Z0kYdQdiSEQCQFtjfXVycX5ibQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/naberezhnaya_reki_moyki_84/Z0kYdQdiSEQCQFtjfXVycX5ibQ%3D%3D/",
+      "https://yandex.ru/maps/org/yem/151470398011/"
     ],
     "uncertain": "",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/yem/151470398011/"
   },
   {
     "id": "krasnodar-coucou-bistro",
@@ -1314,11 +1374,13 @@ window.PLACES = [
       "https://www.restoclub.ru/krd/place/coucou/menu",
       "https://www.restoclub.ru/krd/place/coucou",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_108/Z0EYfwBjTEIHQFpvfXxyc3tkYg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_108/Z0EYfwBjTEIHQFpvfXxyc3tkYg%3D%3D/",
+      "https://yandex.ru/maps/org/coucou/13195152493/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/coucou/13195152493/"
   },
   {
     "id": "moscow-krasota",
@@ -1356,7 +1418,8 @@ window.PLACES = [
     ],
     "uncertain": "Ориентир относится к гастротеатру. Стоимость конкретного сеанса уточняйте в афише.",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/krasota/171046440144/"
   },
   {
     "id": "moscow-stolovaya-57",
@@ -1386,11 +1449,13 @@ window.PLACES = [
       "https://gum.ru/cafe/stolovaya-57/",
       "https://t-j.ru/list/sto-love-ki/",
       "https://www.restoclub.ru/msk/place/stolovaja-57",
-      "https://yandex.com/maps/213/moscow/house/krasnaya_ploshchad_3/Z04YcAVhTUQAQFtvfXt0dXpqYA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/krasnaya_ploshchad_3/Z04YcAVhTUQAQFtvfXt0dXpqYA%3D%3D/",
+      "https://yandex.ru/maps/org/stolovaya_57/214618955344/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/stolovaya_57/214618955344/"
   },
   {
     "id": "petersburg-pyshechnaya-na-bol-shoi-konyushennoi",
@@ -1421,11 +1486,13 @@ window.PLACES = [
       "https://pyshki1958.ru/ru",
       "https://www.restoclub.ru/spb/place/pyshechnaja",
       "https://www.restoclub.ru/spb/place/pyshechnaja/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/bolshaya_konyushennaya_ulitsa_25/Z0kYdQViTEMGQFtjfXVydnhrYg%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/bolshaya_konyushennaya_ulitsa_25/Z0kYdQViTEMGQFtjfXVydnhrYg%3D%3D/",
+      "https://yandex.ru/maps/org/pyshki/1036708171/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pyshki/1036708171/"
   },
   {
     "id": "krasnodar-omate",
@@ -1463,7 +1530,8 @@ window.PLACES = [
     ],
     "uncertain": "Ориентир для короткой остановки на кофе. Полноценный завтрак обойдётся дороже. Ссылка ведёт в официальный канал кофейни.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/omate/7934874355/"
   },
   {
     "id": "petersburg-animals",
@@ -1494,11 +1562,13 @@ window.PLACES = [
       "https://youareanimals.ru/",
       "https://www.restoclub.ru/spb/place/animals/menu",
       "https://openkitchen.eda.yandex/article/places/guides/dog-friendly-kafe-i-restorany-kuda-mozhno-i-nuzhno-poyti-s-pitomtsem-v-sankt-peterburge",
-      "https://yandex.by/maps/2/saint-petersburg/house/ulitsa_nekrasova_60/Z0kYdQFoTkcCQFtjfXVyeX9qYg%3D%3D/inside/"
+      "https://yandex.by/maps/2/saint-petersburg/house/ulitsa_nekrasova_60/Z0kYdQFoTkcCQFtjfXVyeX9qYg%3D%3D/inside/",
+      "https://yandex.ru/maps/org/animals/18766618121/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/animals/18766618121/"
   },
   {
     "id": "krasnodar-besame-mucho",
@@ -1535,7 +1605,8 @@ window.PLACES = [
     ],
     "uncertain": "В редакционных обзорах часто указан дом 78. На карте заведения с тем же телефоном указан соседний дом 80. Меню по ссылке относится к доставке, цены в зале могут отличаться.",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/b_same_mucho/73895423192/"
   },
   {
     "id": "moscow-lepim-i-varim",
@@ -1571,7 +1642,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/lepim_i_varim/1508868220/"
   },
   {
     "id": "krasnodar-ristorante-il-partisano",
@@ -1602,11 +1674,13 @@ window.PLACES = [
       "https://partisano.rest/",
       "https://www.restoclub.ru/krd/place/ristorante-il-partisano",
       "https://yandex.com/maps/35/krasnodar/house/ulitsa_krasnykh_partizan_557/Z0EYfwBiTkYCQFpvfXx1eHxgYg%3D%3D/",
-      "https://www.afisha.ru/krasnodar/restaurant/partisano-408255/"
+      "https://www.afisha.ru/krasnodar/restaurant/partisano-408255/",
+      "https://yandex.ru/maps/org/ristorante_il_partisano/77229885646/"
     ],
     "uncertain": "По данным Restoclub, чек около 2 000 ₽. «Афиша» приводит диапазон 3 000–6 000 ₽. Сверьте заказ с меню.",
     "art": 3,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ristorante_il_partisano/77229885646/"
   },
   {
     "id": "moscow-v-temnote",
@@ -1637,11 +1711,13 @@ window.PLACES = [
       "https://v-temnote.ru/restoran/info/",
       "https://v-temnote.ru/restoran/pravila/",
       "https://moscowrestaurant.ru/restaurants/v-temnote-rest",
-      "https://yandex.com/maps/213/moscow/house/oktyabrskaya_ulitsa_2/Z04YcAZkS0QEQFtvfXt5dXpjZg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/oktyabrskaya_ulitsa_2/Z04YcAZkS0QEQFtvfXt5dXpjZg%3D%3D/",
+      "https://yandex.ru/maps/org/v_temnote_/1325192770/"
     ],
     "uncertain": "",
     "art": 10,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/v_temnote_/1325192770/"
   },
   {
     "id": "petersburg-sever-metropol",
@@ -1673,45 +1749,13 @@ window.PLACES = [
       "https://www.sever-metropol.ru/product/4209/pirozhnoye-kartofel-v-mundire/",
       "https://www.restoclub.ru/spb/place/sever-metropol/menu",
       "https://sever-metropol.ru/",
-      "https://yandex.com/maps/2/saint-petersburg/house/nevskiy_prospekt_44/Z0kYdQRjS0AOQFtjfXVydH9kYg%3D%3D/panorama/"
+      "https://yandex.com/maps/2/saint-petersburg/house/nevskiy_prospekt_44/Z0kYdQRjS0AOQFtjfXVydH9kYg%3D%3D/panorama/",
+      "https://yandex.ru/maps/org/sever_metropol/86004155361/"
     ],
     "uncertain": "",
     "art": 1,
-    "checked": "2026-12-21"
-  },
-  {
-    "id": "moscow-hinkali-point",
-    "city": "moscow",
-    "name": "Хинкали Point",
-    "address": "ул. Большая Ордынка, 7",
-    "cat": 6,
-    "cuisine": "Грузинская",
-    "price": 1200,
-    "lat": 55.744734,
-    "lng": 37.624948,
-    "dish": "Хинкали с бараниной и с картофелем и грибами",
-    "reason": "За один обед попробовать несколько разных начинок",
-    "note": "После Третьяковки",
-    "occasions": [
-      3,
-      7,
-      8
-    ],
-    "features": [
-      "Хинкали",
-      "В центре"
-    ],
-    "review": "Опасный момент в хинкальной наступает примерно на пятой минуте. Все голодны, поэтому к хинкали заказывают ещё лодочку по-аджарски. Потом выясняется, что лодочка могла бы быть самостоятельным обедом. На Ордынке есть хороший повод проявить выдержку. У хинкали четыре разные начинки, от мяса с бульоном до картофеля с грибами. Возьмите для начала по штуке каждого вида и решите, за какими вернулись бы ещё раз. Если за столом всё ещё вспоминают про хачапури, пора звать официанта.",
-    "site": "https://khinkalipoint.ru/",
-    "sources": [
-      "https://khinkalipoint.ru/",
-      "https://www.restoclub.ru/msk/place/hinkali-point-3",
-      "https://yandex.com/maps/org/khinkali_point/194575753874/",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_bolshaya_ordynka_7/Z04YcAVkQEEPQFtvfXt1dXtgZw%3D%3D/inside/"
-    ],
-    "uncertain": "",
-    "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/sever_metropol/86004155361/"
   },
   {
     "id": "krasnodar-chik-chak",
@@ -1743,11 +1787,13 @@ window.PLACES = [
       "https://chickchack.ru/",
       "https://www.restoclub.ru/krd/place/chik-chak",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://yandex.com/maps/35/krasnodar/house/karasunskaya_ulitsa_77_1/Z0EYfwBiTEQOQFpvfXxzeX9rYw%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/karasunskaya_ulitsa_77_1/Z0EYfwBiTEQOQFpvfXxzeX9rYw%3D%3D/",
+      "https://yandex.ru/maps/org/chik_chak/77710561407/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/chik_chak/77710561407/"
   },
   {
     "id": "moscow-ekspeditsiya",
@@ -1778,11 +1824,13 @@ window.PLACES = [
       "https://expedition.rest/",
       "https://expedition.rest/blyuda-restorana/sever-nachinaetsya-zdes/stroganina-shou/",
       "https://www.restoclub.ru/msk/place/jekspedicija-severnaja-kuhnja",
-      "https://yandex.com/maps/213/moscow/house/pevcheskiy_pereulok_6/Z04YcANhT00EQFtvfXt0cHtmYg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/pevcheskiy_pereulok_6/Z04YcANhT00EQFtvfXt0cHtmYg%3D%3D/",
+      "https://yandex.ru/maps/org/ekspeditsiya/1233555813/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ekspeditsiya/1233555813/"
   },
   {
     "id": "petersburg-konditerskaya-troika",
@@ -1814,11 +1862,13 @@ window.PLACES = [
       "https://troika-cond.ru/",
       "https://troika-cond.ru/contacts/",
       "https://rting.ru/sankt-peterburg/co/trojka/2668056",
-      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQRnSUwCQFtjfXVzdX9qZw%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQRnSUwCQFtjfXVzdX9qZw%3D%3D/",
+      "https://yandex.ru/maps/org/troyka/46409659244/"
     ],
     "uncertain": "Ассортимент свежей выпечки зависит от дня.",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/troyka/46409659244/"
   },
   {
     "id": "petersburg-pirozhkovaya-na-moskovskom",
@@ -1848,11 +1898,13 @@ window.PLACES = [
       "https://xn--80adlhlwcdk0n.xn--p1ai/",
       "https://gorbilet.ru/blog/interesnie-mesta/pyat-pirozhkovykh-peterburga-s-vkusnoj-vypechkoj",
       "https://www.restorating.ru/spb/catalogue/hozyayushka",
-      "https://yandex.com/maps/2/saint-petersburg/house/moskovskiy_prospekt_192_194/Z0kYdQVhTEwOQFtjfXR3cn9lYA%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/moskovskiy_prospekt_192_194/Z0kYdQVhTEwOQFtjfXR3cn9lYA%3D%3D/",
+      "https://yandex.ru/maps/org/pirozhkovaya/192425270527/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pirozhkovaya/192425270527/"
   },
   {
     "id": "moscow-dizengof-99",
@@ -1884,11 +1936,13 @@ window.PLACES = [
       "https://dizengof99.ru/menupokrovka/",
       "https://dizengof99.ru/contacts",
       "https://www.restoclub.ru/msk/place/dizengof-99-1",
-      "https://yandex.com/maps/213/moscow/house/pokrovskiy_bulvar_8s1/Z04YcANmTEMGQFtvfXt0dn9hbA%3D%3D/inside/"
+      "https://yandex.com/maps/213/moscow/house/pokrovskiy_bulvar_8s1/Z04YcANmTEMGQFtvfXt0dn9hbA%3D%3D/inside/",
+      "https://yandex.ru/maps/org/dizengof_99/187634822305/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/dizengof_99/187634822305/"
   },
   {
     "id": "petersburg-blok",
@@ -1920,11 +1974,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/blok/menu",
       "https://blok.restaurant/",
       "https://www.restoclub.ru/spb/place/blok",
-      "https://yandex.com/maps/2/saint-petersburg/house/potyomkinskaya_ulitsa_4/Z0kYdQFoQU0AQFtjfXV1dHRibQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/potyomkinskaya_ulitsa_4/Z0kYdQFoQU0AQFtjfXV1dHRibQ%3D%3D/",
+      "https://yandex.ru/maps/org/blok/1322560802/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/blok/1322560802/"
   },
   {
     "id": "krasnodar-sofi",
@@ -1962,7 +2018,8 @@ window.PLACES = [
     ],
     "uncertain": "На сайте указан общий номер дома 174. В Яндекс Картах и Restoclub вход отмечен по адресу 174/3.",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/sofi/68822678654/"
   },
   {
     "id": "petersburg-mansarda",
@@ -1993,11 +2050,13 @@ window.PLACES = [
       "https://ginza.ru/spb/restaurant/mansarda",
       "https://www.restoclub.ru/spb/place/mansarda/menu",
       "https://ginza.ru/assets/files/20260925/41bbc500398b43662d5d3c17413ba9b9.pdf",
-      "https://spb.bebeshka.info/sankt-peterburg/mansarda-702296/"
+      "https://spb.bebeshka.info/sankt-peterburg/mansarda-702296/",
+      "https://yandex.ru/maps/org/mansarda/1149375397/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/mansarda/1149375397/"
   },
   {
     "id": "petersburg-palkin",
@@ -2033,7 +2092,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/palkin/1046850354/"
   },
   {
     "id": "krasnodar-royal-crab",
@@ -2062,11 +2122,13 @@ window.PLACES = [
     "sources": [
       "https://royal-crab.ru/",
       "https://www.restoclub.ru/krd/place/royal-crab",
-      "https://yandex.com/maps/35/krasnodar/house/Z0AYdgRhS0EFQFpvfXx1eHRlYA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0AYdgRhS0EFQFpvfXx1eHRlYA%3D%3D/",
+      "https://yandex.ru/maps/org/royal_crab/242651380075/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/royal_crab/242651380075/"
   },
   {
     "id": "moscow-bo",
@@ -2101,7 +2163,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/b_/218044309937/"
   },
   {
     "id": "petersburg-pel-meniya",
@@ -2137,7 +2200,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pelmeniya/1393789441/"
   },
   {
     "id": "krasnodar-ptichka-nevelichka",
@@ -2167,11 +2231,13 @@ window.PLACES = [
       "https://ptichkarest.ru/",
       "https://broniboy.ru/krasnodar/restaurants/p_ptichka-nevelichka/",
       "https://www.restoclub.ru/krd/place/ptichka-nevelichka-1",
-      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_133a/Z0EYfwBmT0AFQFpvfXx1cHVqbQ%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_133a/Z0EYfwBmT0AFQFpvfXx1cHVqbQ%3D%3D/",
+      "https://yandex.ru/maps/org/ptichka_nevelichka/180594864669/"
     ],
     "uncertain": "",
     "art": 10,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ptichka_nevelichka/180594864669/"
   },
   {
     "id": "moscow-kafe-pushkin",
@@ -2204,11 +2270,13 @@ window.PLACES = [
       "https://cafe-pushkin.ru/",
       "https://cafe-pushkin.ru/wp-content/uploads/2026/09/biblioteka-russkoe-s-14.09.26.pdf",
       "https://www.restoclub.ru/msk/place/pushkin",
-      "https://yandex.kz/maps/ru/213/moscow/house/tverskoy_bulvar_26a/Z04YcAdlSUEGQFtvfXt3cntjZA%3D%3D/?lang=ru"
+      "https://yandex.kz/maps/ru/213/moscow/house/tverskoy_bulvar_26a/Z04YcAdlSUEGQFtvfXt3cntjZA%3D%3D/?lang=ru",
+      "https://yandex.ru/maps/org/pushkin/1018907821/"
     ],
     "uncertain": "",
     "art": 15,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pushkin/1018907821/"
   },
   {
     "id": "krasnodar-hlebnye-istorii",
@@ -2244,7 +2312,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/khlebnyye_istorii/1193932728/"
   },
   {
     "id": "moscow-turandot",
@@ -2276,11 +2345,13 @@ window.PLACES = [
       "https://www.turandot-palace.ru/contact/",
       "https://www.turandot-palace.ru/",
       "https://www.restoclub.ru/msk/place/turandot",
-      "https://yandex.co.il/maps/213/moscow/house/Z04YcAdkTU0DQFtvfXt3cn1gZw%3D%3D/"
+      "https://yandex.co.il/maps/213/moscow/house/Z04YcAdkTU0DQFtvfXt3cn1gZw%3D%3D/",
+      "https://yandex.ru/maps/org/turandot/1106897219/"
     ],
     "uncertain": "",
     "art": 10,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/turandot/1106897219/"
   },
   {
     "id": "krasnodar-the-great-kraken",
@@ -2315,7 +2386,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/the_great_kraken/107971263449/"
   },
   {
     "id": "krasnodar-cataleya",
@@ -2349,11 +2421,13 @@ window.PLACES = [
       "https://edagda.ru/krasnodar/article/menyu-kafe-cataleya-v-krasnodare",
       "https://93.ru/text/food/2026/08/23/76587608/",
       "https://gorbilet.ru/blog/puteshestvija/art-obekty-v-parke-galiczkogo",
-      "https://park-galitskogo-ekskursii.ru/park/krolichya-nora"
+      "https://park-galitskogo-ekskursii.ru/park/krolichya-nora",
+      "https://yandex.ru/maps/org/cataleya/33831842376/"
     ],
     "uncertain": "На карте отмечен комплекс «Кроличья нора». Вход в ресторан ищите под куполом.",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/cataleya/33831842376/"
   },
   {
     "id": "krasnodar-yankee-sierra",
@@ -2385,11 +2459,13 @@ window.PLACES = [
       "https://chef.ru/place/yankee-sierra/",
       "https://yankeesierra.ru/contacts",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBhS0AEQFpvfXxzdHhjYg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBhS0AEQFpvfXxzdHhjYg%3D%3D/",
+      "https://yandex.ru/maps/org/yankee_sierra/224392490068/"
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/yankee_sierra/224392490068/"
   },
   {
     "id": "moscow-bjorn",
@@ -2420,11 +2496,13 @@ window.PLACES = [
       "https://bjorn.rest/menu/",
       "https://www.restoclub.ru/msk/place/bjorn",
       "https://www.restoclub.ru/msk/place/bjorn/menu",
-      "https://yandex.com/maps/213/moscow/house/pyatnitskaya_ulitsa_3_4s1/Z04YcAVnSUYFQFtvfXt1dHhqbA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/pyatnitskaya_ulitsa_3_4s1/Z04YcAVnSUYFQFtvfXt1dHhqbA%3D%3D/",
+      "https://yandex.ru/maps/org/byorn/83999551334/"
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/byorn/83999551334/"
   },
   {
     "id": "moscow-ramen-klab",
@@ -2455,11 +2533,13 @@ window.PLACES = [
       "https://ramenclub.ru/km",
       "https://www.restoclub.ru/msk/place/ramen-klab-3",
       "https://rting.ru/moskva/co/ramen-klab/1254594",
-      "https://yandex.com/maps/213/moscow/house/myasnitskaya_ulitsa_16/Z04YcARiTUICQFtvfXt3cXRqYA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/myasnitskaya_ulitsa_16/Z04YcARiTUICQFtvfXt3cXRqYA%3D%3D/",
+      "https://yandex.ru/maps/org/ramen_klab/158234478550/"
     ],
     "uncertain": "",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ramen_klab/158234478550/"
   },
   {
     "id": "moscow-pinzeria-by-bontempi",
@@ -2493,7 +2573,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 5,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pinzeria_by_bontempi/1276828340/"
   },
   {
     "id": "petersburg-chufal-nya-v-apraksinom-dvore",
@@ -2526,11 +2607,13 @@ window.PLACES = [
       "https://www.afisha.ru/spb/restaurant/chufalnia-140149/",
       "https://totadres.ru/sankt-peterburg/org/chufalnya/645416",
       "https://www.restoclub.ru/spb/place/stolovaja-kitajskoj-kuhni",
-      "https://yandex.com/maps/2/saint-petersburg/house/sadovaya_ulitsa_28_30k27/Z0kYdQVmQUMEQFtjfXVzeXVrbA%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/sadovaya_ulitsa_28_30k27/Z0kYdQVmQUMEQFtjfXVzeXVrbA%3D%3D/",
+      "https://yandex.ru/maps/org/chufalnya/172224242602/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/chufalnya/172224242602/"
   },
   {
     "id": "petersburg-saviv",
@@ -2562,11 +2645,13 @@ window.PLACES = [
       "https://saviv.ru/",
       "https://saviv.ru/about/",
       "https://thetaste.io/saint-petersburg/places/saviv/menu/",
-      "https://yandex.com/maps/?text=59.939848%2C30.323674"
+      "https://yandex.com/maps/?text=59.939848%2C30.323674",
+      "https://yandex.ru/maps/org/saviv/241123645181/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/saviv/241123645181/"
   },
   {
     "id": "petersburg-luce",
@@ -2596,47 +2681,13 @@ window.PLACES = [
       "https://lucespb.ru/menu",
       "https://lucespb.ru/o-nas",
       "https://www.restoclub.ru/spb/place/luce",
-      "https://yandex.by/maps/2/saint-petersburg/house/italyanskaya_ulitsa_15/Z0kYdQRjT0ACQFtjfXVyd35iYQ%3D%3D/inside/?page=3"
+      "https://yandex.by/maps/2/saint-petersburg/house/italyanskaya_ulitsa_15/Z0kYdQRjT0ACQFtjfXVyd35iYQ%3D%3D/inside/?page=3",
+      "https://yandex.ru/maps/org/lyuche/1354849147/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
-  },
-  {
-    "id": "moscow-butler",
-    "city": "moscow",
-    "name": "Butler",
-    "address": "Трёхпрудный переулок, 15",
-    "cat": 3,
-    "cuisine": "Итальянская",
-    "price": 5500,
-    "lat": 55.766055,
-    "lng": 37.595564,
-    "dish": "Домашние кавателли с рагу из кролика",
-    "reason": "Попробовать сицилийскую кухню в особняке с зелёной террасой.",
-    "note": "Ужин в саду",
-    "occasions": [
-      2,
-      4,
-      6
-    ],
-    "features": [
-      "Веранда",
-      "Домашняя паста",
-      "Можно с собакой"
-    ],
-    "review": "Когда на Патриарших становится тесно, попробуйте свернуть в Трёхпрудный переулок. Во дворе особняка Butler летом разрастается настоящий сад. За кухню отвечает сицилиец Джузеппе Дави, и на выборе одной только пасты легко провести первую четверть свидания. Будут и лингвини с камчатским крабом, и спагетти с боттаргой. Мы бы остановились на кавателли с кроликом. У этих коротких кусочков теста есть крошечное углубление, в которое как раз собирается густое рагу.",
-    "site": "https://butler.rest/",
-    "sources": [
-      "https://butler.rest/",
-      "https://butler.rest/upload/iblock/a56/l1lgjbjw0x884s52j09v0bqeu7i4sr7v.pdf#page=9",
-      "https://www.restoran.ru/msk/detailed/restaurants/butler/",
-      "https://www.restoclub.ru/msk/place/butler/menu",
-      "https://yandex.com/maps/213/moscow/house/tryokhprudny_pereulok_15/Z04Ycw5lTEMDQFtvfXt3d3xmYQ%3D%3D/inside/?page=2"
-    ],
-    "uncertain": "Ориентир для ужина с пастой. С морепродуктами чек может быть существенно выше.",
-    "art": 3,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/lyuche/1354849147/"
   },
   {
     "id": "petersburg-hochu-harcho",
@@ -2668,11 +2719,13 @@ window.PLACES = [
       "https://ginza.ru/spb/restaurant/hochu_harcho",
       "https://www.restoclub.ru/spb/place/hochu-harcho/menu",
       "https://loocl.ru/maps/spb/restorany/khochu-kharcho",
-      "https://yandex.com/maps/2/saint-petersburg/house/sadovaya_ulitsa_39_41/Z0kYdQZlQUwCQFtjfXVzd35jZQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/sadovaya_ulitsa_39_41/Z0kYdQZlQUwCQFtjfXVzd35jZQ%3D%3D/",
+      "https://yandex.ru/maps/org/khochu_kharcho/1218996540/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/khochu_kharcho/1218996540/"
   },
   {
     "id": "krasnodar-booker-coffee",
@@ -2704,11 +2757,13 @@ window.PLACES = [
       "https://booker-coffee.clients.site/",
       "https://rting.ru/krasnodar/co/booker_coffee/3958865",
       "https://thepike.ru/articles/gde-zavtrakat-v-krasnodare2",
-      "https://yandex.com/maps/35/krasnodar/house/oktyabrskaya_ulitsa_91/Z0EYfwFmSkAAQFpvfXxzd39mYQ%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/oktyabrskaya_ulitsa_91/Z0EYfwFmSkAAQFpvfXxzd39mYQ%3D%3D/",
+      "https://yandex.ru/maps/org/booker/161730706031/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/booker/161730706031/"
   },
   {
     "id": "krasnodar-suliko",
@@ -2740,11 +2795,13 @@ window.PLACES = [
       "https://sulikorest.ru/menu",
       "https://sulikorest.ru/",
       "https://www.restoclub.ru/krd/place/suliko-5",
-      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-3237490513392388-suliko"
+      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-3237490513392388-suliko",
+      "https://yandex.ru/maps/org/suliko/1000177997/"
     ],
     "uncertain": "Сайт ресторана и справочники расходятся в оценке чека. Указан ориентир самого ресторана.",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/suliko/1000177997/"
   },
   {
     "id": "petersburg-la-vue",
@@ -2775,11 +2832,13 @@ window.PLACES = [
       "https://www.la-vue.ru/",
       "https://www.restoclub.ru/spb/place/la-vue/menu",
       "https://www.restoclub.ru/spb/place/la-vue",
-      "https://yandex.com/maps/2/saint-petersburg/house/pirogovskaya_naberezhnaya_5_2/Z0kYdQNhSkAEQFtjfXV0d3VqYA%3D%3D/gallery/"
+      "https://yandex.com/maps/2/saint-petersburg/house/pirogovskaya_naberezhnaya_5_2/Z0kYdQNhSkAEQFtjfXV0d3VqYA%3D%3D/gallery/",
+      "https://yandex.ru/maps/org/la_vue/199688170189/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/la_vue/199688170189/"
   },
   {
     "id": "petersburg-banschiki",
@@ -2809,11 +2868,13 @@ window.PLACES = [
       "https://banshiki.spb.ru/",
       "https://www.restoclub.ru/spb/place/banshhiki/menu",
       "https://www.restoclub.ru/spb/place/banshhiki",
-      "https://yandex.com/maps/2/saint-petersburg/house/degtyarnaya_ulitsa_1a/Z0kYdQBgS0UAQFtjfXVycX5kZw%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/degtyarnaya_ulitsa_1a/Z0kYdQBgS0UAQFtjfXVycX5kZw%3D%3D/",
+      "https://yandex.ru/maps/org/banshchiki/153291089798/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/banshchiki/153291089798/"
   },
   {
     "id": "krasnodar-stan",
@@ -2845,11 +2906,13 @@ window.PLACES = [
       "https://www.xn----7sbl0amdbp7au0if.xn--p1ai/stan-restoran/",
       "https://broniboy.ru/krasnodar/restaurants/p_stan/",
       "https://www.restoclub.ru/krd/place/stan",
-      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwJnT0EEQFpvfXxweHVkbA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwJnT0EEQFpvfXxweHVkbA%3D%3D/",
+      "https://yandex.ru/maps/org/stan/1260467829/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/stan/1260467829/"
   },
   {
     "id": "moscow-eklernaya-kler",
@@ -2883,11 +2946,13 @@ window.PLACES = [
       "https://eklernayakler.ru/shop/tproduct/197478136-166179323972-ekleri-mini",
       "https://totadres.ru/moskva/org/eklernaya_kler/73581",
       "https://www.restoclub.ru/msk/place/kler-3",
-      "https://yandex.com/maps/213/moscow/house/spartakovskaya_ulitsa_16/Z04YcABlQUcPQFtvfXt2c39jYQ%3D%3D/panorama/"
+      "https://yandex.com/maps/213/moscow/house/spartakovskaya_ulitsa_16/Z04YcABlQUcPQFtvfXt2c39jYQ%3D%3D/panorama/",
+      "https://yandex.ru/maps/org/eklernaya_kler/34850869534/"
     ],
     "uncertain": "Набор вкусов на витрине меняется. Наличие мини-эклеров лучше уточнить заранее.",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/eklernaya_kler/34850869534/"
   },
   {
     "id": "petersburg-smena",
@@ -2918,11 +2983,13 @@ window.PLACES = [
       "https://thetaste.io/saint-petersburg/places/smena/menu/",
       "https://coffeemap.ru/coffee/spb/smena-436",
       "https://www.restoclub.ru/spb/place/smena-1/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/baskov_pereulok_20/Z0kYdQJpQEwEQFtjfXVyeHpnbQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/baskov_pereulok_20/Z0kYdQJpQEwEQFtjfXVyeHpnbQ%3D%3D/",
+      "https://yandex.ru/maps/org/smena/75561588090/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/smena/75561588090/"
   },
   {
     "id": "krasnodar-katen-ka-katyusha",
@@ -2953,11 +3020,13 @@ window.PLACES = [
       "https://katenkarest.ru/menu",
       "https://www.restoclub.ru/krd/place/katenka-katjusha",
       "https://tourism.krd.ru/restobar/2343/",
-      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_16/Z0EYfwFoTEUDQFpvfXxweX1lZg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_16/Z0EYfwFoTEUDQFpvfXxweX1lZg%3D%3D/",
+      "https://yandex.ru/maps/org/katenka_katyusha/4897688571/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/katenka_katyusha/4897688571/"
   },
   {
     "id": "petersburg-gosti",
@@ -2992,11 +3061,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/gosti-2",
       "https://www.restoclub.ru/spb/place/gosti-2/menu",
       "https://www.restorating.ru/spb/catalogue/gosti",
-      "https://spb.bebeshka.info/sankt-peterburg/gosti-14914/"
+      "https://spb.bebeshka.info/sankt-peterburg/gosti-14914/",
+      "https://yandex.ru/maps/org/gosti/1121155058/"
     ],
     "uncertain": "Справочники опираются на разные версии меню. Цены десертов лучше уточнить на месте.",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/gosti/1121155058/"
   },
   {
     "id": "krasnodar-sguschenka",
@@ -3032,7 +3103,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sgushchenka/116788277203/"
   },
   {
     "id": "krasnodar-petrushka",
@@ -3068,7 +3140,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/petrushka/28563185719/"
   },
   {
     "id": "moscow-km20",
@@ -3101,11 +3174,13 @@ window.PLACES = [
       "https://km20food.ru/product-category/restaurant/?product-page=1",
       "https://www.restoclub.ru/msk/place/km-20",
       "https://www.restorating.ru/msk/catalogue/km-20",
-      "https://yandex.com/maps/213/moscow/house/stoleshnikov_pereulok_2s1/Z04YcAZiSUMBQFtvfXt3cHRmZg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/stoleshnikov_pereulok_2s1/Z04YcAZiSUMBQFtvfXt3cHRmZg%3D%3D/",
+      "https://yandex.ru/maps/org/km20_food/188515485499/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/km20_food/188515485499/"
   },
   {
     "id": "petersburg-botanika",
@@ -3140,7 +3215,8 @@ window.PLACES = [
     ],
     "uncertain": "Чек рассчитан по двум блюдам из меню. Справочники расходятся в оценках.",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/botanika/1214095315/"
   },
   {
     "id": "moscow-beluga",
@@ -3177,7 +3253,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/beluga/25982578297/"
   },
   {
     "id": "petersburg-severyanin",
@@ -3207,11 +3284,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/severjanin/menu",
       "https://www.severyanin.me/",
       "https://www.restoclub.ru/spb/place/severjanin",
-      "https://yandex.kz/maps/2/saint-petersburg/house/Z0kYdQZjSkAEQFtjfXVzd39mbQ%3D%3D/"
+      "https://yandex.kz/maps/2/saint-petersburg/house/Z0kYdQZjSkAEQFtjfXVzd39mbQ%3D%3D/",
+      "https://yandex.ru/maps/org/severyanin/164744118464/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/severyanin/164744118464/"
   },
   {
     "id": "krasnodar-skotina",
@@ -3246,7 +3325,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/skotina/17888065188/"
   },
   {
     "id": "krasnodar-krasnodarskii-paren",
@@ -3283,7 +3363,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 12,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/krasnodarskiy_paren/1373063629/"
   },
   {
     "id": "moscow-chainaya-vysota",
@@ -3314,11 +3395,13 @@ window.PLACES = [
       "https://cha108.ru/contact_page/",
       "https://cha108.ru/%D0%BE-%D0%BA%D0%BB%D1%83%D0%B1%D0%B5/",
       "https://www.restoclub.ru/msk/place/chajnaja-vysota",
-      "https://yandex.com/maps/213/moscow/house/Z04YcANoS0IAQFtvfXt0eHVlbA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/Z04YcANoS0IAQFtvfXt0eHVlbA%3D%3D/",
+      "https://yandex.ru/maps/org/dom_chaya_i_morozhenogo_chaynaya_vysota/88779594741/"
     ],
     "uncertain": "Ассортимент мороженого меняется. Не все вкусы доступны одновременно.",
     "art": 10,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/dom_chaya_i_morozhenogo_chaynaya_vysota/88779594741/"
   },
   {
     "id": "petersburg-koreana",
@@ -3351,7 +3434,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/koreana/1245309989/"
   },
   {
     "id": "krasnodar-geograndi",
@@ -3388,7 +3472,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/geograndi/143544632036/"
   },
   {
     "id": "moscow-matreshka",
@@ -3421,11 +3506,13 @@ window.PLACES = [
       "https://matryoshka-rest.ru/o-restorane/",
       "https://matryoshka-rest.ru/",
       "https://www.restoclub.ru/msk/place/matreshka-2/menu",
-      "https://yandex.md/maps/213/moscow/house/kutuzovskiy_prospekt_2_1s6/Z04YcwFmTkIEQFtvfXt0c39hbA%3D%3D/"
+      "https://yandex.md/maps/213/moscow/house/kutuzovskiy_prospekt_2_1s6/Z04YcwFmTkIEQFtvfXt0c39hbA%3D%3D/",
+      "https://yandex.ru/maps/org/matryoshka/1687766924/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/matryoshka/1687766924/"
   },
   {
     "id": "moscow-abc-coffee-roasters-university",
@@ -3457,11 +3544,13 @@ window.PLACES = [
       "https://thetaste.io/moscow/places/abc-coffee-roasters-university/menu/",
       "https://abc-roasters.com/locations",
       "https://aromatop.com/ru/notes/%D0%BE%D1%81%D0%BC%D0%B0%D0%BD%D1%82%D1%83%D1%81/",
-      "https://yandex.com/maps/213/moscow/house/milyutinskiy_pereulok_3/Z04YcARhTUcDQFtvfXt3cHljYw%3D%3D/panorama/"
+      "https://yandex.com/maps/213/moscow/house/milyutinskiy_pereulok_3/Z04YcARhTUcDQFtvfXt3cHljYw%3D%3D/panorama/",
+      "https://yandex.ru/maps/org/abc_coffee_roasters/44790019741/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/abc_coffee_roasters/44790019741/"
   },
   {
     "id": "petersburg-casper",
@@ -3491,11 +3580,13 @@ window.PLACES = [
       "https://casperbistro.com/index.html",
       "https://www.restoclub.ru/spb/place/casper",
       "https://t-j.ru/news/petersburg-best-restaurants-2026/",
-      "https://yandex.com/maps/2/saint-petersburg/house/kirochnaya_ulitsa_5g/Z0kYdQJjSkcPQFtjfXV1cntlbQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/kirochnaya_ulitsa_5g/Z0kYdQJjSkcPQFtjfXV1cntlbQ%3D%3D/",
+      "https://yandex.ru/maps/org/casper_bistro_and_bar/34991421753/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/casper_bistro_and_bar/34991421753/"
   },
   {
     "id": "krasnodar-yuzhanin",
@@ -3524,11 +3615,13 @@ window.PLACES = [
     "sources": [
       "https://uzhanin.com/restaurant/krasnodar",
       "https://www.restoclub.ru/krd/place/juzhanin",
-      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_60/Z0EYfwBhTUUCQFpvfXxzd3xgYg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/krasnaya_ulitsa_60/Z0EYfwBhTUUCQFpvfXxzd3xgYg%3D%3D/",
+      "https://yandex.ru/maps/org/yuzhanin/227963140220/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/yuzhanin/227963140220/"
   },
   {
     "id": "krasnodar-tsarevy-pirogi",
@@ -3560,11 +3653,13 @@ window.PLACES = [
       "https://cpirogi.ru/",
       "https://rting.ru/krasnodar/co/carjovy_pirogi/899715",
       "https://t-j.ru/cafe-do-500/",
-      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-70000001027111000-tsarevy-pirogi"
+      "https://urbanplaces.su/ru_krasnodarskij-kraj/krasnodar-gorodskoj-okrug-krasnodar/card-70000001027111000-tsarevy-pirogi",
+      "https://yandex.ru/maps/org/tsaryovy_pirogi/107033588876/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tsaryovy_pirogi/107033588876/"
   },
   {
     "id": "petersburg-duo-asia",
@@ -3595,11 +3690,13 @@ window.PLACES = [
       "https://menu.duoasia.ru/",
       "https://duoasia.ru/",
       "https://www.restoclub.ru/spb/place/duo-azia",
-      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_rubinshteyna_20/Z0kYdQNkQEYPQFtjfXVycXxlYQ%3D%3D/gallery/"
+      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_rubinshteyna_20/Z0kYdQNkQEYPQFtjfXVycXxlYQ%3D%3D/gallery/",
+      "https://yandex.ru/maps/org/duo_asia/106066698143/"
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/duo_asia/106066698143/"
   },
   {
     "id": "moscow-tsdl",
@@ -3634,11 +3731,13 @@ window.PLACES = [
       "https://www.restoclub.ru/msk/place/cdl",
       "https://www.restoclub.ru/msk/place/cdl/menu",
       "https://restcdl.ru/events",
-      "https://yandex.com/maps/213/moscow/house/povarskaya_ulitsa_50_53s1/Z04Ycw9nS0ADQFtvfXt0dnhlZA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/povarskaya_ulitsa_50_53s1/Z04Ycw9nS0ADQFtvfXt0dnhlZA%3D%3D/",
+      "https://yandex.ru/maps/org/tsdl/179370205268/"
     ],
     "uncertain": "",
     "art": 15,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tsdl/179370205268/"
   },
   {
     "id": "krasnodar-pyat-traditsii",
@@ -3675,7 +3774,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pyat_traditsiy/109324403729/"
   },
   {
     "id": "moscow-dagestanskaya-lavka",
@@ -3706,11 +3806,13 @@ window.PLACES = [
       "https://daglavka.com/",
       "https://openkitchen.eda.yandex/article/news/launches/na-usachevskom-rynke-otkrylas-dagestanskaya-lavka-v-formate-bistro",
       "https://www.restoclub.ru/msk/place/dagestanskaja-lavka-8",
-      "https://yandex.com/maps/213/moscow/house/Z04YcwFnQUUBQFtvfXtzdnhqYg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/Z04YcwFnQUUBQFtvfXtzdnhqYg%3D%3D/",
+      "https://yandex.ru/maps/org/dagestanskaya_lavka/207546743989/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/dagestanskaya_lavka/207546743989/"
   },
   {
     "id": "krasnodar-tom-yam",
@@ -3747,7 +3849,8 @@ window.PLACES = [
     ],
     "uncertain": "На картах чек до 800 ₽, в Restoclub около 1 200 ₽. Варианты супа и добавки уточните при заказе.",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tom_yam/10943102688/"
   },
   {
     "id": "moscow-kafe-muzeya-garazh",
@@ -3778,11 +3881,13 @@ window.PLACES = [
       "https://garagemca.org/ru/visit/cafe",
       "https://cdn-ec-static.garagemca.org/storage/document/5/1/5111/file-0f2b08e0-9259-4d2e-baa0-f4b78b32fed9.pdf",
       "https://www.restoclub.ru/msk/place/kafe-muzeja-garazh",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_krymskiy_val_9s32/Z04YcAdhT0UHQFtvfXtzdntrZA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_krymskiy_val_9s32/Z04YcAdhT0UHQFtvfXtzdntrZA%3D%3D/",
+      "https://yandex.ru/maps/org/garazh/1098250265/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/garazh/1098250265/"
   },
   {
     "id": "petersburg-il-lago-dei-cigni",
@@ -3815,11 +3920,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/il-lago-dei-cigni/menu",
       "https://illago.ru/menu/",
       "https://illago.ru/upload/iblock/5a3/fjwsgs479hisyzweymvhc2l6vj1enzfd.pdf",
-      "https://yandex.com/maps/2/saint-petersburg/house/krestovskiy_prospekt_21b/Z0kYdARkT0cDQFtjfXV2cnRmYg%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/krestovskiy_prospekt_21b/Z0kYdARkT0cDQFtjfXV2cnRmYg%3D%3D/",
+      "https://yandex.ru/maps/org/il_lago_dei_cigni/1262601259/"
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/il_lago_dei_cigni/1262601259/"
   },
   {
     "id": "moscow-uhvat",
@@ -3851,11 +3958,13 @@ window.PLACES = [
       "https://uhvat.restaurant/",
       "https://uhvat.restaurant/about",
       "https://www.restoclub.ru/msk/place/uhvat/menu",
-      "https://yandex.com/maps/213/moscow/house/rochdelskaya_ulitsa_15s41/Z04YcwFhQEEHQFtvfXt0d31gbA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/rochdelskaya_ulitsa_15s41/Z04YcwFhQEEHQFtvfXt0d31gbA%3D%3D/",
+      "https://yandex.ru/maps/org/ukhvat/129106521343/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ukhvat/129106521343/"
   },
   {
     "id": "petersburg-terrassa",
@@ -3889,11 +3998,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/terrassa/menu",
       "https://www.restoclub.ru/spb/place/terrassa",
       "https://ginza.ru/assets/files/20261203/78d36e2ba93e605921690f1ad02ee3e0.pdf",
-      "https://aroundus.com/p/175320112-terrassa"
+      "https://aroundus.com/p/175320112-terrassa",
+      "https://yandex.ru/maps/org/terrassa/1199187387/"
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/terrassa/1199187387/"
   },
   {
     "id": "petersburg-rene",
@@ -3924,11 +4035,13 @@ window.PLACES = [
       "https://thetaste.io/saint-petersburg/places/rene-cafe/menu/",
       "https://www.restoclub.ru/spb/place/rene",
       "https://2026.spbzavtrak.ru/rene/",
-      "https://yandex.com/maps/?text=59.935764%2C+30.32583"
+      "https://yandex.com/maps/?text=59.935764%2C+30.32583",
+      "https://yandex.ru/maps/org/ren_cafe/111980268124/"
     ],
     "uncertain": "Для завтрака ориентируемся на чек Restoclub. The Taste указывает 3 000 ₽ для кафе в целом.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ren_cafe/111980268124/"
   },
   {
     "id": "moscow-tehnikum",
@@ -3963,11 +4076,13 @@ window.PLACES = [
       "https://tehnikumbistro.ru/rus/dm/contacts",
       "https://www.restoclub.ru/msk/place/tehnikum",
       "https://www.restoclub.ru/msk/place/tehnikum/menu",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_bolshaya_dmitrovka_7_5s2/Z04YcAZkTkEEQFtvfXt3cXRnbQ%3D%3D/panorama/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_bolshaya_dmitrovka_7_5s2/Z04YcAZkTkEEQFtvfXt3cXRnbQ%3D%3D/panorama/",
+      "https://yandex.ru/maps/org/tehnikum/1753926793/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tehnikum/1753926793/"
   },
   {
     "id": "petersburg-harakter-kofe",
@@ -4003,7 +4118,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/character_coffee/96233915733/"
   },
   {
     "id": "krasnodar-staryi-gorod",
@@ -4036,11 +4152,13 @@ window.PLACES = [
       "https://oldcity.rest/",
       "https://www.afisha.ru/krasnodar/restaurant/staryi-gorod-312480/",
       "https://www.restoclub.ru/krd/place/staryj-gorod-14",
-      "https://yandex.com/maps/35/krasnodar/house/Z0AYdg9kQUUOQFpvfXxwdXRmYQ%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0AYdg9kQUUOQFpvfXxwdXRmYQ%3D%3D/",
+      "https://yandex.ru/maps/org/stary_gorod/1832763340/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/stary_gorod/1832763340/"
   },
   {
     "id": "krasnodar-bumbarash",
@@ -4073,11 +4191,13 @@ window.PLACES = [
       "https://bumbarash-krasnaja-ulitsa.clients.site/",
       "https://tourism.krd.ru/restobar/1142/",
       "https://www.restoclub.ru/krd/place/bumbarash-1",
-      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBnQUUGQFpvfXx1dHljZg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBnQUUGQFpvfXx1dHljZg%3D%3D/",
+      "https://yandex.ru/maps/org/bumbarash/1165731778/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/bumbarash/1165731778/"
   },
   {
     "id": "petersburg-beefzavod",
@@ -4111,7 +4231,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/beefzavod/1704778653/"
   },
   {
     "id": "moscow-rynok-i-obschepit",
@@ -4148,7 +4269,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/rynok_i_obshchepit/135562833996/"
   },
   {
     "id": "moscow-flaner",
@@ -4186,7 +4308,8 @@ window.PLACES = [
     ],
     "uncertain": "Варианты хумуса и таджин взяты из зимнего меню декабря 2026 года.",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/flaner/109434427876/"
   },
   {
     "id": "petersburg-tandoor",
@@ -4218,11 +4341,13 @@ window.PLACES = [
       "https://mytandoor.ru/",
       "https://www.restoclub.ru/spb/place/tandur",
       "https://www.restoclub.ru/spb/place/tandur/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/admiralteyskiy_prospekt_10/Z0kYdQdpSE0CQFtjfXVydHtkZw%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/admiralteyskiy_prospekt_10/Z0kYdQdpSE0CQFtjfXVydHtkZw%3D%3D/",
+      "https://yandex.ru/maps/org/tandoor/1168186920/"
     ],
     "uncertain": "",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tandoor/1168186920/"
   },
   {
     "id": "krasnodar-pinokkio-djan",
@@ -4257,7 +4382,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pinokkio_djan/1038298986/"
   },
   {
     "id": "moscow-ruski",
@@ -4290,11 +4416,13 @@ window.PLACES = [
       "https://ruski354.ru/food",
       "https://ruski354.ru/",
       "https://www.restorating.ru/msk/catalogue/ruski",
-      "https://yandex.com/maps/213/moscow/house/1_y_krasnogvardeyskiy_proyezd_21s2/Z04YcwRkSUwFQFtvfXt1eH9rZA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/1_y_krasnogvardeyskiy_proyezd_21s2/Z04YcwRkSUwFQFtvfXt1eH9rZA%3D%3D/",
+      "https://yandex.ru/maps/org/ruski/200818672869/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/ruski/200818672869/"
   },
   {
     "id": "petersburg-regions",
@@ -4324,11 +4452,13 @@ window.PLACES = [
       "https://regions.rest/",
       "https://regions.rest/o-restorane",
       "https://www.restoclub.ru/spb/place/regions/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_zhukovskogo_10/Z0kYdQJiSkIBQFtjfXVyd31hbQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_zhukovskogo_10/Z0kYdQJiSkIBQFtjfXVyd31hbQ%3D%3D/",
+      "https://yandex.ru/maps/org/regions/101114129471/"
     ],
     "uncertain": "",
     "art": 14,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/regions/101114129471/"
   },
   {
     "id": "krasnodar-mussony",
@@ -4364,7 +4494,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/mussony/93649562449/"
   },
   {
     "id": "krasnodar-la-vaca",
@@ -4396,11 +4527,13 @@ window.PLACES = [
       "https://www.lavacarest.ru/",
       "https://restlavaca.ru/",
       "https://www.restoclub.ru/krd/place/la-vaca",
-      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwFoTkQOQFpvfXx1d35jbA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwFoTkQOQFpvfXx1d35jbA%3D%3D/",
+      "https://yandex.ru/maps/org/la_vaca/221951366193/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/la_vaca/221951366193/"
   },
   {
     "id": "krasnodar-patrik-mari",
@@ -4431,11 +4564,13 @@ window.PLACES = [
       "https://patrickmary.ru/meniu/pirozhnye",
       "https://patrickmary.ru/shops",
       "https://www.restoclub.ru/krd/place/patrik-mari",
-      "https://yandex.com/maps/35/krasnodar/house/Z0AYdgdjQEcDQFpvfXxweHRnYA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0AYdgdjQEcDQFpvfXxweHRnYA%3D%3D/",
+      "https://yandex.ru/maps/org/patrik_mari/197074696964/"
     ],
     "uncertain": "«Мандарин» входит в новогоднюю коллекцию. Наличие пирожных на Ставропольской уточняйте в день визита.",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/patrik_mari/197074696964/"
   },
   {
     "id": "krasnodar-lyubokofe",
@@ -4472,7 +4607,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/lyubokofe/72054522787/"
   },
   {
     "id": "moscow-gorynych",
@@ -4504,11 +4640,13 @@ window.PLACES = [
       "https://www.restoclub.ru/msk/place/gorynych",
       "https://moskvichka.ru/article/places/restorannyj-gid-gde-zavtrakat-v-moskve",
       "https://eda-dostavka.com/moscow/restorany/gory-niich/",
-      "https://roskarta.net/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80/1"
+      "https://roskarta.net/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80/1",
+      "https://yandex.ru/maps/org/gorynych/45560155729/"
     ],
     "uncertain": "",
     "art": 2,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/gorynych/45560155729/"
   },
   {
     "id": "petersburg-dreva",
@@ -4539,11 +4677,13 @@ window.PLACES = [
       "https://drevarest.ru/",
       "https://drevarest.ru/afisha",
       "https://drevarest.ru/dreva_new",
-      "https://chefid.io/en/restaurant/dreva"
+      "https://chefid.io/en/restaurant/dreva",
+      "https://yandex.ru/maps/org/drev_/217355121290/"
     ],
     "uncertain": "Бюджет рассчитан на сет «Поцелуй Бабочки». Для Царскосельского сета уточните даты и условия посещения музея.",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/drev_/217355121290/"
   },
   {
     "id": "moscow-chelovek-i-parohod",
@@ -4575,46 +4715,13 @@ window.PLACES = [
       "https://www.chip.coffee/cafe/danilovskiy/",
       "https://danilovskymarket.ru/ru/cafe/chelovek-i-parokhod-1",
       "https://www.restoclub.ru/msk/place/chelovek-i-parohod",
-      "https://yandex.com/maps/213/moscow/house/mytnaya_ulitsa_74/Z04YcAVgT0UHQFtvfXtwc31mbA%3D%3D/gallery/"
+      "https://yandex.com/maps/213/moscow/house/mytnaya_ulitsa_74/Z04YcAVgT0UHQFtvfXtwc31mbA%3D%3D/gallery/",
+      "https://yandex.ru/maps/org/chelovek_i_parokhod/10604874770/"
     ],
     "uncertain": "",
     "art": 0,
-    "checked": "2026-12-21"
-  },
-  {
-    "id": "krasnodar-mad-yar",
-    "city": "krasnodar",
-    "name": "Мадьяр",
-    "address": "ул. 40-летия Победы, 33Г",
-    "cat": 2,
-    "cuisine": "Венгерская",
-    "price": 2500,
-    "lat": 45.05583,
-    "lng": 39.00366,
-    "dish": "Мадьярский гуляш из говядины и утка по-калашварски",
-    "reason": "Проследить путь Дуная по блюдам нескольких стран.",
-    "note": "Река вместо границы",
-    "occasions": [
-      3,
-      4,
-      5
-    ],
-    "features": [
-      "Стейки",
-      "Гриль",
-      "Авторская кухня"
-    ],
-    "review": "Что общего у венгерского гуляша, австрийского тафельшпица и шопского салата? За подсказкой можно заглянуть в географический атлас. В «Мадьяре» за основу меню взяли кухни стран вдоль Дуная. Путешествовать по реке вкуснее компанией. Разделить холодные закуски, потом сравнить гуляш из говядины с уткой по-калашварски. А если за столом есть человек, который всегда заказывает стейк, у него тоже будет повод для любопытства. Гриль топят абрикосовыми поленьями.",
-    "site": "https://www.restoclub.ru/krd/place/madjar/menu",
-    "sources": [
-      "https://www.restoclub.ru/krd/place/madjar/menu",
-      "https://yamadyar.ru/",
-      "https://palmafest.ru/madyar/",
-      "https://chefid.io/en/restaurant/madyar"
-    ],
-    "uncertain": "",
-    "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/chelovek_i_parokhod/10604874770/"
   },
   {
     "id": "petersburg-tiger-lily",
@@ -4649,7 +4756,8 @@ window.PLACES = [
     ],
     "uncertain": "Ultima Guide и Restoclub указывают дом 19, Яндекс Карты дают дом 17. Ориентиром служит цветочная лавка в «Пассаже». Цены в справочниках различаются, чек по данным Яндекс Карт.",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tayger_lili/5829821914/"
   },
   {
     "id": "krasnodar-yiayia",
@@ -4682,11 +4790,13 @@ window.PLACES = [
       "https://yiayia.ru/menu/yiayia_menu_04.pdf#page=3",
       "https://www.restoclub.ru/krd/place/yiayia",
       "https://travel.yandex.ru/journal/mesta-v-krasnodare-gde-mozhno-ustroit-gastronomicheskoe-puteshestvie-vokrug-sveta/?withOpenPopup=true",
-      "https://yandex.com/maps/35/krasnodar/house/ulitsa_nikolaya_kondratenko_14/Z0EYfwFnSkIFQFpvfXxwcnRnZg%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/ulitsa_nikolaya_kondratenko_14/Z0EYfwFnSkIFQFpvfXxwcnRnZg%3D%3D/",
+      "https://yandex.ru/maps/org/yiayi_/57100969728/"
     ],
     "uncertain": "",
     "art": 16,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/yiayi_/57100969728/"
   },
   {
     "id": "moscow-sahalin",
@@ -4719,11 +4829,13 @@ window.PLACES = [
       "https://delivery.sakhalin-moscow.ru/",
       "https://www.restoclub.ru/msk/place/sakhalin",
       "https://www.restoclub.ru/msk/place/sakhalin/menu",
-      "https://yandex.com/maps/213/moscow/house/smolenskaya_ulitsa_8/Z04Ycw9gSkwGQFtvfXt1d35kYA%3D%3D/inside/"
+      "https://yandex.com/maps/213/moscow/house/smolenskaya_ulitsa_8/Z04Ycw9gSkwGQFtvfXt1d35kYA%3D%3D/inside/",
+      "https://yandex.ru/maps/org/sakhalin/175810691116/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/sakhalin/175810691116/"
   },
   {
     "id": "petersburg-peremena",
@@ -4754,11 +4866,13 @@ window.PLACES = [
       "https://peremenaspb.ru/",
       "https://menu.peremenaspb.ru/ru/osnovnoe-menyu.pdf#page=1",
       "https://www.restoclub.ru/spb/place/peremena-1/menu",
-      "https://yandex.com/maps/2/saint-petersburg/house/petrogradskaya_naberezhnaya_18/Z0kYdQRkTUwOQFtjfXV0eHxkZA%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/petrogradskaya_naberezhnaya_18/Z0kYdQRkTUwOQFtjfXV0eHxkZA%3D%3D/",
+      "https://yandex.ru/maps/org/peremena/156817551816/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/peremena/156817551816/"
   },
   {
     "id": "petersburg-russkaya-rybalka",
@@ -4792,11 +4906,13 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/russkaja-rybalka",
       "https://www.timeout.ru/spb/place/44775",
       "https://krestovskiy.russian-fishing.ru/",
-      "https://yandex.com/maps/2/saint-petersburg/house/yuzhnaya_doroga_11/Z0kYdARjS0wCQFtjfXV3eH9gYQ%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/yuzhnaya_doroga_11/Z0kYdARjS0wCQFtjfXV3eH9gYQ%3D%3D/",
+      "https://yandex.ru/maps/org/russkaya_rybalka/120152385330/"
     ],
     "uncertain": "Перед рыбалкой уточните стоимость улова и приготовления. Чек в гиде относится к заказу по меню.",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/russkaya_rybalka/120152385330/"
   },
   {
     "id": "moscow-kitaiskie-novosti",
@@ -4828,11 +4944,13 @@ window.PLACES = [
       "https://chinanews.moscow/",
       "https://chinanews.moscow/nashi-restorany",
       "https://loocl.ru/maps/moskva/restorany/kitayskie-novosti",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_novy_arbat_17/Z04Ycw5hSU0GQFtvfXt0c3xlZA%3D%3D/?lang=ru"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_novy_arbat_17/Z04Ycw5hSU0GQFtvfXt0c3xlZA%3D%3D/?lang=ru",
+      "https://yandex.ru/maps/org/kitayskiye_novosti/126104918095/"
     ],
     "uncertain": "",
     "art": 11,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/kitayskiye_novosti/126104918095/"
   },
   {
     "id": "petersburg-tchk",
@@ -4869,7 +4987,8 @@ window.PLACES = [
     ],
     "uncertain": "Начинка и наличие пирогов меняются.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tchk/1940155326/"
   },
   {
     "id": "petersburg-yarumen",
@@ -4902,7 +5021,8 @@ window.PLACES = [
     ],
     "uncertain": "Ориентир дан для полноценного обеда. На картах указан более низкий средний чек.",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/yarumen/133194495102/"
   },
   {
     "id": "krasnodar-tommi-lee",
@@ -4938,7 +5058,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 9,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/tommi_lee/1136255712/"
   },
   {
     "id": "moscow-sixty",
@@ -4970,11 +5091,13 @@ window.PLACES = [
       "https://sixtyrestaurant.ru/japanese-food",
       "https://www.restoclub.ru/msk/place/sixty",
       "https://www.restoclub.ru/msk/place/sixty/menu",
-      "https://yandex.com/maps/213/moscow/house/presnenskaya_naberezhnaya_12/Z04YcwRnTUYDQFtvfXt1eHpgZw%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/presnenskaya_naberezhnaya_12/Z04YcwRnTUYDQFtvfXt1eHpgZw%3D%3D/",
+      "https://yandex.ru/maps/org/sixty/1036034887/"
     ],
     "uncertain": "Время открытия окон и наличие фирменного ролла лучше уточнить перед визитом.",
     "art": 17,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/sixty/1036034887/"
   },
   {
     "id": "petersburg-mickey-monkeys",
@@ -5004,11 +5127,13 @@ window.PLACES = [
     "sources": [
       "https://coffeeroomspb.com/menumickeymonkeys",
       "https://www.restoclub.ru/spb/place/mickey-monkeys",
-      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQZoSkwFQFtjfXVycXphZA%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQZoSkwFQFtjfXVycXphZA%3D%3D/",
+      "https://yandex.ru/maps/org/mickey_monkeys/1718842786/"
     ],
     "uncertain": "",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/mickey_monkeys/1718842786/"
   },
   {
     "id": "krasnodar-bellini",
@@ -5040,11 +5165,13 @@ window.PLACES = [
       "https://taplink.cc/bellini_krd",
       "https://www.restoclub.ru/krd/place/bellini-2",
       "https://restorandia.com/krasnodar/r/bellini/menu",
-      "https://yandex.com/maps/35/krasnodar/house/gimnazicheskaya_ulitsa_36_2/Z0EYfwBhTEwDQFpvfXxzdXRlYA%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/gimnazicheskaya_ulitsa_36_2/Z0EYfwBhTEwDQFpvfXxzdXRlYA%3D%3D/",
+      "https://yandex.ru/maps/org/bellini/1080322234/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/bellini/1080322234/"
   },
   {
     "id": "krasnodar-pho-bo-krd",
@@ -5074,11 +5201,13 @@ window.PLACES = [
     "sources": [
       "https://foodmarketcentergoroda.ru/kukhni/aziatskaya/pho-bo-krd/",
       "https://zakaz.foodmarketcentergoroda.ru/phobo/dish/3447",
-      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBpTUwOQFpvfXx1dXtlbQ%3D%3D/"
+      "https://yandex.com/maps/35/krasnodar/house/Z0EYfwBpTUwOQFpvfXx1dXtlbQ%3D%3D/",
+      "https://yandex.ru/maps/org/pho_bo/3693012924/"
     ],
     "uncertain": "",
     "art": 4,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/pho_bo/3693012924/"
   },
   {
     "id": "moscow-voronezh",
@@ -5110,11 +5239,13 @@ window.PLACES = [
       "https://voronej.com/",
       "https://voronej.com/steaks/steyk-myasnika/",
       "https://www.restoclub.ru/msk/place/voronezh/menu",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_prechistenka_4/Z04YcAdgQEMEQFtvfXt1dXlkYg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_prechistenka_4/Z04YcAdgQEMEQFtvfXt1dXlkYg%3D%3D/",
+      "https://yandex.ru/maps/org/restoran_voronezh/180829493121/"
     ],
     "uncertain": "",
     "art": 8,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/restoran_voronezh/180829493121/"
   },
   {
     "id": "moscow-voshod",
@@ -5145,11 +5276,13 @@ window.PLACES = [
       "https://voshodrest.ru/about",
       "https://www.restoclub.ru/msk/place/voshod",
       "https://www.restoran.ru/msk/detailed/restaurants/voskhod-varvarka/",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_varvarka_6s7/Z04YcAVnS0cHQFtvfXt0cXhlYA%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_varvarka_6s7/Z04YcAVnS0cHQFtvfXt0cXhlYA%3D%3D/",
+      "https://yandex.ru/maps/org/voshod/131115614953/"
     ],
     "uncertain": "",
     "art": 13,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/voshod/131115614953/"
   },
   {
     "id": "krasnodar-dikan-ka",
@@ -5184,7 +5317,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 7,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/dikanka/1092687025/"
   },
   {
     "id": "moscow-lila-pastry",
@@ -5218,11 +5352,13 @@ window.PLACES = [
       "https://gt.life/pastryqrmenu",
       "https://www.restoclub.ru/msk/place/lila-pastry/menu",
       "https://vilka.net/ru/mow/moskva/lila_konditerskaya_sretenka_22_1s1/menu",
-      "https://yandex.com/maps/213/moscow/house/ulitsa_sretenka_22_1s1/Z04YcARiTUICQFtvfXt3eHhqYA%3D%3D/gallery/"
+      "https://yandex.com/maps/213/moscow/house/ulitsa_sretenka_22_1s1/Z04YcARiTUICQFtvfXt3eHhqYA%3D%3D/gallery/",
+      "https://yandex.ru/maps/org/lila/131296398435/"
     ],
     "uncertain": "Вкусы и оформление десертов на витрине меняются.",
     "art": 1,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/lila/131296398435/"
   },
   {
     "id": "moscow-erwin-pavil-on-patriki",
@@ -5255,11 +5391,13 @@ window.PLACES = [
       "https://erwin-pavilion.rest/",
       "https://www.restoclub.ru/msk/place/pavilion/menu",
       "https://www.restoclub.ru/msk/place/pavilion",
-      "https://yandex.com/maps/213/moscow/house/bolshoy_patriarshiy_pereulok_5/Z04Ycw5iTkMGQFtvfXt3cnhhZg%3D%3D/"
+      "https://yandex.com/maps/213/moscow/house/bolshoy_patriarshiy_pereulok_5/Z04Ycw5iTkMGQFtvfXt3cnhhZg%3D%3D/",
+      "https://yandex.ru/maps/org/erwin_pavilion_patriki/185820248177/"
     ],
     "uncertain": "",
     "art": 6,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/erwin_pavilion_patriki/185820248177/"
   },
   {
     "id": "petersburg-podpisnye-bulochki",
@@ -5291,11 +5429,13 @@ window.PLACES = [
       "https://greatlist.ru/spb/restaurant/podpisnye/",
       "https://www.restorating.ru/spb/catalogue/podpisnie-izdaniya",
       "https://yandex.com/maps/org/podpisnyye_bulochki/140458828005/?ll=30.347686%2C59.934786&z=16.09",
-      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQNnT00BQFtjfXVydXtrYg%3D%3D/"
+      "https://yandex.com/maps/2/saint-petersburg/house/Z0kYdQNnT00BQFtjfXVydXtrYg%3D%3D/",
+      "https://yandex.ru/maps/org/podpisnyye_bulochki/242523581157/"
     ],
     "uncertain": "Ассортимент выпечки меняется в течение дня.",
     "art": 0,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.ru/maps/org/podpisnyye_bulochki/242523581157/"
   },
   {
     "id": "krasnodar-anor-anor",
@@ -5332,7 +5472,8 @@ window.PLACES = [
     ],
     "uncertain": "",
     "art": 15,
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "mapUrl": "https://yandex.kz/maps/ru/org/chaykhana_anor_anor/245253066760/"
   },
   {
     "id": "petersburg-lavraki",
@@ -5365,7 +5506,9 @@ window.PLACES = [
       "https://www.restoclub.ru/spb/place/lavraki",
       "https://bg.ru/bg/food/food-spb/34616-lavraki-duo-band",
       "https://style.rbc.ru/food_wine/6b07eb35966e24e29f54c4d2",
-      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_akademika_pavlova_5v/Z0kYdQZnT0cOQFtjfXV2dn9mYQ%3D%3D/panorama/"
+      "https://yandex.com/maps/2/saint-petersburg/house/ulitsa_akademika_pavlova_5v/Z0kYdQZnT0cOQFtjfXV2dn9mYQ%3D%3D/panorama/",
+      "https://tomesto.ru/spb/places/lavraki",
+      "https://duoband.ru/restaurants"
     ],
     "uncertain": "",
     "art": 6,
@@ -5400,7 +5543,8 @@ window.PLACES = [
       7
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yuzhanin/230003790486/"
   },
   {
     "id": "sochi-02",
@@ -5433,7 +5577,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/loona_sochi/10774983450/"
   },
   {
     "id": "sochi-03",
@@ -5465,7 +5610,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fedina_dacha/196896142870/"
   },
   {
     "id": "sochi-04",
@@ -5496,7 +5642,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/santorini/103947860898/"
   },
   {
     "id": "sochi-05",
@@ -5528,7 +5675,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/olivye/97986245721/"
   },
   {
     "id": "sochi-06",
@@ -5561,7 +5709,8 @@ window.PLACES = [
       6
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bao/147365245984/"
   },
   {
     "id": "sochi-07",
@@ -5593,7 +5742,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lore_s/65590317028/"
   },
   {
     "id": "sochi-08",
@@ -5624,7 +5774,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gorynych/211489736818/"
   },
   {
     "id": "sochi-09",
@@ -5656,7 +5807,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khmeli_suneli/88311932417/"
   },
   {
     "id": "sochi-10",
@@ -5687,7 +5839,8 @@ window.PLACES = [
       7
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/midiynoye_mesto/64498881856/"
   },
   {
     "id": "sochi-11",
@@ -5721,7 +5874,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/klyovo/68614120961/"
   },
   {
     "id": "sochi-12",
@@ -5753,7 +5907,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/suli_ko/33420325525/"
   },
   {
     "id": "sochi-13",
@@ -5784,7 +5939,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bro_n/46678295432/"
   },
   {
     "id": "sochi-14",
@@ -5816,7 +5972,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/achma/206082285249/"
   },
   {
     "id": "sochi-15",
@@ -5848,7 +6005,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mamino/113208351747/"
   },
   {
     "id": "sochi-16",
@@ -5879,7 +6037,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/trattoriya_porto/114262092402/"
   },
   {
     "id": "sochi-17",
@@ -5910,7 +6069,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/central_bistro/55148589245/"
   },
   {
     "id": "sochi-18",
@@ -5940,7 +6100,8 @@ window.PLACES = [
       6
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/magadan/158201487887/"
   },
   {
     "id": "sochi-19",
@@ -5971,7 +6132,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/enos/151904981547/"
   },
   {
     "id": "sochi-20",
@@ -6003,7 +6165,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dyuzhina/61803727928/"
   },
   {
     "id": "sochi-21",
@@ -6034,7 +6197,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chin_chin/185385176237/"
   },
   {
     "id": "sochi-22",
@@ -6066,7 +6230,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ya_lyublyu_tebya/5981058206/"
   },
   {
     "id": "sochi-23",
@@ -6098,7 +6263,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pandok/241094786077/"
   },
   {
     "id": "sochi-24",
@@ -6130,7 +6296,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/delmar/79376627548/"
   },
   {
     "id": "sochi-25",
@@ -6160,7 +6327,8 @@ window.PLACES = [
       8
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pro_samsa/194480916060/"
   },
   {
     "id": "sochi-26",
@@ -6190,7 +6358,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kofeforniya/32096503757/"
   },
   {
     "id": "sochi-27",
@@ -6221,38 +6390,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
-  },
-  {
-    "id": "sochi-28",
-    "city": "sochi",
-    "name": "Белые ночи",
-    "address": "ул. Орджоникидзе, 9, корп. 1",
-    "lat": 43.576867,
-    "lng": 39.72615,
-    "site": "https://yandex.ru/maps/org/belyye_nochi/134854312512/",
-    "sources": [
-      "https://yandex.ru/maps/org/belyye_nochi/134854312512/"
-    ],
-    "cuisine": "Кавказская",
-    "cat": 5,
-    "price": 550,
-    "dish": "Хинкали и салат с хрустящими баклажанами",
-    "reason": "Попробовать сочинские хинкали после прогулки у моря.",
-    "note": "На Орджоникидзе",
-    "review": "В «Белые ночи» на Орджоникидзе идут за хинкали. Пока их готовят, можно попросить салат с хрустящими баклажанами и решить, стоит ли заказывать хачапури. Если за столом двое, начните с небольшой порции. Бульон внутри теста долго остаётся горячим.",
-    "features": [
-      "Кавказская кухня",
-      "Летняя веранда",
-      "Завтрак"
-    ],
-    "occasions": [
-      3,
-      8,
-      1
-    ],
-    "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/te_ponchiki_pyshechnaya/184754390588/"
   },
   {
     "id": "sochi-29",
@@ -6283,7 +6422,8 @@ window.PLACES = [
       1
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lino_caffetteria_morport/130840409666/"
   },
   {
     "id": "sochi-30",
@@ -6314,7 +6454,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/biskvit/83008779817/"
   },
   {
     "id": "sochi-31",
@@ -6345,7 +6486,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/temperatura_vkusa/82109294890/"
   },
   {
     "id": "sochi-32",
@@ -6373,7 +6515,8 @@ window.PLACES = [
       3
     ],
     "mountain": false,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/moy_kofe/1267086153/"
   },
   {
     "id": "sochi-33",
@@ -6405,7 +6548,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yabloki_pechyom/37959740538/"
   },
   {
     "id": "sochi-34",
@@ -6436,7 +6580,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yem_i_yem/126251119637/"
   },
   {
     "id": "sochi-35",
@@ -6467,7 +6612,8 @@ window.PLACES = [
       7
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bumbarash/204305625769/"
   },
   {
     "id": "sochi-36",
@@ -6499,7 +6645,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/6554592290/"
   },
   {
     "id": "sochi-37",
@@ -6530,7 +6677,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/trikoni/1194238424/"
   },
   {
     "id": "sochi-38",
@@ -6562,7 +6710,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zaryanka/71253426279/"
   },
   {
     "id": "sochi-39",
@@ -6592,7 +6741,8 @@ window.PLACES = [
       3
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vinogradov_bistro/174894513694/"
   },
   {
     "id": "sochi-40",
@@ -6624,7 +6774,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/co_co_chalet/67421563408/"
   },
   {
     "id": "sochi-41",
@@ -6655,7 +6806,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dinastiya/4160929625/"
   },
   {
     "id": "sochi-42",
@@ -6687,7 +6839,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/trattoriya_540/130997939840/"
   },
   {
     "id": "sochi-43",
@@ -6720,7 +6873,8 @@ window.PLACES = [
       6
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bely_grib/240606226816/"
   },
   {
     "id": "sochi-44",
@@ -6750,7 +6904,8 @@ window.PLACES = [
       3
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bulki_v_gorakh/1716328026/"
   },
   {
     "id": "sochi-45",
@@ -6782,7 +6937,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mimino/186186470655/"
   },
   {
     "id": "sochi-46",
@@ -6814,7 +6970,8 @@ window.PLACES = [
       1
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/velya/102292564667/"
   },
   {
     "id": "sochi-47",
@@ -6844,7 +7001,8 @@ window.PLACES = [
       3
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mom_s_kofe_bistro/50604209990/"
   },
   {
     "id": "sochi-48",
@@ -6874,7 +7032,8 @@ window.PLACES = [
       5
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vintazh_garazh/221434535315/"
   },
   {
     "id": "sochi-49",
@@ -6907,7 +7066,8 @@ window.PLACES = [
       6
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/red_fox/1263639018/"
   },
   {
     "id": "sochi-50",
@@ -6938,7 +7098,8 @@ window.PLACES = [
       5
     ],
     "mountain": true,
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chyo_kharcho_/200582176783/"
   },
   {
     "id": "novosibirsk-01",
@@ -6969,7 +7130,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/puppenkhaus/1154302583/"
   },
   {
     "id": "novosibirsk-02",
@@ -7001,7 +7163,8 @@ window.PLACES = [
       6,
       2
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/teriberka/206710837627/"
   },
   {
     "id": "novosibirsk-03",
@@ -7033,7 +7196,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sibirsibir/1716768724/"
   },
   {
     "id": "novosibirsk-04",
@@ -7065,7 +7229,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gorynych/125356784172/"
   },
   {
     "id": "novosibirsk-05",
@@ -7096,7 +7261,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ptichka_by_novikov/40854956842/"
   },
   {
     "id": "novosibirsk-06",
@@ -7128,7 +7294,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/magadan/201041901290/"
   },
   {
     "id": "novosibirsk-07",
@@ -7162,7 +7329,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/209669242317/"
   },
   {
     "id": "novosibirsk-08",
@@ -7193,7 +7361,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/frank_by_basta/104779392899/"
   },
   {
     "id": "novosibirsk-09",
@@ -7224,7 +7393,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/koza_i_loza/30314396304/"
   },
   {
     "id": "novosibirsk-10",
@@ -7257,7 +7427,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tehnikum/239137068011/"
   },
   {
     "id": "novosibirsk-11",
@@ -7290,7 +7461,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/koza_i_oliva/66327608378/"
   },
   {
     "id": "novosibirsk-12",
@@ -7322,7 +7494,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/greko/39769871077/"
   },
   {
     "id": "novosibirsk-13",
@@ -7353,7 +7526,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/adzhikinezhal/1179121345/"
   },
   {
     "id": "novosibirsk-14",
@@ -7385,7 +7559,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yuzhanegorozhane/27999043227/"
   },
   {
     "id": "novosibirsk-15",
@@ -7416,7 +7591,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/goryachiy_tsekh/57059122850/"
   },
   {
     "id": "novosibirsk-16",
@@ -7449,7 +7625,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/morricone/92633346237/"
   },
   {
     "id": "novosibirsk-17",
@@ -7481,7 +7658,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/garden/41530978680/"
   },
   {
     "id": "novosibirsk-18",
@@ -7510,7 +7688,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/midiynoye_mesto/128929115455/"
   },
   {
     "id": "novosibirsk-19",
@@ -7541,7 +7720,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/restorani/199944215486/"
   },
   {
     "id": "novosibirsk-20",
@@ -7572,7 +7752,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tvishi/70048217603/"
   },
   {
     "id": "novosibirsk-21",
@@ -7604,7 +7785,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pelmen/44498828616/"
   },
   {
     "id": "novosibirsk-22",
@@ -7631,7 +7813,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yummy_chu/234766674968/"
   },
   {
     "id": "novosibirsk-23",
@@ -7663,7 +7846,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/brook_s/32335697134/"
   },
   {
     "id": "novosibirsk-24",
@@ -7693,7 +7877,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khan_buz/100675500891/"
   },
   {
     "id": "novosibirsk-25",
@@ -7724,7 +7909,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kardamon/1009809170/"
   },
   {
     "id": "novosibirsk-26",
@@ -7756,7 +7942,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/brekfast_khaus/214815983221/"
   },
   {
     "id": "novosibirsk-27",
@@ -7784,7 +7971,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dilshat/138690031583/"
   },
   {
     "id": "novosibirsk-28",
@@ -7812,7 +8000,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/wong_bistro/229099521167/"
   },
   {
     "id": "novosibirsk-29",
@@ -7839,7 +8028,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/manty/4721721911/"
   },
   {
     "id": "novosibirsk-30",
@@ -7870,7 +8060,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vakh_kakoye_pesto/24291977727/"
   },
   {
     "id": "novosibirsk-31",
@@ -7902,7 +8093,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kolyada/1017247724/"
   },
   {
     "id": "novosibirsk-32",
@@ -7933,7 +8125,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vilka_lozhka/1043054891/"
   },
   {
     "id": "novosibirsk-33",
@@ -7965,7 +8158,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/panakota/104421212816/"
   },
   {
     "id": "novosibirsk-34",
@@ -7995,7 +8189,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vafli_mira/218884916795/"
   },
   {
     "id": "novosibirsk-35",
@@ -8023,7 +8218,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/skuratov_coffee/144058700394/"
   },
   {
     "id": "novosibirsk-36",
@@ -8055,7 +8251,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/akademiya_kofe/1064257747/"
   },
   {
     "id": "novosibirsk-37",
@@ -8086,7 +8283,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/krems/192320212971/"
   },
   {
     "id": "novosibirsk-38",
@@ -8116,7 +8314,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mushroom_coffee/174107615597/"
   },
   {
     "id": "novosibirsk-39",
@@ -8148,7 +8347,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khyugge_kofe_syr/30849410805/"
   },
   {
     "id": "novosibirsk-40",
@@ -8179,7 +8379,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shurubor/191301920989/"
   },
   {
     "id": "novosibirsk-41",
@@ -8211,7 +8412,8 @@ window.PLACES = [
       6,
       2
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kapsula/84330699580/"
   },
   {
     "id": "novosibirsk-42",
@@ -8243,7 +8445,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/na_zemle/199715931262/"
   },
   {
     "id": "novosibirsk-43",
@@ -8277,7 +8480,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/la_maison/1028852226/"
   },
   {
     "id": "novosibirsk-44",
@@ -8309,7 +8513,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/trattoria_la_trenta/1728722260/"
   },
   {
     "id": "novosibirsk-45",
@@ -8341,7 +8546,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/biblioteka/77147674739/"
   },
   {
     "id": "novosibirsk-46",
@@ -8373,7 +8579,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nyu_mekhiko/1841093982/"
   },
   {
     "id": "novosibirsk-47",
@@ -8405,7 +8612,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chabrets/220596483940/"
   },
   {
     "id": "novosibirsk-48",
@@ -8434,7 +8642,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chingu_yoossi/184430515407/"
   },
   {
     "id": "novosibirsk-49",
@@ -8464,7 +8673,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pho_nguyen/115087875589/"
   },
   {
     "id": "novosibirsk-50",
@@ -8491,7 +8701,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chaykhana_tandyr/117585140484/"
   },
   {
     "id": "voronezh-01",
@@ -8523,7 +8734,8 @@ window.PLACES = [
       4,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/born_rozhdenny_v_ogne/215939515704/"
   },
   {
     "id": "voronezh-02",
@@ -8557,7 +8769,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/nikitin_dvor/134707972992/"
   },
   {
     "id": "voronezh-03",
@@ -8589,7 +8802,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/bronzovy_kaban/98694520881/"
   },
   {
     "id": "voronezh-04",
@@ -8621,7 +8835,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tanuki/1015024139/"
   },
   {
     "id": "voronezh-05",
@@ -8652,7 +8867,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/starik_khinkalych/21896874887/"
   },
   {
     "id": "voronezh-06",
@@ -8684,7 +8900,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/valentino/124027389896/"
   },
   {
     "id": "voronezh-07",
@@ -8716,7 +8933,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lali/106909105668/"
   },
   {
     "id": "voronezh-08",
@@ -8747,7 +8965,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/potrokha/239190221467/"
   },
   {
     "id": "voronezh-09",
@@ -8779,7 +8998,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/mesto/150580869650/"
   },
   {
     "id": "voronezh-10",
@@ -8812,7 +9032,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/yevayela/191693475682/"
   },
   {
     "id": "voronezh-11",
@@ -8842,7 +9063,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/suliko_belucci/223742619097/"
   },
   {
     "id": "voronezh-12",
@@ -8874,7 +9096,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/midiynoye_mesto/185772258457/"
   },
   {
     "id": "voronezh-13",
@@ -8905,7 +9128,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/khochu_puri/210212678753/"
   },
   {
     "id": "voronezh-14",
@@ -8937,7 +9161,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pro_khinkali/64543181074/"
   },
   {
     "id": "voronezh-15",
@@ -8967,7 +9192,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/gogol/206786861938/"
   },
   {
     "id": "voronezh-16",
@@ -8998,7 +9224,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/torro_grill/52325215037/"
   },
   {
     "id": "voronezh-17",
@@ -9029,7 +9256,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/na_pechi/187669493127/"
   },
   {
     "id": "voronezh-18",
@@ -9060,7 +9288,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kinto/1197002478/"
   },
   {
     "id": "voronezh-19",
@@ -9092,7 +9321,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kinza_dza/1361623976/"
   },
   {
     "id": "voronezh-20",
@@ -9122,7 +9352,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/balagan_city/1021889570/"
   },
   {
     "id": "voronezh-21",
@@ -9155,7 +9386,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/chernaya_reka/148876319175/"
   },
   {
     "id": "voronezh-22",
@@ -9187,7 +9419,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/varibasi/1058614907/"
   },
   {
     "id": "voronezh-23",
@@ -9217,7 +9450,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/ampir/106676527516/"
   },
   {
     "id": "voronezh-24",
@@ -9248,7 +9482,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/el_chiko/1162897504/"
   },
   {
     "id": "voronezh-25",
@@ -9279,7 +9514,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/garmoshka/1058191119/"
   },
   {
     "id": "voronezh-26",
@@ -9310,7 +9546,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sovremenniki/8723900786/"
   },
   {
     "id": "voronezh-27",
@@ -9342,7 +9579,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/olen/96110867212/"
   },
   {
     "id": "voronezh-28",
@@ -9372,7 +9610,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/krevetka/222357062525/"
   },
   {
     "id": "voronezh-29",
@@ -9404,7 +9643,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/barankin/55007941725/"
   },
   {
     "id": "voronezh-30",
@@ -9435,7 +9675,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/oskar_bif/230965051571/"
   },
   {
     "id": "voronezh-31",
@@ -9463,7 +9704,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/delanch/54852876266/"
   },
   {
     "id": "voronezh-32",
@@ -9492,7 +9734,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/chiko/122973494087/"
   },
   {
     "id": "voronezh-33",
@@ -9522,7 +9765,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/cheburechnaya_kulturno_korotko/83173956769/"
   },
   {
     "id": "voronezh-34",
@@ -9553,7 +9797,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/common/89245920358/"
   },
   {
     "id": "voronezh-35",
@@ -9584,7 +9829,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kurama_ramen/91007009066/"
   },
   {
     "id": "voronezh-36",
@@ -9616,7 +9862,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lodochka/202749048789/"
   },
   {
     "id": "voronezh-37",
@@ -9646,7 +9893,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lizonka_ty_gde_/56108606273/"
   },
   {
     "id": "voronezh-38",
@@ -9676,7 +9924,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pasteriya_vysota/39416630432/"
   },
   {
     "id": "voronezh-39",
@@ -9707,7 +9956,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/chifanka/44443872098/"
   },
   {
     "id": "voronezh-40",
@@ -9739,7 +9989,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pyshechnaya_kulturno_korotko/76731513583/"
   },
   {
     "id": "voronezh-41",
@@ -9770,7 +10021,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sup_fo/126485640529/"
   },
   {
     "id": "voronezh-42",
@@ -9800,7 +10052,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/travka/85984647801/"
   },
   {
     "id": "voronezh-43",
@@ -9830,7 +10083,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/may/200429887305/"
   },
   {
     "id": "voronezh-44",
@@ -9862,7 +10116,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/ponch_light/233732480907/"
   },
   {
     "id": "voronezh-45",
@@ -9892,7 +10147,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kofe_kult/25999106844/"
   },
   {
     "id": "voronezh-46",
@@ -9921,7 +10177,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/turkish_coffee_che_jordanian/167501517507/"
   },
   {
     "id": "voronezh-47",
@@ -9953,7 +10210,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/volkonskiy/36307701278/"
   },
   {
     "id": "voronezh-48",
@@ -9985,7 +10243,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/biga/104046810653/"
   },
   {
     "id": "voronezh-49",
@@ -10016,7 +10275,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/layout/195387675457/"
   },
   {
     "id": "voronezh-50",
@@ -10048,7 +10308,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pinzeria_by_bontempi/135293455048/"
   },
   {
     "id": "kazan-01",
@@ -10078,7 +10339,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chirem/125354093847/"
   },
   {
     "id": "kazan-02",
@@ -10108,7 +10370,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/umay/130264654273/"
   },
   {
     "id": "kazan-03",
@@ -10138,7 +10401,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dia/40864599503/"
   },
   {
     "id": "kazan-04",
@@ -10168,7 +10432,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/new_asia/102595821643/"
   },
   {
     "id": "kazan-05",
@@ -10200,7 +10465,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gorynych/11583191603/"
   },
   {
     "id": "kazan-06",
@@ -10231,7 +10497,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/utka_v_kotelke/23901477741/"
   },
   {
     "id": "kazan-07",
@@ -10261,7 +10528,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/branch/165535140421/"
   },
   {
     "id": "kazan-08",
@@ -10292,7 +10560,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/romeyn_meat/10494793954/"
   },
   {
     "id": "kazan-09",
@@ -10323,7 +10592,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/terra_yet_silva/106454005490/"
   },
   {
     "id": "kazan-10",
@@ -10354,7 +10624,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/new_kitchen/83810506336/"
   },
   {
     "id": "kazan-11",
@@ -10383,7 +10654,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/eniyem/59616564754/"
   },
   {
     "id": "kazan-12",
@@ -10412,7 +10684,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zuka/98708059874/"
   },
   {
     "id": "kazan-13",
@@ -10442,7 +10715,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/olio/68069581214/"
   },
   {
     "id": "kazan-14",
@@ -10472,7 +10746,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pir/1302585329/"
   },
   {
     "id": "kazan-15",
@@ -10501,7 +10776,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/giviko/196861391870/"
   },
   {
     "id": "kazan-16",
@@ -10531,7 +10807,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/korchma_mlin/1387251596/"
   },
   {
     "id": "kazan-17",
@@ -10561,7 +10838,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ular/10905208074/"
   },
   {
     "id": "kazan-18",
@@ -10590,7 +10868,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/may/143706802517/"
   },
   {
     "id": "kazan-19",
@@ -10621,7 +10900,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/na_kryshe/1718186581/"
   },
   {
     "id": "kazan-20",
@@ -10651,7 +10931,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/meat_grill/117015712969/"
   },
   {
     "id": "kazan-21",
@@ -10682,7 +10963,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/hemingway/1289217844/"
   },
   {
     "id": "kazan-22",
@@ -10712,7 +10994,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/supra/113668273698/"
   },
   {
     "id": "kazan-23",
@@ -10742,7 +11025,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tatar_by_tubatay/6972396475/"
   },
   {
     "id": "kazan-24",
@@ -10773,7 +11057,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/oko/191876730031/"
   },
   {
     "id": "kazan-25",
@@ -10804,7 +11089,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/111227956555/"
   },
   {
     "id": "kazan-26",
@@ -10834,7 +11120,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/skazka/107359940320/"
   },
   {
     "id": "kazan-27",
@@ -10864,7 +11151,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/azu/150213406777/"
   },
   {
     "id": "kazan-28",
@@ -10894,7 +11182,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tatarskaya_kulinariya/133268624143/"
   },
   {
     "id": "kazan-29",
@@ -10923,7 +11212,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khot_pot/24651382361/"
   },
   {
     "id": "kazan-30",
@@ -10953,7 +11243,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tsentralnaya_pelmennaya/142899708096/"
   },
   {
     "id": "kazan-31",
@@ -10983,7 +11274,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zlaki/136089126218/"
   },
   {
     "id": "kazan-32",
@@ -11013,7 +11305,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lapshichnaya_/138906902960/"
   },
   {
     "id": "kazan-33",
@@ -11043,7 +11336,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/omnomnom/1217457330/"
   },
   {
     "id": "kazan-34",
@@ -11073,7 +11367,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mathilde/164329383740/"
   },
   {
     "id": "kazan-35",
@@ -11103,7 +11398,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/muka/39230954343/"
   },
   {
     "id": "kazan-36",
@@ -11133,7 +11429,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/smorodina/79955075233/"
   },
   {
     "id": "kazan-37",
@@ -11162,7 +11459,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/rannyaya_ptashka/120481462265/"
   },
   {
     "id": "kazan-38",
@@ -11190,7 +11488,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ayu_coffee/61806988414/"
   },
   {
     "id": "kazan-39",
@@ -11220,7 +11519,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/skuratov_coffee/42369023182/"
   },
   {
     "id": "kazan-40",
@@ -11249,7 +11549,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/manufaktura/35092901954/"
   },
   {
     "id": "kazan-41",
@@ -11279,7 +11580,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/toloka/63679979767/"
   },
   {
     "id": "kazan-42",
@@ -11309,7 +11611,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/cheeseria/96022228885/"
   },
   {
     "id": "kazan-43",
@@ -11340,7 +11643,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kaspiyka/233105394593/"
   },
   {
     "id": "kazan-44",
@@ -11370,7 +11674,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dom_chaya/1100999620/"
   },
   {
     "id": "kazan-45",
@@ -11400,7 +11705,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kystyby/157219812356/"
   },
   {
     "id": "kazan-46",
@@ -11430,7 +11736,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tatarskaya_usadba/1191221375/"
   },
   {
     "id": "kazan-47",
@@ -11460,7 +11767,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/artel/189309694854/"
   },
   {
     "id": "kazan-48",
@@ -11490,7 +11798,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tugan_avylym/170098007505/"
   },
   {
     "id": "kazan-49",
@@ -11519,7 +11828,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/anna_bistrot/146377013451/"
   },
   {
     "id": "kazan-50",
@@ -11549,7 +11859,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/priyut_kholostyaka/1002466657/"
   },
   {
     "id": "ekaterinburg-01",
@@ -11580,7 +11891,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shanya/124706472001/"
   },
   {
     "id": "ekaterinburg-02",
@@ -11611,7 +11923,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/panorama_a_s_p_/1343452201/"
   },
   {
     "id": "ekaterinburg-03",
@@ -11640,7 +11953,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/espresso_season/1709123331/"
   },
   {
     "id": "ekaterinburg-04",
@@ -11672,7 +11986,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pashtet/1305638501/"
   },
   {
     "id": "ekaterinburg-05",
@@ -11704,7 +12019,8 @@ window.PLACES = [
       6,
       2
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/les/124537322861/"
   },
   {
     "id": "ekaterinburg-06",
@@ -11732,7 +12048,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/starik_khinkalych/42643234145/"
   },
   {
     "id": "ekaterinburg-07",
@@ -11761,7 +12078,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/frantsuzskiy_pekar/207965502531/"
   },
   {
     "id": "ekaterinburg-08",
@@ -11792,7 +12110,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/supra/28378094863/"
   },
   {
     "id": "ekaterinburg-09",
@@ -11824,7 +12143,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sloyka/134093966723/"
   },
   {
     "id": "ekaterinburg-10",
@@ -11855,7 +12175,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yest_ne_gotovit/76123601895/"
   },
   {
     "id": "ekaterinburg-11",
@@ -11888,7 +12209,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/myod/105291330890/"
   },
   {
     "id": "ekaterinburg-12",
@@ -11919,7 +12241,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ognivo/123085242039/"
   },
   {
     "id": "ekaterinburg-13",
@@ -11950,7 +12273,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pro_khinkali_by_novikov/107535241479/"
   },
   {
     "id": "ekaterinburg-14",
@@ -11983,7 +12307,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/engels/53115514335/"
   },
   {
     "id": "ekaterinburg-15",
@@ -12015,7 +12340,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/schastlivy_vmeste/170778366263/"
   },
   {
     "id": "ekaterinburg-16",
@@ -12046,7 +12372,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dva_deda_fazenda/14936665250/"
   },
   {
     "id": "ekaterinburg-17",
@@ -12077,7 +12404,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vysota_5642/6678240898/"
   },
   {
     "id": "ekaterinburg-18",
@@ -12110,7 +12438,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/loona/143596934834/"
   },
   {
     "id": "ekaterinburg-19",
@@ -12142,7 +12471,8 @@ window.PLACES = [
       6,
       2
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kalyari/201908993057/"
   },
   {
     "id": "ekaterinburg-20",
@@ -12176,7 +12506,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/onegin/1059655831/"
   },
   {
     "id": "ekaterinburg-21",
@@ -12208,7 +12539,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/uzhe_do_ma/31442969601/"
   },
   {
     "id": "ekaterinburg-22",
@@ -12241,7 +12573,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mechtateli/1762901802/"
   },
   {
     "id": "ekaterinburg-23",
@@ -12272,7 +12605,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mimoza/29518122193/"
   },
   {
     "id": "ekaterinburg-24",
@@ -12303,7 +12637,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/krevetki_i_burgery/141484219871/"
   },
   {
     "id": "ekaterinburg-25",
@@ -12334,7 +12669,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gurmadze/242049252479/"
   },
   {
     "id": "ekaterinburg-26",
@@ -12366,7 +12702,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/iva/50972027467/"
   },
   {
     "id": "ekaterinburg-27",
@@ -12398,7 +12735,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pirogi_ru/131242670518/"
   },
   {
     "id": "ekaterinburg-28",
@@ -12430,7 +12768,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kebabra/142777282106/"
   },
   {
     "id": "ekaterinburg-29",
@@ -12462,7 +12801,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/coffee_roast/73787270386/"
   },
   {
     "id": "ekaterinburg-30",
@@ -12493,7 +12833,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/frenchi/180362521989/"
   },
   {
     "id": "ekaterinburg-31",
@@ -12522,7 +12863,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yest_khinkali/124347777702/"
   },
   {
     "id": "ekaterinburg-32",
@@ -12555,7 +12897,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/momenty_schastya/176284666159/"
   },
   {
     "id": "ekaterinburg-33",
@@ -12584,7 +12927,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/viet_house/215937955948/"
   },
   {
     "id": "ekaterinburg-34",
@@ -12617,7 +12961,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kstati_davay_zaydem/199649733858/"
   },
   {
     "id": "ekaterinburg-35",
@@ -12650,7 +12995,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/makkeroni/207191987698/"
   },
   {
     "id": "ekaterinburg-36",
@@ -12682,7 +13028,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/morskaya_10/133390456287/"
   },
   {
     "id": "ekaterinburg-37",
@@ -12713,7 +13060,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khinkali_kote/129907461318/"
   },
   {
     "id": "ekaterinburg-38",
@@ -12744,7 +13092,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/georgia_armenia/133434083701/"
   },
   {
     "id": "ekaterinburg-39",
@@ -12776,7 +13125,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/privet_livan_/109796420456/"
   },
   {
     "id": "ekaterinburg-40",
@@ -12808,7 +13158,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/donna_oliviya/1124504877/"
   },
   {
     "id": "ekaterinburg-41",
@@ -12838,7 +13189,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/korzhik/85710580421/"
   },
   {
     "id": "ekaterinburg-42",
@@ -12866,7 +13218,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mayakovskiye_pyshki/34897080556/"
   },
   {
     "id": "ekaterinburg-43",
@@ -12898,7 +13251,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/simple_coffee/204174986191/"
   },
   {
     "id": "ekaterinburg-44",
@@ -12929,7 +13283,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/muru/205036364220/"
   },
   {
     "id": "ekaterinburg-45",
@@ -12961,7 +13316,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/breakfast_unit/10210838655/"
   },
   {
     "id": "ekaterinburg-46",
@@ -12993,7 +13349,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kolo/48468284598/"
   },
   {
     "id": "ekaterinburg-47",
@@ -13024,7 +13381,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/soyka/139185105991/"
   },
   {
     "id": "ekaterinburg-48",
@@ -13056,7 +13414,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/grissini/172854036253/"
   },
   {
     "id": "ekaterinburg-49",
@@ -13088,7 +13447,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/forest/203811689556/"
   },
   {
     "id": "ekaterinburg-50",
@@ -13121,7 +13481,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/italyantsy/238260730830/"
   },
   {
     "id": "nizhny-01",
@@ -13152,7 +13513,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/red_wall/49972832465/"
   },
   {
     "id": "nizhny-02",
@@ -13182,7 +13544,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vspyshka/244562237586/"
   },
   {
     "id": "nizhny-03",
@@ -13213,7 +13576,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/temp_vozdukh/178003428360/"
   },
   {
     "id": "nizhny-04",
@@ -13243,7 +13607,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gus_v_yablokakh/10469065446/"
   },
   {
     "id": "nizhny-05",
@@ -13273,7 +13638,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ministerstvo_zavtrakov/77154439922/"
   },
   {
     "id": "nizhny-06",
@@ -13303,7 +13669,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/moskva_stambul/50048870770/"
   },
   {
     "id": "nizhny-07",
@@ -13333,7 +13700,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pinci/236068305731/"
   },
   {
     "id": "nizhny-08",
@@ -13365,7 +13733,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mitrich/1173063114/"
   },
   {
     "id": "nizhny-09",
@@ -13395,7 +13764,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/krasa/54985908517/"
   },
   {
     "id": "nizhny-10",
@@ -13426,7 +13796,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/le_gril/1023133285/"
   },
   {
     "id": "nizhny-11",
@@ -13455,7 +13826,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pasters/67050845431/"
   },
   {
     "id": "nizhny-12",
@@ -13487,7 +13859,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/restoran_19/111053394326/"
   },
   {
     "id": "nizhny-13",
@@ -13517,7 +13890,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pyatkin/1060561455/"
   },
   {
     "id": "nizhny-14",
@@ -13548,7 +13922,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dodici_grill/132715183862/"
   },
   {
     "id": "nizhny-15",
@@ -13578,7 +13953,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yula_pitstsa/206680508835/"
   },
   {
     "id": "nizhny-16",
@@ -13607,7 +13983,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tseylon/182956251921/"
   },
   {
     "id": "nizhny-17",
@@ -13638,7 +14015,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ribs/84335653129/"
   },
   {
     "id": "nizhny-18",
@@ -13667,7 +14045,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bistro_9_18/46641775327/"
   },
   {
     "id": "nizhny-19",
@@ -13697,7 +14076,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kung_fu_panda/123347470477/"
   },
   {
     "id": "nizhny-20",
@@ -13727,7 +14107,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dzhordzhiano/89002397018/"
   },
   {
     "id": "nizhny-21",
@@ -13757,7 +14138,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lee_s_food/77246339795/"
   },
   {
     "id": "nizhny-22",
@@ -13787,7 +14169,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dzhani_restorani/52931283686/"
   },
   {
     "id": "nizhny-23",
@@ -13817,7 +14200,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/16148242428/"
   },
   {
     "id": "nizhny-24",
@@ -13847,7 +14231,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mashenkin_pirogtary/2366637240/"
   },
   {
     "id": "nizhny-25",
@@ -13877,7 +14262,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/samovar_da_utki/56199227850/"
   },
   {
     "id": "nizhny-26",
@@ -13907,7 +14293,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chikho/203489458473/"
   },
   {
     "id": "nizhny-27",
@@ -13937,7 +14324,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fuku_ramen/43778211463/"
   },
   {
     "id": "nizhny-28",
@@ -13967,7 +14355,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/coffee_cake/129374577680/"
   },
   {
     "id": "nizhny-29",
@@ -13997,7 +14386,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tikhuana/199604158550/"
   },
   {
     "id": "nizhny-30",
@@ -14027,7 +14417,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chiko/10979715098/"
   },
   {
     "id": "nizhny-31",
@@ -14057,7 +14448,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/verkhushka_kofe/1364906560/"
   },
   {
     "id": "nizhny-32",
@@ -14087,7 +14479,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ta_samaya_shaurma_na_srednom/151310449250/"
   },
   {
     "id": "nizhny-33",
@@ -14117,7 +14510,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chizkeyechnaya/139198390310/"
   },
   {
     "id": "nizhny-34",
@@ -14147,7 +14541,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/volkonskiy/1300353290/"
   },
   {
     "id": "nizhny-35",
@@ -14176,7 +14571,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/smysl/181148819938/"
   },
   {
     "id": "nizhny-36",
@@ -14207,7 +14603,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sopka/142927891978/"
   },
   {
     "id": "nizhny-37",
@@ -14237,7 +14634,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mola_mola/118376258356/"
   },
   {
     "id": "nizhny-38",
@@ -14267,7 +14665,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/cuppcake/65959210731/"
   },
   {
     "id": "nizhny-39",
@@ -14296,7 +14695,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_1896/182775354954/"
   },
   {
     "id": "nizhny-40",
@@ -14325,7 +14725,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/saygon/171871525001/"
   },
   {
     "id": "nizhny-41",
@@ -14355,7 +14756,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bezukhov/225075286309/"
   },
   {
     "id": "nizhny-42",
@@ -14386,7 +14788,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/park_kultury/83697362609/"
   },
   {
     "id": "nizhny-43",
@@ -14416,7 +14819,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/benye/22380180830/"
   },
   {
     "id": "nizhny-44",
@@ -14446,7 +14850,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/amaretti/172002008764/"
   },
   {
     "id": "nizhny-45",
@@ -14477,7 +14882,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zakat/180316397666/"
   },
   {
     "id": "nizhny-46",
@@ -14507,7 +14913,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sibirskiye_ogni/181936755539/"
   },
   {
     "id": "nizhny-47",
@@ -14537,7 +14944,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/salyut/1583775399/"
   },
   {
     "id": "nizhny-48",
@@ -14567,7 +14975,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/balkanskiy_dvorik/1231990218/"
   },
   {
     "id": "nizhny-49",
@@ -14598,7 +15007,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/krabs/1268969887/"
   },
   {
     "id": "nizhny-50",
@@ -14627,7 +15037,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/samovarnaya/47700897205/"
   },
   {
     "id": "rostov-01",
@@ -14658,7 +15069,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/vysokiy_bereg/1249325210/"
   },
   {
     "id": "rostov-02",
@@ -14689,7 +15101,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/di_pasta/126163013261/"
   },
   {
     "id": "rostov-03",
@@ -14720,7 +15133,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/yaga/101846317774/"
   },
   {
     "id": "rostov-04",
@@ -14751,7 +15165,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/puri_puri/22374697339/"
   },
   {
     "id": "rostov-05",
@@ -14782,7 +15197,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lali_khinkali/133272212024/"
   },
   {
     "id": "rostov-06",
@@ -14812,7 +15228,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/taykin/93357723800/"
   },
   {
     "id": "rostov-07",
@@ -14840,7 +15257,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/khleb_i_salo/234197649797/"
   },
   {
     "id": "rostov-08",
@@ -14872,7 +15290,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/khinkali_zapevali/208397327118/"
   },
   {
     "id": "rostov-09",
@@ -14904,7 +15323,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kazak/90682889289/"
   },
   {
     "id": "rostov-10",
@@ -14936,7 +15356,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/raki_i_gady/124999952667/"
   },
   {
     "id": "rostov-11",
@@ -14967,7 +15388,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/vakha_lavka/131865166630/"
   },
   {
     "id": "rostov-12",
@@ -14999,7 +15421,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/platov/187053374003/"
   },
   {
     "id": "rostov-13",
@@ -15031,7 +15454,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/onegindacha/149553769719/"
   },
   {
     "id": "rostov-14",
@@ -15064,7 +15488,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/french/198678823486/"
   },
   {
     "id": "rostov-15",
@@ -15094,7 +15519,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/shashlychka/78494657212/"
   },
   {
     "id": "rostov-16",
@@ -15126,7 +15552,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/fudzi/34222555862/"
   },
   {
     "id": "rostov-17",
@@ -15159,7 +15586,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/manzho_gril/207086961280/"
   },
   {
     "id": "rostov-18",
@@ -15191,7 +15619,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/miska_bowls_folks/80239160976/"
   },
   {
     "id": "rostov-19",
@@ -15222,7 +15651,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/frank_by_basta/99191729991/"
   },
   {
     "id": "rostov-20",
@@ -15253,7 +15683,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/ami_osteriya/24070817331/"
   },
   {
     "id": "rostov-21",
@@ -15285,7 +15716,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sumo_izakaya/92679372056/"
   },
   {
     "id": "rostov-22",
@@ -15317,7 +15749,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/el_greko/121729263147/"
   },
   {
     "id": "rostov-23",
@@ -15348,7 +15781,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/la_fabrika/33458023655/"
   },
   {
     "id": "rostov-24",
@@ -15381,7 +15815,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/syrovarnya/208795372921/"
   },
   {
     "id": "rostov-25",
@@ -15409,7 +15844,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tsarskaya_shaurma/131435634216/"
   },
   {
     "id": "rostov-26",
@@ -15441,7 +15877,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/za100lye/145344513216/"
   },
   {
     "id": "rostov-27",
@@ -15472,7 +15909,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/grilzavod/19434674805/"
   },
   {
     "id": "rostov-28",
@@ -15503,7 +15941,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/phobo/30870730073/"
   },
   {
     "id": "rostov-29",
@@ -15534,7 +15973,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/teplitsa_berezhno/220687608166/"
   },
   {
     "id": "rostov-30",
@@ -15565,7 +16005,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pyesa/28136697870/"
   },
   {
     "id": "rostov-31",
@@ -15598,7 +16039,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/roti_tay/160384167723/"
   },
   {
     "id": "rostov-32",
@@ -15627,7 +16069,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/fu_dog_china/243964429234/"
   },
   {
     "id": "rostov-33",
@@ -15659,7 +16102,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sapore_italiano/236748243741/"
   },
   {
     "id": "rostov-34",
@@ -15688,7 +16132,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/the_bebop_burgers/70774838515/"
   },
   {
     "id": "rostov-35",
@@ -15716,7 +16161,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/ne_goryuy/199269565011/"
   },
   {
     "id": "rostov-36",
@@ -15746,7 +16192,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/korova/1213945383/"
   },
   {
     "id": "rostov-37",
@@ -15777,7 +16224,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/klyovo_by_novikov/101673633702/"
   },
   {
     "id": "rostov-38",
@@ -15809,7 +16257,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/brekfasteriya/40977495489/"
   },
   {
     "id": "rostov-39",
@@ -15841,7 +16290,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/capl/146651646144/"
   },
   {
     "id": "rostov-40",
@@ -15871,7 +16321,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kakavochnaya/171067839010/"
   },
   {
     "id": "rostov-41",
@@ -15904,7 +16355,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sample_coffee/165517065791/"
   },
   {
     "id": "rostov-42",
@@ -15935,7 +16387,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/gelatiamo/216462809358/"
   },
   {
     "id": "rostov-43",
@@ -15966,7 +16419,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/keks/175902023508/"
   },
   {
     "id": "rostov-44",
@@ -15997,7 +16451,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/fortochka/99664055937/"
   },
   {
     "id": "rostov-45",
@@ -16027,7 +16482,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/briosh/146421740596/"
   },
   {
     "id": "rostov-46",
@@ -16058,7 +16514,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pad_thai/169477184701/"
   },
   {
     "id": "rostov-47",
@@ -16089,7 +16546,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/obshchestvo_sytykh/79058933426/"
   },
   {
     "id": "rostov-48",
@@ -16121,7 +16579,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/jam_smash_camp/216236261945/"
   },
   {
     "id": "rostov-49",
@@ -16153,7 +16612,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kuksu_ramen/44976248783/"
   },
   {
     "id": "rostov-50",
@@ -16186,7 +16646,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sisi/221987018430/"
   },
   {
     "id": "krasnoyarsk-01",
@@ -16217,7 +16678,8 @@ window.PLACES = [
       6,
       2
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tunguska/172153549781/"
   },
   {
     "id": "krasnoyarsk-02",
@@ -16248,7 +16710,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/buyan/65984176092/"
   },
   {
     "id": "krasnoyarsk-03",
@@ -16280,7 +16743,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sadko/88769483561/"
   },
   {
     "id": "krasnoyarsk-04",
@@ -16313,7 +16777,8 @@ window.PLACES = [
       2,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fresco/215290821473/"
   },
   {
     "id": "krasnoyarsk-05",
@@ -16347,7 +16812,8 @@ window.PLACES = [
       2,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/cheshuya/5026303068/"
   },
   {
     "id": "krasnoyarsk-06",
@@ -16381,7 +16847,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bistrot_de_luxe_home/1120900959/"
   },
   {
     "id": "krasnoyarsk-07",
@@ -16412,7 +16879,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fon_baron/1087601858/"
   },
   {
     "id": "krasnoyarsk-08",
@@ -16443,7 +16911,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sibiryaki/196781275060/"
   },
   {
     "id": "krasnoyarsk-09",
@@ -16476,7 +16945,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/193749757153/"
   },
   {
     "id": "krasnoyarsk-10",
@@ -16506,7 +16976,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/jil/185473726345/"
   },
   {
     "id": "krasnoyarsk-11",
@@ -16539,7 +17010,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/urartu/1126109638/"
   },
   {
     "id": "krasnoyarsk-12",
@@ -16570,7 +17042,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dzeimi/211225564994/"
   },
   {
     "id": "krasnoyarsk-13",
@@ -16604,7 +17077,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/svinya_i_biser/1043581373/"
   },
   {
     "id": "krasnoyarsk-14",
@@ -16636,7 +17110,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fresco_asia/242562010873/"
   },
   {
     "id": "krasnoyarsk-15",
@@ -16667,7 +17142,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/balkan_gril/1097289043/"
   },
   {
     "id": "krasnoyarsk-16",
@@ -16702,7 +17178,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/formaggi/1121211681/"
   },
   {
     "id": "krasnoyarsk-17",
@@ -16733,7 +17210,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/genatsvale/10401977222/"
   },
   {
     "id": "krasnoyarsk-18",
@@ -16761,7 +17239,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pekin/241619081837/"
   },
   {
     "id": "krasnoyarsk-19",
@@ -16792,7 +17271,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mama_roma/1004852374/"
   },
   {
     "id": "krasnoyarsk-20",
@@ -16822,7 +17302,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/midiynoye_mesto/158931496824/"
   },
   {
     "id": "krasnoyarsk-21",
@@ -16855,7 +17336,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/baran_i_biser/1369611007/"
   },
   {
     "id": "krasnoyarsk-22",
@@ -16887,7 +17369,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kultura_sporta/241397718617/"
   },
   {
     "id": "krasnoyarsk-23",
@@ -16917,7 +17400,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bangkok/57472362652/"
   },
   {
     "id": "krasnoyarsk-24",
@@ -16951,7 +17435,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mama_s/1770256979/"
   },
   {
     "id": "krasnoyarsk-25",
@@ -16983,7 +17468,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zharim_varim/245163457750/"
   },
   {
     "id": "krasnoyarsk-26",
@@ -17015,7 +17501,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/rombaba/159677115575/"
   },
   {
     "id": "krasnoyarsk-27",
@@ -17045,7 +17532,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/netipichnaya_pelmennaya/1776755774/"
   },
   {
     "id": "krasnoyarsk-28",
@@ -17075,7 +17563,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nem_fo/106227555272/"
   },
   {
     "id": "krasnoyarsk-29",
@@ -17104,7 +17593,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yoshi/38845042709/"
   },
   {
     "id": "krasnoyarsk-30",
@@ -17132,7 +17622,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shashlyki_ot_papi/227564764420/"
   },
   {
     "id": "krasnoyarsk-31",
@@ -17161,7 +17652,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/meksikanets_v_kustakh/205007628868/"
   },
   {
     "id": "krasnoyarsk-32",
@@ -17193,7 +17685,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kinzaza/244426866793/"
   },
   {
     "id": "krasnoyarsk-33",
@@ -17224,7 +17717,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/budu_buuzy/169595533414/"
   },
   {
     "id": "krasnoyarsk-34",
@@ -17257,7 +17751,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/coffee_bloom/14181299742/"
   },
   {
     "id": "krasnoyarsk-35",
@@ -17288,7 +17783,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/smith/76541554256/"
   },
   {
     "id": "krasnoyarsk-36",
@@ -17319,7 +17815,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/snezhny_kofe/102013339340/"
   },
   {
     "id": "krasnoyarsk-37",
@@ -17351,7 +17848,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/17_kruassanov/85879544821/"
   },
   {
     "id": "krasnoyarsk-38",
@@ -17383,7 +17881,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kofeynaya_manufaktura/78766218003/"
   },
   {
     "id": "krasnoyarsk-39",
@@ -17414,7 +17913,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/green_house/235593354226/"
   },
   {
     "id": "krasnoyarsk-40",
@@ -17443,7 +17943,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kruassanye/123056124822/"
   },
   {
     "id": "krasnoyarsk-41",
@@ -17474,7 +17975,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dvoye/127868343892/"
   },
   {
     "id": "krasnoyarsk-42",
@@ -17506,7 +18008,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ikat/180142632629/"
   },
   {
     "id": "krasnoyarsk-43",
@@ -17538,7 +18041,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sever/191837247400/"
   },
   {
     "id": "krasnoyarsk-44",
@@ -17568,7 +18072,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/traktir_ivan_vasilyevich/1055451199/"
   },
   {
     "id": "krasnoyarsk-45",
@@ -17600,7 +18105,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pokewoke/198396690762/"
   },
   {
     "id": "krasnoyarsk-46",
@@ -17632,7 +18138,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/korchma_vareniki/97905016337/"
   },
   {
     "id": "krasnoyarsk-47",
@@ -17665,7 +18172,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ogni_yeniseya/1224538081/"
   },
   {
     "id": "krasnoyarsk-48",
@@ -17692,7 +18200,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ponchiki_goryachiye/51937645439/"
   },
   {
     "id": "krasnoyarsk-49",
@@ -17720,7 +18229,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/plovnaya_1/138491630199/"
   },
   {
     "id": "krasnoyarsk-50",
@@ -17751,7 +18261,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ali_baba/1043151172/"
   },
   {
     "id": "samara-01",
@@ -17781,7 +18292,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gorodskaya_usadba/57116071970/"
   },
   {
     "id": "samara-02",
@@ -17810,7 +18322,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/white_cup/19381755919/"
   },
   {
     "id": "samara-03",
@@ -17840,7 +18353,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dusya/183797862036/"
   },
   {
     "id": "samara-04",
@@ -17870,7 +18384,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vkusnaya_kompaniya/243452895564/"
   },
   {
     "id": "samara-05",
@@ -17899,7 +18414,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/perchini/218778615434/"
   },
   {
     "id": "samara-06",
@@ -17929,7 +18445,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dom_nino/43795010455/"
   },
   {
     "id": "samara-07",
@@ -17959,7 +18476,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bazar/47402135359/"
   },
   {
     "id": "samara-08",
@@ -17989,7 +18507,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gocha/54887213264/"
   },
   {
     "id": "samara-09",
@@ -18019,7 +18538,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bo_cafe/38471215184/"
   },
   {
     "id": "samara-10",
@@ -18049,7 +18569,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bosfor/175079211418/"
   },
   {
     "id": "samara-11",
@@ -18079,7 +18600,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zemlyane/159893184955/"
   },
   {
     "id": "samara-12",
@@ -18109,7 +18631,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/toki_ramen/162934059162/"
   },
   {
     "id": "samara-13",
@@ -18141,7 +18664,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/restoranny_proyekt_etazhi/210541647289/"
   },
   {
     "id": "samara-14",
@@ -18171,7 +18695,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kukhmisterskaya_fon_vakano/235988198731/"
   },
   {
     "id": "samara-15",
@@ -18201,7 +18726,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/robbi_cafe_italiano/13676236502/"
   },
   {
     "id": "samara-16",
@@ -18231,7 +18757,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/russkaya_okhota/235530003496/"
   },
   {
     "id": "samara-17",
@@ -18260,7 +18787,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/priklyucheniya_shurika/182447348583/"
   },
   {
     "id": "samara-18",
@@ -18289,7 +18817,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/alisa_v_strane_chudes/130122541776/"
   },
   {
     "id": "samara-19",
@@ -18319,7 +18848,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/smorodina/154447877967/"
   },
   {
     "id": "samara-20",
@@ -18349,7 +18879,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chevapno_mesto/192483777060/"
   },
   {
     "id": "samara-21",
@@ -18380,7 +18911,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/very_peri/167131508864/"
   },
   {
     "id": "samara-22",
@@ -18410,7 +18942,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yeti/188494431644/"
   },
   {
     "id": "samara-23",
@@ -18440,7 +18973,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bendzhamin/1235148807/"
   },
   {
     "id": "samara-24",
@@ -18469,7 +19003,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lagmannaya/105084098278/"
   },
   {
     "id": "samara-25",
@@ -18499,7 +19034,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/eklernaya/35714435078/"
   },
   {
     "id": "samara-26",
@@ -18529,7 +19065,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kantina_muka/40963504556/"
   },
   {
     "id": "samara-27",
@@ -18558,7 +19095,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kosynka/136866204046/"
   },
   {
     "id": "samara-28",
@@ -18588,7 +19126,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/flora/97649549779/"
   },
   {
     "id": "samara-29",
@@ -18618,7 +19157,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yagoza/138091265779/"
   },
   {
     "id": "samara-30",
@@ -18649,7 +19189,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/la_volte/17999695059/"
   },
   {
     "id": "samara-31",
@@ -18680,7 +19221,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/skuratov_coffee/222229699719/"
   },
   {
     "id": "samara-32",
@@ -18710,7 +19252,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/korzh/217541675197/"
   },
   {
     "id": "samara-33",
@@ -18739,7 +19282,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/konfityur/1085457802/"
   },
   {
     "id": "samara-34",
@@ -18769,7 +19313,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/komod/231221046215/"
   },
   {
     "id": "samara-35",
@@ -18799,7 +19344,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chipolucho/233580884408/"
   },
   {
     "id": "samara-36",
@@ -18829,7 +19375,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/w_nwa_/123131737213/"
   },
   {
     "id": "samara-37",
@@ -18859,7 +19406,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zavolga/58716511417/"
   },
   {
     "id": "samara-38",
@@ -18889,7 +19437,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khokku/120292032541/"
   },
   {
     "id": "samara-39",
@@ -18919,7 +19468,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mushmula/130779166645/"
   },
   {
     "id": "samara-40",
@@ -18950,7 +19500,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pelman/212845532114/"
   },
   {
     "id": "samara-41",
@@ -18981,7 +19532,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/meat_happens_bbq/186938519952/"
   },
   {
     "id": "samara-42",
@@ -19011,7 +19563,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gopak/85642651464/"
   },
   {
     "id": "samara-43",
@@ -19042,7 +19595,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/beluga/1134532276/"
   },
   {
     "id": "samara-44",
@@ -19071,7 +19625,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kipyatok/1378642462/"
   },
   {
     "id": "samara-45",
@@ -19101,7 +19656,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lavka_v/8479892801/"
   },
   {
     "id": "samara-46",
@@ -19131,7 +19687,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vaffel/194901034117/"
   },
   {
     "id": "samara-47",
@@ -19161,7 +19718,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/takoy_vot_kompot/101646968417/"
   },
   {
     "id": "samara-48",
@@ -19191,7 +19749,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/beloturka/21345450545/"
   },
   {
     "id": "samara-49",
@@ -19221,7 +19780,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/livingston/72223798152/"
   },
   {
     "id": "samara-50",
@@ -19251,7 +19811,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sofi_i_annabel/10695753680/"
   },
   {
     "id": "ufa-01",
@@ -19281,7 +19842,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/azyk_tulek/25595717265/"
   },
   {
     "id": "ufa-02",
@@ -19311,7 +19873,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/charli/1167976137/"
   },
   {
     "id": "ufa-03",
@@ -19343,7 +19906,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/del_mare/1146657118/"
   },
   {
     "id": "ufa-04",
@@ -19373,7 +19937,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khani/174816715707/"
   },
   {
     "id": "ufa-05",
@@ -19405,7 +19970,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/salt_bistro/116399574619/"
   },
   {
     "id": "ufa-06",
@@ -19436,7 +20002,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zaman/62087901456/"
   },
   {
     "id": "ufa-07",
@@ -19466,7 +20033,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/duslyk/1400398864/"
   },
   {
     "id": "ufa-08",
@@ -19496,7 +20064,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/godji_coffee/79254003238/"
   },
   {
     "id": "ufa-09",
@@ -19526,7 +20095,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kumpan/1210096312/"
   },
   {
     "id": "ufa-10",
@@ -19556,7 +20126,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/indokitay/1153312749/"
   },
   {
     "id": "ufa-11",
@@ -19586,7 +20157,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/la_bottega/196243533932/"
   },
   {
     "id": "ufa-12",
@@ -19616,7 +20188,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ch_rie/192614517145/"
   },
   {
     "id": "ufa-13",
@@ -19647,7 +20220,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/veter/161321971912/"
   },
   {
     "id": "ufa-14",
@@ -19677,7 +20251,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/marco_polo/1280307191/"
   },
   {
     "id": "ufa-15",
@@ -19708,7 +20283,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/balkan_gril/1192062055/"
   },
   {
     "id": "ufa-16",
@@ -19737,7 +20313,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lyubov_i_kofe/1779905233/"
   },
   {
     "id": "ufa-17",
@@ -19768,7 +20345,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/myaso_myaso/1780658815/"
   },
   {
     "id": "ufa-18",
@@ -19799,7 +20377,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dzhem_burgers/34748261993/"
   },
   {
     "id": "ufa-19",
@@ -19829,7 +20408,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/blinamour/122188542984/"
   },
   {
     "id": "ufa-20",
@@ -19859,7 +20439,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/efendi/128671488884/"
   },
   {
     "id": "ufa-21",
@@ -19889,7 +20470,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/starik_khinkalych/111549703850/"
   },
   {
     "id": "ufa-22",
@@ -19921,7 +20503,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nichi/19070360396/"
   },
   {
     "id": "ufa-23",
@@ -19951,7 +20534,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pan_asia_khogo/57867262343/"
   },
   {
     "id": "ufa-24",
@@ -19981,7 +20565,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/odzhakhuri/163927538338/"
   },
   {
     "id": "ufa-25",
@@ -20010,7 +20595,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chowara/167063513996/"
   },
   {
     "id": "ufa-26",
@@ -20041,7 +20627,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ded_kho/50222067694/"
   },
   {
     "id": "ufa-27",
@@ -20070,7 +20657,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ottoman/47468964383/"
   },
   {
     "id": "ufa-28",
@@ -20100,7 +20688,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lyublyu_kharcho/238495174293/"
   },
   {
     "id": "ufa-29",
@@ -20130,7 +20719,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/blinjoy/111153277084/"
   },
   {
     "id": "ufa-30",
@@ -20160,7 +20750,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/adzhikinezhal/25266964172/"
   },
   {
     "id": "ufa-31",
@@ -20191,7 +20782,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dom/60981714483/"
   },
   {
     "id": "ufa-32",
@@ -20221,7 +20813,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gift/107292129357/"
   },
   {
     "id": "ufa-33",
@@ -20252,7 +20845,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chernoye_more/70126352593/"
   },
   {
     "id": "ufa-34",
@@ -20283,7 +20877,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/perchini/59855147620/"
   },
   {
     "id": "ufa-35",
@@ -20312,7 +20907,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tiflis/85740707408/"
   },
   {
     "id": "ufa-36",
@@ -20342,7 +20938,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tarina/117348704080/"
   },
   {
     "id": "ufa-37",
@@ -20372,7 +20969,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zvali_na_khinkali/85136201921/"
   },
   {
     "id": "ufa-38",
@@ -20400,7 +20998,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/smena_vkusa/166765422037/"
   },
   {
     "id": "ufa-39",
@@ -20428,7 +21027,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/piterskiye_pyshki/30417801282/"
   },
   {
     "id": "ufa-40",
@@ -20458,7 +21058,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pho_bo_khanoy/189528950647/"
   },
   {
     "id": "ufa-41",
@@ -20489,7 +21090,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kunak/78839441730/"
   },
   {
     "id": "ufa-42",
@@ -20520,7 +21122,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ramen_mezhdu_nami/196182819871/"
   },
   {
     "id": "ufa-43",
@@ -20551,7 +21154,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/232386084527/"
   },
   {
     "id": "ufa-44",
@@ -20579,7 +21183,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_peremen/103135309848/"
   },
   {
     "id": "ufa-45",
@@ -20608,7 +21213,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dusha/238774249914/"
   },
   {
     "id": "ufa-46",
@@ -20639,7 +21245,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ilzi_bakery_cafe/169901186227/"
   },
   {
     "id": "ufa-47",
@@ -20671,7 +21278,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/milestone/177311585717/"
   },
   {
     "id": "ufa-48",
@@ -20699,7 +21307,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kahua/100908864389/"
   },
   {
     "id": "ufa-49",
@@ -20728,7 +21337,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/midiynoye_mesto/174602510680/"
   },
   {
     "id": "ufa-50",
@@ -20758,7 +21368,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/donishef/108522722763/"
   },
   {
     "id": "perm-01",
@@ -20789,7 +21400,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ch_skyt_kerku/68096757922/"
   },
   {
     "id": "perm-02",
@@ -20820,7 +21432,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ranniye_ptashki/31583454235/"
   },
   {
     "id": "perm-03",
@@ -20852,7 +21465,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/le_marsh/1242595908/"
   },
   {
     "id": "perm-04",
@@ -20881,7 +21495,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/belka/31818397534/"
   },
   {
     "id": "perm-05",
@@ -20913,7 +21528,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/loka/146060626629/"
   },
   {
     "id": "perm-06",
@@ -20941,7 +21557,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pelmennaya_2/1111368523/"
   },
   {
     "id": "perm-07",
@@ -20972,7 +21589,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zlatibor/1063838469/"
   },
   {
     "id": "perm-08",
@@ -21002,7 +21620,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nikala_pirosmani/1350895645/"
   },
   {
     "id": "perm-09",
@@ -21033,7 +21652,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ekspeditsiya/1152989563/"
   },
   {
     "id": "perm-10",
@@ -21064,7 +21684,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/madame_zhu/176235801341/"
   },
   {
     "id": "perm-11",
@@ -21094,7 +21715,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shondi/14841004604/"
   },
   {
     "id": "perm-12",
@@ -21124,7 +21746,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khochu_puri/37412633047/"
   },
   {
     "id": "perm-13",
@@ -21156,7 +21779,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nairi/209108625935/"
   },
   {
     "id": "perm-14",
@@ -21187,7 +21811,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khaund/107652941422/"
   },
   {
     "id": "perm-15",
@@ -21218,7 +21843,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/semeynoye_kafe_r_s/8491281966/"
   },
   {
     "id": "perm-16",
@@ -21248,7 +21874,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/interview/5365851364/"
   },
   {
     "id": "perm-17",
@@ -21279,7 +21906,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sufra/1077817756/"
   },
   {
     "id": "perm-18",
@@ -21311,7 +21939,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/delikates/119197083118/"
   },
   {
     "id": "perm-19",
@@ -21341,7 +21970,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gimmi_kh_boston/218130881298/"
   },
   {
     "id": "perm-20",
@@ -21372,7 +22002,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ronni/222056751223/"
   },
   {
     "id": "perm-21",
@@ -21401,7 +22032,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yurals/133804567373/"
   },
   {
     "id": "perm-22",
@@ -21431,7 +22063,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/usagi/108739380417/"
   },
   {
     "id": "perm-23",
@@ -21462,7 +22095,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/karin/33908950756/"
   },
   {
     "id": "perm-24",
@@ -21492,7 +22126,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/femili/21928065849/"
   },
   {
     "id": "perm-25",
@@ -21523,7 +22158,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/migranty/122849321497/"
   },
   {
     "id": "perm-26",
@@ -21552,7 +22188,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chiko/180149505120/"
   },
   {
     "id": "perm-27",
@@ -21582,7 +22219,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lapsa/156900852024/"
   },
   {
     "id": "perm-28",
@@ -21612,7 +22250,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/maslenitsa/99101713389/"
   },
   {
     "id": "perm-29",
@@ -21638,7 +22277,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/novella/244387226197/"
   },
   {
     "id": "perm-30",
@@ -21668,7 +22308,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pokeramen/203609738948/"
   },
   {
     "id": "perm-31",
@@ -21698,7 +22339,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kotokafe_kotovskiy/151164529267/"
   },
   {
     "id": "perm-32",
@@ -21730,7 +22372,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ruby/154417811120/"
   },
   {
     "id": "perm-33",
@@ -21759,7 +22402,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/stolovaya/14831650277/"
   },
   {
     "id": "perm-34",
@@ -21788,7 +22432,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tatishchev/109363420953/"
   },
   {
     "id": "perm-35",
@@ -21817,7 +22462,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/frantsberi/170020534599/"
   },
   {
     "id": "perm-36",
@@ -21848,7 +22494,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/roastberry_coffee/82456294620/"
   },
   {
     "id": "perm-37",
@@ -21877,7 +22524,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lanchi_branchi/111064347498/"
   },
   {
     "id": "perm-38",
@@ -21907,7 +22555,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gala/149367001617/"
   },
   {
     "id": "perm-39",
@@ -21937,7 +22586,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lemon_tree/92416234541/"
   },
   {
     "id": "perm-40",
@@ -21967,7 +22617,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/arca/213426979889/"
   },
   {
     "id": "perm-41",
@@ -21997,7 +22648,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tsekh/117688801653/"
   },
   {
     "id": "perm-42",
@@ -22029,7 +22681,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fray/107716422962/"
   },
   {
     "id": "perm-43",
@@ -22060,7 +22713,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/krispi/104235006011/"
   },
   {
     "id": "perm-44",
@@ -22088,7 +22742,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/monkey_grinder/118383630175/"
   },
   {
     "id": "perm-45",
@@ -22119,7 +22774,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/poke_man/74662370507/"
   },
   {
     "id": "perm-46",
@@ -22149,7 +22805,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khalva/238677762260/"
   },
   {
     "id": "perm-47",
@@ -22181,7 +22838,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/igrushki/111027940301/"
   },
   {
     "id": "perm-48",
@@ -22211,7 +22869,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ali_falafel/198184912515/"
   },
   {
     "id": "perm-49",
@@ -22241,7 +22900,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/casa_mia/220481150384/"
   },
   {
     "id": "perm-50",
@@ -22272,7 +22932,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sky_love/133425691907/"
   },
   {
     "id": "chelyabinsk-01",
@@ -22304,7 +22965,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/usadba_ryabininykh/159229639725/"
   },
   {
     "id": "chelyabinsk-02",
@@ -22334,7 +22996,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/uralskiye_pelmeni/1103276753/"
   },
   {
     "id": "chelyabinsk-03",
@@ -22365,7 +23028,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tayyaki/185677637306/"
   },
   {
     "id": "chelyabinsk-04",
@@ -22395,7 +23059,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/penka/1108017458/"
   },
   {
     "id": "chelyabinsk-05",
@@ -22428,7 +23093,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/allu/134123955128/"
   },
   {
     "id": "chelyabinsk-06",
@@ -22458,7 +23124,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zhuravlina/1131426976/"
   },
   {
     "id": "chelyabinsk-07",
@@ -22489,7 +23156,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/redaktor/135559419801/"
   },
   {
     "id": "chelyabinsk-08",
@@ -22521,7 +23189,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sitsiliya/1118268629/"
   },
   {
     "id": "chelyabinsk-09",
@@ -22551,7 +23220,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chikho/17562797466/"
   },
   {
     "id": "chelyabinsk-10",
@@ -22581,7 +23251,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tsyplyata_tabaka/1025383069/"
   },
   {
     "id": "chelyabinsk-11",
@@ -22612,7 +23283,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bufet_na_bolshoy/13127458425/"
   },
   {
     "id": "chelyabinsk-12",
@@ -22643,7 +23315,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/legenda/205892114136/"
   },
   {
     "id": "chelyabinsk-13",
@@ -22676,7 +23349,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shmulberk/34456681947/"
   },
   {
     "id": "chelyabinsk-14",
@@ -22706,7 +23380,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pasta_margarita/239771233534/"
   },
   {
     "id": "chelyabinsk-15",
@@ -22736,7 +23411,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bonbon/176143499901/"
   },
   {
     "id": "chelyabinsk-16",
@@ -22767,7 +23443,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kamchatka/189325343921/"
   },
   {
     "id": "chelyabinsk-17",
@@ -22797,7 +23474,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lenina_81/78715094016/"
   },
   {
     "id": "chelyabinsk-18",
@@ -22828,7 +23506,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/genatsvale/1051869007/"
   },
   {
     "id": "chelyabinsk-19",
@@ -22859,7 +23538,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ryobryshkovaya/1090433544/"
   },
   {
     "id": "chelyabinsk-20",
@@ -22890,7 +23570,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mindal/1082737172/"
   },
   {
     "id": "chelyabinsk-21",
@@ -22921,7 +23602,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/rodnya/1604493332/"
   },
   {
     "id": "chelyabinsk-22",
@@ -22952,7 +23634,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/friendly_eda/1170566023/"
   },
   {
     "id": "chelyabinsk-23",
@@ -22982,7 +23665,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/svoya_kompaniya/1712294195/"
   },
   {
     "id": "chelyabinsk-24",
@@ -23013,7 +23697,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/italyanka/18577920492/"
   },
   {
     "id": "chelyabinsk-25",
@@ -23046,7 +23731,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vmeste/49075668613/"
   },
   {
     "id": "chelyabinsk-26",
@@ -23078,7 +23764,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/165480026630/"
   },
   {
     "id": "chelyabinsk-27",
@@ -23108,7 +23795,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/manana_mama/115067759911/"
   },
   {
     "id": "chelyabinsk-28",
@@ -23138,7 +23826,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/starik_khinkalych/160428117999/"
   },
   {
     "id": "chelyabinsk-29",
@@ -23168,7 +23857,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/po_chesnoku/100583422467/"
   },
   {
     "id": "chelyabinsk-30",
@@ -23197,7 +23887,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pro_khinkali_by_novikov/185093879445/"
   },
   {
     "id": "chelyabinsk-31",
@@ -23229,7 +23920,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gril_khaus/215820653737/"
   },
   {
     "id": "chelyabinsk-32",
@@ -23259,7 +23951,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vafli_zdes/67227796442/"
   },
   {
     "id": "chelyabinsk-33",
@@ -23290,7 +23983,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lancheriya/201033342167/"
   },
   {
     "id": "chelyabinsk-34",
@@ -23318,7 +24012,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dragon_tea/132767598868/"
   },
   {
     "id": "chelyabinsk-35",
@@ -23347,7 +24042,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/vyet_fo/190669935363/"
   },
   {
     "id": "chelyabinsk-36",
@@ -23377,7 +24073,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/satsivi/27658148049/"
   },
   {
     "id": "chelyabinsk-37",
@@ -23408,7 +24105,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dikiy_buduar/244387459201/"
   },
   {
     "id": "chelyabinsk-38",
@@ -23438,7 +24136,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tsentr_plova_i_mantov/152571266109/"
   },
   {
     "id": "chelyabinsk-39",
@@ -23470,7 +24169,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/taynoye_soobshchestvo/146612509099/"
   },
   {
     "id": "chelyabinsk-40",
@@ -23500,7 +24200,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gory/65608814440/"
   },
   {
     "id": "chelyabinsk-41",
@@ -23528,7 +24229,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/colombia_coffee/55017875879/"
   },
   {
     "id": "chelyabinsk-42",
@@ -23557,7 +24259,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/delo_ne_v_kofe/191725900248/"
   },
   {
     "id": "chelyabinsk-43",
@@ -23587,7 +24290,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/khoumis/174966804643/"
   },
   {
     "id": "chelyabinsk-44",
@@ -23617,7 +24321,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pled/31482429765/"
   },
   {
     "id": "chelyabinsk-45",
@@ -23646,7 +24351,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mozhet_kofe_/237457173569/"
   },
   {
     "id": "chelyabinsk-46",
@@ -23676,7 +24382,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/rami/162361038071/"
   },
   {
     "id": "chelyabinsk-47",
@@ -23706,7 +24413,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/belochka/178457276098/"
   },
   {
     "id": "chelyabinsk-48",
@@ -23736,7 +24444,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/stary_yerevan/5681905012/"
   },
   {
     "id": "chelyabinsk-49",
@@ -23768,7 +24477,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chester/83526873319/"
   },
   {
     "id": "chelyabinsk-50",
@@ -23798,7 +24508,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shafran/68152262439/"
   },
   {
     "id": "volgograd-01",
@@ -23829,7 +24540,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/reka/61949779229/"
   },
   {
     "id": "volgograd-02",
@@ -23862,7 +24574,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/massimo/227283115127/"
   },
   {
     "id": "volgograd-03",
@@ -23894,7 +24607,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/zira_garden/10328305572/"
   },
   {
     "id": "volgograd-04",
@@ -23925,7 +24639,8 @@ window.PLACES = [
       5,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/iki_izakaya/45273320175/"
   },
   {
     "id": "volgograd-05",
@@ -23956,7 +24671,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/dacha_shefa/171931581025/"
   },
   {
     "id": "volgograd-06",
@@ -23988,7 +24704,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/marusya/243033237723/"
   },
   {
     "id": "volgograd-07",
@@ -24020,7 +24737,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/syty_byk/117872889704/"
   },
   {
     "id": "volgograd-08",
@@ -24052,7 +24770,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/solo_vicini/6960749835/"
   },
   {
     "id": "volgograd-09",
@@ -24082,7 +24801,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/true_asia/223135653557/"
   },
   {
     "id": "volgograd-10",
@@ -24112,7 +24832,8 @@ window.PLACES = [
       7,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/rakovar/108238939395/"
   },
   {
     "id": "volgograd-11",
@@ -24143,7 +24864,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kolkheti/165103023241/"
   },
   {
     "id": "volgograd-12",
@@ -24175,7 +24897,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/bulochnaya_bistro/5116089603/"
   },
   {
     "id": "volgograd-13",
@@ -24207,7 +24930,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tartin/59556651656/"
   },
   {
     "id": "volgograd-14",
@@ -24238,7 +24962,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/personazhi/164773964245/"
   },
   {
     "id": "volgograd-15",
@@ -24270,7 +24995,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/goyya/191527784459/"
   },
   {
     "id": "volgograd-16",
@@ -24302,7 +25028,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/myaso_ryba/233768625407/"
   },
   {
     "id": "volgograd-17",
@@ -24334,7 +25061,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/bolkonskiy/31056485279/"
   },
   {
     "id": "volgograd-18",
@@ -24367,7 +25095,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/italetto/181957849090/"
   },
   {
     "id": "volgograd-19",
@@ -24397,7 +25126,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/denver/99200195201/"
   },
   {
     "id": "volgograd-20",
@@ -24429,7 +25159,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/organza/107114204585/"
   },
   {
     "id": "volgograd-21",
@@ -24459,7 +25190,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kaskad/216238056089/"
   },
   {
     "id": "volgograd-22",
@@ -24490,7 +25222,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/rimini/1225798555/"
   },
   {
     "id": "volgograd-23",
@@ -24522,7 +25255,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/idu_v_gosti/17188557202/"
   },
   {
     "id": "volgograd-24",
@@ -24554,7 +25288,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/shafran/1133833044/"
   },
   {
     "id": "volgograd-25",
@@ -24586,7 +25321,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/light_cost/176835379185/"
   },
   {
     "id": "volgograd-26",
@@ -24618,7 +25354,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/rustaveli/1681677798/"
   },
   {
     "id": "volgograd-27",
@@ -24650,7 +25387,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tbiliso/81161915542/"
   },
   {
     "id": "volgograd-28",
@@ -24682,7 +25420,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/molyer/16501349709/"
   },
   {
     "id": "volgograd-29",
@@ -24714,7 +25453,8 @@ window.PLACES = [
       4,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/the_atelier/63820171756/"
   },
   {
     "id": "volgograd-30",
@@ -24746,7 +25486,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/yakitoriya/1049587644/"
   },
   {
     "id": "volgograd-31",
@@ -24774,7 +25515,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/arm_food/201801471564/"
   },
   {
     "id": "volgograd-32",
@@ -24807,7 +25549,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/rusters/1106196451/"
   },
   {
     "id": "volgograd-33",
@@ -24837,7 +25580,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/scoozi/37736715162/"
   },
   {
     "id": "volgograd-34",
@@ -24864,7 +25608,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pyshki_ot_ostapa/56103070345/"
   },
   {
     "id": "volgograd-35",
@@ -24895,7 +25640,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/li/152750157344/"
   },
   {
     "id": "volgograd-36",
@@ -24926,7 +25672,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/veyet/182105789864/"
   },
   {
     "id": "volgograd-37",
@@ -24956,7 +25703,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/voronka_3/224454055306/"
   },
   {
     "id": "volgograd-38",
@@ -24987,7 +25735,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/da_vinchi/118660675304/"
   },
   {
     "id": "volgograd-39",
@@ -25018,7 +25767,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/godzi/208108325444/"
   },
   {
     "id": "volgograd-40",
@@ -25049,7 +25799,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/nosorog/181872418737/"
   },
   {
     "id": "volgograd-41",
@@ -25080,7 +25831,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/blin_klub/1044828437/"
   },
   {
     "id": "volgograd-42",
@@ -25109,7 +25861,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/daimyo/147510743739/"
   },
   {
     "id": "volgograd-43",
@@ -25140,7 +25893,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lavrushka/1614997624/"
   },
   {
     "id": "volgograd-44",
@@ -25171,7 +25925,8 @@ window.PLACES = [
       3,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/steyk_khaus/1102957381/"
   },
   {
     "id": "volgograd-45",
@@ -25204,7 +25959,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/shpinat/175407480770/"
   },
   {
     "id": "volgograd-46",
@@ -25233,7 +25989,8 @@ window.PLACES = [
     "occasions": [
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/roji/202622659719/"
   },
   {
     "id": "volgograd-47",
@@ -25264,7 +26021,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sorok_dva/79349213283/"
   },
   {
     "id": "volgograd-48",
@@ -25295,7 +26053,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/gussi_kofe/69639483312/"
   },
   {
     "id": "volgograd-49",
@@ -25326,7 +26085,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kastom_kofe/1573603104/"
   },
   {
     "id": "volgograd-50",
@@ -25357,7 +26117,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/zolotoy_drakon/1608570916/"
   },
   {
     "id": "omsk-01",
@@ -25385,7 +26146,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fedyadich/15020822595/"
   },
   {
     "id": "omsk-02",
@@ -25415,7 +26177,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/senkevich/34366091074/"
   },
   {
     "id": "omsk-03",
@@ -25444,7 +26207,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/skuratov_coffee/224939974782/"
   },
   {
     "id": "omsk-04",
@@ -25472,7 +26236,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/frishman/19759825684/"
   },
   {
     "id": "omsk-05",
@@ -25500,7 +26265,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lapshichnaya_s_malenkim_tsvetkom_v_bolshom_okne/83581541986/"
   },
   {
     "id": "omsk-06",
@@ -25529,7 +26295,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/genii_pyut_kofe/178234158932/"
   },
   {
     "id": "omsk-07",
@@ -25559,7 +26326,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gurman/104211221582/"
   },
   {
     "id": "omsk-08",
@@ -25589,7 +26357,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/nana_pirveli/12846951258/"
   },
   {
     "id": "omsk-09",
@@ -25617,7 +26386,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pitstsot_osteria/100440731226/"
   },
   {
     "id": "omsk-10",
@@ -25646,7 +26416,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bella_krasnoye/155107995033/"
   },
   {
     "id": "omsk-11",
@@ -25675,7 +26446,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/koferums/1358104281/"
   },
   {
     "id": "omsk-12",
@@ -25704,7 +26476,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/santino/176451878449/"
   },
   {
     "id": "omsk-13",
@@ -25733,7 +26506,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tsekh85/138946737998/"
   },
   {
     "id": "omsk-14",
@@ -25761,7 +26535,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sant/114851567893/"
   },
   {
     "id": "omsk-15",
@@ -25789,7 +26564,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/terra/104865872857/"
   },
   {
     "id": "omsk-16",
@@ -25818,7 +26594,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/one_plus_coffee/54007408129/"
   },
   {
     "id": "omsk-17",
@@ -25847,7 +26624,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/boby/1364682894/"
   },
   {
     "id": "omsk-18",
@@ -25875,7 +26653,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kremsol/57398505476/"
   },
   {
     "id": "omsk-19",
@@ -25904,7 +26683,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gussi_kofe/165098963984/"
   },
   {
     "id": "omsk-20",
@@ -25932,7 +26712,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gde_zhe_krolik/2270261715/"
   },
   {
     "id": "omsk-21",
@@ -25961,7 +26742,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gud_fud/81254069569/"
   },
   {
     "id": "omsk-22",
@@ -25990,7 +26772,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bakladzhani/55625398805/"
   },
   {
     "id": "omsk-23",
@@ -26019,7 +26802,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/starik_khinkalych/101728922669/"
   },
   {
     "id": "omsk-24",
@@ -26048,7 +26832,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tomyumbar/132060040158/"
   },
   {
     "id": "omsk-25",
@@ -26078,7 +26863,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/opushka/33083053147/"
   },
   {
     "id": "omsk-26",
@@ -26107,7 +26893,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bulvar_tyoplykh_vstrech/42524179084/"
   },
   {
     "id": "omsk-27",
@@ -26136,7 +26923,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bogatstvo_sibiri/190083026507/"
   },
   {
     "id": "omsk-28",
@@ -26165,7 +26953,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dva_poeta/162013641823/"
   },
   {
     "id": "omsk-29",
@@ -26194,7 +26983,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/hit_me_baby/28074013676/"
   },
   {
     "id": "omsk-30",
@@ -26223,7 +27013,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/157888181169/"
   },
   {
     "id": "omsk-31",
@@ -26252,7 +27043,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zebry/187161855774/"
   },
   {
     "id": "omsk-32",
@@ -26281,7 +27073,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/izakaya_yosai/218579899203/"
   },
   {
     "id": "omsk-33",
@@ -26310,7 +27103,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/grisha/92823601726/"
   },
   {
     "id": "omsk-34",
@@ -26339,7 +27133,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/remi/153558492575/"
   },
   {
     "id": "omsk-35",
@@ -26367,7 +27162,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/goroh/33536614816/"
   },
   {
     "id": "omsk-36",
@@ -26396,7 +27192,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pyer_luidzhi/182012726438/"
   },
   {
     "id": "omsk-37",
@@ -26425,7 +27222,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/true_cake/159367342561/"
   },
   {
     "id": "omsk-38",
@@ -26454,7 +27252,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lavanda_coffee/123759951215/"
   },
   {
     "id": "omsk-39",
@@ -26483,7 +27282,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/panye/83011491514/"
   },
   {
     "id": "omsk-40",
@@ -26512,7 +27312,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dzhovanni/108881409776/"
   },
   {
     "id": "omsk-41",
@@ -26541,7 +27342,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mesto_pro_testo/89604522242/"
   },
   {
     "id": "omsk-42",
@@ -26570,7 +27372,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pastila/242337252255/"
   },
   {
     "id": "omsk-43",
@@ -26599,7 +27402,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lanch_taym/27346104936/"
   },
   {
     "id": "omsk-44",
@@ -26628,7 +27432,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ded_kho/174906075889/"
   },
   {
     "id": "omsk-45",
@@ -26656,7 +27461,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/u_vartana/1173584866/"
   },
   {
     "id": "omsk-46",
@@ -26686,7 +27492,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/piter/98399951296/"
   },
   {
     "id": "omsk-47",
@@ -26716,7 +27523,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/shato/1157575537/"
   },
   {
     "id": "omsk-48",
@@ -26745,7 +27553,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/pinzeria_by_bontempi/126663260390/"
   },
   {
     "id": "omsk-49",
@@ -26774,7 +27583,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/chao_monika/180195874626/"
   },
   {
     "id": "omsk-50",
@@ -26803,7 +27613,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ramen_s_utkoy/228469367564/"
   },
   {
     "id": "minsk-01",
@@ -26834,7 +27645,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/litviny/35082117451/"
   },
   {
     "id": "minsk-02",
@@ -26863,7 +27675,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/bulbashy/37332818647/"
   },
   {
     "id": "minsk-03",
@@ -26895,7 +27708,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/chumatskyi_shliakh/1130455478/"
   },
   {
     "id": "minsk-04",
@@ -26924,7 +27738,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/fiori/226129428752/"
   },
   {
     "id": "minsk-05",
@@ -26955,7 +27770,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/salt/233093428866/"
   },
   {
     "id": "minsk-06",
@@ -26986,7 +27802,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/amelie/228313533567/"
   },
   {
     "id": "minsk-07",
@@ -27016,7 +27833,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/pekaridze/81613283095/"
   },
   {
     "id": "minsk-08",
@@ -27048,7 +27866,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/pchyoly/29919622374/"
   },
   {
     "id": "minsk-09",
@@ -27077,7 +27896,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/grand_cafe/1289828640/"
   },
   {
     "id": "minsk-10",
@@ -27108,7 +27928,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/vasilki/1185298961/"
   },
   {
     "id": "minsk-11",
@@ -27138,7 +27959,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/marbl/174226926917/"
   },
   {
     "id": "minsk-12",
@@ -27169,7 +27991,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/monemane/66161297789/"
   },
   {
     "id": "minsk-13",
@@ -27200,7 +28023,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/kuriny_klub/13571008257/"
   },
   {
     "id": "minsk-14",
@@ -27231,7 +28055,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/marumi/132831650233/"
   },
   {
     "id": "minsk-15",
@@ -27261,7 +28086,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/zalkind_kitchen/12745104460/"
   },
   {
     "id": "minsk-16",
@@ -27292,7 +28118,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/imena/109758691094/"
   },
   {
     "id": "minsk-17",
@@ -27322,7 +28149,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/chayuchay/133852438051/"
   },
   {
     "id": "minsk-18",
@@ -27351,7 +28179,8 @@ window.PLACES = [
       1,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/ama/187852387783/"
   },
   {
     "id": "minsk-19",
@@ -27380,7 +28209,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/dva_kryla/144535909651/"
   },
   {
     "id": "minsk-20",
@@ -27411,7 +28241,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/beyrut/112355097218/"
   },
   {
     "id": "minsk-21",
@@ -27441,7 +28272,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/zavtraki_na_zybitskoy/182832705590/"
   },
   {
     "id": "minsk-22",
@@ -27472,7 +28304,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/chiko/192084677522/"
   },
   {
     "id": "minsk-23",
@@ -27501,7 +28334,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/rebryk_i_dranik/241683874612/"
   },
   {
     "id": "minsk-24",
@@ -27531,7 +28365,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/panskiy_dranik/165210823813/"
   },
   {
     "id": "minsk-25",
@@ -27561,7 +28396,8 @@ window.PLACES = [
       3,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/zoi/220089581137/"
   },
   {
     "id": "minsk-26",
@@ -27591,7 +28427,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/tyorka/140793959685/"
   },
   {
     "id": "minsk-27",
@@ -27621,7 +28458,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/tirolskiy_shtrudel/158582665687/"
   },
   {
     "id": "minsk-28",
@@ -27651,7 +28489,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/coffee_embassy/20921301472/"
   },
   {
     "id": "minsk-29",
@@ -27680,7 +28519,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/gryunvald/1305688157/"
   },
   {
     "id": "minsk-30",
@@ -27711,7 +28551,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/svoi/1293471747/"
   },
   {
     "id": "minsk-31",
@@ -27743,7 +28584,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/lido/105125762303/"
   },
   {
     "id": "minsk-32",
@@ -27773,7 +28615,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/paul/106379170969/"
   },
   {
     "id": "minsk-33",
@@ -27802,7 +28645,8 @@ window.PLACES = [
       2,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/torandzh/193287799293/"
   },
   {
     "id": "minsk-34",
@@ -27831,7 +28675,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/italyanskiye_sendvichi/13641655249/"
   },
   {
     "id": "minsk-35",
@@ -27859,7 +28704,8 @@ window.PLACES = [
       1,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/ugl/141665956438/"
   },
   {
     "id": "minsk-36",
@@ -27891,7 +28737,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/marks/228379087512/"
   },
   {
     "id": "minsk-37",
@@ -27921,7 +28768,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/river_espresso_klub/6220558836/"
   },
   {
     "id": "minsk-38",
@@ -27950,7 +28798,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/osmolovka/131111784456/"
   },
   {
     "id": "minsk-39",
@@ -27980,7 +28829,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/sherlok/150965497984/"
   },
   {
     "id": "minsk-40",
@@ -28010,7 +28860,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/lavmurr/139804150579/"
   },
   {
     "id": "minsk-41",
@@ -28040,7 +28891,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/restoran_101/196819078565/"
   },
   {
     "id": "minsk-42",
@@ -28069,7 +28921,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/khinkalnya/68483319399/"
   },
   {
     "id": "minsk-43",
@@ -28099,7 +28952,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/allora/137009662481/"
   },
   {
     "id": "minsk-44",
@@ -28129,7 +28983,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/vestfaliya/1062552050/"
   },
   {
     "id": "minsk-45",
@@ -28158,7 +29013,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/gan_bei/67149373121/"
   },
   {
     "id": "minsk-46",
@@ -28187,7 +29043,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/ristorante_da_claudio/121025504481/"
   },
   {
     "id": "minsk-47",
@@ -28217,7 +29074,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/kukhnya_neobistro/232343964017/"
   },
   {
     "id": "minsk-48",
@@ -28246,7 +29104,8 @@ window.PLACES = [
       2,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/benedict/176391188603/"
   },
   {
     "id": "minsk-49",
@@ -28276,7 +29135,8 @@ window.PLACES = [
       3,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/la_scala_trattoria_ignazio/1900378265/"
   },
   {
     "id": "minsk-50",
@@ -28307,7 +29167,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.by/maps/org/panorama/1108701566/"
   },
   {
     "id": "almaty-01",
@@ -28339,7 +29200,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/auyl/73404182653/"
   },
   {
     "id": "almaty-02",
@@ -28370,7 +29232,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/sandyq/7166309513/"
   },
   {
     "id": "almaty-03",
@@ -28402,7 +29265,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tary/106043015447/"
   },
   {
     "id": "almaty-04",
@@ -28433,7 +29297,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/seker/55595878522/"
   },
   {
     "id": "almaty-05",
@@ -28463,7 +29328,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lali/126431375037/"
   },
   {
     "id": "almaty-06",
@@ -28494,7 +29360,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/benedict/218336084179/"
   },
   {
     "id": "almaty-07",
@@ -28525,7 +29392,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/urimshi/142621181055/"
   },
   {
     "id": "almaty-08",
@@ -28555,7 +29423,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/nuala/152405136168/"
   },
   {
     "id": "almaty-09",
@@ -28585,7 +29454,8 @@ window.PLACES = [
       4,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/tal/100712095526/"
   },
   {
     "id": "almaty-10",
@@ -28617,7 +29487,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/bella_ciao/231995441789/"
   },
   {
     "id": "almaty-11",
@@ -28647,7 +29518,8 @@ window.PLACES = [
       4,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/qaimaq/145912373614/"
   },
   {
     "id": "almaty-12",
@@ -28676,7 +29548,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/vakhtanguri/1829329216/"
   },
   {
     "id": "almaty-13",
@@ -28705,7 +29578,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/mysato_sushi/205999077280/"
   },
   {
     "id": "almaty-14",
@@ -28734,7 +29608,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/mckheta/192474525705/"
   },
   {
     "id": "almaty-15",
@@ -28764,7 +29639,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/shipudim/163309296824/"
   },
   {
     "id": "almaty-16",
@@ -28793,7 +29669,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/megata_doner/224237792140/"
   },
   {
     "id": "almaty-17",
@@ -28823,7 +29700,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/shafran/152484973812/"
   },
   {
     "id": "almaty-18",
@@ -28854,7 +29732,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/amir_halal/113510442864/"
   },
   {
     "id": "almaty-19",
@@ -28885,7 +29764,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/fish_fried/75318719880/"
   },
   {
     "id": "almaty-20",
@@ -28916,7 +29796,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/venes_a/1133325234/"
   },
   {
     "id": "almaty-21",
@@ -28945,7 +29826,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lagram/186754194623/"
   },
   {
     "id": "almaty-22",
@@ -28977,7 +29859,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/basilic/193244998513/"
   },
   {
     "id": "almaty-23",
@@ -29008,7 +29891,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/traveler_s_coffee/1235883259/"
   },
   {
     "id": "almaty-24",
@@ -29037,7 +29921,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/nedelka/50612345701/"
   },
   {
     "id": "almaty-25",
@@ -29066,7 +29951,8 @@ window.PLACES = [
       2,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/voronka/187238642307/"
   },
   {
     "id": "almaty-26",
@@ -29097,7 +29983,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/eva_coffee/22193452428/"
   },
   {
     "id": "almaty-27",
@@ -29127,7 +30014,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/coffee_boom/114898413646/"
   },
   {
     "id": "almaty-28",
@@ -29158,7 +30046,8 @@ window.PLACES = [
       2,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/julius/136208760036/"
   },
   {
     "id": "almaty-29",
@@ -29189,7 +30078,8 @@ window.PLACES = [
       5,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/teadot/199440450063/"
   },
   {
     "id": "almaty-30",
@@ -29218,7 +30108,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/gagarin_coffee/77656911637/"
   },
   {
     "id": "almaty-31",
@@ -29247,7 +30138,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/anteiku/223670379087/"
   },
   {
     "id": "almaty-32",
@@ -29278,7 +30170,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/lova_coffee/87786374603/"
   },
   {
     "id": "almaty-33",
@@ -29307,7 +30200,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/marrone_rosso/88636510918/"
   },
   {
     "id": "almaty-34",
@@ -29336,7 +30230,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/ichi_coffee/110205877730/"
   },
   {
     "id": "almaty-35",
@@ -29367,7 +30262,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/jump_in_goat/32592106750/"
   },
   {
     "id": "almaty-36",
@@ -29397,7 +30293,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/flask/167071877603/"
   },
   {
     "id": "almaty-37",
@@ -29427,7 +30324,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/cafeteria/41061189303/"
   },
   {
     "id": "almaty-38",
@@ -29460,7 +30358,8 @@ window.PLACES = [
       6,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/yurta/118812790727/"
   },
   {
     "id": "almaty-39",
@@ -29492,7 +30391,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/besh_kazan/176758743316/"
   },
   {
     "id": "almaty-40",
@@ -29521,7 +30421,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/chetverg/194273975023/"
   },
   {
     "id": "almaty-41",
@@ -29550,7 +30451,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/dadiani/218586157279/"
   },
   {
     "id": "almaty-42",
@@ -29581,7 +30483,8 @@ window.PLACES = [
       4,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/navat/79240631454/"
   },
   {
     "id": "almaty-43",
@@ -29610,7 +30513,8 @@ window.PLACES = [
       2,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kvevri/199060550460/"
   },
   {
     "id": "almaty-44",
@@ -29640,7 +30544,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/besbarmaq/37039780141/"
   },
   {
     "id": "almaty-45",
@@ -29671,7 +30576,8 @@ window.PLACES = [
       5,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/bauyrdaq_qazaq_fastfood/50473681049/"
   },
   {
     "id": "almaty-46",
@@ -29700,7 +30606,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pkhali_khinkali/133959165671/"
   },
   {
     "id": "almaty-47",
@@ -29730,7 +30637,8 @@ window.PLACES = [
       3,
       4
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/daredzhani/190322109721/"
   },
   {
     "id": "almaty-48",
@@ -29759,7 +30667,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/h_nkal_je_sharap_ish_/169679379046/"
   },
   {
     "id": "almaty-49",
@@ -29789,7 +30698,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/pasta_la_vista/162071990693/"
   },
   {
     "id": "almaty-50",
@@ -29821,7 +30731,8 @@ window.PLACES = [
       7,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.kz/maps/ru/org/kaganat_qaghanat/49629847565/"
   },
   {
     "id": "yerevan-01",
@@ -29852,7 +30763,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mov/48018847386/"
   },
   {
     "id": "yerevan-02",
@@ -29881,7 +30793,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/work_space/9879825995/"
   },
   {
     "id": "yerevan-03",
@@ -29910,7 +30823,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mao/31116776113/"
   },
   {
     "id": "yerevan-04",
@@ -29940,7 +30854,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tufenkian_kharpert/171522001958/"
   },
   {
     "id": "yerevan-05",
@@ -29970,7 +30885,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/asador/175655776280/"
   },
   {
     "id": "yerevan-06",
@@ -30000,7 +30916,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lali/130513271477/"
   },
   {
     "id": "yerevan-07",
@@ -30031,7 +30948,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sherep/160123111533/"
   },
   {
     "id": "yerevan-08",
@@ -30061,7 +30979,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ramen_ten/173610871219/"
   },
   {
     "id": "yerevan-09",
@@ -30091,7 +31010,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/jijil_tavern/176458297142/"
   },
   {
     "id": "yerevan-10",
@@ -30119,7 +31039,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/motstsarella/148113475996/"
   },
   {
     "id": "yerevan-11",
@@ -30146,7 +31067,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sirelis/72430995936/"
   },
   {
     "id": "yerevan-12",
@@ -30176,7 +31098,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lavash/17799453789/"
   },
   {
     "id": "yerevan-13",
@@ -30206,18 +31129,21 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tun_lagmadzho/4697390764/"
   },
   {
     "id": "yerevan-14",
     "city": "yerevan",
     "name": "Зепюр",
-    "address": "ул. Абовяна, 24",
+    "address": "просп. Саят-Новы, 19/1",
     "lat": 40.183583,
     "lng": 44.519331,
     "site": "https://yandex.ru/maps/org/zepyur/94529838955/",
     "sources": [
-      "https://yandex.ru/maps/org/zepyur/94529838955/"
+      "https://yandex.ru/maps/org/zepyur/94529838955/",
+      "https://www.visityerevan.am/restaurants/details/237/ru/",
+      "https://wte.am/places/zepyur/"
     ],
     "cuisine": "Армянская",
     "cat": 7,
@@ -30236,7 +31162,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zepyur/94529838955/"
   },
   {
     "id": "yerevan-15",
@@ -30265,7 +31192,8 @@ window.PLACES = [
       3,
       7
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/taverna_yerevan/201932859138/"
   },
   {
     "id": "yerevan-16",
@@ -30294,7 +31222,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mayrig/69183538122/"
   },
   {
     "id": "yerevan-17",
@@ -30324,7 +31253,8 @@ window.PLACES = [
       5,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/dolmama/122012101675/"
   },
   {
     "id": "yerevan-18",
@@ -30354,7 +31284,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/koyo/232333349980/"
   },
   {
     "id": "yerevan-19",
@@ -30384,7 +31315,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/taverna_ararat/9430105607/"
   },
   {
     "id": "yerevan-20",
@@ -30414,7 +31346,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/gallia/180534500019/"
   },
   {
     "id": "yerevan-21",
@@ -30444,7 +31377,8 @@ window.PLACES = [
       8,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/golden_khinkali/2185213809/"
   },
   {
     "id": "yerevan-22",
@@ -30472,7 +31406,8 @@ window.PLACES = [
       2,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/abovyan_12/65657870514/"
   },
   {
     "id": "yerevan-23",
@@ -30502,7 +31437,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/taverna_gata/204989500909/"
   },
   {
     "id": "yerevan-24",
@@ -30532,7 +31468,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/como/189791532374/"
   },
   {
     "id": "yerevan-25",
@@ -30561,7 +31498,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/masoor/165791986016/"
   },
   {
     "id": "yerevan-26",
@@ -30592,7 +31530,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/kamancha/127227352592/"
   },
   {
     "id": "yerevan-27",
@@ -30623,7 +31562,8 @@ window.PLACES = [
       6,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mina/149875268597/"
   },
   {
     "id": "yerevan-28",
@@ -30652,7 +31592,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/tumanyani_khinkali/198507173358/"
   },
   {
     "id": "yerevan-29",
@@ -30682,7 +31623,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/zhingyalov_khats/145141725100/"
   },
   {
     "id": "yerevan-30",
@@ -30713,7 +31655,8 @@ window.PLACES = [
       4,
       6
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/restoran_sizns/126315737507/"
   },
   {
     "id": "yerevan-31",
@@ -30743,7 +31686,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/restoran_grillian/176526254970/"
   },
   {
     "id": "yerevan-32",
@@ -30773,7 +31717,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fishlab/127098164531/"
   },
   {
     "id": "yerevan-33",
@@ -30803,7 +31748,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/u_artasha/188971559323/"
   },
   {
     "id": "yerevan-34",
@@ -30831,7 +31777,8 @@ window.PLACES = [
       3,
       8
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/blek_angus/116583460050/"
   },
   {
     "id": "yerevan-35",
@@ -30860,7 +31807,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/ramen_dzhan_/220864693412/"
   },
   {
     "id": "yerevan-36",
@@ -30888,7 +31836,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/yasaman/60887913545/"
   },
   {
     "id": "yerevan-37",
@@ -30917,7 +31866,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/jam/91906046803/"
   },
   {
     "id": "yerevan-38",
@@ -30947,7 +31897,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/phobo/133560596422/"
   },
   {
     "id": "yerevan-39",
@@ -30976,7 +31927,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/neko_ramen/107152199722/"
   },
   {
     "id": "yerevan-40",
@@ -31006,7 +31958,8 @@ window.PLACES = [
       5,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/prime_garden/61699108482/"
   },
   {
     "id": "yerevan-41",
@@ -31033,7 +31986,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/moka_pot_tiramisu/118036314614/"
   },
   {
     "id": "yerevan-42",
@@ -31061,7 +32015,8 @@ window.PLACES = [
       3,
       5
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/de_angelo/124269338676/"
   },
   {
     "id": "yerevan-43",
@@ -31091,7 +32046,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/fein/156046822046/"
   },
   {
     "id": "yerevan-44",
@@ -31121,7 +32077,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/mart_coffee/231526803354/"
   },
   {
     "id": "yerevan-45",
@@ -31150,7 +32107,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/bakery_yerevan/42697130260/"
   },
   {
     "id": "yerevan-46",
@@ -31180,7 +32138,8 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/lyumen/226341819700/"
   },
   {
     "id": "yerevan-47",
@@ -31207,7 +32166,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/sweet_coast/57779560685/"
   },
   {
     "id": "yerevan-48",
@@ -31236,7 +32196,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/crumbs_bread_factory_caf_/120549321861/"
   },
   {
     "id": "yerevan-49",
@@ -31265,7 +32226,8 @@ window.PLACES = [
       1,
       3
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/set/57055157719/"
   },
   {
     "id": "yerevan-50",
@@ -31296,6 +32258,7435 @@ window.PLACES = [
       7,
       1
     ],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "mapUrl": "https://yandex.ru/maps/org/prepa/16686535936/"
+  },
+  {
+    "id": "krasnodar-jazz-kissa",
+    "city": "krasnodar",
+    "name": "Джаз Кисса",
+    "address": "ул. Кубанская Набережная, 39, вход со стороны реки",
+    "cat": 2,
+    "cuisine": "Японская",
+    "price": 3000,
+    "lat": 45.026833,
+    "lng": 38.959012,
+    "dish": "Тонкацу с вареньем из айвы",
+    "reason": "Послушать пластинку за ужином на набережной.",
+    "note": "Айва к свинине",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Винил",
+      "Японская кухня",
+      "Летняя терраса"
+    ],
+    "review": "Вход в «Джаз Кисса» ищите со стороны реки. Пока на проигрывателе крутится пластинка, посмотрите, куда здесь пристроили айвовое варенье. Оно досталось тонкацу, свинине в сухарях панко. Попробуйте первый ломтик с вареньем, а следом возьмите немного дайкона.",
+    "site": "https://jazzkissa.ru/",
+    "sources": [
+      "https://jazzkissa.ru/",
+      "https://jazzkissa.ru/foodgallery/",
+      "https://yandex.ru/maps/org/dzhaz_kissa/43357991833/",
+      "https://yandex.ru/maps/org/dzhaz_kissa/43357991833/menu/",
+      "https://openkitchen.eda.yandex/article/news/obnovlenie-menyu-i-vinilovaya-podborka-v-krasnodarskom-jazz-kissa",
+      "https://south.wheretoeat.ru/winners_2026/",
+      "https://www.restoclub.ru/krd/place/jazz-kissa"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/dzhaz_kissa/43357991833/"
+  },
+  {
+    "id": "krasnodar-gus",
+    "city": "krasnodar",
+    "name": "Гусь",
+    "address": "ул. Северная, 279",
+    "cat": 6,
+    "cuisine": "Паназиатская и индийская",
+    "price": 2300,
+    "lat": 45.040849,
+    "lng": 38.973946,
+    "dish": "Цыплёнок тандури и лепёшка роти",
+    "reason": "Собрать ужин из индийского горячего и тайских закусок.",
+    "note": "Лепёшка вместо ложки",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Открытая кухня",
+      "Панорамные окна",
+      "Летняя веранда"
+    ],
+    "review": "В «Гусе» на Северной закажите цыплёнка. К пряному тандури пригодится лепёшка роти, так что уточните, входит ли она в порцию. Оторвите кусочек, подхватите им мясо и соберите соус с тарелки. А пока ждёте горячее, на двоих можно взять хрустящие тайские баклажаны.",
+    "site": "https://menusa.app/11f100331fdcefa7a76e8b302773c8e4",
+    "sources": [
+      "https://menusa.app/11f100331fdcefa7a76e8b302773c8e4",
+      "https://yandex.ru/maps/org/gus/118477845428/",
+      "https://www.restoclub.ru/krd/place/gus-3",
+      "https://foodfestival.ru/restaurant/gus/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298532-d3595962-Reviews-Goose-Krasnodar_Krasnodar_Krai_Southern_District.html"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/gus/118477845428/"
+  },
+  {
+    "id": "krasnodar-rodina-yuzhnoi-kuhni",
+    "city": "krasnodar",
+    "name": "Родина южной кухни",
+    "address": "ул. Рашпилевская, 106А",
+    "cat": 7,
+    "cuisine": "Кубанская и кавказская",
+    "price": 2750,
+    "lat": 45.036448,
+    "lng": 38.97275,
+    "dish": "Кубанский борщ с говядиной и хычин с сыром и картофелем",
+    "reason": "Попробовать кубанский борщ в двух шагах от Сенного рынка.",
+    "note": "Балкарская лепёшка к борщу",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Детское меню",
+      "Игровая комната",
+      "Летняя терраса"
+    ],
+    "review": "После прогулки по Сенному рынку сверните на Рашпилевскую. В «Родине» к кубанскому борщу с говядиной возьмите на двоих горячий хычин с сыром и картофелем. Если за столом спорят, кому достанется последний кусочек, самое время заказать вторую лепёшку. На этот раз попробуйте с творогом и зеленью.",
+    "site": "https://rodina-cafe.ru/",
+    "sources": [
+      "https://rodina-cafe.ru/",
+      "https://yandex.ru/maps/org/rodina/1706232851/",
+      "https://yandex.ru/maps/org/rodina/1706232851/menu/",
+      "https://ultima.guide/russia/krasnodar/restaurant/1706232851/",
+      "https://www.restoclub.ru/krd/place/rodina-juzhnoj-kuhni"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/rodina/1706232851/"
+  },
+  {
+    "id": "krasnodar-petrovvodkin",
+    "city": "krasnodar",
+    "name": "ПетроВВодкин",
+    "address": "ул. Чапаева, 85",
+    "cat": 2,
+    "cuisine": "Европейская, авторская",
+    "price": 1500,
+    "lat": 45.029863,
+    "lng": 38.972809,
+    "dish": "Воскресные обеды по афише бара",
+    "reason": "Заглянуть на воскресный обед с меню на один день.",
+    "note": "Что приготовят в это воскресенье",
+    "occasions": [
+      3,
+      5
+    ],
+    "features": [
+      "Тематические обеды",
+      "Авторская кухня",
+      "Барная стойка"
+    ],
+    "review": "Прежде чем звать друзей на воскресный обед в «ПетроВВодкин», загляните в афишу бара. Однажды здесь придумали, как превратить французский луковый суп в бургер, и добавили к котлете карамелизованный лук и грюйер. В другое воскресенье к столу готовили том ям и жареные спринг-роллы с креветкой. Что достанется вам, подскажет свежий анонс на неделю.",
+    "site": "https://petrovvodkin.ru/",
+    "sources": [
+      "https://petrovvodkin.ru/",
+      "https://yandex.ru/maps/org/petrovvodkin/235854813615/",
+      "https://t.me/petrovvodkingroup/1450",
+      "https://t.me/petrovvodkingroup/1529",
+      "https://t.me/petrovvodkingroup/1535",
+      "https://www.wheretoeat.ru/publications/news/wheretoeat-yug-2026-itogi/",
+      "https://www.restoclub.ru/krd/place/petrovvodkin"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/petrovvodkin/235854813615/"
+  },
+  {
+    "id": "krasnodar-wine-vine",
+    "city": "krasnodar",
+    "name": "Wine&Vine",
+    "address": "ул. Фадеева, 189/1, 2-й этаж",
+    "cat": 3,
+    "cuisine": "Европейская",
+    "price": 3000,
+    "lat": 45.018062,
+    "lng": 39.098404,
+    "dish": "Томлёные телячьи щёчки с запечённым корнем сельдерея",
+    "reason": "Устроить ужин вдвоём в Пашковском.",
+    "note": "Чем интересен корень сельдерея",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Сомелье",
+      "Винный шоурум",
+      "Летняя веранда"
+    ],
+    "review": "Ради ужина в Wine&Vine стоит доехать до Пашковского. Перед горячим можно разделить на двоих тартар из розового тунца. А когда принесут томлёные телячьи щёчки, попробуйте сначала гарнир. У запечённого корня сельдерея есть своя сладость, которую легко упустить рядом с мясом.",
+    "site": "https://wineandvine.ru/",
+    "sources": [
+      "https://wineandvine.ru/",
+      "https://wineandvine.ru/about/",
+      "https://yandex.ru/maps/org/wine_vine/102498675864/",
+      "https://south.wheretoeat.ru/winners_2020/wine-vine1/",
+      "https://restaurantguru.ru/WineandVine-Krasnodar",
+      "https://www.afisha.ru/krasnodar/restaurant/wine-vine-353434/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/wine_vine/102498675864/"
+  },
+  {
+    "id": "moscow-dr-zhivago",
+    "city": "moscow",
+    "name": "Гранд-кафе Dr. Живаго",
+    "address": "Моховая ул., 15/1, стр. 1",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 2750,
+    "lat": 55.75673,
+    "lng": 37.614156,
+    "dish": "Столичный салат с крабом и красной икрой",
+    "reason": "Посмотреть, как меняется знакомый салат, когда в нём встречаются краб и красная икра.",
+    "note": "По соседству с Манежной площадью",
+    "occasions": [
+      1,
+      3,
+      7
+    ],
+    "features": [
+      "Завтраки",
+      "Русская кухня"
+    ],
+    "review": "В отеле «Националь» завтрак легко превратить в часть прогулки по старому центру. Закажите кашу или сырники, а если успели проголодаться к обеду, найдите в меню столичный салат с крабом. За столиком у окна можно провести целую экскурсию, пока несут кофе.",
+    "site": "https://www.restoclub.ru/msk/place/dr-zhivago",
+    "sources": [
+      "https://www.restoclub.ru/msk/place/dr-zhivago",
+      "https://yandex.ru/maps/org/dr_zhivago/1206735187/",
+      "https://www.restoclub.ru/msk/place/dr-zhivago/opinions",
+      "https://t.me/grandcafezhivago"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/dr_zhivago/1206735187/"
+  },
+  {
+    "id": "moscow-folk",
+    "city": "moscow",
+    "name": "Folk",
+    "address": "Цветной бульвар, 2",
+    "cat": 4,
+    "cuisine": "Ближневосточная и кавказская",
+    "price": 3000,
+    "lat": 55.768011,
+    "lng": 37.623018,
+    "dish": "Иранская яичница с баклажаном сациви и матбухой",
+    "reason": "Разломить тёплый хлеб и собрать соус с гранатом и яичным желтком.",
+    "note": "Завтрак на Цветном",
+    "occasions": [
+      1,
+      3,
+      5
+    ],
+    "features": [
+      "Завтраки",
+      "Кавказская кухня"
+    ],
+    "review": "Вместо привычной сковородки глазуньи здесь к яйцу пашот приносят баклажан с ореховой заправкой и пряную матбуху. В комплекте есть иранский багет. Оставьте кусочек до самого конца, когда на дне останутся сок граната и желток.",
+    "site": "https://folk-rest.ru/",
+    "sources": [
+      "https://folk-rest.ru/",
+      "https://yandex.ru/maps/org/folk/116267510410/",
+      "https://folk-rest.ru/menu",
+      "https://www.restoclub.ru/msk/place/folk"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/folk/116267510410/"
+  },
+  {
+    "id": "moscow-grand-cru",
+    "city": "moscow",
+    "name": "Grand Cru",
+    "address": "Малая Бронная ул., 22, стр. 2",
+    "cat": 3,
+    "cuisine": "Французская",
+    "price": 0,
+    "lat": 55.762931,
+    "lng": 37.594876,
+    "dish": "Луковый суп с грюйером и крутоном",
+    "reason": "Добраться ложкой сквозь подрумяненный сыр до густого лукового бульона.",
+    "note": "Французская классика на Бронной",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Французская кухня",
+      "Ужин"
+    ],
+    "review": "На Патриарших есть адрес, где выбор можно начать с одной тарелки лукового супа. Грюйер плавится на хлебе, а снизу крутон понемногу пропитывается бульоном. Если ужин хочется растянуть, загляните и в раздел сыров.",
+    "site": "https://grandcru.ru/",
+    "sources": [
+      "https://grandcru.ru/",
+      "https://yandex.ru/maps/org/grand_cru/1092999324/",
+      "https://grandcru.ru/wp-content/uploads/menu/grand_cru_menu.pdf",
+      "https://www.restoclub.ru/msk/place/grand-cru-1",
+      "https://ultima.guide/russia/moscow/restaurant/1092999324/",
+      "https://t.me/grand_cru_restaurant"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/grand_cru/1092999324/"
+  },
+  {
+    "id": "moscow-pinch",
+    "city": "moscow",
+    "name": "Pinch",
+    "address": "Большой Палашёвский пер., 2",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 4000,
+    "lat": 55.763424,
+    "lng": 37.597126,
+    "dish": "Тартар из говядины с маринованным яйцом и трюфелем",
+    "reason": "Понаблюдать за поварами с места у открытой кухни.",
+    "note": "Первый ряд у кухни",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Открытая кухня",
+      "Тартар"
+    ],
+    "review": "Из Большого Палашёвского переулка можно попасть прямо в первый ряд к поварам. Если интересен процесс, при бронировании попросите посадку у открытой кухни. Для знакомства с меню подойдёт тартар, в котором говядину дополняют маринованным яйцом и трюфелем.",
+    "site": "https://pinchmoscow.ru/",
+    "sources": [
+      "https://pinchmoscow.ru/",
+      "https://yandex.ru/maps/org/pinch/1323784808/",
+      "https://pinchmoscow.ru/menu/",
+      "https://www.restoclub.ru/msk/place/pinch",
+      "https://www.restoclub.ru/msk/place/pinch/opinions"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pinch/1323784808/"
+  },
+  {
+    "id": "petersburg-duo-gastrobar",
+    "city": "petersburg",
+    "name": "Duo Gastrobar",
+    "address": "Кирочная ул., 8Б",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 1900,
+    "lat": 59.94423,
+    "lng": 30.351729,
+    "dish": "Капуста с сырным соусом и трюфелем",
+    "reason": "Начать знакомство с гастробаром на Кирочной с овощного блюда.",
+    "note": "Главная роль у капусты",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Авторская кухня",
+      "Овощные блюда"
+    ],
+    "review": "В нескольких шагах от «Чернышевской» есть гастробар, где у капусты собственная роль в меню. К ней подают сырный соус и трюфель. Закажите её в середину стола, а если хочется чего-то сытнее, посмотрите, есть ли сегодня орзо с телячьими щёчками.",
+    "site": "https://duobar.ru/",
+    "sources": [
+      "https://duobar.ru/",
+      "https://yandex.ru/maps/org/duo_gastrobar/1139174868/",
+      "https://menu.duobar.ru/ru/osnovnoe-menyu.pdf",
+      "https://www.restoclub.ru/spb/place/duo-gastrobar/opinions",
+      "https://www.restoclub.ru/spb/place/duo-gastrobar/menu"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/duo_gastrobar/1139174868/"
+  },
+  {
+    "id": "petersburg-vino-voda",
+    "city": "petersburg",
+    "name": "Вино и Вода",
+    "address": "ул. Чайковского, 17",
+    "cat": 10,
+    "cuisine": "Европейская",
+    "price": 2500,
+    "lat": 59.946361,
+    "lng": 30.347377,
+    "dish": "Судак с пюре и сливочным соусом с анчоусами",
+    "reason": "Заглянуть в отель Indigo ради обеда над крышами Петербурга.",
+    "note": "По соседству с Литейным",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Панорамный вид",
+      "Рыба",
+      "Терраса"
+    ],
+    "review": "У ресторана несколько площадок. Если идёте за видом, уточните при бронировании, открыта ли панорамная терраса и можно ли там пообедать. Из рыбных блюд интересен судак, к которому подают нежное пюре и соус с анчоусами и оливками.",
+    "site": "https://vinovoda.com/contacts/",
+    "sources": [
+      "https://vinovoda.com/contacts/",
+      "https://yandex.ru/maps/org/vino_i_voda/1237206290/",
+      "https://indigospb.com/restaurant/vino-ivoda/",
+      "https://www.restoclub.ru/spb/place/vino-voda/menu",
+      "https://t.me/hotel_indigo_stpetersburg"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/vino_i_voda/1237206290/"
+  },
+  {
+    "id": "petersburg-kuznyahouse",
+    "city": "petersburg",
+    "name": "Kuznyahouse",
+    "address": "наб. Адмиралтейского канала, 2М",
+    "cat": 10,
+    "cuisine": "Европейская",
+    "price": 3250,
+    "lat": 59.929466,
+    "lng": 30.288683,
+    "dish": "Зелёное ризотто с гребешком и биском",
+    "reason": "Поужинать в здании бывшей кузницы на острове Новая Голландия.",
+    "note": "Стол на острове",
+    "occasions": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "features": [
+      "Новая Голландия",
+      "Морепродукты"
+    ],
+    "review": "Удобный повод пройти весь остров — столик в старой кузнице. В обновлённом меню есть зелёное ризотто с гребешком и соусом биск. На двоих можно начать с печёного баклажана, к которому здесь добавляют мяту, прохладный йогурт и острое масло.",
+    "site": "https://kuznyahouse.ru/",
+    "sources": [
+      "https://kuznyahouse.ru/",
+      "https://yandex.ru/maps/org/kuznyahouse/1728919510/",
+      "https://www.restoclub.ru/spb/place/kuznyahouse",
+      "https://openkitchen.eda.yandex/article/news/other/perezapusk-restorana-kuznyahouse",
+      "https://t.me/kuznyahouse"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kuznyahouse/1728919510/"
+  },
+  {
+    "id": "petersburg-gusi-lebedi",
+    "city": "petersburg",
+    "name": "Гуси-лебеди",
+    "address": "Коломяжский просп., 19, корп. 2",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 0,
+    "lat": 60.007943,
+    "lng": 30.297579,
+    "dish": "Борщ с пампушками и пирожки из печи",
+    "reason": "Устроить семейный обед в нескольких шагах от «Пионерской».",
+    "note": "На втором этаже «Капитолия»",
+    "occasions": [
+      3,
+      4
+    ],
+    "features": [
+      "Семейный ресторан",
+      "Выпечка",
+      "Русская кухня"
+    ],
+    "review": "Поднимитесь на второй этаж «Капитолия». По выходным сюда удобно заглянуть всей семьёй, особенно если свериться с афишей детских занятий. К борщу приносят пампушки, так что пирожки из печи можно выбрать на десерт или взять с собой.",
+    "site": "https://gusilebedi.spb.ru/",
+    "sources": [
+      "https://gusilebedi.spb.ru/",
+      "https://yandex.ru/maps/org/gusi_lebedi/1382476833/",
+      "https://www.restoclub.ru/spb/place/gusi-lebedi-1",
+      "https://www.restoclub.ru/spb/place/gusi-lebedi-1/menu",
+      "https://spb.restoran.ru/spb/detailed/restaurants/gusi_lebedi/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/gusi_lebedi/1382476833/"
+  },
+  {
+    "id": "moscow-mushrooms",
+    "city": "moscow",
+    "name": "Mushrooms",
+    "address": "ул. Большая Якиманка, 22",
+    "cat": 2,
+    "cuisine": "Итальянская",
+    "price": 3750,
+    "lat": 55.738709,
+    "lng": 37.614902,
+    "dish": "Пицца на сицилийском тесте и сезонные блюда с грибами",
+    "reason": "Спросить, какие грибы сейчас в сезоне и как их готовят.",
+    "note": "Грибной календарь на Якиманке",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Итальянская кухня",
+      "Грибы",
+      "Пицца"
+    ],
+    "review": "Здесь удобно начать разговор с официантом с одного вопроса. Какие грибы сегодня на кухне? В разное время в меню появляются сморчки, лисички и белые. Если за столом несколько человек, добавьте пиццу на сицилийском тесте и разберите её, пока она горячая.",
+    "site": "https://mushroomsmoscow.ru/",
+    "sources": [
+      "https://mushroomsmoscow.ru/",
+      "https://yandex.ru/maps/org/mushrooms/1099329091/",
+      "https://mushroomsmoscow.ru/ru/contacts",
+      "https://www.restoclub.ru/msk/place/mushrooms/opinions",
+      "https://www.restoran.ru/msk/detailed/restaurants/mushrooms/"
+    ],
+    "uncertain": "",
+    "art": 5,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mushrooms/1099329091/"
+  },
+  {
+    "id": "tbilisi-barbarestan",
+    "city": "tbilisi",
+    "name": "Barbarestan",
+    "address": "просп. Давида Агмашенебели, 132",
+    "lat": 41.713183,
+    "lng": 44.794503,
+    "site": "https://ge.gaultmillau.com/en/restaurants/barbarestan",
+    "sources": [
+      "https://ge.gaultmillau.com/en/restaurants/barbarestan",
+      "https://yandex.com/maps/org/barbarestan/80271080254/",
+      "https://tbiliseat.com/barbarestan/?lang=en",
+      "https://www.georgia24.ge/ru/detail/restoran-u-barbary-barbarestan",
+      "https://www.tripadvisor.com/Restaurant_Review-g294195-d8767849-Reviews-Barbarestan-Tbilisi.html"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 1,
+    "price": 0,
+    "dish": "Цветная капуста в ореховом соусе баже",
+    "reason": "Попробовать старинную грузинскую кухню по книге Барбаре Джорджадзе.",
+    "note": "К ужину по книге XIX века",
+    "review": "Меню Barbarestan выросло из кулинарной книги грузинской писательницы Барбаре Джорджадзе, изданной в XIX веке. Начать знакомство с ней можно с цветной капусты в баже. Густой соус из грецких орехов остаётся между соцветиями и попадает в каждый кусочек. На горячее присмотритесь к запечённой рыбе с ткемали.",
+    "features": [
+      "Исторические рецепты",
+      "Грузинская кухня"
+    ],
+    "occasions": [
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/barbarestan/80271080254/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-keto-and-kote",
+    "city": "tbilisi",
+    "name": "Keto and Kote",
+    "address": "ул. Давида Торадзе, 3",
+    "lat": 41.704846,
+    "lng": 44.788566,
+    "site": "https://ge.gaultmillau.com/en/restaurants/keto-kote",
+    "sources": [
+      "https://ge.gaultmillau.com/en/restaurants/keto-kote",
+      "https://yandex.com/maps/org/keto_and_kote/94140958114/",
+      "https://www.tripadvisor.com/Restaurant_Review-g294195-d11886055-Reviews-Keto_and_Kote_Restaurant-Tbilisi.html"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Хинкали с песто",
+    "reason": "Попробовать хинкали с зелёным песто в саду над городом.",
+    "note": "На террасу в саду",
+    "review": "На улице Давида Торадзе стоит заглянуть во двор и поискать свободный столик на террасе с видом на Тбилиси. Гид Gault&Millau советует здесь хинкали с песто. Любителям выразительных соусов есть к чему перейти дальше — к мясу с рокфором и острым перцем.",
+    "features": [
+      "Терраса",
+      "Вид на город",
+      "Хинкали"
+    ],
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/keto_and_kote/94140958114/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-cafe-stamba",
+    "city": "tbilisi",
+    "name": "Café Stamba",
+    "address": "ул. Мераба Коставы, 14",
+    "lat": 41.705654,
+    "lng": 44.788022,
+    "site": "https://stambahotel.com/eat/cafestamba",
+    "sources": [
+      "https://stambahotel.com/eat/cafestamba",
+      "https://yandex.com/maps/org/stamba/223894885426/",
+      "https://tbilisi.day/news/cafe-stamba-breakfast-printing-house/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Завтрак Udabno с двумя сырами и яйцами всмятку",
+    "reason": "Сравнить сулугуни с сыром, который выдерживают в пчелином воске.",
+    "note": "Утро в бывшей типографии",
+    "review": "В бывшей тбилисской типографии утро можно начать с тарелки Udabno. На ней встречаются два сыра — сулугуни и сыр, выдержанный в пчелином воске. К ним подают яйца всмятку, миндаль и мёд. Попробуйте каждый сыр сначала отдельно, а затем с каплей мёда.",
+    "features": [
+      "Завтраки",
+      "Фермерские продукты",
+      "Сыры"
+    ],
+    "occasions": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/stamba/223894885426/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-salobie-bia",
+    "city": "tbilisi",
+    "name": "Salobie Bia",
+    "address": "просп. Шота Руставели, 17",
+    "lat": 41.699613,
+    "lng": 44.797412,
+    "site": "https://ge.gaultmillau.com/en/restaurants/salobie-bia",
+    "sources": [
+      "https://ge.gaultmillau.com/en/restaurants/salobie-bia",
+      "https://yandex.com/maps/org/salobie_bia/79740639757/",
+      "https://tbiliseat.com/salobie-bia/?lang=en"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Лобио с соленьями и мчади",
+    "reason": "Разобраться, зачем к густой фасоли подают соленья и кукурузный хлеб.",
+    "note": "Кукурузная лепёшка к лобио",
+    "review": "В Salobie Bia на Руставели знакомство с кухней удобно начать с лобио. К горячей фасоли приносят соленья и мчади, плотную кукурузную лепёшку. Отломите кусочек, подхватите им фасоль и заедайте чем-нибудь хрустящим. Ещё один яркий акцент к обеду — свёкла в ткемали.",
+    "features": [
+      "Грузинская кухня",
+      "Лобио"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/salobie_bia/79740639757/",
+    "art": 4,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-puri-guliani",
+    "city": "tbilisi",
+    "name": "Puri Guliani",
+    "address": "ул. Льва Толстого, 24/24",
+    "lat": 41.702342,
+    "lng": 44.805207,
+    "site": "https://wolt.com/en/geo/tbilisi/restaurant/puri-guliani",
+    "sources": [
+      "https://wolt.com/en/geo/tbilisi/restaurant/puri-guliani",
+      "https://yandex.com/maps/org/puri_guliani/91738096026/",
+      "https://puriguliani.ge/uploads/2024-09-26/8PG%20Menu%20September%202024.pdf#page=2"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Хачапури с четырьмя сырами",
+    "reason": "Собраться у пекарни за горячим хачапури на компанию.",
+    "note": "Четыре сыра в хачапури",
+    "review": "В Puri Guliani сочетание четырёх сыров стоит искать в разделе грузинской выпечки. Здесь их собирают в одном хачапури. Закажите его на стол и разделите сразу, а если хочется сравнить две начинки, добавьте пхловани с зеленью.",
+    "features": [
+      "Пекарня",
+      "Хачапури"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/puri_guliani/91738096026/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-lolita",
+    "city": "tbilisi",
+    "name": "Lolita",
+    "address": "ул. Тамар Човелидзе, 7",
+    "lat": 41.705705,
+    "lng": 44.786941,
+    "site": "https://stambahotel.com/eat/lolita",
+    "sources": [
+      "https://stambahotel.com/eat/lolita",
+      "https://yandex.com/maps/org/lolita/171690936437/",
+      "https://ge.gaultmillau.com/en/restaurants/lolita",
+      "https://wolt.com/en/geo/tbilisi/restaurant/lolita1/items/late-breakfast-2"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Киклико с ветчиной, гаудой и дижонской горчицей",
+    "reason": "Зайти в район Вера за сытной гренкой с сыром и горчицей.",
+    "note": "Поздний завтрак в Вере",
+    "review": "На поздний завтрак у красной вывески Lolita закажите киклико. У этой грузинской гренки в яйце здесь основательная начинка из ветчины и гауды. Дижонская горчица даёт как раз ту остроту, которая нужна горячему сыру.",
+    "features": [
+      "Завтраки",
+      "Киклико"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/lolita/171690936437/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-georgian-house",
+    "city": "tbilisi",
+    "name": "Georgian House",
+    "address": "ул. Георгия Цабадзе, 2",
+    "lat": 41.720601,
+    "lng": 44.785996,
+    "site": "https://www.georestaurants.com/en/restaurants/georgian-house",
+    "sources": [
+      "https://www.georestaurants.com/en/restaurants/georgian-house",
+      "https://yandex.com/maps/org/92055213454/",
+      "https://ge.gaultmillau.com/en/restaurants/georgian-house",
+      "https://www.tripadvisor.com/Restaurant_Review-g294195-d7195245-Reviews-Georgian_House-Tbilisi.html"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Маринованная телятина на гриле",
+    "reason": "Собрать компанию на мцвади и вечер грузинской музыки.",
+    "note": "Вечер с грузинскими танцами",
+    "review": "В Georgian House на Цабадзе заказывайте к столу маринованную телятину на гриле. На компанию возьмите два хачапури — имеретинский и мегрельский, у которого сыр есть ещё и сверху. Если хочется застать грузинские танцы, уточните время выступления при бронировании.",
+    "features": [
+      "Гриль",
+      "Живая музыка",
+      "Грузинские танцы"
+    ],
+    "occasions": [
+      3,
+      4,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/92055213454/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "tbilisi-kneina",
+    "city": "tbilisi",
+    "name": "Kneina",
+    "address": "ул. Беглара Ахоспирели, 7",
+    "lat": 41.69041,
+    "lng": 44.80375,
+    "site": "https://www.instagram.com/kneina_restaurant/",
+    "sources": [
+      "https://www.instagram.com/kneina_restaurant/",
+      "https://yandex.com/maps/org/kneina/132235730249/",
+      "https://localsinsider.com/georgia/where-to-taste-the-best-georgian-cuisine-in-tbilisi-6-restaurants-curated-by-a-local-artist/",
+      "https://www.tripadvisor.com/Restaurant_Review-g294195-d25224356-Reviews-Kneina-Tbilisi.html",
+      "https://restaurantguru.com/restaurant-kneina-Tbilisi/menu"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 9,
+    "price": 0,
+    "dish": "Чкмерули в сливочно-чесночном соусе",
+    "reason": "Найти семейный ресторан в Старом Тбилиси и попробовать чкмерули.",
+    "note": "Хлеб к чкмерули",
+    "review": "На улице Беглара Ахоспирели в старом доме работает семейный ресторан Kneina. Сюда стоит прийти за чкмерули, курицей в сливочном соусе со щедрой порцией чеснока. Оставьте для соуса несколько кусков хлеба — они пригодятся, когда курица уже закончится.",
+    "features": [
+      "Семейный ресторан",
+      "Грузинская кухня"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/kneina/132235730249/",
+    "art": 10,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-retro",
+    "city": "batumi",
+    "name": "Retro",
+    "address": "ул. Зураба Горгиладзе, 54",
+    "lat": 41.645238,
+    "lng": 41.625813,
+    "site": "https://retrobatu.ps.me/",
+    "sources": [
+      "https://retrobatu.ps.me/",
+      "https://yandex.com/maps/org/khachapurnaya_retro/19770250984/",
+      "https://menu.ps.me/M_wGPFA69Lg/category/46",
+      "https://www.idea.gov.ge/en/discounts-place/Retro_Restaurant",
+      "https://restaurantguru.com/Retro-Batumi-Batumi"
+    ],
+    "cuisine": "Аджарская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Хачапури по-аджарски с грибами и сулугуни",
+    "reason": "Попробовать, как в аджарской лодочке сочетаются грибы и тягучий сулугуни.",
+    "note": "Грибы в сырной лодочке",
+    "review": "На углу Горгиладзе и Такаишвили у классического аджарского хачапури есть интересный сосед по меню. В его середину вместе с сулугуни кладут грибы. Если пришли вдвоём, возьмите ещё и обычную лодочку с яйцом и меняйтесь половинками, пока сыр тянется.",
+    "features": [
+      "Хачапури",
+      "Аджарская кухня"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/khachapurnaya_retro/19770250984/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-laguna",
+    "city": "batumi",
+    "name": "Laguna",
+    "address": "ул. 26 Мая, 25/18",
+    "lat": 41.647668,
+    "lng": 41.632288,
+    "site": "https://www.tripadvisor.com/Restaurant_Review-g297576-d6733335-Reviews-Laguna-Batumi_Adjara_Region.html",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g297576-d6733335-Reviews-Laguna-Batumi_Adjara_Region.html",
+      "https://yandex.com/maps/org/laguna/154065312282/",
+      "https://wander-lush.org/things-to-do-in-batumi-georgia/"
+    ],
+    "cuisine": "Аджарская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Хачапури «Лагуна» с копчёным сыром",
+    "reason": "Заглянуть на улицу 26 Мая за фирменной лодочкой с копчёным сыром.",
+    "note": "Аджарский с дымком",
+    "review": "В «Лагуне» стоит спросить хачапури с названием самого кафе. Копчёный сыр даёт начинке лёгкий дымный вкус, который особенно заметен в первом кусочке. Отломите острый носик лодочки и обмакните его в горячую середину.",
+    "features": [
+      "Аджарская кухня",
+      "Хачапури"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/laguna/154065312282/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-heart-of-batumi",
+    "city": "batumi",
+    "name": "Сердце Батуми",
+    "address": "ул. Генерала Мазниашвили, 11/24",
+    "lat": 41.650804,
+    "lng": 41.639525,
+    "site": "https://visitajara.com/ru/restaurants/318",
+    "sources": [
+      "https://visitajara.com/ru/restaurants/318",
+      "https://yandex.com/maps/org/serdtse_batumi/155433303182/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g297576-d6930955-Reviews-Heart_of_Batumi-Batumi_Adjara_Region.html",
+      "https://bizzz.media/en/places/heart-of-batumi/",
+      "https://restaurantguru.com/Heart-Of-Batumi-Batumi"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Запечённый баклажан с сулугуни",
+    "reason": "Поделиться горячим баклажаном с сулугуни в старой части Батуми.",
+    "note": "Баклажан на двоих",
+    "review": "К обеду в старом городе стоит заказать на двоих фирменный баклажан. Его запекают с сулугуни, а под сыром остаётся мягкая мякоть. Сразу попросите хлеб, чтобы собрать соус со дна тарелки. Дальше можно взять по порции харчо.",
+    "features": [
+      "Грузинская кухня",
+      "Горячие закуски"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/serdtse_batumi/155433303182/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-pirosmani",
+    "city": "batumi",
+    "name": "Пиросмани",
+    "address": "ул. Хайдара Абашидзе, 38",
+    "lat": 41.642477,
+    "lng": 41.631113,
+    "site": "https://pirosmani.ofoodo.com/",
+    "sources": [
+      "https://pirosmani.ofoodo.com/",
+      "https://yandex.com/maps/org/pirosmani/46339842989/",
+      "https://bizzz.media/en/places/pirosmani/",
+      "https://restaurantguru.com/Pirosmani-Batumi"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Хинкали с мясом и с сыром",
+    "reason": "Собрать за одним столом любителей хинкали с разными начинками.",
+    "note": "Хинкали для компании",
+    "review": "В «Пиросмани» есть повод заказать хинкали в два захода. Начните с мясных, пока внутри горячий бульон, а следом попробуйте сырные. Если за столом остались силы на третий раунд, есть ещё хинкали с картофелем.",
+    "features": [
+      "Хинкали",
+      "Живая музыка"
+    ],
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/pirosmani/46339842989/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-grill-town",
+    "city": "batumi",
+    "name": "Grill Town",
+    "address": "просп. Шота Руставели, 24",
+    "lat": 41.651737,
+    "lng": 41.6338,
+    "site": "https://wolt.com/en/geo/batumi/restaurant/grill-town1",
+    "sources": [
+      "https://wolt.com/en/geo/batumi/restaurant/grill-town1",
+      "https://yandex.com/maps/org/grill_town/27323814090/",
+      "https://www.infobatumi.ge/en/places/grill-town/",
+      "https://www.tripadvisor.com/Restaurant_Review-g297576-d8307411-Reviews-Grill_Town-Batumi_Adjara_Region.html"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Кахетинский шашлык из свинины",
+    "reason": "Попробовать кахетинские мцвади у батумского бульвара.",
+    "note": "Мцвади на Руставели",
+    "review": "В меню Grill Town на Руставели удобно выучить одно грузинское слово — «мцвади». Так здесь называется шашлык, а за кахетинской версией ищите строку со свининой. К ней хорошо взять хрустящий салат из огурцов и помидоров.",
+    "features": [
+      "Блюда на гриле",
+      "Грузинская кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/grill_town/27323814090/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-dona",
+    "city": "batumi",
+    "name": "Dona Bakeshop & Café",
+    "address": "ул. Парнаваза Мепе, 113–121/16",
+    "lat": 41.644978,
+    "lng": 41.629093,
+    "site": "https://www.madloba.info/en/batumi/pastry-shops/dona-bakeshop-cafe-tsarya-parnavaza/",
+    "sources": [
+      "https://www.madloba.info/en/batumi/pastry-shops/dona-bakeshop-cafe-tsarya-parnavaza/",
+      "https://yandex.com/maps/org/dona/80849245070/",
+      "https://wolt.com/en/geo/batumi/venue/dona-bakery",
+      "https://ru.restaurantguru.com/Dona-Bakeshop-and-Cafe-Batumi-2"
+    ],
+    "cuisine": "Кондитерская",
+    "cat": 8,
+    "price": 0,
+    "dish": "Медовик «Медоки»",
+    "reason": "Сравнить два слоёных десерта в кондитерской на Парнаваза Мепе.",
+    "note": "Медовик или наполеон",
+    "review": "В витрине Dona на Парнаваза Мепе ищите «медоки» — так по-грузински называется медовик. К чаю на двоих стоит взять ещё и наполеон. Слои есть у обоих десертов, но у одного они медовые, а у другого рассыпаются под вилкой.",
+    "features": [
+      "Кондитерская",
+      "Торты"
+    ],
+    "occasions": [
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/dona/80849245070/",
+    "art": 1,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-privet-iz-batuma",
+    "city": "batumi",
+    "name": "Привет из Батума",
+    "address": "ул. Мемеда Абашидзе, 39",
+    "lat": 41.649959,
+    "lng": 41.634899,
+    "site": "https://wolt.com/en/geo/batumi/restaurant/privet-iz-batuma",
+    "sources": [
+      "https://wolt.com/en/geo/batumi/restaurant/privet-iz-batuma",
+      "https://yandex.com/maps/org/privet_iz_batumi/178590202683/",
+      "https://ru.restaurantguru.com/Privet-iz-Batumi-Privet-iz-Batuma-Batumi"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Французский тост с ветчиной и сыром",
+    "reason": "Начать прогулку по улице Мемеда Абашидзе с горячего тоста.",
+    "note": "Дижонская горчица к завтраку",
+    "review": "У кафе с названием как на старой открытке есть удачный несладкий завтрак. Во французском тосте к яйцу, ветчине и сыру добавляют дижонскую горчицу. Её острота хорошо уравновешивает сливочное масло.",
+    "features": [
+      "Завтраки",
+      "Горячие тосты"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/privet_iz_batumi/178590202683/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "batumi-chocolatte",
+    "city": "batumi",
+    "name": "Chocolatte Coffee Room",
+    "address": "ул. Мемеда Абашидзе, 13",
+    "lat": 41.651826,
+    "lng": 41.638972,
+    "site": "https://wolt.com/en/geo/batumi/restaurant/chocolatte-coffee-room",
+    "sources": [
+      "https://wolt.com/en/geo/batumi/restaurant/chocolatte-coffee-room",
+      "https://yandex.com/maps/org/chocolatte/182055296218/",
+      "https://www.kartvelio.com/en/model/places/chocolatte-coffee-room-368"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 4,
+    "price": 15,
+    "dish": "Киклико с домашним паштетом из куриной печени",
+    "reason": "Распознать в грузинском киклико знакомую с детства гренку в яйце.",
+    "note": "Грузинская гренка к кофе",
+    "review": "В Chocolatte утро легко начать с киклико. Это обжаренный в яйце хлеб, на который здесь кладут домашний паштет из куриной печени. Для тех, кто предпочитает завтрак полегче, есть вариант со сливочным сыром.",
+    "features": [
+      "Завтраки",
+      "Кофейня"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/chocolatte/182055296218/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "vladivostok-millionka",
+    "city": "vladivostok",
+    "name": "Миллионка",
+    "address": "Семёновская ул., 1Д",
+    "cat": 7,
+    "cuisine": "Дальневосточная",
+    "price": 3000,
+    "lat": 43.119535,
+    "lng": 131.88096,
+    "dish": "Скоблянка из оленины с кукумарией",
+    "reason": "Попробовать оленину и морской деликатес в одной тарелке",
+    "note": "От квартала к кухне",
+    "occasions": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "features": [
+      "Кукумария",
+      "Дичь",
+      "Исторический квартал"
+    ],
+    "review": "Прогулку по бывшему китайскому кварталу стоит закончить на Семёновской. Здесь в скоблянку к оленине кладут шиитаке и кукумарию, дальневосточного морского огурца. У блюда получается сразу два узнаваемых приморских вкуса, лесной и морской.",
+    "site": "https://millrest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/millionka/235985785839/",
+      "https://millrest.ru/",
+      "https://millrest.ru/menyu-restorana/",
+      "https://visit-primorye.ru/where-to-eat/restoran-millionka",
+      "https://results2020.wheretoeat.ru/publications/news/wheretoeat-dalniy-vostok-2026-itogi/"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/millionka/235985785839/"
+  },
+  {
+    "id": "vladivostok-zuma",
+    "city": "vladivostok",
+    "name": "Zuma",
+    "address": "Партизанский просп., 44В",
+    "cat": 3,
+    "cuisine": "Паназиатская",
+    "price": 0,
+    "lat": 43.127858,
+    "lng": 131.902864,
+    "dish": "«Грин Шримпс» с васаби и миндалём",
+    "reason": "Разделить порцию фирменных креветок перед ужином",
+    "note": "Васаби и миндаль",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Паназиатская кухня",
+      "Морепродукты"
+    ],
+    "review": "Острота васаби в «Грин Шримпс» спрятана в сладком соусе. Им покрывают тигровые креветки, а сверху добавляют тонкие лепестки миндаля. Удобный первый заказ на двоих, пока выбираете горячее.",
+    "site": "https://zumavl.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/zuma/6145374175/",
+      "https://zumavl.ru/",
+      "https://zumavl.ru/menu/vok/grin-shrimps/",
+      "https://results2020.wheretoeat.ru/publications/news/wheretoeat-dalniy-vostok-2026-itogi/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zuma/6145374175/"
+  },
+  {
+    "id": "vladivostok-supra-fokina",
+    "city": "vladivostok",
+    "name": "Супра на Фокина",
+    "address": "ул. Адмирала Фокина, 1Б",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 1100,
+    "lat": 43.118304,
+    "lng": 131.879249,
+    "dish": "Хинкали с телятиной, свининой и зирой",
+    "reason": "Собраться за грузинским столом на приморском Арбате",
+    "note": "Хинкали на Фокина",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Хинкали",
+      "Хачапури"
+    ],
+    "review": "У «Супры» несколько адресов, для прогулки по центру выбирайте дом 1Б на улице Адмирала Фокина. На стол закажите два вида хинкали, с телятиной и со смешанной начинкой. Во вторую вместе с кинзой и луком идёт зира.",
+    "site": "https://supravl.ru/vladivostok",
+    "sources": [
+      "https://yandex.ru/maps/org/supra/1795115758/",
+      "https://supravl.ru/vladivostok",
+      "https://supravl.ru/vladivostok/contacts",
+      "https://results2020.wheretoeat.ru/publications/news/wheretoeat-dalniy-vostok-2026-itogi/"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/supra/1795115758/"
+  },
+  {
+    "id": "vladivostok-ogonek",
+    "city": "vladivostok",
+    "name": "Огонёк",
+    "address": "Партизанский просп., 42Б",
+    "cat": 7,
+    "cuisine": "Дальневосточная",
+    "price": 1650,
+    "lat": 43.127115,
+    "lng": 131.901355,
+    "dish": "«Мимоза» с камчатским крабом и авокадо",
+    "reason": "Узнать праздничный салат в приморском исполнении",
+    "note": "Краб в «Мимозе»",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Фермерская кухня",
+      "Камчатский краб"
+    ],
+    "review": "Знакомая по домашним застольям «Мимоза» в «Огоньке» начинается со слоя авокадо с оливковым маслом. Выше идут овощи, яйцо и камчатский краб. Краб здесь дважды, в самом салате и в домашнем майонезе.",
+    "site": "https://ogonekvl.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/ogonyok/24281983311/",
+      "https://ogonekvl.ru/",
+      "https://ogonekvl.ru/o-restorane"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/ogonyok/24281983311/"
+  },
+  {
+    "id": "vladivostok-pyatyy-okean",
+    "city": "vladivostok",
+    "name": "Пятый океан",
+    "address": "Батарейная ул., 2В",
+    "cat": 10,
+    "cuisine": "Дальневосточная",
+    "price": 0,
+    "lat": 43.124024,
+    "lng": 131.875535,
+    "dish": "Сет «Арбат» с гребешком и дальневосточной ухой",
+    "reason": "Поужинать с видом на Амурский залив",
+    "note": "Гребешок у воды",
+    "occasions": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "features": [
+      "Вид на залив",
+      "Морепродукты"
+    ],
+    "review": "Для первого знакомства с приморской кухней у «Пятого океана» есть сет «Арбат» на двоих. Здесь и морской ёж, и два вида креветки, и дальневосточная уха, и гребешок с печёным картофелем. Если хотите смотреть на залив, при бронировании уточните, где стоит стол.",
+    "site": "https://5oceanrest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/pyaty_okean/1121141201/",
+      "https://5oceanrest.ru/",
+      "https://visit-primorye.ru/where-to-eat/restoran-pyatyj-okean"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pyaty_okean/1121141201/"
+  },
+  {
+    "id": "vladivostok-gusto",
+    "city": "vladivostok",
+    "name": "Gusto",
+    "address": "Светланская ул., 33, стр. 2",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 1750,
+    "lat": 43.11595,
+    "lng": 131.887258,
+    "dish": "Бриошь с крабом, яйцом пашот и соусом из раклета",
+    "reason": "Зайти за поздним завтраком в Старый дворик ГУМа",
+    "note": "Краб к завтраку",
+    "occasions": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Завтраки весь день",
+      "Бриошь",
+      "Краб"
+    ],
+    "review": "За этим завтраком загляните со Светланской в Старый дворик ГУМа. На тосте из бриоши здесь встречаются фаланга краба, яйцо пашот и сырный соус. Оставьте край тоста напоследок, чтобы собрать с тарелки желток и крабовое масло.",
+    "site": "https://www.gustogastrobar.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/gusto/196214405832/",
+      "https://www.gustogastrobar.com/",
+      "https://gustogastrobar.com/all-day"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/gusto/196214405832/"
+  },
+  {
+    "id": "vladivostok-more-seafood",
+    "city": "vladivostok",
+    "name": "MORE Seafood Bar",
+    "address": "Светланская ул., 51А",
+    "cat": 7,
+    "cuisine": "Дальневосточная",
+    "price": 2250,
+    "lat": 43.114801,
+    "lng": 131.89363,
+    "dish": "Магаданский трубач с икрой морского ежа",
+    "reason": "Познакомиться с северным моллюском на Светланской",
+    "note": "Трубач и морской ёж",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Морепродукты",
+      "Моллюски"
+    ],
+    "review": "В MORE легко собрать ужин из двух разных моллюсков. Начните с магаданского трубача, к которому добавляют икру морского ежа. Затем возьмите на двоих мидии по-сингапурски, если оба любите острое.",
+    "site": "https://moreseafoodbar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/more_seafood/88770546630/",
+      "https://moreseafoodbar.ru/",
+      "https://visit-primorye.ru/where-to-eat/restoran-more-seafood-bar"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/more_seafood/88770546630/"
+  },
+  {
+    "id": "vladivostok-tokyo-semenovskaya",
+    "city": "vladivostok",
+    "name": "Токио на Семёновской",
+    "address": "Семёновская ул., 7В",
+    "cat": 6,
+    "cuisine": "Японская",
+    "price": 950,
+    "lat": 43.119273,
+    "lng": 131.882059,
+    "dish": "Ролл «Калифорния» с крабом и икрой летучей рыбы",
+    "reason": "Зайти за японскими роллами в центре Владивостока",
+    "note": "Краб под слоем икры",
+    "occasions": [
+      2,
+      3
+    ],
+    "features": [
+      "Роллы",
+      "Японская кухня"
+    ],
+    "review": "Шарики икры летучей рыбы снаружи, мясо краба, авокадо и огурец внутри. Такую «Калифорнию» подают в «Токио» на Семёновской. Восемь кусочков удобно поделить, чтобы оставить место для других роллов.",
+    "site": "https://tokyo-bar.ru/about/restaurants/tokyo-kawaii/",
+    "sources": [
+      "https://yandex.ru/maps/org/tokio/1165535661/",
+      "https://tokyo-bar.ru/about/restaurants/tokyo-kawaii/",
+      "https://tokyo-bar.ru/catalog/rolly/kaliforniya-8sht/"
+    ],
+    "uncertain": "",
+    "art": 17,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tokio/1165535661/"
+  },
+  {
+    "id": "kaliningrad-shtayndamm-99",
+    "city": "kaliningrad",
+    "name": "Штайндамм 99",
+    "address": "Житомирская ул., 22",
+    "cat": 7,
+    "cuisine": "Балтийская",
+    "price": 750,
+    "lat": 54.710626,
+    "lng": 20.506648,
+    "dish": "Кёнигсбергские клопсы",
+    "reason": "Начать знакомство с городской кухней в старом доме",
+    "note": "Клопсы на Житомирской",
+    "occasions": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "features": [
+      "Балтийская кухня",
+      "Дичь",
+      "Сезонная рыба"
+    ],
+    "review": "Цифра 99 в названии может сбить с толку. Вход ищите на Житомирской, в доме 22, где сохранился двухсотлетний фундамент. За столом начните с борща на оленине, а на второе закажите кёнигсбергские клопсы.",
+    "site": "https://vk.com/steindamm99",
+    "sources": [
+      "https://yandex.ru/maps/org/shtayndamm_99/1822733631/",
+      "https://vk.com/steindamm99",
+      "https://visit-kaliningrad.ru/food/shtayndamm-99/",
+      "https://www.restoclub.ru/klng/place/shtajndamm-99"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/shtayndamm_99/1822733631/"
+  },
+  {
+    "id": "kaliningrad-seasons",
+    "city": "kaliningrad",
+    "name": "Seasons",
+    "address": "просп. Мира, 74",
+    "cat": 1,
+    "cuisine": "Авторская",
+    "price": 1250,
+    "lat": 54.720743,
+    "lng": 20.47993,
+    "dish": "Сугудай из виштынецкого сига с мочёной брусникой",
+    "reason": "Попробовать местную рыбу с ягодами и кислым яблоком",
+    "note": "Сиг с брусникой",
+    "occasions": [
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "features": [
+      "Сезонное меню",
+      "Местная рыба",
+      "Завтраки"
+    ],
+    "review": "Ужин на проспекте Мира хорошо начать с холодных закусок. У сига в сугудае сразу три кислых спутника — мочёная брусника, яблоко и соус понзу. Меню у Seasons меняется, так что перед визитом уточните, есть ли сегодня виштынецкая рыба.",
+    "site": "https://seasonskld.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/seasons/14013573109/",
+      "https://seasonskld.ru/",
+      "https://seasonskld.ru/menueng",
+      "https://seasonskld.ru/about",
+      "https://visit-kaliningrad.ru/food/restoran-seasons-/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/seasons/14013573109/"
+  },
+  {
+    "id": "kaliningrad-sol",
+    "city": "kaliningrad",
+    "name": "Соль",
+    "address": "ул. Космонавта Леонова, 55, корп. 2",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 1200,
+    "lat": 54.731176,
+    "lng": 20.481018,
+    "dish": "Биск из лангустинов",
+    "reason": "Заглянуть за морским супом и димсамами",
+    "note": "Биск и старые балки",
+    "occasions": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Гастробар",
+      "Морепродукты",
+      "Азиатская кухня"
+    ],
+    "review": "В зале «Соли» сохранили частицу старой конюшни из Калининградской области. Оттуда привезли деревянные балки XIX века. Пока разглядываете их, закажите биск из лангустинов, а на середину стола возьмите димсамы и хрустящие баклажаны.",
+    "site": "https://saltgastrobar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/sol/148660642377/",
+      "https://saltgastrobar.ru/",
+      "https://saltgastrobar.ru/menu",
+      "https://visit-kaliningrad.ru/food/gastrobar-sol/",
+      "https://www.interior.ru/place/18463-gde-poesti-v-kaliningrade-5-kafe-i-restoranov-s-krasivimi-interierami.html"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sol/148660642377/"
+  },
+  {
+    "id": "kaliningrad-borshch-i-salo",
+    "city": "kaliningrad",
+    "name": "Борщ и сало",
+    "address": "площадь Победы, 10",
+    "cat": 6,
+    "cuisine": "Украинская",
+    "price": 0,
+    "lat": 54.719385,
+    "lng": 20.502977,
+    "dish": "Украинский борщ с грудинкой, белой фасолью и пампушками",
+    "reason": "Согреться за обедом у площади Победы",
+    "note": "Пампушки к борщу",
+    "occasions": [
+      3,
+      7
+    ],
+    "features": [
+      "Пампушки",
+      "Расписные стены"
+    ],
+    "review": "За расписными стенами корчмы на площади Победы прячется основательный обед. Борщ здесь варят на говяжьем бульоне с грудинкой и белой фасолью. Сметана и пампушки к нему уже прилагаются.",
+    "site": "https://borshsalo.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/borshch_i_salo/1393811418/",
+      "https://borshsalo.ru/",
+      "https://borshsalo.ru/about/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/borshch_i_salo/1393811418/"
+  },
+  {
+    "id": "kaliningrad-madam-bushe",
+    "city": "kaliningrad",
+    "name": "Мадам Буше",
+    "address": "Октябрьская ул., 2А",
+    "cat": 10,
+    "cuisine": "Французская",
+    "price": 0,
+    "lat": 54.705063,
+    "lng": 20.514476,
+    "dish": "Утиная ножка с белой фасолью",
+    "reason": "Увидеть остров Канта из башни Рыбной деревни",
+    "note": "Ужин в маяке",
+    "occasions": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "features": [
+      "Вид на реку",
+      "Рыбная деревня",
+      "Сезонное меню"
+    ],
+    "review": "Прогуливаясь вдоль Преголи, ищите башню маяка. В ней расположилась «Мадам Буше», откуда видны остров Канта и кафедральный собор. В сезонном меню высматривайте утиную ножку с белой фасолью.",
+    "site": "https://madam-bushe.clients.site/",
+    "sources": [
+      "https://yandex.ru/maps/org/madam_bushe/1779749405/",
+      "https://madam-bushe.clients.site/",
+      "https://visit-kaliningrad.ru/food/madam-bushe/",
+      "https://www.restoclub.ru/klng/place/madam-bushe"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/madam_bushe/1779749405/"
+  },
+  {
+    "id": "kaliningrad-khmel",
+    "city": "kaliningrad",
+    "name": "Хмель",
+    "address": "площадь Победы, 10",
+    "cat": 2,
+    "cuisine": "Русская",
+    "price": 1600,
+    "lat": 54.719657,
+    "lng": 20.502687,
+    "dish": "Паштет из печени зайца с овощным чатни и смородиновым соусом",
+    "reason": "Сравнить две приправы к одному паштету",
+    "note": "Заячий паштет и смородина",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Своя пивоварня",
+      "Домашний хлеб",
+      "Дичь"
+    ],
+    "review": "У «Хмеля» на площади Победы своя пивоварня и свой хлеб. Его поджаривают для паштета из заячьей печени с печёными овощами. Попробуйте первый тост со смородиновым соусом, а второй с чатни из томатов, сладкого перца и красного лука.",
+    "site": "https://restoranhmel.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/khmel/1092641990/",
+      "https://restoranhmel.ru/",
+      "https://restoranhmel.ru/menyu/"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/khmel/1092641990/"
+  },
+  {
+    "id": "kaliningrad-britannika-gorkogo",
+    "city": "kaliningrad",
+    "name": "Британника на Горького",
+    "address": "ул. Горького, 2",
+    "cat": 6,
+    "cuisine": "Европейская",
+    "price": 925,
+    "lat": 54.721749,
+    "lng": 20.508222,
+    "dish": "Запечённая камбала с молодым картофелем и каперсами",
+    "reason": "Поужинать рыбой в английском пабе",
+    "note": "Камбала на Горького",
+    "occasions": [
+      2,
+      3
+    ],
+    "features": [
+      "Английский паб",
+      "Рыба",
+      "Спортивные трансляции"
+    ],
+    "review": "В «Британнику» на Горького можно заглянуть за стейком или провести вечер за футбольной трансляцией. А в рыбном разделе ищите целую запечённую камбалу. К ней подают молодой картофель и соус с оливками и каперсами.",
+    "site": "https://vk.ru/britannicapub",
+    "sources": [
+      "https://yandex.ru/maps/org/britannika/1118933763/",
+      "https://vk.ru/britannicapub",
+      "https://visit-kaliningrad.ru/food/britannika/",
+      "https://restaurantguru.ru/Britannika-Kaliningrad-3/menu"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/britannika/1118933763/"
+  },
+  {
+    "id": "kaliningrad-tyotka-fisher",
+    "city": "kaliningrad",
+    "name": "Тётка Фишер",
+    "address": "ул. Шевченко, 11А",
+    "cat": 6,
+    "cuisine": "Немецкая",
+    "price": 0,
+    "lat": 54.711516,
+    "lng": 20.511123,
+    "dish": "Баварская рулька",
+    "reason": "Собрать компанию за баварским ужином",
+    "note": "Рулька на Шевченко",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Своя коптильня",
+      "Детская комната",
+      "Немецкая кухня"
+    ],
+    "review": "У «Тётки Фишер» есть собственная коптильня, а в меню соседствуют баварская рулька и кёнигсбергские клопсы. За большим столом можно заказать оба блюда и решить, какое запомнится сильнее. Для детей здесь есть отдельная игровая комната.",
+    "site": "https://tetkafisher.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/tyotka_fisher/1310016228/",
+      "https://tetkafisher.ru/",
+      "https://menuok.ru/tetkafisher",
+      "https://k39.online/zavedeniya/tetka-fisher"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tyotka_fisher/1310016228/"
+  },
+  {
+    "id": "tula-kulinarnyy-tsekh",
+    "city": "tula",
+    "name": "Кулинарный цех",
+    "address": "ул. Металлистов, 15А",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 1800,
+    "lat": 54.198612,
+    "lng": 37.615973,
+    "dish": "«Белёвские яблочки» из паштета с яблочным конфи",
+    "reason": "Разгадать, из чего сделали белёвские яблочки",
+    "note": "Яблоки на закуску",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Локальные продукты",
+      "Фермерская лавка"
+    ],
+    "review": "На пешеходной улице Металлистов есть своя версия белёвских яблочек. Под таким названием «Кулинарный цех» подаёт паштет из цыплёнка с яблочным конфи. На десерт оставьте место для медовика.",
+    "site": "https://kulceh.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/kulinarny_tsekh/61132185244/",
+      "https://kulceh.ru/",
+      "https://kulceh.ru/?p=5728",
+      "https://t-j.ru/best-rest-tula/"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kulinarny_tsekh/61132185244/"
+  },
+  {
+    "id": "tula-svetski",
+    "city": "tula",
+    "name": "Светски",
+    "address": "Советская ул., 3",
+    "cat": 4,
+    "cuisine": "Авторская",
+    "price": 2500,
+    "lat": 54.199501,
+    "lng": 37.614363,
+    "dish": "Черёмуховые оладьи с белёвской пастилой, рикоттой и ягодами",
+    "reason": "Позавтракать оладьями с местной пастилой",
+    "note": "Белёвская пастила на завтрак",
+    "occasions": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "features": [
+      "Завтраки",
+      "Белёвская пастила"
+    ],
+    "review": "Тульскую область за завтраком в «Светски» представляет белёвская пастила. Её подают с черёмуховыми оладьями, ягодами и кремом из рикотты. Если вас двое, можно разделить оладьи и взять на контрасте шакшуку с обожжённым перцем и фетой.",
+    "site": "https://svetskirest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/svetski/210012105994/",
+      "https://svetskirest.ru/",
+      "https://svetskirest.ru/shefsdish",
+      "https://svetskirest.ru/menu"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/svetski/210012105994/"
+  },
+  {
+    "id": "tula-pryanosti-i-radosti",
+    "city": "tula",
+    "name": "Пряности & Радости",
+    "address": "Октябрьская ул., 1Д",
+    "cat": 10,
+    "cuisine": "Грузинская",
+    "price": 3000,
+    "lat": 54.203039,
+    "lng": 37.618061,
+    "dish": "Аджапсандал и хинкали",
+    "reason": "Встретиться у набережной Упы за грузинским обедом",
+    "note": "С видом на Музей оружия",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Вид на реку",
+      "Хинкали",
+      "Хачапури"
+    ],
+    "review": "Из окон «Пряностей» видно и набережную Упы, и Музей оружия. После экскурсии сюда удобно прийти всей компанией. Возьмите на стол аджапсандал, лобио и горячую лепёшку с сыром, а затем переходите к хинкали.",
+    "site": "https://pryanostitula.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/pryanosti_radosti/1306904126/",
+      "https://pryanostitula.rest/",
+      "https://pryanostitula.rest/delivery",
+      "https://vk.ru/pryanostitula"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pryanosti_radosti/1306904126/"
+  },
+  {
+    "id": "tula-petr-petrovich",
+    "city": "tula",
+    "name": "Пётр Петрович",
+    "address": "Первомайская ул., 13А, корп. 15",
+    "cat": 2,
+    "cuisine": "Европейская",
+    "price": 1250,
+    "lat": 54.184772,
+    "lng": 37.593545,
+    "dish": "Мясное ассорти с пастрами, утиной грудкой и паштетом",
+    "reason": "Разделить большую закуску после прогулки в парке",
+    "note": "Пивоварня у парка",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Своя пивоварня",
+      "Веранда",
+      "Вид на парк"
+    ],
+    "review": "Когда после прогулки по парку за столом собирается компания, удобно начать с мясного ассорти. В «Петре Петровиче» в него входят пастрами из индейки и говядины, ветчина, утиная грудка и паштет. К разным кусочкам можно подбирать хрен, горчичный соус и маринованные овощи.",
+    "site": "https://petrpetrovich.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/pyotr_petrovich/1060727879/",
+      "https://petrpetrovich.ru/",
+      "https://petrpetrovich.ru/contacts/",
+      "https://petrpetrovich.ru/food/main-menu/",
+      "https://petrpetrovich.ru/about/facts/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pyotr_petrovich/1060727879/"
+  },
+  {
+    "id": "tula-saldens-porterhouse",
+    "city": "tula",
+    "name": "Salden’s Porterhouse",
+    "address": "Советская ул., 11",
+    "cat": 3,
+    "cuisine": "Европейская",
+    "price": 4000,
+    "lat": 54.198566,
+    "lng": 37.61212,
+    "dish": "Равиоли с креветками, беконом и вялеными томатами",
+    "reason": "Свести за одним столом любителей мяса и морепродуктов",
+    "note": "Два этажа в «Искре»",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Стейки сухого вызревания",
+      "Морепродукты",
+      "Аквариумы"
+    ],
+    "review": "Зайдите во двор «Искры» и найдите главный корпус. Первый этаж здесь отдали стейкам, а второй — морепродуктам из аквариумов. У двух этажей есть точка пересечения в меню — равиоли с креветками и беконом в сливочном соусе.",
+    "site": "https://saldensporterhouse.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/saldens_porterkhaus/212033545780/",
+      "https://saldensporterhouse.ru/",
+      "https://saldens-porterhouse.clients.site/"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/saldens_porterkhaus/212033545780/"
+  },
+  {
+    "id": "tula-vinnyy-pogreb",
+    "city": "tula",
+    "name": "Винный погреб",
+    "address": "ул. Фридриха Энгельса, 8",
+    "cat": 3,
+    "cuisine": "Европейская",
+    "price": 0,
+    "lat": 54.193467,
+    "lng": 37.613841,
+    "dish": "Салат с обожжённым тунцом и заправкой из манго",
+    "reason": "Зайти в винотеку и остаться на ужин",
+    "note": "Ужин среди винных полок",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Винотека",
+      "Стейки",
+      "Морепродукты"
+    ],
+    "review": "Сначала можно пройтись между винными полками, потом выбрать стол на двоих. Начните с салата с обожжённым тунцом. К свежим огурцам и обжаренным овощам здесь добавляют заправку с манго.",
+    "site": "https://vin-pogreb.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/restoran_vinny_pogreb/1102902553/",
+      "https://vin-pogreb.ru/",
+      "https://mktula.ru/adresa_tula/bar.php",
+      "https://t-j.ru/best-rest-tula/"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/restoran_vinny_pogreb/1102902553/"
+  },
+  {
+    "id": "tula-toto",
+    "city": "tula",
+    "name": "Тото",
+    "address": "Советская ул., 56",
+    "cat": 9,
+    "cuisine": "Европейская",
+    "price": 825,
+    "lat": 54.192564,
+    "lng": 37.614083,
+    "dish": "«Котлетка тото» с сальсой и битыми огурцами",
+    "reason": "Найти поздний обед во дворе на Советской",
+    "note": "Через «Арку» к столу",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Кофейня",
+      "Винотека",
+      "Поздние завтраки"
+    ],
+    "review": "За дверями со стороны двора в пространстве «Арка» работают и кофейня, и винотека. В «Тото» приходят на поздний завтрак, за чашкой кофе или уже к ужину. Для плотного обеда ищите в меню фирменную котлету с сальсой и битыми огурцами.",
+    "site": "https://totocoffee.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/toto/201247110251/",
+      "https://totocoffee.ru/",
+      "https://vk.ru/totocoffeetula",
+      "https://t-j.ru/best-rest-tula/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/toto/201247110251/"
+  },
+  {
+    "id": "tula-mr-cup-sovetskaya",
+    "city": "tula",
+    "name": "Mr. Cup на Советской",
+    "address": "Советская ул., 56А",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 550,
+    "lat": 54.192586,
+    "lng": 37.614805,
+    "dish": "Яйца бенедикт или сырники",
+    "reason": "Поймать завтрак после долгой прогулки",
+    "note": "Сырники для тех, кто проспал",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки весь день",
+      "Кофе"
+    ],
+    "review": "К яйцам бенедикт на Советской можно прийти и после обеда. Завтраки в этом филиале готовят весь день. Если в компании поровну любителей сладкого и солёного, добавьте к заказу сырники.",
+    "site": "https://mrcup.coffee/sovetskaya",
+    "sources": [
+      "https://yandex.ru/maps/org/mr_cup/1750097475/",
+      "https://mrcup.coffee/sovetskaya",
+      "https://t-j.ru/best-rest-tula/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mr_cup/1750097475/"
+  },
+  {
+    "id": "tula-whatelse",
+    "city": "tula",
+    "name": "Вотэлс",
+    "address": "Советская ул., 11/1",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 1750,
+    "lat": 54.198003,
+    "lng": 37.612909,
+    "dish": "Борщ по-тульски с бутербродом с копчёной грудинкой",
+    "reason": "Попробовать местную подачу борща в «Искре»",
+    "note": "Бутерброд к борщу",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Ресто-бар",
+      "Арт-квартал «Искра»"
+    ],
+    "review": "В «Вотэлс» к борщу по-тульски приносят бутерброд с копчёной грудинкой и зелёным луком. Получается основательный обед в арт-квартале «Искра». Если остались к вечеру, к общему столу можно взять хрустящие баклажаны с брынзой и тахини.",
+    "site": "https://whatelsebistro.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/votels/97636410554/",
+      "https://whatelsebistro.com/",
+      "https://whatelsebistro.com/files/WE.pdf#page=2",
+      "https://t-j.ru/best-rest-tula/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/votels/97636410554/"
+  },
+  {
+    "id": "tula-kofe-kult-kaminskogo",
+    "city": "tula",
+    "name": "Кофе Культ на Каминского",
+    "address": "ул. Каминского, 31",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 0,
+    "lat": 54.189596,
+    "lng": 37.610503,
+    "dish": "Раф «Тульский пряник» и круассан с ванильным кремом",
+    "reason": "Попробовать пряник в чашке кофе",
+    "note": "Пряничный раф",
+    "occasions": [
+      1,
+      3,
+      7
+    ],
+    "features": [
+      "Кофе",
+      "Выпечка"
+    ],
+    "review": "На Каминского знакомство с тульским пряником можно начать с рафа. Напиток так и называется — «Тульский пряник». Если хочется к нему ещё и выпечки, у этого филиала есть круассан с ванильным кремом.",
+    "site": "https://www.coffee-cult.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/kofe_kult/105110790917/",
+      "https://www.coffee-cult.ru/",
+      "https://vk.ru/coffeecult",
+      "https://eda-dostavka.com/tula/restorany/kofe-kult-ptizza/",
+      "https://restaurantguru.com/Kofe-Kult-Tula-5/menu"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_kult/105110790917/"
+  },
+  {
+    "id": "tula-mama-mia-sovetskaya",
+    "city": "tula",
+    "name": "МаМа МИА на Советской",
+    "address": "Советская ул., 10",
+    "cat": 5,
+    "cuisine": "Итальянская",
+    "price": 0,
+    "lat": 54.194912,
+    "lng": 37.61133,
+    "dish": "Пицца «Корсикано» или «Четыре сыра»",
+    "reason": "Разделить пару пицц в центре Тулы",
+    "note": "За пиццей в «Куклы»",
+    "occasions": [
+      3,
+      8
+    ],
+    "features": [
+      "Пицца",
+      "В центре города"
+    ],
+    "review": "У тульской сети несколько адресов, на Советской ориентиром служит торговый центр «Куклы». Для обеда компанией возьмите на стол две разные пиццы. В пару к «Четырём сырам» здесь можно выбрать «Корсикано» или классическую пепперони.",
+    "site": "https://mamamia-pizza.ru/adresses/sovetskaya-10/",
+    "sources": [
+      "https://yandex.ru/maps/org/mama_mia/55424402383/",
+      "https://mamamia-pizza.ru/adresses/sovetskaya-10/",
+      "https://mamamia-pizza.ru/pitstsa/"
+    ],
+    "uncertain": "",
+    "art": 5,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mama_mia/55424402383/"
+  },
+  {
+    "id": "yaroslavl-sobranie",
+    "city": "yaroslavl",
+    "name": "Собрание",
+    "address": "Волжская наб., 33",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 0,
+    "lat": 57.630445,
+    "lng": 39.89507,
+    "dish": "Тельное из судака с белыми грибами и картофелем",
+    "reason": "Попробовать старинное рыбное блюдо у Волги",
+    "note": "После музея к судаку",
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Русская печь",
+      "Местная рыба",
+      "Ресторан-музей"
+    ],
+    "review": "После экскурсии в «Музыке и времени» можно остаться на обед на территории музея. В «Собрании» восстанавливают старинные рецепты и готовят из местной рыбы. В разделе горячих рыбных блюд поищите тельное из судака с белыми грибами и картофелем.",
+    "site": "https://www.sobranierf.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/sobraniye/1091853370/",
+      "https://www.sobranierf.ru/",
+      "https://www.sobranierf.ru/files/Menu_Sobranie_Yaroslavl.pdf#page=21",
+      "https://www.visityar.ru/restaurants/sobranie/",
+      "https://restaurantguru.ru/Sobranie-Yaroslavl/menu"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sobraniye/1091853370/"
+  },
+  {
+    "id": "yaroslavl-vanilnoe-nebo",
+    "city": "yaroslavl",
+    "name": "Ванильное небо",
+    "address": "Волжская наб., 2",
+    "cat": 10,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 57.632981,
+    "lng": 39.894656,
+    "dish": "Филе судака с хрустящими кабачками и сливочным соусом том ям",
+    "reason": "Посмотреть на Волгу за рыбным ужином",
+    "note": "Судак над Волгой",
+    "occasions": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "features": [
+      "Вид на Волгу",
+      "Рыба",
+      "Пекарня"
+    ],
+    "review": "Для ужина с видом на Волгу уточните при бронировании, есть ли стол у окна. В «Ванильном небе» интереснее всего заглянуть в рыбную часть меню. К обжаренному судаку здесь добавляют хрустящие кабачки и сливочный соус том ям.",
+    "site": "https://yarvolga.ru/vidovoy-restoran/",
+    "sources": [
+      "https://yandex.ru/maps/org/vanilnoye_nebo/1016990653/",
+      "https://yarvolga.ru/vidovoy-restoran/",
+      "https://yarvolga.ru/vidovoy-restoran/menyu/",
+      "https://yarvolga.ru/upload/iblock/a0e/dy4iz37qfjz3d9czh67nb5hwvsww8u84/MENU-_2_.pdf#page=4",
+      "https://www.visityar.ru/restaurants/vanilnoe-nebo/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/vanilnoye_nebo/1016990653/"
+  },
+  {
+    "id": "yaroslavl-skazka",
+    "city": "yaroslavl",
+    "name": "Сказка. Еда и вино",
+    "address": "ул. Свободы, 27",
+    "cat": 4,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 57.625173,
+    "lng": 39.874988,
+    "dish": "Картофельный драник с лососем, яйцами пашот и ремуладом",
+    "reason": "Зайти за сытным завтраком на улице Свободы",
+    "note": "Драник вместо тоста",
+    "occasions": [
+      1,
+      2,
+      6
+    ],
+    "features": [
+      "Завтраки",
+      "Винная карта"
+    ],
+    "review": "В «Сказке» на Свободы к завтраку жарят картофельный драник. Сверху кладут слабосолёного лосося и яйца пашот, добавляют соус ремулад. Разрежьте яйцо прямо над драником, пока у того ещё хрустят края.",
+    "site": "https://skazka.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/skazka_yeda_i_vino/1017914781/",
+      "https://skazka.rest/",
+      "https://skazka.rest/menu/",
+      "https://skazka.rest/contacts/",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/skazka_yeda_i_vino/1017914781/"
+  },
+  {
+    "id": "yaroslavl-pivovar",
+    "city": "yaroslavl",
+    "name": "Пивоваръ",
+    "address": "Революционный проезд, 14",
+    "cat": 2,
+    "cuisine": "Русская и немецкая",
+    "price": 0,
+    "lat": 57.622862,
+    "lng": 39.890762,
+    "dish": "Свиная рулька и баварские колбаски собственного приготовления",
+    "reason": "Разделить с друзьями блюда пивоварни",
+    "note": "Рулька в Революционном проезде",
+    "occasions": [
+      3,
+      4
+    ],
+    "features": [
+      "Своя пивоварня",
+      "Блюда на углях",
+      "Домашние колбаски"
+    ],
+    "review": "В «Пивоваре» к русской кухне присоединяется баварская. Для большого стола сгодятся свиная рулька и колбаски, которые здесь делают сами. Если хочется ещё чего-нибудь горячего, поищите в меню блюда на углях.",
+    "site": "https://yarpivovar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/pivovar/1075861601/",
+      "https://yarpivovar.ru/",
+      "https://yarpivovar.ru/page.php?url=restoran",
+      "https://yarpivovar.ru/page.php?url=kontakty"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pivovar/1075861601/"
+  },
+  {
+    "id": "yaroslavl-ioann-vasilevich",
+    "city": "yaroslavl",
+    "name": "Иоанн Васильевич",
+    "address": "Революционная ул., 34",
+    "cat": 2,
+    "cuisine": "Русская",
+    "price": 1400,
+    "lat": 57.622676,
+    "lng": 39.891593,
+    "dish": "Рыбные пельмени «ЯрЪУшки»",
+    "reason": "Попробовать ярославские пельмени в кинодекорациях",
+    "note": "Пельмени и кино",
+    "occasions": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "features": [
+      "Тематические залы",
+      "Ручная лепка",
+      "Своя пекарня"
+    ],
+    "review": "В залах «Иоанна Васильевича» легко узнать отсылки к комедии Леонида Гайдая. В меню своя игра слов — рыбные пельмени называются «ЯрЪУшки». Если любопытно сравнить начинки, добавьте к ним «ТыквУшки» с индейкой.",
+    "site": "https://ivyar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/ioann_vasilyevich/177883644816/",
+      "https://ivyar.ru/",
+      "https://ivyar.ru/menu.html",
+      "https://ivyar.ru/contacts.html"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/ioann_vasilyevich/177883644816/"
+  },
+  {
+    "id": "yaroslavl-mili",
+    "city": "yaroslavl",
+    "name": "Мили",
+    "address": "Угличская ул., 36/44",
+    "cat": 3,
+    "cuisine": "Авторская",
+    "price": 1750,
+    "lat": 57.631235,
+    "lng": 39.841368,
+    "dish": "Строганина из муксуна и сугудай из омуля",
+    "reason": "Сравнить два способа приготовления северной рыбы",
+    "note": "Север на двоих",
+    "occasions": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "features": [
+      "Авторская подача",
+      "Северная рыба"
+    ],
+    "review": "Если трудно выбрать между строганиной и сугудаем, в ресторане «Мили» можно попробовать их вместе. Муксуна нарезают тонкой стружкой, а омуль попадает в цитрусовый маринад. Оставьте несколько кусочков для отдельной пробы с брусничной солью.",
+    "site": "https://www.mili-rest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/mili/1673632452/",
+      "https://www.mili-rest.ru/",
+      "https://www.mili-rest.ru/menu/a-la-carte",
+      "https://www.mili-rest.ru/page/contacts"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mili/1673632452/"
+  },
+  {
+    "id": "yaroslavl-baget-pashtet",
+    "city": "yaroslavl",
+    "name": "Багет, паштет и жёлтый плед",
+    "address": "ул. Собинова, 41Б",
+    "cat": 9,
+    "cuisine": "Европейская",
+    "price": 1300,
+    "lat": 57.623555,
+    "lng": 39.882048,
+    "dish": "Паштет из лосося с подкопчённой икрой тобико",
+    "reason": "Собрать дегустацию паштетов в винтажном кафе",
+    "note": "Два паштета на Собинова",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Винтажный интерьер",
+      "Завтраки",
+      "Паштеты"
+    ],
+    "review": "На Собинова название кафе подсказывает, какой раздел меню открыть первым. К паштету из лосося с подкопчённой тобико закажите ещё один — из карамелизированного шалота. На двоих получится небольшая дегустация перед основным обедом.",
+    "site": "https://bustorany.ru/projects/baget-pashtet",
+    "sources": [
+      "https://yandex.ru/maps/org/baget_pashtet_i_zhelty_pled/1169987590/",
+      "https://bustorany.ru/projects/baget-pashtet",
+      "https://baget-pashtet.ru/s/pashtety_1",
+      "https://visityaroslavia.ru/restaurants/2198"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/baget_pashtet_i_zhelty_pled/1169987590/"
+  },
+  {
+    "id": "yaroslavl-penaty",
+    "city": "yaroslavl",
+    "name": "Пенаты",
+    "address": "Советская ул., 28",
+    "cat": 1,
+    "cuisine": "Авторская",
+    "price": 1200,
+    "lat": 57.63472,
+    "lng": 39.883356,
+    "dish": "Холодец из утки с горчичным мороженым и снегом из хрена",
+    "reason": "Узнать знакомую острую приправу в виде мороженого",
+    "note": "Утка и горчичное мороженое",
+    "occasions": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "features": [
+      "Авторская кухня",
+      "Блюда от шефа",
+      "Исторический центр"
+    ],
+    "review": "В «Пенатах» за мороженым можно обращаться уже на этапе закусок. Олег Молотов подаёт к утиному холодцу мороженое из горчицы и снег из хрена. Продолжить знакомство с фирменными блюдами шефа стоит с «Эволюции борща».",
+    "site": "https://penats-club.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/penaty/223705081692/",
+      "https://penats-club.ru/",
+      "https://penats-club.ru/menu/",
+      "https://penats-club.ru/contacts/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/penaty/223705081692/"
+  },
+  {
+    "id": "yaroslavl-mamuka-pervomayskiy",
+    "city": "yaroslavl",
+    "name": "Мамука на Первомайском",
+    "address": "Первомайский бул., 1",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 1250,
+    "lat": 57.63098,
+    "lng": 39.887079,
+    "dish": "Хачапури по-аджарски с морепродуктами и соусом том ям",
+    "reason": "Сравнить два хачапури за семейным обедом",
+    "note": "Аджарская лодочка с том ямом",
+    "occasions": [
+      3,
+      4,
+      5
+    ],
+    "features": [
+      "Хачапури",
+      "Хинкали",
+      "Выпечка"
+    ],
+    "review": "На Первомайском бульваре в разделе выпечки есть повод задержаться. Для начала возьмите небольшой хачапури по-имеретински. В компанию к нему просится аджарская лодочка, где в начинку попали и морепродукты, и соус том ям.",
+    "site": "https://mamuka.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/mamuka/241694639175/",
+      "https://mamuka.rest/",
+      "https://mamuka.rest/contacts/",
+      "https://mamuka.rest/menu/",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mamuka/241694639175/"
+  },
+  {
+    "id": "yaroslavl-utro",
+    "city": "yaroslavl",
+    "name": "Утро",
+    "address": "ул. Чайковского, 40",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 850,
+    "lat": 57.626542,
+    "lng": 39.873077,
+    "dish": "Бенедикт в круассане и яблочный пирог",
+    "reason": "Начать день с круассана на Чайковского",
+    "note": "Завтрак пораньше",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Спешелти-кофе",
+      "Веранда",
+      "Завтраки"
+    ],
+    "review": "В маленькую кофейню на Чайковского стоит попасть пораньше, если хотите застать яблочный пирог. До сладкого попробуйте местный бенедикт в круассане. Летом можно перенести завтрак на веранду.",
+    "site": "https://vk.ru/utrocoffeespace",
+    "sources": [
+      "https://yandex.ru/maps/org/utro/29784412729/",
+      "https://vk.ru/utrocoffeespace",
+      "https://yarlocation.ru/utro",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/utro/29784412729/"
+  },
+  {
+    "id": "yaroslavl-corner",
+    "city": "yaroslavl",
+    "name": "Corner",
+    "address": "ул. Волкова, 2/4",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 0,
+    "lat": 57.628996,
+    "lng": 39.894813,
+    "dish": "Раф и трубочка с варёной сгущёнкой",
+    "reason": "Выпить кофе под лепниной в доме 1937 года",
+    "note": "По дороге к набережной",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Высокие потолки",
+      "Десерты",
+      "Два этажа"
+    ],
+    "review": "По пути к Волжской набережной сверните на улицу Волкова. В Corner сохранились высокие потолки с лепниной, а со второго этажа видно весь нижний зал. Закажите раф и посмотрите, есть ли сегодня на витрине трубочки со сгущёнкой.",
+    "site": "https://t.me/corner_navolkova",
+    "sources": [
+      "https://yandex.ru/maps/org/korner/41327705546/",
+      "https://t.me/corner_navolkova",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/",
+      "https://openkitchen.eda.yandex/article/places/cities/kofeyni-yaroslavlya-9-mest-kuda-hochetsya-vernutsya-za-vkusnym-kofe"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/korner/41327705546/"
+  },
+  {
+    "id": "yaroslavl-noodle-market",
+    "city": "yaroslavl",
+    "name": "Noodle Market",
+    "address": "ул. Трефолева, 24",
+    "cat": 6,
+    "cuisine": "Азиатская",
+    "price": 900,
+    "lat": 57.626543,
+    "lng": 39.885937,
+    "dish": "Пад-тай с тигровыми креветками",
+    "reason": "Пообедать напротив филармонии",
+    "note": "Лапша перед концертом",
+    "occasions": [
+      2,
+      3
+    ],
+    "features": [
+      "Лапша",
+      "Азиатская кухня"
+    ],
+    "review": "Noodle Market на Трефолева удобно запомнить по виду на филармонию. Если успеваете поужинать перед концертом, в меню есть пад-тай с тигровыми креветками. Вдвоём можно взять ещё и удон со шпинатом и сливочным сыром, чтобы попробовать два разных вида лапши.",
+    "site": "https://noodle-market.ru/restaurant",
+    "sources": [
+      "https://yandex.ru/maps/org/nudl_market/152464435557/",
+      "https://noodle-market.ru/restaurant",
+      "https://noodle-market.ru/noodle",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/"
+    ],
+    "uncertain": "",
+    "art": 3,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/nudl_market/152464435557/"
+  },
+  {
+    "id": "yaroslavl-lucia-osteria",
+    "city": "yaroslavl",
+    "name": "Lucia Osteria",
+    "address": "ул. Свободы, 42",
+    "cat": 10,
+    "cuisine": "Итальянская",
+    "price": 0,
+    "lat": 57.625941,
+    "lng": 39.871934,
+    "dish": "Оссобуко по-милански с пастой орзо",
+    "reason": "Поужинать на застеклённой террасе среди зелени",
+    "note": "Итальянский вечер на Свободы",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Круглогодичная терраса",
+      "Паста",
+      "Итальянская кухня"
+    ],
+    "review": "В остерии на Свободы несколько залов, но для ужина вдвоём попросите стол на террасе. Она застеклена, так что среди зелени и фонарей можно сидеть даже зимой. К оссобуко по-милански здесь подают орзо — мелкую пасту, похожую на рис.",
+    "site": "https://lucia.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/osteriya_lyuchiya/196234105597/",
+      "https://lucia.rest/",
+      "https://lucia.rest/menu/",
+      "https://lucia.rest/contacts/",
+      "https://t-j.ru/list/where-to-eat-yaroslavl/"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/osteriya_lyuchiya/196234105597/"
+  },
+  {
+    "id": "baku-sahil",
+    "city": "baku",
+    "name": "SAHiL Bar & Restaurant",
+    "address": "просп. Нефтяников, 34",
+    "lat": 40.369686,
+    "lng": 49.845591,
+    "site": "https://sahilbaku.az/",
+    "sources": [
+      "https://sahilbaku.az/",
+      "https://yandex.com/maps/org/sahil/106422798077/",
+      "https://www.makan.rest/ru/venues/sahil-bar-restaurant-mwugqpzs/menu",
+      "https://gun.az/en/company/sahil-bar-restaurant",
+      "https://restaurantguru.com/SAHiL-bar-and-restaurant-Baku",
+      "https://www.onetwotrip.com/ru/blog/guides/asia/restorany-muzei-vostochnye-bazary-i-vino-gastrogid-po-baku/"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 7,
+    "price": 1250,
+    "dish": "Лявянги из баклажана с грецким орехом",
+    "reason": "Попробовать две версии лявянги в ресторане на бакинском бульваре.",
+    "note": "Орехи внутри баклажана",
+    "review": "На проспекте Нефтяников можно устроить небольшую дегустацию лявянги. В SAHiL смесью грецкого ореха, лука и зелени наполняют баклажан и запекают. На вторую тарелку попросите рулетики из белуги с той же начинкой и сравните, как она сочетается с рыбой.",
+    "features": [
+      "Каспийская кухня",
+      "Рыбные блюда"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/sahil/106422798077/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-firuze",
+    "city": "baku",
+    "name": "Firuzə",
+    "address": "ул. Тарлана Алиярбекова, 14",
+    "lat": 40.370418,
+    "lng": 49.837796,
+    "site": "https://firuzerestoran.az/",
+    "sources": [
+      "https://firuzerestoran.az/",
+      "https://yandex.com/maps/org/firuze/168024391446/",
+      "https://wolt.com/ru/aze/baku/restaurant/firuze-restaurant/items/menucategory-12",
+      "https://gun.az/en/company/firuze-restaurant",
+      "https://www.tripadvisor.com/Restaurant_Review-g293934-d2704158-Reviews-Firuze_Restaurant-Baku_Absheron_Region.html",
+      "https://azerbaijantraveller.com/2024/01/09/traditional-restaurants-for-best-local-food-experience-in-downtown-baku/"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 7,
+    "price": 45,
+    "dish": "Плов с бараниной, каштанами и айвой",
+    "reason": "Узнать, как в бакинском плове сочетают баранину, каштаны и фрукты.",
+    "note": "Кислая алыча в плове",
+    "review": "В нескольких шагах от площади Фонтанов закажите традиционный плов Firuzə. К рису и баранине здесь добавляют каштаны, айву, курагу и изюм. Попробуйте захватить ложкой ещё и сушёную алычу — её кислинка отлично уравновешивает сладость сухофруктов.",
+    "features": [
+      "Плов",
+      "Азербайджанская кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/firuze/168024391446/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-derya-fish-house",
+    "city": "baku",
+    "name": "Dərya Fish House",
+    "address": "Биби-Эйбат, ул. Намига Гулиева, 120",
+    "lat": 40.303894,
+    "lng": 49.827935,
+    "site": "https://deryafishhouse.az/ru/menu",
+    "sources": [
+      "https://deryafishhouse.az/ru/menu",
+      "https://yandex.com/maps/org/d_rya_fish_house/35356105131/",
+      "https://deryafishhouse.az/en/elaqe",
+      "https://gun.az/en/company/derya-fish-house",
+      "https://restaurantguru.com/Derya-Fish-House-Baku"
+    ],
+    "cuisine": "Рыбная",
+    "cat": 10,
+    "price": 0,
+    "dish": "Кутум с гранатовым соусом наршараб",
+    "reason": "Поехать к морю за каспийским кутумом и заказать к нему наршараб.",
+    "note": "За кутумом в Биби-Эйбат",
+    "review": "Ориентир в Биби-Эйбате — мечеть у моря. В рыбном меню Dərya ищите кутума, а к нему отдельно попросите наршараб и свежую зелень. Попробуйте сначала саму рыбу, а потом добавьте совсем немного густого гранатового соуса.",
+    "features": [
+      "Рыбные блюда",
+      "У моря"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/d_rya_fish_house/35356105131/",
+    "art": 6,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-chayki",
+    "city": "baku",
+    "name": "Chayki",
+    "address": "просп. Нефтяников, 24/1",
+    "lat": 40.355687,
+    "lng": 49.835362,
+    "site": "https://ginza.ru/baki/restaurant/chaykirestaurant",
+    "sources": [
+      "https://ginza.ru/baki/restaurant/chaykirestaurant",
+      "https://yandex.com/maps/org/chayki/141337410831/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g293934-d13791593-Reviews-Chayki-Baku_Absheron_Region.html",
+      "https://www.onetwotrip.com/ru/blog/guides/asia/restorany-muzei-vostochnye-bazary-i-vino-gastrogid-po-baku/",
+      "https://wolt.com/az/aze/baku/restaurant/chayki-restaurant"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 10,
+    "price": 0,
+    "dish": "Бараньи рёбрышки из тандыра",
+    "reason": "Провести вечер на бульваре с видом на море и рёбрышками из тандыра.",
+    "note": "Ужин у Каспия",
+    "review": "На бакинском бульваре у Chayki есть зелёная веранда с видом на Каспий. К ужину на двоих здесь стоит взять рёбрышки барашка, которые запекают в тандыре. А для большой компании есть ещё один повод собраться за столом — садж на углях.",
+    "features": [
+      "Вид на море",
+      "Терраса",
+      "Тандыр"
+    ],
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/chayki/141337410831/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-shirvanshah",
+    "city": "baku",
+    "name": "Şirvanşah Muzey Restoran",
+    "address": "ул. Салатын Аскеровой, 86",
+    "lat": 40.379421,
+    "lng": 49.833715,
+    "site": "https://limi.travel/en/baku/shirvanshah-muzey-restoran",
+    "sources": [
+      "https://limi.travel/en/baku/shirvanshah-muzey-restoran",
+      "https://yandex.com/maps/org/shirvanshah/100006698682/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293934-d4353675-Reviews-Sirvansah_Musey_Restaurant-Baku_Absheron_Region.html",
+      "https://gun.az/company/sirvansah-musey-restaurant",
+      "https://www.onetwotrip.com/ru/blog/guides/asia/restorany-muzei-vostochnye-bazary-i-vino-gastrogid-po-baku/"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 2,
+    "price": 0,
+    "dish": "Кутаб с тыквой",
+    "reason": "Сравнить тыквенную начинку с зеленью за столом среди старинных ковров.",
+    "note": "Кутабы в ресторане-музее",
+    "review": "Пока в Şirvanşah готовят кутабы, можно рассмотреть старинные ковры и предметы быта в залах ресторана-музея. Для начала возьмите по одному кутабу с тыквой и с зеленью. Сладковатую тыкву в меню на азербайджанском легко узнать по слову boranı.",
+    "features": [
+      "Ресторан-музей",
+      "Кутабы"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/shirvanshah/100006698682/",
+    "art": 15,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-dolma",
+    "city": "baku",
+    "name": "Dolma",
+    "address": "ул. Мамеда Эмина Расулзаде, 8",
+    "lat": 40.369966,
+    "lng": 49.836929,
+    "site": "https://dolmarestaurant.az/en/",
+    "sources": [
+      "https://dolmarestaurant.az/en/",
+      "https://yandex.com/maps/org/dolma/50151471554/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g293934-d12296283-Reviews-Dolma_Restaurant-Baku_Absheron_Region.html",
+      "https://azerbaijantraveller.com/2024/01/09/traditional-restaurants-for-best-local-food-experience-in-downtown-baku/",
+      "https://www.mymenu.az/rest/detail/183/",
+      "https://www.waze.com/live-map/directions/az/baki/dolma-restaurant?to=place.ChIJiyD90LZ9MEARjLeu0ZPZDxk"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Ярпаг долмасы в виноградных листьях",
+    "reason": "Разобраться, что заказывать в ресторане с названием главного блюда.",
+    "note": "Долма у площади Фонтанов",
+    "review": "У площади Фонтанов в меню Dolma ищите слова «ярпаг долмасы». Так называют небольшие свёртки из виноградных листьев с мясной начинкой. К ним гид Azerbaijan Traveller советует довгу — кисломолочный суп с зеленью.",
+    "features": [
+      "Азербайджанская кухня",
+      "Долма"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/dolma/50151471554/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-sumakh",
+    "city": "baku",
+    "name": "Sumakh",
+    "address": "просп. Ходжалы, 20/22",
+    "lat": 40.38194,
+    "lng": 49.868347,
+    "site": "https://sumakh.az/",
+    "sources": [
+      "https://sumakh.az/",
+      "https://yandex.com/maps/org/sumakh/51150943076/",
+      "https://beat.az/en/restaurants/sumakh/",
+      "https://beat.az/menu/sumakh/assets/rus.pdf#page=1",
+      "https://wolt.com/en/aze/baku/restaurant/sumakh-baku",
+      "https://azerbaijantraveller.com/2024/01/09/traditional-restaurants-for-best-local-food-experience-in-downtown-baku/"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Гюрза с бараниной",
+    "reason": "Заказать гюрзу в двух вариантах и решить, стоит ли обжаривать пельмени.",
+    "note": "Два способа приготовить гюрзу",
+    "review": "В Sumakh с пельменями гюрза можно поставить простой опыт. Кухня предлагает отварить их или обжарить, а начинку из баранины оставляет прежней. Если пришли вдвоём, закажите оба варианта и сравните нежное тесто с румяной корочкой.",
+    "features": [
+      "Гюрза",
+      "Азербайджанская кухня"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/sumakh/51150943076/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-art-club",
+    "city": "baku",
+    "name": "Art Club",
+    "address": "ул. Асафа Зейналлы, 11",
+    "lat": 40.364353,
+    "lng": 49.833873,
+    "site": "https://artclub.az/restaurant",
+    "sources": [
+      "https://artclub.az/restaurant",
+      "https://yandex.com/maps/org/art_club/20746381622/",
+      "https://artclub.nantech.az/layihemenu.html",
+      "https://www.tripadvisor.com/Restaurant_Review-g293934-d12569972-Reviews-ART_CLUB_Restaurant-Baku_Absheron_Region.html",
+      "https://azerbaijantraveller.com/2024/01/09/traditional-restaurants-for-best-local-food-experience-in-downtown-baku/"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 4,
+    "price": 55,
+    "dish": "Яичница в слоёном тесте с авокадо и песто",
+    "reason": "Начать прогулку среди старинных домов с яичницы в слоёном тесте.",
+    "note": "Завтрак в Ичери-шехер",
+    "review": "В историческом квартале Ичери-шехер Art Club занимает комплекс зданий XVIII–XIX веков. За завтраком стоит присмотреться к яичнице в слоёном тесте. Её дополняют размятым авокадо, песто и ломтиками обжаренного помидора.",
+    "features": [
+      "Завтраки",
+      "Исторический интерьер"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/art_club/20746381622/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-qaynana",
+    "city": "baku",
+    "name": "Qaynana",
+    "address": "ул. Кичик Гала, 126",
+    "lat": 40.368638,
+    "lng": 49.835869,
+    "site": "https://www.bridgegroup.az/ru/company/1",
+    "sources": [
+      "https://www.bridgegroup.az/ru/company/1",
+      "https://yandex.com/maps/org/kaynana/210125603574/",
+      "https://above.guide/baku-f1/food-and-drink/restaurants/dining-qaynana",
+      "https://www.onetwotrip.com/ru/blog/guides/asia/restorany-muzei-vostochnye-bazary-i-vino-gastrogid-po-baku/",
+      "https://gun.az/en/company/qaynana-restaurant"
+    ],
+    "cuisine": "Азербайджанская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Яичница с помидорами на топлёном масле",
+    "reason": "Начать день с горячей лепёшки и яичницы по-бакински.",
+    "note": "Поутру в Старом городе",
+    "review": "Утром на Кичик Гала стоит зайти в Qaynana за яичницей с помидорами. Её готовят на топлёном масле, а к столу хорошо взять лепёшку из тандыра и чёрный чай. Самый вкусный кусочек хлеба — тот, которым собираешь оставшийся на дне томатный сок.",
+    "features": [
+      "Завтраки",
+      "Тандыр"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/kaynana/210125603574/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "baku-mari-vanna",
+    "city": "baku",
+    "name": "Мари Vanna",
+    "address": "ул. Зарифы Алиевой, 93",
+    "lat": 40.372814,
+    "lng": 49.849418,
+    "site": "https://ginza.ru/baki/restaurant/marivanna",
+    "sources": [
+      "https://ginza.ru/baki/restaurant/marivanna",
+      "https://yandex.com/maps/org/mari_vanna/199303692226/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293934-d8279222-Reviews-Mari_Vanna_Baku-Baku_Absheron_Region.html",
+      "https://restaurantguru.com/Mari-Vanna-Baku"
+    ],
+    "cuisine": "Русская",
+    "cat": 6,
+    "price": 0,
+    "dish": "Вареники с вишней",
+    "reason": "Попросить к чаю вареники с вишней в зале с фарфоровыми фигурками.",
+    "note": "Чай среди семейных фотографий",
+    "review": "В «Мари Vanna» на Зарифы Алиевой с полок выглядывают фарфоровые фигурки, а рядом с книгами стоят старые фотографии. Остановитесь здесь на чай с варениками с вишней. Если захочется задержаться, в десертном меню найдутся ещё медовик и наполеон.",
+    "features": [
+      "Вареники",
+      "Домашние десерты"
+    ],
+    "occasions": [
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/mari_vanna/199303692226/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-beshqozon",
+    "city": "tashkent",
+    "name": "Beshqozon",
+    "address": "ул. Ифтихор, 1",
+    "lat": 41.347665,
+    "lng": 69.285371,
+    "site": "https://beshqozon.uz/ru/branches",
+    "sources": [
+      "https://beshqozon.uz/ru/branches",
+      "https://yandex.com/maps/org/85019542342/",
+      "https://beshqozon.uz/ru/menu",
+      "https://harristravel.uz/ru/explore/restaurants/besh-qozon",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293968-d1128331-Reviews-Beshqozon_Central_Asian_Plov_Centre-Tashkent_Tashkent_Province.html"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 85000,
+    "dish": "Свадебный плов",
+    "reason": "Увидеть, как готовят плов в огромных казанах на открытом огне.",
+    "note": "Плов у телебашни",
+    "review": "У ташкентской телебашни стоит задержаться у казанов Beshqozon. На открытом огне здесь готовят сразу на множество гостей, и наблюдать за работой ошпазов интересно ещё до обеда. Для первого знакомства закажите свадебный плов, а на вторую тарелку для сравнения — чайханский.",
+    "features": [
+      "Плов",
+      "Открытая кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/85019542342/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-afsona",
+    "city": "tashkent",
+    "name": "Afsona",
+    "address": "ул. Тараса Шевченко, 30",
+    "lat": 41.299558,
+    "lng": 69.277608,
+    "site": "https://harristravel.uz/ru/explore/restaurants/afsona",
+    "sources": [
+      "https://harristravel.uz/ru/explore/restaurants/afsona",
+      "https://yandex.com/maps/org/afsona/188280923596/",
+      "https://lebazar.uz/afsona/",
+      "https://ru.restaurantguru.com/Afsona-Shevchenko-Tashkent"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 80000,
+    "dish": "Олот-самса с говядиной",
+    "reason": "Сравнить олот-самсу с говядиной и самсу с мясом и картофелем.",
+    "note": "Три вида самсы на Шевченко",
+    "review": "В Afsona на Шевченко начало обеда легко посвятить одной только самсе. Помимо мясной, здесь готовят вариант с картофелем и олот-самсу с говядиной. Возьмите разные на пробу, а к ним по тарелке горячей чучвары с маленькими пельменями.",
+    "features": [
+      "Открытая кухня",
+      "Самса"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/afsona/188280923596/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-bb-coffee-house",
+    "city": "tashkent",
+    "name": "B&B Coffee House",
+    "address": "ул. Шота Руставели, 30А",
+    "lat": 41.291592,
+    "lng": 69.260061,
+    "site": "https://bnb.uz/",
+    "sources": [
+      "https://bnb.uz/",
+      "https://yandex.com/maps/org/b_b_coffee_house/22364075916/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293968-d10077864-Reviews-B_B_Coffee_House-Tashkent_Tashkent_Province.html",
+      "https://xn--80aafbg2bzayj.xn--p1ai/tashkent/restaurant/bb_2mrzg/",
+      "https://myday.uz/eda/kofeyni-i-konditerskie/bb-coffee-house"
+    ],
+    "cuisine": "Кофейня",
+    "cat": 8,
+    "price": 0,
+    "dish": "Чизкейк с шоколадной крошкой и флэт уайт",
+    "reason": "Взять к кофе чизкейк с шоколадной крошкой.",
+    "note": "Пауза на Руставели",
+    "review": "У B&B на Шота Руставели к чашке флэт уайта хорошо подходит чизкейк с шоколадной крошкой. Если в компании есть те, кто предпочитает матчу, загляните в раздел с латте. Там есть сразу два красочных варианта — изумрудный и лазурный.",
+    "features": [
+      "Кофе",
+      "Десерты",
+      "Матча"
+    ],
+    "occasions": [
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/b_b_coffee_house/22364075916/",
+    "art": 1,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-lali",
+    "city": "tashkent",
+    "name": "Lali",
+    "address": "массив Марказ-5, 57Б",
+    "lat": 41.328006,
+    "lng": 69.278261,
+    "site": "https://www.lali.rest/lalitashkent",
+    "sources": [
+      "https://www.lali.rest/lalitashkent",
+      "https://yandex.com/maps/org/lali/42500952948/",
+      "https://www.familygarden.su/lalitashkent/",
+      "https://yandex.kz/maps/ru/org/lali/42500952948/?lang=ru"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Шашлык уч-панжа",
+    "reason": "Устроить вечер узбекской кухни с уч-панжой и алатской самсой.",
+    "note": "За шашлыком к открытой кухне",
+    "review": "В Lali удобно следить за приготовлением ужина прямо из зала — кухня открытая. Сначала попросите алатскую самсу, а главным блюдом сделайте уч-панжу. Этот шашлык готовят сразу на трёх шампурах, так что его особенно приятно разбирать за общим столом.",
+    "features": [
+      "Открытая кухня",
+      "Шашлык",
+      "Тандыр"
+    ],
+    "occasions": [
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/lali/42500952948/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-navvat",
+    "city": "tashkent",
+    "name": "Navvat",
+    "address": "ул. Сайилгох, 7, ТЦ «Пойтахт»",
+    "lat": 41.31155,
+    "lng": 69.274326,
+    "site": "https://lebazar.uz/navvat/",
+    "sources": [
+      "https://lebazar.uz/navvat/",
+      "https://yandex.com/maps/org/51776928186/",
+      "https://xn--80aafbg2bzayj.xn--p1ai/tashkent/restaurant/navvat/",
+      "https://safarline.uz/ru/food/tashkent-navvat-teahouse/"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 130000,
+    "dish": "Мастава с кукурузным патыром",
+    "reason": "Подкрепиться узбекским рисовым супом на пешеходной улице.",
+    "note": "Суп после прогулки по Бродвею",
+    "review": "На ташкентском Бродвее ищите Navvat на первом этаже «Пойтахта». Когда хочется горячего, хорошая пара здесь — густой суп мастава с рисом и кукурузный патыр. Закажите лепёшку отдельно и разломите ещё тёплой прямо за столом.",
+    "features": [
+      "Узбекская кухня",
+      "Национальные супы"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/51776928186/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-jumanji",
+    "city": "tashkent",
+    "name": "Jumanji",
+    "address": "ул. Юсуфа Хос Хожиба, 62/2",
+    "lat": 41.295512,
+    "lng": 69.255328,
+    "site": "https://jumanji.uz/",
+    "sources": [
+      "https://jumanji.uz/",
+      "https://yandex.com/maps/org/jumanji_restoran/1734820998/",
+      "https://jumanji.uz/mjasnye-bljuda",
+      "https://jumanji.uz/kontakty",
+      "https://www.tripadvisor.com/Restaurant_Review-g293968-d3372913-Reviews-Restaurant_Jumanji-Tashkent_Tashkent_Province.html"
+    ],
+    "cuisine": "Авторская",
+    "cat": 2,
+    "price": 250000,
+    "dish": "Баранина с овощами и сыром под колпаком из теста",
+    "reason": "Заказать баранину, у которой можно съесть даже крышку.",
+    "note": "Горячее под крышкой из теста",
+    "review": "У баранины в Jumanji есть несколько вариантов подачи. Самый любопытный прячется под колпаком из теста. Надломите его осторожно, дайте выйти пару и попробуйте вместе мясо, овощи и расплавленный сыр.",
+    "features": [
+      "Блюда из баранины",
+      "Необычная подача"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/jumanji_restoran/1734820998/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-testo-by-zamira",
+    "city": "tashkent",
+    "name": "Testo by Zamira & Co",
+    "address": "ул. Садыка Азимова, 54",
+    "lat": 41.306206,
+    "lng": 69.290312,
+    "site": "https://menusa.app/11ee22f581af9649a68347a634ce4008",
+    "sources": [
+      "https://menusa.app/11ee22f581af9649a68347a634ce4008",
+      "https://yandex.com/maps/org/testo/94714792942/",
+      "https://myday.uz/eda/restorani-i-kafe/testo-by-zamiraso",
+      "https://eda7.ru/tashkent/rest/testo-sadyk-azimova/menu/3017089027_syrniki-klassicheskie/",
+      "https://restaurantguru.com/Testo-by-ZamiraandCo-Tashkent-2/menu"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Сырники с маком",
+    "reason": "Выбрать между сырниками с маком и сырниками из рикотты.",
+    "note": "Четыре версии сырников",
+    "review": "В Testo на Садыка Азимова у привычных сырников есть целый ряд вариаций. Здесь делают классические, с изюмом, с маком и из рикотты без сахара. Если завтрак на двоих, интересно взять последние две порции и сравнить текстуру.",
+    "features": [
+      "Завтраки",
+      "Сырники"
+    ],
+    "occasions": [
+      1,
+      2
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/testo/94714792942/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-syrovarnya",
+    "city": "tashkent",
+    "name": "Сыроварня",
+    "address": "ул. Шахрисабз, 31Б",
+    "lat": 41.311879,
+    "lng": 69.285668,
+    "site": "https://www.syrovarnya.com/tashkent",
+    "sources": [
+      "https://www.syrovarnya.com/tashkent",
+      "https://yandex.com/maps/org/syrovarnya/32071604900/",
+      "https://familygarden.su/syrovarnyatashkent/",
+      "https://familygarden.su/syrovarnyatashkent/delivery/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g293968-d23981548-Reviews-Syrovarnya-Tashkent_Tashkent_Province.html"
+    ],
+    "cuisine": "Итальянская",
+    "cat": 6,
+    "price": 0,
+    "dish": "Пицца со страчателлой и рукколой",
+    "reason": "Попробовать местную страчателлу на горячей пицце.",
+    "note": "Пицца у собственной сыроварни",
+    "review": "На Шахрисабз при ресторане работает цех, где делают моцареллу, буррату, рикотту и другие сыры. Для первого знакомства со страчателлой выберите пиццу с рукколой. Сливочному сыру здесь очень кстати лёгкая перечная горечь зелени.",
+    "features": [
+      "Собственная сыроварня",
+      "Пицца из печи",
+      "Терраса"
+    ],
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/syrovarnya/32071604900/",
+    "art": 5,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-breadly",
+    "city": "tashkent",
+    "name": "Breadly",
+    "address": "ул. Махатмы Ганди, 14",
+    "lat": 41.313636,
+    "lng": 69.293628,
+    "site": "https://breadly.uz/ru",
+    "sources": [
+      "https://breadly.uz/ru",
+      "https://yandex.com/maps/org/breadly/101176963911/",
+      "https://breadly.uz/about",
+      "https://idem.uz/restaurants/breadly-mirzo-ulugbek-2/",
+      "https://urbanplaces.su/uz_tashkent/tashkent/card-70000001049143971-breadly"
+    ],
+    "cuisine": "Пекарня",
+    "cat": 8,
+    "price": 0,
+    "dish": "Классический французский круассан",
+    "reason": "Зайти за слоёным круассаном и чашкой кофе на Махатмы Ганди.",
+    "note": "Утро с круассаном",
+    "review": "В пекарне Breadly на улице Махатмы Ганди начните с классического французского круассана. Разломите его пополам, чтобы почувствовать разницу между хрупкими верхними слоями и мягкой серединой. К такому завтраку хватит чашки кофе.",
+    "features": [
+      "Пекарня",
+      "Кофе",
+      "Завтраки"
+    ],
+    "occasions": [
+      1,
+      2
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/breadly/101176963911/",
+    "art": 0,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-caravan",
+    "city": "tashkent",
+    "name": "Караван",
+    "address": "ул. Махмуда Тараби, 22",
+    "lat": 41.285158,
+    "lng": 69.257761,
+    "site": "https://caravan.uz/",
+    "sources": [
+      "https://caravan.uz/",
+      "https://yandex.com/maps/org/karavan/163533281445/",
+      "https://safarline.uz/ru/food/tashkent-caravan-restaurant/",
+      "https://ru.restaurantguru.com/Caravan-Tashkent"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 150000,
+    "dish": "Лагман с лапшой ручной вытяжки",
+    "reason": "Сходить на густой лагман с лапшой, которую вытягивают на кухне вручную.",
+    "note": "Как тянут лапшу для лагмана",
+    "review": "В «Караване» на Махмуда Тараби к лагману относятся обстоятельно и тянут лапшу вручную. Чтобы оценить её упругость, попробуйте первую прядь отдельно от мяса и овощей. Если обедаете вдвоём, можно взять ещё и шурпу и сравнить два насыщенных бульона.",
+    "features": [
+      "Лапша ручной работы",
+      "Узбекская кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/karavan/163533281445/",
+    "art": 3,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-socials",
+    "city": "tashkent",
+    "name": "Socials",
+    "address": "ул. Тараса Шевченко, 38",
+    "lat": 41.297152,
+    "lng": 69.280439,
+    "site": "https://socialsuzb.uz/ru/branches",
+    "sources": [
+      "https://socialsuzb.uz/ru/branches",
+      "https://yandex.com/maps/org/socials/48515577075/",
+      "https://socialsuzb.uz/ru/menu/product/turetskii-zavtrak",
+      "https://ru.restaurantguru.com/Socials-Cafe-Shevchenko-Tashkent",
+      "https://alluzbekistan.com/en/restoranlar/socials-toshkent"
+    ],
+    "cuisine": "Турецкая и европейская",
+    "cat": 4,
+    "price": 225000,
+    "dish": "Турецкий завтрак с сырами, маслинами и яйцами",
+    "reason": "Собрать завтрак из разных сыров, маслин, овощей и лепёшек.",
+    "note": "Утро по-турецки",
+    "review": "У Socials на Шевченко завтрак по-турецки складывается из множества небольших сочетаний. Положите на кусочек лепёшки сыр и маслину, затем добавьте к яйцу свежие овощи. И оставьте немного хлеба, чтобы закончить завтрак с мёдом.",
+    "features": [
+      "Завтраки",
+      "Кафе"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/socials/48515577075/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-chaykof",
+    "city": "tashkent",
+    "name": "ЧайКоф",
+    "address": "ул. Шота Руставели, 22",
+    "lat": 41.292951,
+    "lng": 69.262697,
+    "site": "https://ru.restaurantguru.com/Chaykof-Shota-Rustaveli-st-Tashkent",
+    "sources": [
+      "https://ru.restaurantguru.com/Chaykof-Shota-Rustaveli-st-Tashkent",
+      "https://yandex.com/maps/org/chaykof/123637394414/",
+      "https://www.dostavka-eda.com/tashkent/place/chajkof_hldw9/menu/3015222711_-avtrak-1/",
+      "https://restorica.uz/chaykofny/index.html"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Драники с яйцами пашот и говяжьим беконом",
+    "reason": "Разрезать яйцо пашот прямо над картофельным драником.",
+    "note": "Драники с голландским соусом",
+    "review": "На Шота Руставели у «ЧайКоф» есть сытный завтрак с драниками. Сверху — яйца пашот, говяжий бекон и голландский соус. Начните с середины, чтобы жидкий желток смешался с соусом, пока края драника ещё хрустят.",
+    "features": [
+      "Завтраки",
+      "Кофейня"
+    ],
+    "occasions": [
+      1,
+      2
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/chaykof/123637394414/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tashkent-assorti",
+    "city": "tashkent",
+    "name": "Assorti",
+    "address": "ул. Узбекистон Овози, 2",
+    "lat": 41.311384,
+    "lng": 69.286144,
+    "site": "https://ru.restaurantguru.com/Assorti-restaurant-and-sushi-bar-Tashkent",
+    "sources": [
+      "https://ru.restaurantguru.com/Assorti-restaurant-and-sushi-bar-Tashkent",
+      "https://yandex.com/maps/org/assorti/88862986165/",
+      "https://t.me/s/assortirestaurant/42",
+      "https://t.me/s/assortirestaurant?before=40",
+      "https://resto.uz/catalog-zavedeniy/tashkent/assorti-1947/"
+    ],
+    "cuisine": "Японская и европейская",
+    "cat": 6,
+    "price": 325000,
+    "dish": "Ролл с лососем, авокадо и сливочным сыром в кунжуте",
+    "reason": "Заглянуть в суши-бар на Узбекистон Овози ради роллов с лососем.",
+    "note": "Кунжут к лососю",
+    "review": "В Assorti на Узбекистон Овози можно начать с сочетания лосося, авокадо и сливочного сыра. Вокруг у этого ролла слой кунжута. Благодаря ему особенно заметна разница между мягкой начинкой и хрустящими зёрнами.",
+    "features": [
+      "Суши-бар",
+      "Роллы"
+    ],
+    "occasions": [
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/assorti/88862986165/",
+    "art": 17,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-qazaq-gourmet",
+    "city": "astana",
+    "name": "Qazaq Gourmet",
+    "address": "просп. Мангилик Ел, 29",
+    "lat": 51.108172,
+    "lng": 71.430064,
+    "site": "https://qazaqgourmet.kz/",
+    "sources": [
+      "https://qazaqgourmet.kz/",
+      "https://yandex.ru/maps/org/qazaq_gourmet/131604922606/",
+      "https://qazaqgourmet.kz/menu",
+      "https://visitastana.kz/ru/about-city/where-to-eat/restoran-kazakhskoy-kukhni-qazaq-gourmet2/",
+      "https://skidka-bar.kz/restaurants/place/2gis%3A70000001025895405",
+      "https://www.tripadvisor.com/Restaurant_Review-g293944-d12241864-Reviews-Qazaq_Gourmet_Restaurant-Astana_Akmola_Province.html"
+    ],
+    "cuisine": "Авторская казахская",
+    "cat": 1,
+    "price": 20000,
+    "dish": "Манты из форели с томатной пеной",
+    "reason": "Сравнить рыбные манты с классическими мясными.",
+    "note": "Форель в тонком тесте",
+    "review": "Ради одного раздела меню Qazaq Gourmet стоит позвать за стол ещё пару человек. Здесь лепят манты с бараниной, кониной и даже форелью. К рыбной начинке повар добавляет воздушную пену из томатов. Берите по очереди разные манты и надкусывайте их над ложкой, чтобы сберечь сок.",
+    "features": [
+      "Манты",
+      "Авторская кухня"
+    ],
+    "occasions": [
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/qazaq_gourmet/131604922606/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-sandyq",
+    "city": "astana",
+    "name": "Sandyq",
+    "address": "ул. Сарайшык, 34/3",
+    "lat": 51.132578,
+    "lng": 71.433527,
+    "site": "https://sandyqastana.taptable.kz/",
+    "sources": [
+      "https://sandyqastana.taptable.kz/",
+      "https://yandex.ru/maps/org/sandyq/109766571260/",
+      "https://astaw.kz/astana/sandyq",
+      "https://new.redtable.kz/place/sandyq",
+      "https://www.visitastana.kz/public/file/gastro-guide.pdf#page=26",
+      "https://www.tripadvisor.com/Restaurant_Review-g293944-d27946654-Reviews-Sandyq-Astana_Akmola_Province.html"
+    ],
+    "cuisine": "Казахская",
+    "cat": 7,
+    "price": 18000,
+    "dish": "Борша ет на камнях",
+    "reason": "Рассмотреть старинную утварь и заказать мясо на камнях.",
+    "note": "Ужин в ресторане-музее",
+    "review": "Пока в Sandyq готовят ужин, пройдитесь по залам. Среди ковров и старинной посуды легко задержаться до самой подачи горячего. Для компании закажите борша ет на камнях и корзину баурсаков. К сытному мясу хорошо подойдёт прохладный кумыс.",
+    "features": [
+      "Национальная кухня",
+      "Ресторан-музей"
+    ],
+    "occasions": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sandyq/109766571260/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-arnau",
+    "city": "astana",
+    "name": "Арнау",
+    "address": "просп. Туран, 30, 2-й этаж",
+    "lat": 51.128465,
+    "lng": 71.406086,
+    "site": "https://www.visitastana.kz/ru/about-city/where-to-eat/restoran-arnau/",
+    "sources": [
+      "https://www.visitastana.kz/ru/about-city/where-to-eat/restoran-arnau/",
+      "https://yandex.ru/maps/org/arnau/1193311542/",
+      "https://satgroup.kz/",
+      "https://new.redtable.kz/place/arnau",
+      "https://skidka-bar.kz/restaurants/place/2gis%3A70000001018336720",
+      "https://www.tripadvisor.ru/Restaurant_Review-g293944-d8333136-Reviews-Arnau-Astana_Akmola_Province.html"
+    ],
+    "cuisine": "Казахская",
+    "cat": 7,
+    "price": 15000,
+    "dish": "Бесбармак и шубат",
+    "reason": "Собраться за большим столом и попробовать два степных напитка.",
+    "note": "Кумыс или шубат",
+    "review": "В «Арнау» удобно знакомить гостей города с казахской кухней за семейным обедом. Начните с порции бесбармака на общий стол, а к ней закажите кумыс и шубат. Попробуйте их по очереди. Так особенно заметно, насколько густым бывает шубат из верблюжьего молока.",
+    "features": [
+      "Бесбармак",
+      "Семейный обед"
+    ],
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/arnau/1193311542/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-tary-syganak",
+    "city": "astana",
+    "name": "Tary",
+    "address": "ул. Сыганак, 17Ф",
+    "lat": 51.131631,
+    "lng": 71.390846,
+    "site": "https://qrder.kz/tary-astana",
+    "sources": [
+      "https://qrder.kz/tary-astana",
+      "https://yandex.ru/maps/org/tary/116009436562/",
+      "https://wolt.com/ru/kaz/nur-sultan/restaurant/tary-syganak",
+      "https://astanews.kz/mesta/kofejnya-tary-ulicza-syganak-astana/",
+      "https://visitastana.kz/public/file/gastro-guide.pdf#page=88",
+      "https://skidka-bar.kz/restaurants/place/2gis%3A70000001066465693",
+      "https://www.tripadvisor.com/Restaurant_Review-g293944-d34280318-Reviews-Tary_Syganaq-Astana_Akmola_Province.html"
+    ],
+    "cuisine": "Казахская кофейня",
+    "cat": 4,
+    "price": 4500,
+    "dish": "Чай с тары и баурсаки",
+    "reason": "Попробовать пшено в чашке чая и за завтраком.",
+    "note": "Зёрна на дне чашки",
+    "review": "Утром на Сыганаке закажите молочный чай с тары. На дне останутся зёрна пшена, их можно доесть ложкой. В пару к чаю возьмите горячие баурсаки, а если хочется завтрака посытнее, попробуйте кашу «Тары» с топлёным маслом и малиновым джемом.",
+    "features": [
+      "Завтраки",
+      "Казахский чай",
+      "Баурсаки"
+    ],
+    "occasions": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tary/116009436562/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-selfie",
+    "city": "astana",
+    "name": "Selfie Astana",
+    "address": "ул. Достык, 16, отель The Ritz-Carlton, 18-й этаж",
+    "lat": 51.124389,
+    "lng": 71.431616,
+    "site": "https://visitastana.kz/ru/about-city/where-to-eat/restoran-selfie/",
+    "sources": [
+      "https://visitastana.kz/ru/about-city/where-to-eat/restoran-selfie/",
+      "https://yandex.ru/maps/org/selfie/69778281055/",
+      "https://goodproject.kz/projects/selfie-astana/",
+      "https://wheretoeat.ru/winners_2026/selfie/",
+      "https://skidka-bar.kz/restaurants/place/2gis%3A70000001028338057",
+      "https://restaurantguru.com/Selfie-Astana/menu",
+      "https://www.tripadvisor.ru/Restaurant_Review-g293944-d12614189-Reviews-Selfie_Restaurant_Bar-Astana_Akmola_Province.html"
+    ],
+    "cuisine": "Авторская",
+    "cat": 10,
+    "price": 30000,
+    "dish": "Кукурузные баурсаки с гуакамоле",
+    "reason": "Увидеть Байтерек из окон ресторана на восемнадцатом этаже.",
+    "note": "Баурсаки над городом",
+    "review": "Стол у окна в Selfie стоит бронировать к закату, чтобы застать Байтерек и при дневном свете, и в подсветке. Начните ужин с запечённых баурсаков из теста с кукурузной мукой. Разломите один пополам и намажьте тёплый мякиш гуакамоле. На горячее присмотритесь к рибаю из конины.",
+    "features": [
+      "Панорамный вид",
+      "Авторская кухня"
+    ],
+    "occasions": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/selfie/69778281055/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "astana-line-brew-kenesary",
+    "city": "astana",
+    "name": "Line Brew",
+    "address": "ул. Кенесары, 20",
+    "lat": 51.163742,
+    "lng": 71.415957,
+    "site": "https://line-group.kz/line_brew",
+    "sources": [
+      "https://line-group.kz/line_brew",
+      "https://yandex.ru/maps/org/line_brew/1028350104/",
+      "https://www.visitastana.kz/ru/about-city/where-to-eat/line-brew6199/",
+      "https://skidka-bar.kz/restaurants/place/2gis%3A70000001018069671",
+      "https://ru.restaurantguru.com/Line-Brew-Astana-Astana"
+    ],
+    "cuisine": "Стейк-хаус",
+    "cat": 6,
+    "price": 20000,
+    "dish": "Стейк тибон",
+    "reason": "Понаблюдать за поварами у открытого огня и сравнить два отруба.",
+    "note": "Два отруба на одной кости",
+    "review": "В Line Brew на Кенесары попросите место поближе к открытому грилю. Пока повара работают с огнём, выберите прожарку для тибона. По одну сторону Т-образной кости будет нежная вырезка, по другую — более плотный стриплойн. Попробуйте по ломтику с каждого края, пока мясо горячее.",
+    "features": [
+      "Стейки",
+      "Открытый гриль"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/line_brew/1028350104/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "bishkek-frunze",
+    "city": "bishkek",
+    "name": "Фрунзе",
+    "address": "ул. Токтоболота Абдымомунова, 220А",
+    "lat": 42.879023,
+    "lng": 74.606978,
+    "site": "https://tourism.meria.kg/cafe/3",
+    "sources": [
+      "https://tourism.meria.kg/cafe/3",
+      "https://yandex.ru/maps/org/frunze/20083855308/",
+      "https://frunzerest.kg/contacts/",
+      "https://frunzerest.kg/",
+      "https://ru.restaurantguru.com/Frunze-restaurant-Bishkek",
+      "https://ru.trip.com/restaurant/kyrgyzstan/bishkek/detail/restaurant-frunze-34828855/"
+    ],
+    "cuisine": "Кыргызская и европейская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Бешбармак",
+    "reason": "Завершить прогулку по центру Бишкека ужином в «Библиотеке».",
+    "note": "За столиком в «Библиотеке»",
+    "review": "В нескольких кварталах от исторического музея у «Фрунзе» есть два зала с говорящими названиями, «Галерея» и «Библиотека». При бронировании можно попросить столик в одном из них. Оставьте место для бешбармака, в котором мелко нарезанное мясо перемешивают с лапшой. Если после горячего захочется чего-нибудь прохладного, спросите про лимонный сорбет.",
+    "features": [
+      "Центр города",
+      "Праздничный ужин"
+    ],
+    "occasions": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/frunze/20083855308/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "bishkek-faiza-mederova",
+    "city": "bishkek",
+    "name": "Фаиза",
+    "address": "ул. Медерова, 159",
+    "lat": 42.852532,
+    "lng": 74.607921,
+    "site": "https://faiza.kg/",
+    "sources": [
+      "https://faiza.kg/",
+      "https://yandex.ru/maps/org/faiza/32431402561/",
+      "https://faiza.kg/contacts/",
+      "https://yandex.ru/maps/org/faiza/32431402561/menu/",
+      "https://bishkek.ayle.ru/v-bishkeke/979188-faiza/"
+    ],
+    "cuisine": "Центральноазиатская",
+    "cat": 5,
+    "price": 0,
+    "dish": "Гюро-лагман с телятиной",
+    "reason": "Зайти за большой порцией лапши с телятиной и овощами.",
+    "note": "Лагман на Медерова",
+    "review": "У дверей «Фаизы» на Медерова в обед иногда выстраивается очередь. Внутри ищите в меню гюро-лагман с телятиной. К упругой лапше здесь добавляют крупные кусочки мяса и сладкого перца. В меню есть и овощной вариант.",
+    "features": [
+      "Лагман",
+      "Сытный обед"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/faiza/32431402561/",
+    "art": 3,
+    "uncertain": ""
+  },
+  {
+    "id": "bishkek-sierra-manas",
+    "city": "bishkek",
+    "name": "Sierra",
+    "address": "просп. Чынгыза Айтматова, 188",
+    "lat": 42.874609,
+    "lng": 74.588546,
+    "site": "https://taplink.cc/sierra.kg",
+    "sources": [
+      "https://taplink.cc/sierra.kg",
+      "https://yandex.ru/maps/org/sierra/129756810225/",
+      "https://ru.restaurantguru.com/SIERRA-Coffee-Manas-Ave-Bishkek",
+      "https://sxodim.com/bishkek/place/kofeynya-sierra",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293948-d3175136-Reviews-SIERRA_Coffee_Manas_Ave-Bishkek.html",
+      "https://ru.restaurantguru.com/SIERRA-Coffee-Manas-Ave-Bishkek/menu"
+    ],
+    "cuisine": "Европейская кофейня",
+    "cat": 4,
+    "price": 800,
+    "dish": "Вафли с кленовым сиропом",
+    "reason": "Позавтракать вафлями и выпить кофе до начала рабочего дня.",
+    "note": "Утро с кленовым сиропом",
+    "review": "Кофейню Sierra на проспекте Айтматова в старых путеводителях ищите под названием Manas. Здесь рано открывают двери, так что можно успеть позавтракать до экскурсии. Возьмите к кофе вафли и добавляйте кленовый сироп понемногу, чтобы края оставались хрустящими.",
+    "features": [
+      "Ранний завтрак",
+      "Кофе",
+      "Вафли"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sierra/129756810225/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "bishkek-torro-grill",
+    "city": "bishkek",
+    "name": "Torro Grill & Bar",
+    "address": "ул. Дюйшёнкула Шопокова, 93",
+    "lat": 42.878674,
+    "lng": 74.614941,
+    "site": "https://sxodim.com/bishkek/place/kafe-torro-grill-bar",
+    "sources": [
+      "https://sxodim.com/bishkek/place/kafe-torro-grill-bar",
+      "https://yandex.ru/maps/org/torro_grill_bar/57962825676/",
+      "https://skip.menu/at/5228-torro-grill-bar",
+      "https://bishkek.events/venue/torro-grill-bar/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293948-d12658952-Reviews-Torro_Grill_Bar-Bishkek.html",
+      "https://ru.restaurantguru.com/Torro-Grill-and-Bar-Bishkek",
+      "https://www.instagram.com/torrogrillbar/"
+    ],
+    "cuisine": "Стейк-хаус",
+    "cat": 6,
+    "price": 0,
+    "dish": "Рибай и рёбрышки барбекю",
+    "reason": "Разделить с друзьями два блюда с огня после прогулки у площади Победы.",
+    "note": "Рибай возле площади Победы",
+    "review": "После прогулки по площади Победы сверните на улицу Шопокова. В Torro закажите рибай с любимой прожаркой и попросите принести соусы отдельно. Если пришли компанией, добавьте к заказу рёбрышки барбекю и разделите оба блюда на всех.",
+    "features": [
+      "Стейки",
+      "Гриль",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/torro_grill_bar/57962825676/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "bishkek-bublik-kievskaya",
+    "city": "bishkek",
+    "name": "Бублик",
+    "address": "Киевская ул., 114/2В",
+    "lat": 42.87354,
+    "lng": 74.595984,
+    "site": "https://mybooblik.kg/",
+    "sources": [
+      "https://mybooblik.kg/",
+      "https://yandex.ru/maps/org/bublik/238015951892/",
+      "https://bishkek.ayle.ru/v-bishkeke/979354-bublik/"
+    ],
+    "cuisine": "Европейская кофейня",
+    "cat": 8,
+    "price": 0,
+    "dish": "Сырники и кофе",
+    "reason": "Устроить поздний завтрак на Киевской.",
+    "note": "Сырники на веранде",
+    "review": "В «Бублик» на Киевской удобно заглянуть после утренней прогулки. Летом разыщите свободный столик на веранде и возьмите к кофе сырники. Для тех, кто предпочитает начать день с основательной тарелки, есть английский завтрак.",
+    "features": [
+      "Кофе",
+      "Завтраки",
+      "Летняя веранда"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bublik/238015951892/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "tyumen-chum",
+    "city": "tyumen",
+    "name": "Чум",
+    "address": "ул. Малыгина, 59",
+    "cat": 7,
+    "cuisine": "Северная",
+    "price": 3350,
+    "lat": 57.140873,
+    "lng": 65.554444,
+    "dish": "Строганина из муксуна и солёные грузди",
+    "reason": "Начать знакомство с Севером среди музейных экспонатов",
+    "note": "Муксун тонкой стружкой",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Ресторан-музей",
+      "Северная рыба",
+      "Дичь"
+    ],
+    "review": "Снегоступы и берестяная посуда в «Чуме» сразу задают тему обеда. Начните со строганины из муксуна, которую снимают с замороженной рыбы тонкой стружкой. К ней можно взять ещё одну северную закуску — грузди сухого посола.",
+    "site": "https://chum-rest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/chum/136469200341/",
+      "https://chum-rest.ru/",
+      "https://maxim-rest.ru/establishments/restoran-muzey-chum/",
+      "https://ural.wheretoeat.ru/publications/news/wheretoeat-ural-2026-itogi/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/chum/136469200341/"
+  },
+  {
+    "id": "tyumen-maksimych",
+    "city": "tyumen",
+    "name": "Максимыч",
+    "address": "ул. 50 лет Октября, 52",
+    "cat": 2,
+    "cuisine": "Русская",
+    "price": 2500,
+    "lat": 57.143612,
+    "lng": 65.584257,
+    "dish": "Щука по-мещански и борщ «Слободской»",
+    "reason": "Собраться за русским обедом с домашним квасом",
+    "note": "Щука по-мещански",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Пельмени ручной лепки",
+      "Свой квас",
+      "Русская кухня"
+    ],
+    "review": "В «Максимыче» легко составить обед из блюд с говорящими названиями. Первым закажите «Слободской» борщ, вторым — щуку по-мещански. Запить такой обед здесь предлагают квасом собственного приготовления.",
+    "site": "https://maxim-rest.ru/establishments/russkiy-restoran-maksimych/",
+    "sources": [
+      "https://yandex.ru/maps/org/maksimych/1379832017/",
+      "https://maxim-rest.ru/establishments/russkiy-restoran-maksimych/",
+      "https://vk.ru/maximich_tmn",
+      "https://maksimytch.smartomato.ru/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/maksimych/1379832017/"
+  },
+  {
+    "id": "tyumen-sibir-sibir",
+    "city": "tyumen",
+    "name": "СибирьСибирь",
+    "address": "Первомайская ул., 1А",
+    "cat": 7,
+    "cuisine": "Сибирская",
+    "price": 2750,
+    "lat": 57.157431,
+    "lng": 65.542113,
+    "dish": "«Рыбник» с муксуном из русской печи",
+    "reason": "Поделить рыбный пирог у дровяной печи",
+    "note": "Муксун под корочкой",
+    "occasions": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Дровяная печь",
+      "Открытая кухня",
+      "Детская комната"
+    ],
+    "review": "Чтобы увидеть, как в «СибирьСибирь» пекут пироги, присмотрите стол поближе к дровяной печи в центре зала. На компанию берите «Рыбник» с муксуном. Пока ждёте, можно понаблюдать, как на открытой кухне лепят пельмени.",
+    "site": "https://tyumen.sibirsibir.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/sibirsibir/69086404426/",
+      "https://tyumen.sibirsibir.ru/",
+      "https://tyumen.sibirsibir.ru/onlinemenu"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sibirsibir/69086404426/"
+  },
+  {
+    "id": "tyumen-garden-respubliki",
+    "city": "tyumen",
+    "name": "Garden Coffee на Республики",
+    "address": "ул. Республики, 42",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 375,
+    "lat": 57.155142,
+    "lng": 65.535966,
+    "dish": "Хумус с питой",
+    "reason": "Устроить лёгкий завтрак на улице Республики",
+    "note": "Пита к утреннему кофе",
+    "occasions": [
+      1,
+      3,
+      8
+    ],
+    "features": [
+      "Кофе",
+      "Завтраки",
+      "Растительные блюда"
+    ],
+    "review": "У Garden несколько кофеен в Тюмени. В доме 42 на Республики к утреннему кофе можно выбрать омлет, кашу или хумус с питой. Последний особенно удобен на двоих, пока обсуждаете планы на день.",
+    "site": "https://gardencoffee.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/garden_coffee/114925674422/",
+      "https://gardencoffee.ru/",
+      "https://visittyumen.ru/what-to-do/gastronomicheskiy-turizm/kofeyni/idealnoe-utro-gde-v-tyumeni-vkusno-pozavtrakat/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/garden_coffee/114925674422/"
+  },
+  {
+    "id": "tyumen-gruzinka-nani",
+    "city": "tyumen",
+    "name": "Грузинка Нани",
+    "address": "ул. Володарского, 20",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 1050,
+    "lat": 57.157041,
+    "lng": 65.536046,
+    "dish": "Хинкали ручной лепки и хачапури по-аджарски",
+    "reason": "Собраться за хинкали на Володарского",
+    "note": "Хинкали и горячее тесто",
+    "occasions": [
+      3,
+      4
+    ],
+    "features": [
+      "Хинкали",
+      "Хачапури",
+      "Мангал"
+    ],
+    "review": "Для общего стола у Нани начните с аджарского хачапури. Пока делите горячие бортики и сырную начинку, выберите хинкали, которые здесь лепят вручную. Тем, кто пришёл за шашлыком, стоит знать, что мясо перед отправкой на угли маринуют целые сутки.",
+    "site": "https://rest-nani.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/gruzinka_nani/94662551151/",
+      "https://rest-nani.ru/",
+      "https://gruzinka.rest.market/",
+      "https://vk.ru/gruzinka_nani"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/gruzinka_nani/94662551151/"
+  },
+  {
+    "id": "tyumen-rzhavyy-ded",
+    "city": "tyumen",
+    "name": "Ржавый дед",
+    "address": "ул. Хохрякова, 47",
+    "cat": 2,
+    "cuisine": "Барная кухня",
+    "price": 1500,
+    "lat": 57.155642,
+    "lng": 65.542102,
+    "dish": "Сибирский бургер",
+    "reason": "Рассмотреть за ужином интерьер в стиле стимпанк",
+    "note": "Бургер в стиле стимпанк",
+    "occasions": [
+      3,
+      5
+    ],
+    "features": [
+      "Стимпанк",
+      "Тёплая веранда",
+      "Бургеры"
+    ],
+    "review": "В «Ржавом деде» время до заказа можно потратить на разглядывание стен и подоконников. И зал, и тёплая веранда выдержаны в стиле стимпанк. На Хохрякова закажите сибирский бургер или разделите с друзьями пиццу.",
+    "site": "https://rustyded.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/rzhavy_ded/19171203497/",
+      "https://rustyded.ru/",
+      "https://visittyumen.ru/places/bar-rzhavyy-ded/",
+      "https://eda-dostavka.com/tumen/restorany/rustyded/"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/rzhavy_ded/19171203497/"
+  },
+  {
+    "id": "tyumen-cremant",
+    "city": "tyumen",
+    "name": "Cremant",
+    "address": "ул. Николая Машарова, 2/1",
+    "cat": 3,
+    "cuisine": "Французская",
+    "price": 2150,
+    "lat": 57.148022,
+    "lng": 65.553011,
+    "dish": "Говядина по-бургундски, томлённая в вине",
+    "reason": "Запланировать французский обед в будний день",
+    "note": "Бургундия к обеду",
+    "occasions": [
+      1,
+      2,
+      6
+    ],
+    "features": [
+      "Поздние завтраки",
+      "Обеды по будням",
+      "Французская кухня"
+    ],
+    "review": "В Cremant выбор зависит от часа визита. На поздний завтрак здесь готовят крок-мадам и французский омлет. А за говядиной по-бургундски, которую томят в вине, стоит прийти на обед в будний день.",
+    "site": "https://shefroteam.ru/cremant",
+    "sources": [
+      "https://yandex.ru/maps/org/cremant/70423789984/",
+      "https://shefroteam.ru/cremant",
+      "https://palmafest.ru/cremant/",
+      "https://ural.wheretoeat.ru/publications/news/wheretoeat-ural-2026-itogi/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/cremant/70423789984/"
+  },
+  {
+    "id": "tyumen-principle",
+    "city": "tyumen",
+    "name": "Принцип",
+    "address": "ул. Сакко, 24",
+    "cat": 3,
+    "cuisine": "Авторская",
+    "price": 1350,
+    "lat": 57.157419,
+    "lng": 65.546047,
+    "dish": "Судак с соусом из оливок и томатов",
+    "reason": "Устроить ужин на летней террасе",
+    "note": "Судак с южным акцентом",
+    "occasions": [
+      1,
+      2,
+      6
+    ],
+    "features": [
+      "Летняя терраса",
+      "Завтраки",
+      "Рыба"
+    ],
+    "review": "На улице Сакко стоит зайти в «Принцип» ради летней террасы. К столу на двоих здесь можно заказать две разные рыбы. Судака сопровождает соус с томатами и оливками, а лосося — шпинат и пикантный юдзу.",
+    "site": "https://v-principle.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/printsip/214607723841/",
+      "https://v-principle.ru/",
+      "https://visittyumen.ru/places/restoran-principle/",
+      "https://www.rbc.ru/wine/news/6abb906fac9237d51e7f25ef"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/printsip/214607723841/"
+  },
+  {
+    "id": "tyumen-poseydon",
+    "city": "tyumen",
+    "name": "Посейдон",
+    "address": "ул. Ленина, 2А",
+    "cat": 1,
+    "cuisine": "Рыба и морепродукты",
+    "price": 4500,
+    "lat": 57.16246,
+    "lng": 65.519998,
+    "dish": "Осьминог по-галисийски",
+    "reason": "Сравнить морские деликатесы и северную рыбу",
+    "note": "Море на улице Ленина",
+    "occasions": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "features": [
+      "Устрицы",
+      "Винная карта",
+      "Морепродукты"
+    ],
+    "review": "В рыбном ресторане на Ленина начать ужин можно с устриц. А если за столом двое, попросите принести осьминога по-галисийски и северную закуску из муксуна. За один ужин получится познакомиться с двумя далёкими друг от друга кухнями.",
+    "site": "https://maxim-rest.ru/establishments/rybnyy-restoran-poseydon/",
+    "sources": [
+      "https://yandex.ru/maps/org/poseydon/7840625928/",
+      "https://maxim-rest.ru/establishments/rybnyy-restoran-poseydon/",
+      "https://visittyumen.ru/places/restoran-poseydon/",
+      "https://www.rbc.ru/wine/news/6abb906fac9237d51e7f25ef",
+      "https://vk.ru/poseydon_tmn"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/poseydon/7840625928/"
+  },
+  {
+    "id": "tyumen-kofe-bryut-lenina",
+    "city": "tyumen",
+    "name": "Кофе Брют на Ленина",
+    "address": "ул. Ленина, 57А",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 650,
+    "lat": 57.153997,
+    "lng": 65.535134,
+    "dish": "Баварский завтрак с колбасками, картофелем и глазуньей",
+    "reason": "Успеть к завтраку в любое время дня",
+    "note": "Глазунья к позднему подъёму",
+    "occasions": [
+      1,
+      3
+    ],
+    "features": [
+      "Завтраки весь день",
+      "Кофе без кофеина"
+    ],
+    "review": "У «Кофе Брют» завтрак можно растянуть до вечера. Если впереди долгая прогулка, берите баварский вариант с глазуньей, колбасками и картофелем. Кофе к нему можно попросить и без кофеина.",
+    "site": "https://t.me/KofeBrut",
+    "sources": [
+      "https://yandex.ru/maps/org/kofe_bryut/9583110841/",
+      "https://t.me/KofeBrut",
+      "https://visittyumen.ru/places/gorodskaya-kofeynya-kofe-bryut/",
+      "https://visittyumen.ru/what-to-do/gastronomicheskiy-turizm/kofeyni/idealnoe-utro-gde-v-tyumeni-vkusno-pozavtrakat/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_bryut/9583110841/"
+  },
+  {
+    "id": "tyumen-fresca",
+    "city": "tyumen",
+    "name": "Fresca",
+    "address": "ул. Республики, 42",
+    "cat": 6,
+    "cuisine": "Мексиканская",
+    "price": 1200,
+    "lat": 57.155444,
+    "lng": 65.535161,
+    "dish": "Тако с говядиной и сальсой пико-де-гайо",
+    "reason": "Начать вечер с мексиканских тако и закончить чуррос",
+    "note": "Мексика на Республики",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Тако",
+      "Мексиканская кухня",
+      "Коктейли"
+    ],
+    "review": "За остроту в тако с говядиной отвечает свежая сальса из помидоров, белого лука и чили. Для контраста в конце ужина закажите чуррос с шариком мороженого. В 2026 году Fresca получила звание бара года на премии WHERETOEAT Урал.",
+    "site": "https://t.me/frescamiamor",
+    "sources": [
+      "https://yandex.ru/maps/org/freska/198037651696/",
+      "https://t.me/frescamiamor",
+      "https://visittyumen.ru/places/meksikanskiy-bar-fresca-/",
+      "https://ural.wheretoeat.ru/publications/news/wheretoeat-ural-2026-itogi/",
+      "https://www.rbc.ru/wine/news/6abb906fac9237d51e7f25ef"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/freska/198037651696/"
+  },
+  {
+    "id": "tyumen-optimist-respubliki",
+    "city": "tyumen",
+    "name": "Optimist Coffee на Республики",
+    "address": "ул. Республики, 58",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 700,
+    "lat": 57.151382,
+    "lng": 65.543313,
+    "dish": "Сырники и круассан к кофе",
+    "reason": "Взять завтрак на двоих в кофейне",
+    "note": "Сырники для оптимистов",
+    "occasions": [
+      1,
+      3
+    ],
+    "features": [
+      "Кофе",
+      "Завтраки",
+      "Выпечка"
+    ],
+    "review": "Если один любит сладкое, а второй предпочитает завтрак из яиц, у Optimist Coffee на Республики найдётся вариант для обоих. На двоих возьмите шакшуку и сырники. К следующей чашке кофе подойдёт круассан.",
+    "site": "https://t.me/optimistlookssexy",
+    "sources": [
+      "https://yandex.ru/maps/org/optimist_coffee/130207180834/",
+      "https://t.me/optimistlookssexy",
+      "https://visittyumen.ru/what-to-do/gastronomicheskiy-turizm/kofeyni/idealnoe-utro-gde-v-tyumeni-vkusno-pozavtrakat/",
+      "https://visittyumen.ru/what-to-do/gastronomicheskiy-turizm/kofeyni/lyubite-khoroshiy-kofe-peyte-ego-zdes-top-podborka-luchshikh-kofeen-v-tsentre-tyumeni/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/optimist_coffee/130207180834/"
+  },
+  {
+    "id": "saratov-tary-bary",
+    "city": "saratov",
+    "name": "Тары-Бары",
+    "address": "ул. Чапаева, 64",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 1450,
+    "lat": 51.533145,
+    "lng": 46.021524,
+    "dish": "Гороховый крем-суп в саратовском калаче",
+    "reason": "Попробовать местный калач вместо суповой тарелки",
+    "note": "Съедобная тарелка",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Саратовский калач",
+      "Русская кухня"
+    ],
+    "review": "Гороховый суп в «Тары-Барах» стоит заказать хотя бы ради посуды. В пышный хлеб с хрустящей коркой наливают густой гороховый суп с корейкой, рёбрышками и беконом. Отламывайте мякиш с краёв, пока он ещё держит форму.",
+    "site": "https://tary-bary.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/tary_bary/109299406859/",
+      "https://tary-bary.ru/",
+      "https://t.me/tarybarysaratov",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tary_bary/109299406859/"
+  },
+  {
+    "id": "saratov-brudershaft",
+    "city": "saratov",
+    "name": "Брудершафт",
+    "address": "наб. Космонавтов, 7А",
+    "cat": 10,
+    "cuisine": "Европейская",
+    "price": 950,
+    "lat": 51.526785,
+    "lng": 46.057852,
+    "dish": "Свиная рулька и колбаски",
+    "reason": "Устроиться летом на веранде у причала",
+    "note": "Вечер на Волге",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Летняя веранда",
+      "Живая музыка",
+      "Набережная"
+    ],
+    "review": "В тёплый вечер на набережной Космонавтов попросите стол на веранде у самого причала. «Брудершафт» подходит для долгого ужина с друзьями. К общему столу можно взять свиную рульку и колбаски.",
+    "site": "https://bruderbar.ru/restaurants/brudershaft/",
+    "sources": [
+      "https://yandex.ru/maps/org/brudershaft/95180995389/",
+      "https://bruderbar.ru/restaurants/brudershaft/",
+      "https://bruderbar.ru/restaurants/brudershaft/kontakty/",
+      "https://bruderbar.ru/restaurants/brudershaft/o-restorane/",
+      "https://restaurantguru.ru/Brudershaft-Saratov"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/brudershaft/95180995389/"
+  },
+  {
+    "id": "saratov-kofe-i-shokolad-radishcheva",
+    "city": "saratov",
+    "name": "Кофе и шоколад на Радищева",
+    "address": "ул. Радищева, 25",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 0,
+    "lat": 51.528752,
+    "lng": 46.033983,
+    "dish": "Фирменные вафли и чай из местных трав",
+    "reason": "Собрать вкус саратовского лета в одном чайнике",
+    "note": "Вафли и луговые травы",
+    "occasions": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Кофе своей обжарки",
+      "Травяной чай",
+      "Вафли"
+    ],
+    "review": "На Радищева в кофейне «Кофе и шоколад» можно сделать перерыв на чай. В местном сборе к мяте и мелиссе добавляют чабрец, душицу и земляничный лист. К чайнику закажите фирменные вафли.",
+    "site": "https://coffeechoco.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/kofe_i_shokolad/1063548392/",
+      "https://coffeechoco.ru/",
+      "https://t.me/coffeechoco2004",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_i_shokolad/1063548392/"
+  },
+  {
+    "id": "saratov-kofe-eto-frukt",
+    "city": "saratov",
+    "name": "Кофе — это фрукт",
+    "address": "наб. Космонавтов, 7А",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 225,
+    "lat": 51.526222,
+    "lng": 46.0549,
+    "dish": "Киш к кофе или чизкейк",
+    "reason": "Заглянуть на кофе во время прогулки вдоль Волги",
+    "note": "Кофе у воды",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Кофе",
+      "Выпечка",
+      "Набережная"
+    ],
+    "review": "В доме 7А на набережной есть остановка и для тех, кому до большого обеда ещё далеко. Здесь к кофе можно взять кусок киша или сэндвич. За сладким к следующей чашке загляните на витрину в поисках чизкейка.",
+    "site": "https://t.me/coffeefruitsar",
+    "sources": [
+      "https://yandex.ru/maps/org/kofe_eto_frukt/161146078845/",
+      "https://t.me/coffeefruitsar",
+      "https://restaurantguru.ru/Kofe-Eto-Frukt-Saratov-5",
+      "https://coffeefruit.tilda.ws/"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_eto_frukt/161146078845/"
+  },
+  {
+    "id": "saratov-kuk-si-kabi",
+    "city": "saratov",
+    "name": "Кук-си Каби",
+    "address": "Шелковичная ул., 12",
+    "cat": 6,
+    "cuisine": "Азиатская",
+    "price": 1500,
+    "lat": 51.522055,
+    "lng": 46.011499,
+    "dish": "Гёдза с креветкой и соусом кочуджан",
+    "reason": "Сравнить две начинки и два соуса к гёдза",
+    "note": "Пельмени на Шелковичной",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Гёдза",
+      "Азиатская кухня",
+      "Лапша"
+    ],
+    "review": "На Шелковичной можно устроить небольшую дегустацию гёдза. К пельменям с креветкой здесь приносят корейский соус кочуджан, а к куриному варианту — сливочный. Возьмите обе порции на двоих и поменяйтесь соусами.",
+    "site": "https://kuksikabi.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/kuk_si_kabi/1074835675/",
+      "https://kuksikabi.ru/",
+      "https://kuksikabi.ru/kontaktyi.html",
+      "https://kuksikabi.ru/menyu-restorana/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kuk_si_kabi/1074835675/"
+  },
+  {
+    "id": "saratov-peach",
+    "city": "saratov",
+    "name": "Peach",
+    "address": "наб. Космонавтов, 1",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 750,
+    "lat": 51.524354,
+    "lng": 46.042185,
+    "dish": "Сырная вафля с лососем",
+    "reason": "Позавтракать на верхнем ярусе набережной",
+    "note": "Вафли перед прогулкой",
+    "occasions": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Вафли",
+      "Завтраки",
+      "Набережная"
+    ],
+    "review": "Утреннюю прогулку по набережной удобно начать у дома номер один. На верхнем ярусе ищите кафе Peach, оно же «Персик». В меню есть сырные вафли с лососем, а на сладкое можно взять сырник с ягодным соусом.",
+    "site": "https://t.me/peach_saratov",
+    "sources": [
+      "https://yandex.ru/maps/org/peach/53972097815/",
+      "https://t.me/peach_saratov",
+      "https://t.me/s/peach_saratov",
+      "https://www.tursar.ru/page-joy.php?j=5459",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/peach/53972097815/"
+  },
+  {
+    "id": "saratov-bavaria",
+    "city": "saratov",
+    "name": "Бавария",
+    "address": "ул. Кутякова, 104",
+    "cat": 7,
+    "cuisine": "Европейская",
+    "price": 0,
+    "lat": 51.539381,
+    "lng": 46.0198,
+    "dish": "Раки в сметанном соусе",
+    "reason": "Сравнить два способа приготовления раков",
+    "note": "Раки на Кутякова",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Раки",
+      "Паб"
+    ],
+    "review": "У саратовской «Баварии» есть повод собраться за столом и поспорить о соусе к ракам. Для начала возьмите сметанный, а для второй порции попробуйте том ям. Перед большой встречей уточните, есть ли сегодня раки в нужном количестве.",
+    "site": "https://bavaria-pub.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/bavariya/195109723040/",
+      "https://bavaria-pub.ru/",
+      "https://t.me/bavaria_pub",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bavariya/195109723040/"
+  },
+  {
+    "id": "saratov-myasnoy-1",
+    "city": "saratov",
+    "name": "Мясной № 1",
+    "address": "ул. Лермонтова, 5",
+    "cat": 3,
+    "cuisine": "Европейская",
+    "price": 0,
+    "lat": 51.52574,
+    "lng": 46.046159,
+    "dish": "Тартар из говяжьей вырезки на мозговой косточке",
+    "reason": "Начать мясной ужин с необычной подачи тартара",
+    "note": "На косточке",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Мясная кухня",
+      "Своя пивоварня",
+      "Терраса"
+    ],
+    "review": "У «Мясного № 1» есть два варианта тартара из говяжьей вырезки. В одном к мясу добавляют батат фри, в другом тартар подают на мозговой косточке. Стройте маршрут по метке ресторана. На его сайте адрес указан как Октябрьская, 5.",
+    "site": "https://myasnoy1.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/myasnoy_1/27192809949/",
+      "https://myasnoy1.rest/",
+      "https://vk.ru/myasnoy1.rest",
+      "https://t.me/myasnoy1_rest",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/myasnoy_1/27192809949/"
+  },
+  {
+    "id": "saratov-yablonka-radishcheva",
+    "city": "saratov",
+    "name": "Яблонька на Радищева",
+    "address": "ул. Радищева, 24",
+    "cat": 8,
+    "cuisine": "Кондитерская",
+    "price": 0,
+    "lat": 51.531099,
+    "lng": 46.035818,
+    "dish": "Фирменный торт «Яблонька»",
+    "reason": "Попробовать саратовский торт с яблочным повидлом",
+    "note": "Безе и яблоки",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Кондитерская",
+      "Фирменный торт"
+    ],
+    "review": "В кондитерской на Радищева попробуйте десерт с тем же названием, что и у самой «Яблоньки». В разрезе у торта видны бисквит, яблочное повидло и сливочный крем. За хруст отвечают сразу два ингредиента — арахис и безе.",
+    "site": "https://yablonka.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/yablonka/1800098831/",
+      "https://yablonka.ru/",
+      "https://yablonka.ru/contacts/",
+      "https://totadres.ru/saratov/org/yablonka/5613739",
+      "https://saratov-travel.ru/articles/gastronomicheskiy-gid-po-saratovu-ot-supa-v-kalache-do-tarta-s-paslyenom/"
+    ],
+    "uncertain": "",
+    "art": 1,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/yablonka/1800098831/"
+  },
+  {
+    "id": "saratov-orero-naberezhnaya",
+    "city": "saratov",
+    "name": "Ореро на набережной",
+    "address": "ул. Чернышевского, 88К",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 1500,
+    "lat": 51.514467,
+    "lng": 46.009323,
+    "dish": "Кубдари и салат по-грузински с орехами",
+    "reason": "Разделить грузинский мясной пирог",
+    "note": "Кубдари на Чернышевского",
+    "occasions": [
+      2,
+      3,
+      4
+    ],
+    "features": [
+      "Хинкали",
+      "Грузинская выпечка"
+    ],
+    "review": "На Чернышевского в грузинское кафе «Ореро» стоит зайти за кубдари. Этот горячий пирог с мясом удобно делить на компанию. На середину стола к нему подойдёт грузинский салат с орехами.",
+    "site": "https://cafeoreronab.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/orero/60340998319/",
+      "https://cafeoreronab.ru/",
+      "https://www.tursar.ru/page-joy.php?j=5496",
+      "https://totadres.ru/saratov/org/orero_naberezhnaya/3815960"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/orero/60340998319/"
+  },
+  {
+    "id": "shymkent-jeti-tandir",
+    "city": "shymkent",
+    "name": "Jeti Tandir",
+    "address": "просп. Бауыржан Момышулы, 25/4",
+    "lat": 42.325839,
+    "lng": 69.584601,
+    "site": "https://jeti-tandir.kz/",
+    "sources": [
+      "https://jeti-tandir.kz/",
+      "https://yandex.ru/maps/org/zheti_tandyr/218195493076/",
+      "https://jeti-tandir.kz/menu/goryachie_blyuda1",
+      "https://yvision.kz/post/gde-vkusno-i-nedorogo-poest-v-shymkente-top-10-1022747",
+      "https://shymkent.spravker.ru/org/zhemi-tandyir.htm"
+    ],
+    "cuisine": "Центральноазиатская",
+    "cat": 7,
+    "price": 3000,
+    "dish": "Курица из тандыра",
+    "reason": "Разделить с друзьями курицу из тандыра и свежую лепёшку.",
+    "note": "Тандыр на четверых",
+    "review": "В Jeti Tandir можно собрать обед на четверых вокруг одного блюда. Закажите курицу из тандыра, к ней возьмите овощи и лепёшку. Ломайте хлеб руками, чтобы собрать со дна тарелки горячий сок. Для тех, кто пришёл один, в меню предусмотрена и маленькая порция курицы.",
+    "features": [
+      "Тандыр",
+      "Лепёшки",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zheti_tandyr/218195493076/",
+    "art": 9,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-kamshat-family",
+    "city": "shymkent",
+    "name": "Камшат Family",
+    "address": "просп. Кунаева, 27/1",
+    "lat": 42.320812,
+    "lng": 69.597508,
+    "site": "https://sxodim.com/shymkent/place/kamshat-na-kunaeva",
+    "sources": [
+      "https://sxodim.com/shymkent/place/kamshat-na-kunaeva",
+      "https://yandex.ru/maps/org/k_mshat/127560310133/",
+      "https://shymnews.kz/mesta/restoran-kamshat-family-prospekt-kunaeva-shymkent/",
+      "https://ru.restaurantguru.com/Kamshat-Family-Shymkent",
+      "https://sxodim.com/shymkent/article/gde-poest-vkusnyj-shashlyk-v-shymkente",
+      "https://www.instagram.com/kamshat_restaurant/"
+    ],
+    "cuisine": "Казахская и узбекская",
+    "cat": 7,
+    "price": 3500,
+    "dish": "Плов и шашлык из баранины",
+    "reason": "Подгадать обед к свежему казану плова на Кунаева.",
+    "note": "Когда поспеет плов",
+    "review": "В «Камшат» на Кунаева стоит заранее спросить, к какому часу поспеет плов. По словам завсегдатаев, свежий казан разбирают быстро. Если до подачи ещё есть время, закажите на всех шашлык из баранины и люля-кебаб. Летом можно устроиться на террасе.",
+    "features": [
+      "Плов",
+      "Шашлык",
+      "Летняя терраса"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/k_mshat/127560310133/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-madlen-ilyaeva",
+    "city": "shymkent",
+    "name": "Мадлен",
+    "address": "ул. Гани Иляева, 17",
+    "lat": 42.32295,
+    "lng": 69.590563,
+    "site": "https://madlen.kz/adresa/",
+    "sources": [
+      "https://madlen.kz/adresa/",
+      "https://yandex.ru/maps/org/madlen/197385020731/",
+      "https://shymnews.kz/mesta/kofejnya-madlen-ulicza-gani-ilyaeva-shymkent/",
+      "https://shym.restoran.kz/cookery/31378-madlen-po-ul-ilyaeva"
+    ],
+    "cuisine": "Кофейня-кондитерская",
+    "cat": 8,
+    "price": 2000,
+    "dish": "Глясе и чизкейк",
+    "reason": "Прерваться на кофе с мороженым в центре Шымкента.",
+    "note": "Глясе на Иляева",
+    "review": "Кофейня на Гани Иляева делит помещение с кондитерской «Мадлен». Выберите у витрины кусочек чизкейка на двоих, а к нему возьмите глясе. Попробуйте кофе сразу, пока мороженое ещё держит форму, и через пару минут, когда оно растает.",
+    "features": [
+      "Кофе",
+      "Кондитерская",
+      "Летняя площадка"
+    ],
+    "occasions": [
+      2,
+      3,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/madlen/197385020731/",
+    "art": 1,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-tary-kainar",
+    "city": "shymkent",
+    "name": "Tary Kainar",
+    "address": "просп. Байдибек би, 126",
+    "lat": 42.386651,
+    "lng": 69.629289,
+    "site": "https://www.kainarhotel.kz/",
+    "sources": [
+      "https://www.kainarhotel.kz/",
+      "https://yandex.ru/maps/org/tary_kainar/241372086518/",
+      "https://wolt.com/ru/kaz/shymkent/restaurant/tary-baidibek-bi",
+      "https://halaldamu.kz/company/tary-4/",
+      "https://tr.restaurantguru.com/Tary-Qainar-Shymkent"
+    ],
+    "cuisine": "Казахская кофейня",
+    "cat": 4,
+    "price": 0,
+    "dish": "Каша «Быламык» с малиновым джемом",
+    "reason": "Начать день с жареного талкана и вида из окон отеля.",
+    "note": "Малина к талкану",
+    "review": "За завтраком в Tary при отеле «Кайнар» попробуйте разглядеть город с террасы или из окна. Кашу «Быламык» здесь готовят из жареного талкана на молоке. В неё добавляют сливки, мёд и топлёное масло. Оставьте немного малинового джема на последние ложки.",
+    "features": [
+      "Вид из окна",
+      "Завтраки",
+      "Казахская кухня"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tary_kainar/241372086518/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-besbarmaq",
+    "city": "shymkent",
+    "name": "Бесбармақ",
+    "address": "ул. Торекулова, 50",
+    "lat": 42.324487,
+    "lng": 69.608193,
+    "site": "https://banqet.kz/menu/besbarmak-ortalygy-shymkent",
+    "sources": [
+      "https://banqet.kz/menu/besbarmak-ortalygy-shymkent",
+      "https://yandex.ru/maps/org/besbarmaq/2639080781/",
+      "https://sxodim.com/shymkent/place/kafe-besbarma",
+      "https://restaurantguru.com/Besbarma%D2%9B-Shymkent-3",
+      "https://www.instagram.com/besbarmak.cafe/"
+    ],
+    "cuisine": "Казахская",
+    "cat": 7,
+    "price": 4250,
+    "dish": "Бесбармак из вяленого мяса",
+    "reason": "Попробовать, как вяленое мясо меняет вкус знакомого блюда.",
+    "note": "Бесбармак на Торекулова",
+    "review": "В кафе на Торекулова стоит задержаться у первой страницы меню. Бесбармак здесь готовят с разными видами мяса, включая вяленое. У него особенно насыщенный вкус, поэтому сначала попробуйте кусочек вместе с тестом, а затем добавляйте соус. Перед заказом уточните размер порции.",
+    "features": [
+      "Бесбармак",
+      "Национальная кухня"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/besbarmaq/2639080781/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-barvilla",
+    "city": "shymkent",
+    "name": "BarVilla",
+    "address": "ул. Желтоксан, 9/2",
+    "lat": 42.326558,
+    "lng": 69.589876,
+    "site": "https://barvilla.kamiqr.com/menu/at-place",
+    "sources": [
+      "https://barvilla.kamiqr.com/menu/at-place",
+      "https://yandex.ru/maps/org/barvilla/1146722448/",
+      "https://sxodim.com/shymkent/place/restoran-barvilla",
+      "https://shym.restoran.kz/restaurant/15826-barvilla",
+      "https://www.tripadvisor.ru/Restaurant_Review-g665317-d5538872-Reviews-Bar_Villa-Shymkent_Turkistan_Region.html",
+      "https://www.instagram.com/barvilla_meyramgroup/"
+    ],
+    "cuisine": "Гриль",
+    "cat": 6,
+    "price": 8500,
+    "dish": "Домашние колбаски на гриле",
+    "reason": "Поужинать у парка с блюдами с открытого огня.",
+    "note": "Гриль в парке",
+    "review": "Для воскресного обеда с друзьями загляните в BarVilla на Желтоксан. На открытом огне здесь готовят колбаски собственного приготовления. Возьмите несколько на общий стол, добавьте шашлык и попросите принести всё вместе, пока мясо горячее.",
+    "features": [
+      "Гриль",
+      "У парка",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/barvilla/1146722448/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-mozzarella-tynybaeva",
+    "city": "shymkent",
+    "name": "Mozzarella",
+    "address": "ул. Тыныбаева, 33",
+    "lat": 42.320238,
+    "lng": 69.600279,
+    "site": "https://mozzarella.kz/booking/",
+    "sources": [
+      "https://mozzarella.kz/booking/",
+      "https://yandex.ru/maps/org/mozzarella/1398259340/",
+      "https://shymnews.kz/mesta/restoran-mozzarella-zhk-yassaui-shymkent/",
+      "https://ru.restaurantguru.com/Mozzarella-by-Meyram-Group-Shymkent",
+      "https://go.2gis.com/xFv3H"
+    ],
+    "cuisine": "Итальянская",
+    "cat": 6,
+    "price": 7500,
+    "dish": "Баклажаны пармиджана",
+    "reason": "Разделить пиццу на тонком тесте и баклажаны под сыром.",
+    "note": "Пармиджана на Тыныбаева",
+    "review": "В Mozzarella на Тыныбаева начните ужин с баклажанов пармиджана. Пока горячий сыр тянется за вилкой, выберите на двоих пиццу на тонком тесте. В тёплую погоду при бронировании можно сразу выбрать стол на летней площадке.",
+    "features": [
+      "Итальянская кухня",
+      "Пицца",
+      "Веранда"
+    ],
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mozzarella/1398259340/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "shymkent-wok-wok-plaza",
+    "city": "shymkent",
+    "name": "Wok Wok",
+    "address": "площадь Аль-Фараби, 3/1",
+    "lat": 42.31475,
+    "lng": 69.587569,
+    "site": "https://wokwok.kz/",
+    "sources": [
+      "https://wokwok.kz/",
+      "https://yandex.ru/maps/org/wokwok/207865039673/",
+      "https://shymnews.kz/mesta/wok-wok-shymkent-plaza/",
+      "https://ru.restaurantguru.com/Wok-wok-Shymkent-3"
+    ],
+    "cuisine": "Паназиатская",
+    "cat": 6,
+    "price": 7000,
+    "dish": "Том ям с тигровыми креветками",
+    "reason": "Зайти за горячим супом после кино в Shymkent Plaza.",
+    "note": "Том ям после сеанса",
+    "review": "В Shymkent Plaza у Wok Wok отдельный зал, где можно задержаться после кино. Попробуйте том ям с тигровыми креветками на кокосовом молоке. Если за столом несколько человек, добавьте говядину с грибами и сладким перцем, которую здесь подают на раскалённой плите.",
+    "features": [
+      "Паназиатская кухня",
+      "Том ям"
+    ],
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/wokwok/207865039673/",
+    "art": 9,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-line-brew",
+    "city": "karaganda",
+    "name": "Line Brew",
+    "address": "просп. Нурсултана Назарбаева, 24",
+    "lat": 49.815361,
+    "lng": 73.092084,
+    "site": "https://line-group.kz/line_brew",
+    "sources": [
+      "https://line-group.kz/line_brew",
+      "https://yandex.ru/maps/org/line_brew/1232117220/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g608513-d6204249-Reviews-Line_Brew-Karaganda_Karagandy_Province.html",
+      "https://ru.restaurantguru.com/Line-Brew-Karaganda-Karagandy",
+      "https://www.weproject.media/articles/detail/legendarnye-restorany-i-kafe-karagandy-kuda-semi-vozvrashchayutsya-godami/"
+    ],
+    "cuisine": "Стейк-хаус",
+    "cat": 6,
+    "price": 12500,
+    "dish": "Конина на горячем камне",
+    "reason": "Довести мясо на горячем камне до любимой прожарки.",
+    "note": "Камень вместо сковороды",
+    "review": "На проспекте Назарбаева в Line Brew стоит спросить о блюдах на горячем камне. Среди них гости особенно выделяют конину. Если хотите сравнить разную прожарку, снимите с камня несколько ломтиков пораньше, а остальные оставьте ещё ненадолго.",
+    "features": [
+      "Стейки",
+      "Мясо на камне"
+    ],
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/line_brew/1232117220/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-bratya-mushkiny",
+    "city": "karaganda",
+    "name": "Братья Мушкины",
+    "address": "просп. Нурсултана Назарбаева, 36",
+    "lat": 49.816998,
+    "lng": 73.09779,
+    "site": "https://taplink.cc/bratyamushkini",
+    "sources": [
+      "https://taplink.cc/bratyamushkini",
+      "https://yandex.ru/maps/org/bratya_mushkiny/47947477574/",
+      "https://wolt.com/ru/kaz/karaganda/restaurant/bratya-mushkiny-new",
+      "https://www.tripadvisor.ru/Restaurant_Review-g608513-d13402074-Reviews-Bratya_Mushkiny-Karaganda_Karagandy_Province.html",
+      "https://sxodim.com/karaganda/article/instagramnye-zavedeniya-krg"
+    ],
+    "cuisine": "Европейская",
+    "cat": 2,
+    "price": 5750,
+    "dish": "Тартар из лосося с манго",
+    "reason": "Попробовать лосось с манго, каперсами и перепелиным желтком.",
+    "note": "Манго к лососю",
+    "review": "Если в «Братьях Мушкиных» выбираете одну закуску на двоих, присмотритесь к тартару из лосося. В тарелке к рыбе добавляют каперсы, красный лук и соус из манго. Размешайте перепелиный желток и переложите немного тартара на хрустящий тост из тартина.",
+    "features": [
+      "Тартар",
+      "Рыбные закуски"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bratya_mushkiny/47947477574/",
+    "art": 6,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-arista",
+    "city": "karaganda",
+    "name": "Arista",
+    "address": "ул. Зайкена Инкарбаева, 2Б",
+    "lat": 49.792053,
+    "lng": 73.12991,
+    "site": "https://ru.restaurantguru.com/Arista-Karagandy",
+    "sources": [
+      "https://ru.restaurantguru.com/Arista-Karagandy",
+      "https://yandex.ru/maps/org/arista/1333997557/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g608513-d6204216-Reviews-Arista-Karaganda_Karagandy_Province.html",
+      "https://karaganda.spravka.kz/restorany/restoran-arista",
+      "https://www.weproject.media/articles/detail/legendarnye-restorany-i-kafe-karagandy-kuda-semi-vozvrashchayutsya-godami/",
+      "https://arista-karaganda.kz/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Стейк из лосося с овощами гриль",
+    "reason": "Выбрать рыбный стейк к семейному ужину на Инкарбаева.",
+    "note": "Лосось с овощами",
+    "review": "В Arista на Инкарбаева к семейному ужину можно заказать несколько блюд из рыбы и морепродуктов. Начните со стейка из лосося с овощами гриль. Если хочется сравнить разные вкусы моря за одним обедом, присмотритесь ещё и к пасте с морепродуктами.",
+    "features": [
+      "Рыба",
+      "Семейный ужин"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/arista/1333997557/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-mezhdu-strok",
+    "city": "karaganda",
+    "name": "Между строк",
+    "address": "ул. Абая, 36",
+    "lat": 49.819099,
+    "lng": 73.094103,
+    "site": "https://wolt.com/ru/kaz/karaganda/restaurant/mezhdu-strok",
+    "sources": [
+      "https://wolt.com/ru/kaz/karaganda/restaurant/mezhdu-strok",
+      "https://yandex.ru/maps/org/mezhdu_strok/215415625370/",
+      "https://ru.restaurantguru.com/Mezhdu-Strok-Karagandy",
+      "https://sxodim.com/karaganda/article/instagramnye-zavedeniya-krg",
+      "https://www.instagram.com/mezhdu_strok_krg/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 9,
+    "price": 0,
+    "dish": "Ассорти из шести намазок",
+    "reason": "Устроить дегустацию за столиком на Абая.",
+    "note": "Шесть вкусов к хлебу",
+    "review": "В «Между строк» соберите небольшой обед из одного ассорти. В него входят шесть намазок, от морковного крема до паштета из куриной печени. Попробуйте рядом хумус с вялеными томатами и зелёное масло с базиликом. Особенно удобно делить тарелку на двоих.",
+    "features": [
+      "Закуски",
+      "Для двоих"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mezhdu_strok/215415625370/",
+    "art": 10,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-sadre",
+    "city": "karaganda",
+    "name": "Садре",
+    "address": "ул. Ержанова, 46",
+    "lat": 49.793596,
+    "lng": 73.081022,
+    "site": "https://sadre.kz/",
+    "sources": [
+      "https://sadre.kz/",
+      "https://yandex.ru/maps/org/sadre/1177020662/",
+      "https://sadre.kz/about",
+      "https://ru.restaurantguru.com/Restaurant-Sadre-Karagandy",
+      "https://emenu.delivery/karaganda/restoran/sadre"
+    ],
+    "cuisine": "Японская и европейская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Ролл «Царь Лосось»",
+    "reason": "Собрать компанию за общим столом и выбрать роллы из японского меню.",
+    "note": "Отдельное меню для роллов",
+    "review": "Если за большим столом в «Садре» трудно договориться о закусках, попросите отдельное японское меню. В нём стоит поискать ролл «Царь Лосось». Добавьте к нему «Сяки икура» и предложите каждому попробовать оба варианта. Для семейного праздника здесь можно забронировать отдельную комнату.",
+    "features": [
+      "Японское меню",
+      "Отдельные залы"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sadre/1177020662/",
+    "art": 17,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-ugol-1934",
+    "city": "karaganda",
+    "name": "Угол 1934",
+    "address": "просп. Бухар Жырау, 26",
+    "lat": 49.811209,
+    "lng": 73.082381,
+    "site": "https://sxodim.com/karaganda/place/ugol_1934_krg",
+    "sources": [
+      "https://sxodim.com/karaganda/place/ugol_1934_krg",
+      "https://yandex.ru/maps/org/ugol_1934/146303992736/",
+      "https://ru.restaurantguru.com/Ugol1934-Eda-andKofe-Karagandy-2",
+      "https://weproject.media/articles/detail/gde-vkusno-i-nedorogo-poest-v-karagande-6-mest-kuda-khochetsya-vozvrashchatsya/",
+      "https://www.instagram.com/ugol.1934/"
+    ],
+    "cuisine": "Европейская и азиатская",
+    "cat": 2,
+    "price": 0,
+    "dish": "Том ям и рамён",
+    "reason": "Сравнить два горячих супа на углу городских проспектов.",
+    "note": "По супу на каждого",
+    "review": "Чтобы найти «Угол 1934», дойдите до пересечения проспектов Назарбаева и Бухар Жырау. Обратите внимание, как часто в интерьере повторяются углы. Вдвоём здесь интересно заказать том ям и рамён, а потом сравнить, как по-разному пряности раскрываются в двух бульонах.",
+    "features": [
+      "Супы",
+      "В центре"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/ugol_1934/146303992736/",
+    "art": 15,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-moy-tbilisi",
+    "city": "karaganda",
+    "name": "Мой Тбилиси",
+    "address": "просп. Нуркена Абдирова, 32/3",
+    "lat": 49.80536,
+    "lng": 73.099942,
+    "site": "https://my-tbilisi.kamiqr.com/menu/basic",
+    "sources": [
+      "https://my-tbilisi.kamiqr.com/menu/basic",
+      "https://yandex.ru/maps/org/moy_tbilisi/1371528352/",
+      "https://qrder.kz/my-tbilisi",
+      "https://sxodim.com/karaganda/place/moy-tbilisi-krg",
+      "https://www.weproject.media/articles/detail/legendarnye-restorany-i-kafe-karagandy-kuda-semi-vozvrashchayutsya-godami/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 6,
+    "price": 7000,
+    "dish": "Хинкали и хачапури",
+    "reason": "Собрать друзей на грузинский ужин в центре Караганды.",
+    "note": "Сначала хинкали",
+    "review": "В «Моём Тбилиси» на Абдирова закажите на всех горячий хачапури и по нескольку хинкали каждому. Начните с хинкали, пока внутри много горячего бульона. Надкусите складку сбоку и выпейте сок, придерживая хинкали за хвостик. Если компания большая, останется место и для шашлыка.",
+    "features": [
+      "Хинкали",
+      "Хачапури",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/moy_tbilisi/1371528352/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-viva-la-plov",
+    "city": "karaganda",
+    "name": "Viva la Plov",
+    "address": "ул. Жангозина, 11",
+    "lat": 49.820189,
+    "lng": 73.092697,
+    "site": "https://karaganda.restoran.kz/restaurant/86559-viva-la-plov",
+    "sources": [
+      "https://karaganda.restoran.kz/restaurant/86559-viva-la-plov",
+      "https://yandex.ru/maps/org/viva_la_plov/182847958288/",
+      "https://karaganda.restoran.kz/dishes/plov",
+      "https://ru.restaurantguru.com/Viva-La-Plov-Karagandy",
+      "https://www.tripadvisor.com/Restaurant_Review-g3221398-d33180379-Reviews-Viva_La_Plov-Karagandy_Karagandy_Province.html",
+      "https://weproject.media/articles/detail/gde-vkusno-i-nedorogo-poest-v-karagande-6-mest-kuda-khochetsya-vozvrashchatsya/",
+      "https://www.instagram.com/viva_la_plov/"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 5,
+    "price": 2500,
+    "dish": "Плов из риса аланга с бараниной",
+    "reason": "Сравнить два сорта риса в плове на Жангозина.",
+    "note": "Аланга и лазер",
+    "review": "В Viva la Plov к выбору плова можно подойти со стороны риса. Алангу здесь готовят с бараниной и курдюком, а лазер — с говядиной. Возьмите на двоих разные порции и сравните, как меняется вкус риса. Если ещё останется аппетит, присмотритесь к самсе.",
+    "features": [
+      "Плов",
+      "Самса"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/viva_la_plov/182847958288/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "karaganda-tri-medvedya",
+    "city": "karaganda",
+    "name": "Три медведя",
+    "address": "просп. Нуркена Абдирова, 30В",
+    "lat": 49.805843,
+    "lng": 73.099704,
+    "site": "https://wolt.com/ru/kaz/karaganda/restaurant/traktir-3-medvedya",
+    "sources": [
+      "https://wolt.com/ru/kaz/karaganda/restaurant/traktir-3-medvedya",
+      "https://yandex.ru/maps/org/tr_medved_/1256041281/",
+      "https://www.weproject.media/articles/detail/legendarnye-restorany-i-kafe-karagandy-kuda-semi-vozvrashchayutsya-godami/",
+      "https://ru.restaurantguru.com/Traktir-Tri-Medvedya-Karagandy",
+      "https://www.tripadvisor.ru/Restaurant_Review-g608513-d6204418-Reviews-Traktir_Medved-Karaganda_Karagandy_Province.html",
+      "https://trimedved.com/"
+    ],
+    "cuisine": "Европейская и восточная",
+    "cat": 3,
+    "price": 7000,
+    "dish": "Ягнёнок с припущенными овощами",
+    "reason": "Разделить с семьёй два разных блюда из баранины.",
+    "note": "Ягнёнок или рёбра",
+    "review": "В трактире «Три медведя» на Абдирова подают ягнёнка с припущенными овощами. Для общего стола добавьте бараньи рёбра с соусом барбекю. Начните с нежного мяса с овощами и оставьте рёбра с насыщенным соусом напоследок.",
+    "features": [
+      "Баранина",
+      "Семейный обед"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tr_medved_/1256041281/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-samarkand",
+    "city": "samarkand",
+    "name": "Самарканд",
+    "address": "ул. Махмуда Кашгари, 54",
+    "lat": 39.654415,
+    "lng": 66.950824,
+    "site": "https://sam.uz/ru/restorany/samarqand-restorani",
+    "sources": [
+      "https://sam.uz/ru/restorany/samarqand-restorani",
+      "https://yandex.com/maps/org/samarkand/103458519571/",
+      "https://www.instagram.com/samarqandrest.uz/",
+      "https://ru.restaurantguru.com/Samarkand-Restaurant-Samarkand",
+      "https://www.tripadvisor.com/Restaurant_Review-g298068-d3199780-Reviews-Restaurant_Samarkand-Samarkand_Samarqand_Province.html",
+      "https://ru.travelornament.com/restorany-samarkanda"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Люля-кебаб из говядины",
+    "reason": "Собрать большой стол и заказать люля-кебаб и мясное ассорти.",
+    "note": "Вечер с музыкой на Кашгари",
+    "review": "В «Самарканд» на Кашгари удобно идти большой компанией. Начните с люля-кебаба из говядины и возьмите на всех мясное ассорти. В тёплое время просите стол в летнем саду, а за музыкой и танцами стоит заглянуть в один из высоких залов.",
+    "features": [
+      "Летний сад",
+      "Живая музыка",
+      "Шашлык"
+    ],
+    "occasions": [
+      3,
+      4,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/samarkand/103458519571/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-karimbek",
+    "city": "samarkand",
+    "name": "Каримбек",
+    "address": "ул. Гагарина, 194",
+    "lat": 39.647256,
+    "lng": 66.936719,
+    "site": "https://sam.uz/ru/restorany/karimbek",
+    "sources": [
+      "https://sam.uz/ru/restorany/karimbek",
+      "https://yandex.com/maps/org/karimbek/234049585658/",
+      "https://www.instagram.com/karimbek_restaurant_samarqand/",
+      "https://samcity.uz/catalog/item/restoran-karimbek",
+      "https://ru.restaurantguru.com/Restaurant-KARIMBEK-Samarkand",
+      "https://www.advantour.com/rus/uzbekistan/samarkand/restaurants/karimbek.htm"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Жареные манты",
+    "reason": "Попробовать жареные манты и шашлык из баранины на Гагарина.",
+    "note": "Манты с румяной корочкой",
+    "review": "В «Каримбеке» на пересечении Гагарина и Амира Темура манты стоит попросить жареными. Попробуйте их сразу, пока на тесте хрустит золотистая корочка. Заказ на компанию можно дополнить шашлыком из баранины и рулетиками из баклажанов.",
+    "features": [
+      "Национальная кухня",
+      "Манты",
+      "Живая музыка"
+    ],
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/karimbek/234049585658/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-platan",
+    "city": "samarkand",
+    "name": "Платан",
+    "address": "ул. Пушкина, 2",
+    "lat": 39.657739,
+    "lng": 66.955573,
+    "site": "https://platan.uz/",
+    "sources": [
+      "https://platan.uz/",
+      "https://yandex.com/maps/org/platan/95430969095/",
+      "https://www.platan-hotel.uz/ru/dining.html",
+      "https://sam.uz/ru/restorany/platan",
+      "https://ru.restaurantguru.com/Platan-Samarkand"
+    ],
+    "cuisine": "Европейская",
+    "cat": 3,
+    "price": 0,
+    "dish": "Стейк с соусом из голубого сыра",
+    "reason": "Сравнить стейк с голубым сыром и бифштекс из мраморной говядины.",
+    "note": "За стейком на Пушкина",
+    "review": "У «Платана» на Пушкина есть два интересных варианта мясного ужина. К стейку подают соус из голубого сыра, солоноватый и чуть острый. А если за столом хочется сравнить разные текстуры говядины, вторым блюдом закажите бифштекс из мраморного мяса.",
+    "features": [
+      "Стейки",
+      "Европейская кухня"
+    ],
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/platan/95430969095/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-old-city",
+    "city": "samarkand",
+    "name": "Old City",
+    "address": "ул. Абдурахмана Джами, 100",
+    "lat": 39.648141,
+    "lng": 66.9571,
+    "site": "https://sam.uz/ru/restorany/old-city",
+    "sources": [
+      "https://sam.uz/ru/restorany/old-city",
+      "https://yandex.com/maps/org/old_city/40758644575/",
+      "https://restaurantguru.com/Old-City-Restaurant-Samarkand",
+      "https://uzbekfoodtour.uz/restaurant/show/restoran-old-city"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 9,
+    "price": 0,
+    "dish": "Лагман с овощами без мяса",
+    "reason": "Зайти за вегетарианским лагманом и мантами с тыквой.",
+    "note": "Овощной лагман у камина",
+    "review": "У Old City на улице Джами есть зал с камином и любопытный выбор узбекских блюд без мяса. При заказе лагмана уточните, что хотите овощную версию. Если аппетит позволяет, попросите к ней манты с тыквой или морковный салат.",
+    "features": [
+      "Вегетарианские блюда",
+      "Камин"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/old_city/40758644575/",
+    "art": 3,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-labi-gor",
+    "city": "samarkand",
+    "name": "Labi G‘or",
+    "address": "ул. Регистанская, 7А",
+    "lat": 39.653208,
+    "lng": 66.973915,
+    "site": "https://sam.uz/ru/restorany/labi-gor",
+    "sources": [
+      "https://sam.uz/ru/restorany/labi-gor",
+      "https://yandex.com/maps/org/labi_gor/170573753626/",
+      "https://www.instagram.com/labigor.uz/",
+      "https://ru.restaurantguru.com/Labi-Gor-Samarkand",
+      "https://wanderlog.com/ru/place/details/94203/labi-gor"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Кебаб из баранины",
+    "reason": "Пообедать на террасе после прогулки по Регистану.",
+    "note": "Кебаб рядом с Регистаном",
+    "review": "В Labi G‘or на Регистанской поднимитесь на второй этаж, где в хорошую погоду можно сесть на террасе. Для обеда после прогулки стоит взять чечевичный суп и кебаб из баранины. Если хочется начать с местной классики, в меню есть и шурпа.",
+    "features": [
+      "Терраса",
+      "Гриль"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/labi_gor/170573753626/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-oasis-garden",
+    "city": "samarkand",
+    "name": "Oasis Garden",
+    "address": "ул. Абдурахмана Джами, 59А",
+    "lat": 39.647358,
+    "lng": 66.959834,
+    "site": "https://sam.uz/ru/restorany/oasis-garden",
+    "sources": [
+      "https://sam.uz/ru/restorany/oasis-garden",
+      "https://yandex.com/maps/org/oasis_garden/198907286202/",
+      "https://www.instagram.com/oasisgarden.uz/",
+      "https://www.tripadvisor.com/Restaurant_Review-g298068-d8774935-Reviews-Oasis_Garden_Restaurant-Samarkand_Samarqand_Province.html",
+      "https://alluzbekistan.com/en/restoranlar/oasis-garden-samarqand"
+    ],
+    "cuisine": "Европейская",
+    "cat": 3,
+    "price": 200000,
+    "dish": "Рибай на кости",
+    "reason": "Отложить время на неспешный ужин с рибаем и штруделем.",
+    "note": "Стейк и штрудель в саду",
+    "review": "В Oasis Garden можно устроить ужин на открытом воздухе. В мясном разделе обратите внимание на рибай на кости и при заказе обсудите прожарку. К нему хорошо взять салат из помидоров, а на десерт оставить место для штруделя.",
+    "features": [
+      "Стейки",
+      "Летняя площадка",
+      "Десерты"
+    ],
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/oasis_garden/198907286202/",
+    "art": 10,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-maroqand-osh",
+    "city": "samarkand",
+    "name": "Maroqand Osh",
+    "address": "ул. Лутфи, 50",
+    "lat": 39.65001,
+    "lng": 66.948806,
+    "site": "https://sam.uz/en/restaurants/maroqand-osh",
+    "sources": [
+      "https://sam.uz/en/restaurants/maroqand-osh",
+      "https://yandex.com/maps/org/maroqand_osh_markazi/232599264502/",
+      "https://www.instagram.com/maroqand_osh/",
+      "https://ru.restaurantguru.com/Maroqand-Osh-Samarkand"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 150000,
+    "dish": "Плов с казы и перепелиным яйцом",
+    "reason": "Попробовать самаркандский плов и кислый сок недозрелого винограда.",
+    "note": "Дважды в день за пловом",
+    "review": "В Maroqand Osh на Лутфи есть два шанса застать свежий плов — днём и вечером. На рис кладут перепелиное яйцо и ломтик казы, колбасы из конины. Если хочется кислинки, спросите гураоб — сок из незрелого винограда.",
+    "features": [
+      "Плов",
+      "Национальная кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/maroqand_osh_markazi/232599264502/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-magistr",
+    "city": "samarkand",
+    "name": "Magistr",
+    "address": "ул. Бустонсарой, 32",
+    "lat": 39.652623,
+    "lng": 66.961658,
+    "site": "https://sam.uz/ru/restorany/magistr",
+    "sources": [
+      "https://sam.uz/ru/restorany/magistr",
+      "https://yandex.com/maps/org/magistr/2963844812/",
+      "https://www.instagram.com/magistrcafe/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298068-d8723876-Reviews-Cafe_Magistr-Samarkand_Samarqand_Province.html",
+      "https://alluzbekistan.com/en/restoranlar/magistr-samarqand",
+      "https://restaurantguru.com/Magistr-Cafe-Samarkand"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Фирменный омлет",
+    "reason": "Позавтракать омлетом перед прогулкой к парку имени Алишера Навои.",
+    "note": "Завтрак у памятника Амиру Темуру",
+    "review": "В нескольких минутах ходьбы от памятника Амиру Темуру в Magistr подают фирменный омлет. Для тех, кто предпочитает сладкое утро, есть сырники. После завтрака захватите с собой кофе и прогуляйтесь в сторону парка имени Алишера Навои.",
+    "features": [
+      "Завтраки",
+      "Кофе с собой"
+    ],
+    "occasions": [
+      1,
+      2
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/magistr/2963844812/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-emirhan",
+    "city": "samarkand",
+    "name": "Emirhan",
+    "address": "ул. Ахраркула Махмуджанова, 1/18",
+    "lat": 39.656215,
+    "lng": 66.974698,
+    "site": "https://www.advantour.com/rus/uzbekistan/samarkand/restaurants/emirhan.htm",
+    "sources": [
+      "https://www.advantour.com/rus/uzbekistan/samarkand/restaurants/emirhan.htm",
+      "https://yandex.com/maps/org/emirhan/226087137785/",
+      "https://www.instagram.com/emirhan.restaurant/",
+      "https://ru.restaurantguru.com/Emirhan-Restaurant-Samarkand",
+      "https://sam.uz/ru/restorany/emirxan"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 10,
+    "price": 110000,
+    "dish": "Салат с хрустящими баклажанами",
+    "reason": "Застать закат у Регистана за салатом с баклажанами и чучварой.",
+    "note": "Регистан с высоты террасы",
+    "review": "За видом на Регистан в Emirhan поднимаются на террасу на крыше. Пока солнце ещё освещает фасады медресе, попросите салат с хрустящими баклажанами. Его лучше съесть сразу, а уже после перейти к чучваре — маленьким пельменям в бульоне.",
+    "features": [
+      "Терраса на крыше",
+      "Вид на Регистан"
+    ],
+    "occasions": [
+      2,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/emirhan/226087137785/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-green-bear",
+    "city": "samarkand",
+    "name": "Green Bear",
+    "address": "ул. Давлатобод, 15",
+    "lat": 39.659139,
+    "lng": 66.94753,
+    "site": "https://restaurantguru.com/Green-Bear-Bar-Samarkand",
+    "sources": [
+      "https://restaurantguru.com/Green-Bear-Bar-Samarkand",
+      "https://yandex.com/maps/org/green_bear/198635066677/",
+      "https://yandex.com/maps/org/green_bear/198635066677/menu/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298068-d17206503-Reviews-Green_Bear_Bar-Samarkand_Samarqand_Province.html"
+    ],
+    "cuisine": "Европейская",
+    "cat": 6,
+    "price": 0,
+    "dish": "Каре ягнёнка",
+    "reason": "Заказать каре ягнёнка и разделить с друзьями тарелку рёбрышек.",
+    "note": "Ужин у стадиона «Динамо»",
+    "review": "У стадиона «Динамо» в Green Bear есть повод устроить мясной ужин. Если любите нежное мясо на тонких косточках, начните с каре ягнёнка. А для общего стола можно собрать заказ из рёбрышек и колбасок.",
+    "features": [
+      "Паб",
+      "Мясные блюда"
+    ],
+    "occasions": [
+      3
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/green_bear/198635066677/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "samarkand-bobur-shashlik",
+    "city": "samarkand",
+    "name": "Bobur Shashlik",
+    "address": "ул. Биби-Ханым, 48",
+    "lat": 39.660883,
+    "lng": 66.979049,
+    "site": "https://www.top-rated.online/cities/Samarqand%2BCity/place/p/9758891/Kafe%2BBobur",
+    "sources": [
+      "https://www.top-rated.online/cities/Samarqand%2BCity/place/p/9758891/Kafe%2BBobur",
+      "https://yandex.com/maps/org/bobur_shashlik/212192652846/",
+      "https://explorewitherin.com/where-to-eat-uzbekistan-kazakhstan/",
+      "https://yandex.uz/maps/org/bobur_shashlik/212192652846/"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 5,
+    "price": 0,
+    "dish": "Шашлык с овощами на гриле и лепёшкой",
+    "reason": "Пообедать у Сиабского базара шашлыком с подпечённым хлебом.",
+    "note": "За шашлыком к Биби-Ханым",
+    "review": "На улице Биби-Ханым в Bobur можно выбрать шампуры и попросить к мясу овощи с гриля. Главное — оставить место для свежей лепёшки. Гости рассказывают, что хлеб здесь ненадолго кладут прямо на шашлык, чтобы он впитал мясной сок.",
+    "features": [
+      "Шашлык",
+      "Гриль"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/bobur_shashlik/212192652846/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-joy",
+    "city": "bukhara",
+    "name": "Joy Chaikhana Lounge",
+    "address": "ул. Саррофон, 2",
+    "lat": 39.772469,
+    "lng": 64.419576,
+    "site": "https://list.darsik.com/restoran-joy-chaikhana-lounge-bukhara/",
+    "sources": [
+      "https://list.darsik.com/restoran-joy-chaikhana-lounge-bukhara/",
+      "https://yandex.com/maps/org/joy/69624920242/",
+      "https://www.instagram.com/joy.bukhara/",
+      "https://sp.gazeta.uz/page69845629.html",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d25439623-Reviews-JOY_Gastro_Restaurant-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Бухарская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Кайиш с сузьмой",
+    "reason": "Открыть для себя бухарское блюдо из тонких пластов теста с сузьмой.",
+    "note": "Кайиш в старой чайхане",
+    "review": "В нескольких шагах от Ляби-Хауза у Joy есть редкое для приезжего угощение — кайиш. К тонким пластам теста можно заказать мясной фарш или сузьму, густой кисломолочный продукт. Возьмите на двоих обе версии и сравните, как меняется вкус одного и того же теста.",
+    "features": [
+      "Бухарская кухня",
+      "Живая музыка"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/joy/69624920242/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-kurutobxona",
+    "city": "bukhara",
+    "name": "Курутобхона",
+    "address": "ул. Самаркандская, 174",
+    "lat": 39.782162,
+    "lng": 64.421549,
+    "site": "https://sp.gazeta.uz/page69845629.html",
+    "sources": [
+      "https://sp.gazeta.uz/page69845629.html",
+      "https://yandex.com/maps/org/kurutobxona/73103466456/",
+      "https://www.instagram.com/kurutobxona_bukhara_/",
+      "https://yandex.uz/maps/org/kurutobxona/73103466456/"
+    ],
+    "cuisine": "Таджикская",
+    "cat": 9,
+    "price": 0,
+    "dish": "Курутоб с томлёным мясом и патыром",
+    "reason": "Попробовать бухарскую версию таджикского курутоба с топлёным маслом.",
+    "note": "Курутоб в ореховой тарелке",
+    "review": "В «Курутобхоне» мясо для главного блюда томят в глиняном горшке шесть часов. К нему идут кусочки лепёшки патыр, овощи и кисломолочный курут. В местной версии используют топлёное масло, а подают всё в посуде из дерева грецкого ореха.",
+    "features": [
+      "Курутоб",
+      "Томлёное мясо"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/kurutobxona/73103466456/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-the-plov",
+    "city": "bukhara",
+    "name": "The Plov",
+    "address": "просп. Абу Али ибн Сино, 8/1",
+    "lat": 39.78337,
+    "lng": 64.42584,
+    "site": "https://sp.gazeta.uz/page69845629.html",
+    "sources": [
+      "https://sp.gazeta.uz/page69845629.html",
+      "https://yandex.com/maps/org/the_plov/50674268406/",
+      "https://www.instagram.com/the_plov_bukhara/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d21492943-Reviews-The_Plov_Bukhara-Bukhara_Bukhara_Province.html",
+      "https://ru.restaurantguru.com/The-Plov-Bukhara"
+    ],
+    "cuisine": "Бухарская",
+    "cat": 7,
+    "price": 22500,
+    "dish": "Бухарский плов оши софи",
+    "reason": "Разобрать по слоям бухарский оши софи с изюмом и нутом.",
+    "note": "Как устроен бухарский плов",
+    "review": "Первую ложку оши софи в The Plov стоит набрать так, чтобы пройти через все слои. Внизу лежит рассыпчатый рис, выше — морковь с нутом и изюмом, а на самом верху мясо. Здесь готовят плов и к обеду, и к ужину.",
+    "features": [
+      "Плов",
+      "Бухарская кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/the_plov/50674268406/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-old-bukhara",
+    "city": "bukhara",
+    "name": "Old Bukhara",
+    "address": "ул. Самаркандская, 3",
+    "lat": 39.773988,
+    "lng": 64.419711,
+    "site": "https://www.old-bukhara.uz/",
+    "sources": [
+      "https://www.old-bukhara.uz/",
+      "https://yandex.com/maps/org/old_bukhara/228705593501/",
+      "https://oldgroup.uz/restaurant/old-bukhara/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d6834958-Reviews-Restaurant_Old_Bukhara-Bukhara_Bukhara_Province.html",
+      "https://www.tripadvisor.com/Restaurant_Review-g303936-d6834958-Reviews-Restaurant_Old_Bukhara-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 3,
+    "price": 52500,
+    "dish": "Шашлык из баранины с салатом из помидоров",
+    "reason": "Устроить ужин на открытом воздухе с шашлыком и горячей лепёшкой.",
+    "note": "Вечер во дворе старого города",
+    "review": "В Old Bukhara стоит заглянуть во внутренний двор, а если хочется посмотреть на старый город сверху — спросить про столик на крыше. К шашлыку из баранины закажите салат из помидоров и лепёшку. Оставьте кусочек хлеба, чтобы собрать со дна салатницы томатный сок.",
+    "features": [
+      "Внутренний двор",
+      "Терраса",
+      "Гриль"
+    ],
+    "occasions": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/old_bukhara/228705593501/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-lyabi-hauz",
+    "city": "bukhara",
+    "name": "Ляби-Хауз",
+    "address": "ул. Мехтар Анбар, 100",
+    "lat": 39.773398,
+    "lng": 64.420272,
+    "site": "https://harristravel.uz/ru/explore/restaurants/lyabi-hauz",
+    "sources": [
+      "https://harristravel.uz/ru/explore/restaurants/lyabi-hauz",
+      "https://yandex.com/maps/org/lyabi_hauz/95587691370/",
+      "https://ru.restaurantguru.com/Lyabi-Hauz-Bukhara-2",
+      "https://restaurantguru.com/Lyabi-Hauz-Bukhara-2"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 10,
+    "price": 85000,
+    "dish": "Салат с бараниной",
+    "reason": "Устроить перерыв рядом с прудом Ляби-Хауз за салатом с бараниной.",
+    "note": "Стол у старого водоёма",
+    "review": "У ресторана «Ляби-Хауз» стоит попросить стол с видом на водоём. Если до ужина ещё далеко, присмотритесь к салату с бараниной. А когда соберётся вся компания, к закускам можно добавить несколько шампуров шашлыка.",
+    "features": [
+      "Вид на водоём",
+      "Шашлык"
+    ],
+    "occasions": [
+      3,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/lyabi_hauz/95587691370/",
+    "art": 16,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-ayvan",
+    "city": "bukhara",
+    "name": "Ayvan",
+    "address": "ул. Н. Хусаинова, 7, отель Lyabi House",
+    "lat": 39.772237,
+    "lng": 64.420802,
+    "site": "https://lyabihouse.com/en/restaurant-ayvan",
+    "sources": [
+      "https://lyabihouse.com/en/restaurant-ayvan",
+      "https://yandex.com/maps/org/ayvan/132501842363/",
+      "https://alluzbekistan.com/en/restoranlar/ayvan-buxoro",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d15105415-Reviews-Ayvon_Restaurant-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Бухарская",
+    "cat": 10,
+    "price": 60000,
+    "dish": "Бухарский плов к обеду",
+    "reason": "Зайти за пловом в бухарский дом XIX века.",
+    "note": "Под росписями старого айвана",
+    "review": "В Lyabi House на Хусаинова к обеду стоит прийти пораньше. Бухарский плов в Ayvan подают с полудня до четырёх, и это хороший повод попасть в старинный дом днём. Пока несут заказ, посмотрите наверх — на резные детали и роспись айвана.",
+    "features": [
+      "Исторический интерьер",
+      "Плов",
+      "Внутренний двор"
+    ],
+    "occasions": [
+      2,
+      6,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/ayvan/132501842363/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-laziz-house",
+    "city": "bukhara",
+    "name": "Laziz House",
+    "address": "ул. Ходжа Порсо, 30",
+    "lat": 39.774739,
+    "lng": 64.422605,
+    "site": "https://www.advantour.com/uzbekistan/bukhara/restaurants/laziz-house.htm",
+    "sources": [
+      "https://www.advantour.com/uzbekistan/bukhara/restaurants/laziz-house.htm",
+      "https://yandex.com/maps/org/laziz_house/158510335393/",
+      "https://restaurantguru.com/Laziz-House-Bukhara",
+      "https://www.tripadvisor.com/Restaurant_Review-g303936-d17519151-Reviews-Laziz_House-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 2,
+    "price": 77500,
+    "dish": "Манты и лепёшка из тандыра",
+    "reason": "Попробовать манты и договориться о кулинарном занятии.",
+    "note": "Слепить манты в Бухаре",
+    "review": "На Ходжа Порсо в Laziz House можно познакомиться с узбекскими мантами по обе стороны кухонного стола. К обеду закажите порцию мантов и лепёшку из тандыра. А если хотите научиться собирать складки на тесте, заранее узнайте о кулинарных мастер-классах.",
+    "features": [
+      "Кулинарные мастер-классы",
+      "Манты",
+      "Тандыр"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/laziz_house/158510335393/",
+    "art": 7,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-mavrigi",
+    "city": "bukhara",
+    "name": "Mavrigi",
+    "address": "ул. Гавкушон, 23",
+    "lat": 39.77254,
+    "lng": 64.41697,
+    "site": "https://alluzbekistan.com/en/restoranlar/mavrigi-buxoro",
+    "sources": [
+      "https://alluzbekistan.com/en/restoranlar/mavrigi-buxoro",
+      "https://yandex.com/maps/org/mavrigi/47596657055/",
+      "https://restaurantguru.com/Mavrigi-Restaurant-Bukhara",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g303936-d11549164-Reviews-Mavrigi_Restaurant-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Бухарская",
+    "cat": 9,
+    "price": 0,
+    "dish": "Бухарский чай с корицей и халвой",
+    "reason": "Попробовать пряный бухарский чай по пути от Ляби-Хауза к минарету Калян.",
+    "note": "Чайная пауза на Гавкушон",
+    "review": "Между Ляби-Хаузом и минаретом Калян сверните на Гавкушон. За толстыми стенами Mavrigi хорошо передохнуть в жаркий день. Закажите бухарский чай с корицей и халву, а первую пиалу попробуйте без сладкого, чтобы лучше почувствовать пряность.",
+    "features": [
+      "Чай",
+      "Восточные сладости"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/mavrigi/47596657055/",
+    "art": 10,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-silk-road-tea-house",
+    "city": "bukhara",
+    "name": "Silk Road Tea House",
+    "address": "ул. Халима Ибодова, 5",
+    "lat": 39.774981,
+    "lng": 64.416128,
+    "site": "https://www.silkroadspices.co/silk-road-tea-house",
+    "sources": [
+      "https://www.silkroadspices.co/silk-road-tea-house",
+      "https://yandex.com/maps/org/silk_road_tea_house/18205218899/",
+      "https://buxara.org/en/tour/1313",
+      "https://www.silkroadspices.co/"
+    ],
+    "cuisine": "Чайная",
+    "cat": 8,
+    "price": 0,
+    "dish": "Шафрановый чай с кардамоном и кунжутная сладость",
+    "reason": "Устроить дегустацию пряных чаёв с кунжутом и абрикосовыми ядрышками.",
+    "note": "Две пряности к чаю",
+    "review": "В Silk Road Tea House шафран заваривают с кардамоном. К этой паре хорошо подойдёт местная сладость из кунжута, мёда и абрикосовых ядрышек. Для сравнения закажите имбирный чай, в котором есть сразу два вида перца — чёрный и белый.",
+    "features": [
+      "Чайная",
+      "Пряности",
+      "Восточные сладости"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/silk_road_tea_house/18205218899/",
+    "art": 0,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-bon",
+    "city": "bukhara",
+    "name": "Bon!",
+    "address": "ул. Мурод Авлиё, 4",
+    "lat": 39.772915,
+    "lng": 64.429244,
+    "site": "https://alluzbekistan.com/en/restoranlar/bon-buxoro",
+    "sources": [
+      "https://alluzbekistan.com/en/restoranlar/bon-buxoro",
+      "https://yandex.com/maps/org/bon_/184974763359/",
+      "https://taplink.cc/boncafe.uz",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d27714442-Reviews-Bon_Patisserie_Boulangerie-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Французская",
+    "cat": 4,
+    "price": 0,
+    "dish": "Круассан с ветчиной",
+    "reason": "Свернуть к пекарне за кофе и круассаном перед прогулкой к Чор-Минор.",
+    "note": "Завтрак рядом с Чор-Минор",
+    "review": "В нескольких минутах от Чор-Минор работает пекарня Bon! За чашкой кофе здесь можно начать день с круассана с ветчиной. К нему на десерт закажите шоколадный торт или выберите несколько маленьких макарон с собой.",
+    "features": [
+      "Завтраки",
+      "Кофейня",
+      "Пекарня"
+    ],
+    "occasions": [
+      1,
+      2
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/bon_/184974763359/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-safia",
+    "city": "bukhara",
+    "name": "Safia",
+    "address": "ул. Мустакиллик, 19",
+    "lat": 39.76349,
+    "lng": 64.430135,
+    "site": "https://safiabakery.uz/ru/locations",
+    "sources": [
+      "https://safiabakery.uz/ru/locations",
+      "https://yandex.com/maps/org/safia_bukhara/50461336988/",
+      "https://safiabakery.uz/ru/catalog/b81ca325-f0b3-44c7-b605-4c52776864de",
+      "https://www.tripadvisor.ru/Restaurant_Review-g303936-d25153871-Reviews-Safia_Bukhara-Bukhara_Bukhara_Province.html"
+    ],
+    "cuisine": "Кондитерская",
+    "cat": 8,
+    "price": 0,
+    "dish": "Карамельно-медовый торт",
+    "reason": "Заглянуть за карамельной версией медового торта.",
+    "note": "Мёд, карамель и сметанный крем",
+    "review": "В бухарской кондитерской Safia на Мустакиллик спросите карамельно-медовый торт. Между тонкими медовыми коржами у него сливочно-сметанный крем и карамельная начинка. Перед поездкой за целым тортом лучше уточнить наличие в этом филиале.",
+    "features": [
+      "Кондитерская",
+      "Торты"
+    ],
+    "occasions": [
+      3,
+      4
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/safia_bukhara/50461336988/",
+    "art": 1,
+    "uncertain": ""
+  },
+  {
+    "id": "bukhara-xoja-nasriddin",
+    "city": "bukhara",
+    "name": "Ходжа Насреддин",
+    "address": "ул. Мустакиллик, 9",
+    "lat": 39.772307,
+    "lng": 64.420265,
+    "site": "https://oldgroup.uz/restaurant/xoja-nasriddin/",
+    "sources": [
+      "https://oldgroup.uz/restaurant/xoja-nasriddin/",
+      "https://yandex.com/maps/org/khodja_nasriddin/34306989472/",
+      "https://oldgroup.uz/"
+    ],
+    "cuisine": "Узбекская",
+    "cat": 7,
+    "price": 0,
+    "dish": "Самса с бараниной и курдюком",
+    "reason": "Сравнить две начинки для самсы в ресторане у старого ансамбля.",
+    "note": "Самса рядом с Ляби-Хаузом",
+    "review": "У «Ходжи Насреддина» в меню есть самса с бараниной и курдюком. Для начинки мясо рубят вручную и добавляют к нему лук и зиру. На вторую тарелку для сравнения попросите самсу с картофелем и зеленью.",
+    "features": [
+      "Самса",
+      "Узбекская кухня"
+    ],
+    "occasions": [
+      3,
+      7
+    ],
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.com/maps/org/khodja_nasriddin/34306989472/",
+    "art": 14,
+    "uncertain": ""
+  },
+  {
+    "id": "moscow-za-kryshey",
+    "city": "moscow",
+    "name": "За Крышей",
+    "address": "Столярный пер., 3, корп. 8",
+    "cat": 10,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 55.763143,
+    "lng": 37.568552,
+    "dish": "Равиоли с тыквой и шалфеем",
+    "reason": "Поужинать на территории бывшей фабрики «Рассвет»",
+    "note": "Терраса над «Рассветом»",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Терраса",
+      "Авторская кухня"
+    ],
+    "review": "Поднимитесь на третий этаж бывшей фабрики в Столярном переулке. В равиоли сладость тыквы оттеняют шалфей и мускатный орех. Для продолжения ужина у Марата Калайджяна есть осьминог с соусом ромеско.",
+    "site": "https://zakryshey.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/za_kryshey/129019036322/",
+      "https://zakryshey.ru/",
+      "https://moscow.wheretoeat.ru/winners_2026/za-kryshey-msk/",
+      "https://www.restoclub.ru/msk/place/za-kryshej",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/za_kryshey/129019036322/"
+  },
+  {
+    "id": "moscow-carniceria-vino",
+    "city": "moscow",
+    "name": "Carniceria Vino",
+    "address": "ул. Солянка, 1/2с1",
+    "cat": 9,
+    "cuisine": "Аргентинская",
+    "price": 6250,
+    "lat": 55.754132,
+    "lng": 37.638622,
+    "dish": "Тартар на тартине с костным мозгом",
+    "reason": "Найти аргентинский гриль за дверями пекарни",
+    "note": "Через пекарню к асадору",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Асадор",
+      "Мясо"
+    ],
+    "review": "Путь в ресторан на Солянке проходит через пекарню Masa Madre. Внизу готовят мясо на аргентинском гриле. Попробуйте тартар на тартине с костным мозгом, а на двоих возьмите ещё и эмпанады с крабом.",
+    "site": "https://carniceriavino.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/carniceria_vino/30112332630/",
+      "https://carniceriavino.ru/",
+      "https://ultima.guide/russia/moscow/restaurant/30112332630/",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/carniceria_vino/30112332630/"
+  },
+  {
+    "id": "moscow-onest",
+    "city": "moscow",
+    "name": "Onest",
+    "address": "Малая Бронная ул., 8, стр. 1",
+    "cat": 1,
+    "cuisine": "Итальянская",
+    "price": 0,
+    "lat": 55.760328,
+    "lng": 37.597092,
+    "dish": "Тартар из лосося с ферментированным яблоком",
+    "reason": "Узнать, как Мирко Дзаго сочетает лосося с ржаным хлебом",
+    "note": "Италия над «Аистом»",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Тартары",
+      "Авторская кухня"
+    ],
+    "review": "На Малой Бронной поднимитесь этажом выше ресторана «Аист». В тартар из лосося Мирко Дзаго добавляет ферментированное яблоко и ржаной хлеб. На горячее попробуйте утку с гречневым крокетом.",
+    "site": "https://onestrest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/onest/165468132116/",
+      "https://onestrest.ru/",
+      "https://ultima.guide/russia/moscow/restaurant/165468132116/",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/onest/165468132116/"
+  },
+  {
+    "id": "moscow-maya",
+    "city": "moscow",
+    "name": "Maya",
+    "address": "Большая Никитская ул., 24/1с6",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 55.757149,
+    "lng": 37.601943,
+    "dish": "Лепёшка с пастрами из индейки",
+    "reason": "Собраться за дневным столом у дровяной печи",
+    "note": "Пастрами и томатная сальса",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Дровяная печь",
+      "Дневное меню"
+    ],
+    "review": "В центре кухни Maya на Большой Никитской стоит дровяная печь. Днём ищите в меню лепёшку с пастрами из индейки и томатной сальсой. Для позднего завтрака подойдёт драник с лососем, сметаной и яйцом пашот.",
+    "site": "https://maya-rest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/maya/136884364483/",
+      "https://maya-rest.ru/",
+      "https://maya.lucky-group.rest/files/images/menu-2026/04-02-2026/MAYA_daily_menu.pdf#page=1",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/maya/136884364483/"
+  },
+  {
+    "id": "moscow-manul",
+    "city": "moscow",
+    "name": "Manul",
+    "address": "ул. Охотный Ряд, 2",
+    "cat": 7,
+    "cuisine": "Сибирская",
+    "price": 0,
+    "lat": 55.758085,
+    "lng": 37.618001,
+    "dish": "Сет «Чаепитие у бабушки»",
+    "reason": "Разделить сибирские сладости за чаем",
+    "note": "Черёмуха в трюфеле",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Сибирская кухня",
+      "Десерты"
+    ],
+    "review": "В сибирском ресторане на Охотном Ряду оставьте место для общего десерта. В сет «Чаепитие у бабушки» входят творожные пончики, маковый рулет и трубочки с варёной сгущёнкой. Местный акцент даёт шоколадный трюфель с черёмухой.",
+    "site": "https://manulmoscow.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/manul/37372557599/",
+      "https://manulmoscow.ru/",
+      "https://manulmoscow.ru/menu/",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/manul/37372557599/"
+  },
+  {
+    "id": "moscow-eva",
+    "city": "moscow",
+    "name": "Eva",
+    "address": "Большая Грузинская ул., 69",
+    "cat": 6,
+    "cuisine": "Греческая",
+    "price": 2500,
+    "lat": 55.773916,
+    "lng": 37.586377,
+    "dish": "Креветки саганаки",
+    "reason": "Собрать греческий обед из нескольких мезе",
+    "note": "Мезе на Большой Грузинской",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Мезе",
+      "Морепродукты"
+    ],
+    "review": "На Большой Грузинской начните заказ с раздела мезе. Возьмите креветки саганаки и перцы на гриле на весь стол. Добавить к тёплым закускам свежую кислинку можно севиче из сибаса.",
+    "site": "https://eva-gruzinskaya.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/eva/4463150601/",
+      "https://eva-gruzinskaya.rest/",
+      "https://eva-gruzinskaya.lucky-group.rest/files/images/menu-2026/30-03-2026/EVA_Menu_250x250_mm_long_23_03_2026.pdf#page=3",
+      "https://moscow.wheretoeat.ru/winners_2026/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/eva/4463150601/"
+  },
+  {
+    "id": "moscow-cutfish-bistro",
+    "city": "moscow",
+    "name": "Cutfish Bistro",
+    "address": "Большой Козихинский пер., 17, стр. 1",
+    "cat": 6,
+    "cuisine": "Японская",
+    "price": 0,
+    "lat": 55.764,
+    "lng": 37.595447,
+    "dish": "Хенд-роллы с тунцом аками и торо",
+    "reason": "Сравнить два отруба тунца в хенд-роллах",
+    "note": "Аками и торо",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Суши",
+      "Хенд-роллы"
+    ],
+    "review": "В Большом Козихинском переулке закажите два хенд-ролла с тунцом. Так проще заметить разницу между постным аками и жирным торо. На десерт здесь есть кукурузный чизкейк и тирамису с зелёным чаем.",
+    "site": "https://cutfishbistro.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/cutfish_bistro/1703655383/",
+      "https://cutfishbistro.ru/",
+      "https://cutfishbistro.ru/menu/patriki/"
+    ],
+    "uncertain": "",
+    "art": 17,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/cutfish_bistro/1703655383/"
+  },
+  {
+    "id": "moscow-lucky-izakaya-bar",
+    "city": "moscow",
+    "name": "Lucky Izakaya Bar",
+    "address": "Калашный пер., 9",
+    "cat": 6,
+    "cuisine": "Японская",
+    "price": 5500,
+    "lat": 55.757295,
+    "lng": 37.599596,
+    "dish": "Сэндвич кацу",
+    "reason": "Зайти в японский бар в Калашном переулке",
+    "note": "Кацу и матча из Удзи",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Идзакая",
+      "Матча"
+    ],
+    "review": "Для первого заказа в этом японском баре возьмите сэндвич кацу и брокколи с арахисовым соусом. Если предпочитаете чай, обратите внимание на матчу из японского города Удзи.",
+    "site": "https://luckyizakayabar.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/lucky_izakaya_bar/186496343704/",
+      "https://luckyizakayabar.rest/",
+      "https://ultima.guide/russia/moscow/restaurant/186496343704/"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/lucky_izakaya_bar/186496343704/"
+  },
+  {
+    "id": "moscow-delicatessen",
+    "city": "moscow",
+    "name": "Delicatessen",
+    "address": "Садовая-Каретная ул., 20, стр. 2",
+    "cat": 9,
+    "cuisine": "Авторская",
+    "price": 1500,
+    "lat": 55.772605,
+    "lng": 37.610883,
+    "dish": "Тартар из конины под утюгом",
+    "reason": "Попробовать одну из самых необычных подач старого московского бара",
+    "note": "Тартар под утюгом",
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Бар",
+      "Субпродукты"
+    ],
+    "review": "Бар на Садовой-Каретной работает с начала 2010-х. Закажите тартар из конины, в подаче которого участвует утюг. Любителям субпродуктов здесь готовят мозги в кляре с желтком и икрой.",
+    "site": "https://delicatessen.bar/",
+    "sources": [
+      "https://yandex.ru/maps/org/delicatessen/1055916386/",
+      "https://delicatessen.bar/",
+      "https://ultima.guide/russia/moscow/bar/1055916386/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/delicatessen/1055916386/"
+  },
+  {
+    "id": "moscow-regent",
+    "city": "moscow",
+    "name": "Regent",
+    "address": "Плотников пер., 12",
+    "cat": 3,
+    "cuisine": "Мясная",
+    "price": 0,
+    "lat": 55.746311,
+    "lng": 37.588951,
+    "dish": "Стейк рибай",
+    "reason": "Спрятаться от шума Арбата за ужином во дворе гостиницы",
+    "note": "Рибай в Плотниковом",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Стейки",
+      "Летняя веранда"
+    ],
+    "review": "В Плотниковом переулке ищите двор гостиницы «Арбат». Летом для ужина с рибаем стоит выбрать веранду. Начать можно с сашими или одного из тартаров.",
+    "site": "https://regent.clients.site/",
+    "sources": [
+      "https://yandex.ru/maps/org/regent/68941024620/",
+      "https://regent.clients.site/",
+      "https://delivery.pinski.rest/regent/",
+      "https://ultima.guide/russia/moscow/restaurant/68941024620/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/regent/68941024620/"
+  },
+  {
+    "id": "moscow-sempre",
+    "city": "moscow",
+    "name": "Sempre",
+    "address": "ул. Большая Дмитровка, 22, стр. 1",
+    "cat": 10,
+    "cuisine": "Европейская",
+    "price": 2250,
+    "lat": 55.763409,
+    "lng": 37.612851,
+    "dish": "Мафальдине с биском и креветками",
+    "reason": "Разделить пиццу из дровяной печи на Большой Дмитровке",
+    "note": "Пицца с грушей и горгонзолой",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Дровяная печь",
+      "Паста"
+    ],
+    "review": "Если собираетесь в Sempre компанией, закажите на всех пиццу с грушей и горгонзолой из дровяной печи. На обед здесь можно взять луковый суп с уткой и широкие волнистые ленты мафальдине с креветками и биском.",
+    "site": "https://sempre.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/sempre/6531532095/",
+      "https://sempre.moscow/",
+      "https://sempre.moscow/sempre2026-menu"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sempre/6531532095/"
+  },
+  {
+    "id": "moscow-margarita-bistro",
+    "city": "moscow",
+    "name": "Margarita Bistro",
+    "address": "Малая Бронная ул., 28",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 2250,
+    "lat": 55.763777,
+    "lng": 37.593934,
+    "dish": "Черничная запеканка с греческим йогуртом",
+    "reason": "Заглянуть на поздний завтрак на Малой Бронной",
+    "note": "Завтраки весь день",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Бистро",
+      "Завтраки весь день"
+    ],
+    "review": "В Margarita Bistro к завтраку можно прийти и после обеда. Для сладкого начала дня выбирайте между черничной запеканкой с греческим йогуртом и овсянкой с яблоком и карамелью.",
+    "site": "https://margarita-bistro.rest/menu",
+    "sources": [
+      "https://yandex.ru/maps/org/margarita_bistro/165131493864/",
+      "https://margarita-bistro.rest/menu",
+      "https://margarita-bistro.rest/files/images/menu-2026/25-09-2026/MARGARITA_menu_RUS_A4_18_09_26-1.pdf#page=1"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/margarita_bistro/165131493864/"
+  },
+  {
+    "id": "moscow-kafe-chaikovskiy",
+    "city": "moscow",
+    "name": "Кафе Чайковский",
+    "address": "Тверская ул., 31",
+    "cat": 8,
+    "cuisine": "Европейская",
+    "price": 1750,
+    "lat": 55.769019,
+    "lng": 37.596138,
+    "dish": "Наполеон",
+    "reason": "Устроить чаепитие перед концертом",
+    "note": "Кондитерская у концертного зала",
+    "occasions": [
+      2,
+      6,
+      7
+    ],
+    "features": [
+      "Своя кондитерская",
+      "Выпечка"
+    ],
+    "review": "В кафе у Концертного зала имени Чайковского есть собственная кондитерская. Если до концерта остаётся время, возьмите к чаю наполеон или медовик. Для короткой остановки подойдёт эклер.",
+    "site": "https://chaikovsky-cafe.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/chaykovskiy/1020204970/",
+      "https://chaikovsky-cafe.ru/",
+      "https://chaikovsky-cafe.ru/confectionery"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/chaykovskiy/1020204970/"
+  },
+  {
+    "id": "petersburg-probka",
+    "city": "petersburg",
+    "name": "Пробка",
+    "address": "Зоологический пер., 2-4",
+    "cat": 6,
+    "cuisine": "Итальянская",
+    "price": 5800,
+    "lat": 59.948879,
+    "lng": 30.305277,
+    "dish": "Тальолини с чернилами каракатицы и красной икрой",
+    "reason": "Отведать чёрную пасту в Зоологическом переулке",
+    "note": "Тальолини с икрой",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Паста",
+      "Итальянская кухня"
+    ],
+    "review": "Морскую тему в «Пробке» можно начать с цветной капусты под соусом из анчоусов. Продолжите тальолини с чернилами каракатицы. На фоне чёрных нитей пасты особенно хорошо видны крупинки красной икры.",
+    "site": "https://www.probka.org/restorany/probka-spb",
+    "sources": [
+      "https://yandex.ru/maps/org/probka/1230088751/",
+      "https://www.probka.org/restorany/probka-spb",
+      "https://bg.ru/bg/food/food-news/34312-where-to-eat-spb"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/probka/1230088751/"
+  },
+  {
+    "id": "petersburg-reborn",
+    "city": "petersburg",
+    "name": "Reborn",
+    "address": "просп. Добролюбова, 11Е",
+    "cat": 1,
+    "cuisine": "Мясная",
+    "price": 3900,
+    "lat": 59.949515,
+    "lng": 30.3018,
+    "dish": "Говядина веллингтон",
+    "reason": "Понаблюдать за приготовлением мяса на открытой кухне",
+    "note": "Мясо и живой огонь",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Открытая кухня",
+      "Мясо"
+    ],
+    "review": "На проспекте Добролюбова команда Reborn работает с мясом на живом огне. Если хотите рассмотреть процесс, попросите место поближе к кухне. Начните с тартара из ягнёнка и оставьте место для говядины веллингтон.",
+    "site": "https://rebornbyduo.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/reborn/86721815352/",
+      "https://rebornbyduo.ru/",
+      "https://ultima.guide/russia/petersburg/restaurant/86721815352/",
+      "https://www.cafe-future.ru/news/reborn-novyy-proekt-duoband-na-meste-r-colte-v-sankt-peterburge/",
+      "https://bg.ru/bg/food/food-news/34312-where-to-eat-spb"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/reborn/86721815352/"
+  },
+  {
+    "id": "petersburg-blackchops",
+    "city": "petersburg",
+    "name": "Blackchops",
+    "address": "наб. реки Фонтанки, 5/2",
+    "cat": 6,
+    "cuisine": "Британская",
+    "price": 0,
+    "lat": 59.937786,
+    "lng": 30.342485,
+    "dish": "Бавет с йоркширским пудингом",
+    "reason": "Провести вечер в британском пабе напротив цирка",
+    "note": "Два зала на Фонтанке",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Паб",
+      "Стейки"
+    ],
+    "review": "У входа в Blackchops напротив цирка на Фонтанке можно повернуть налево в паб или направо в стейк-хаус. Для знакомства с британской классикой закажите рыбу с картофелем фри. К стейку бавет здесь подают йоркширский пудинг.",
+    "site": "https://blackchops.dreamteam.fm/",
+    "sources": [
+      "https://yandex.ru/maps/org/blackchops/46537552443/",
+      "https://blackchops.dreamteam.fm/",
+      "https://ultima.guide/russia/petersburg/restaurant/46537552443/",
+      "https://bg.ru/bg/food/food-news/34312-where-to-eat-spb"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/blackchops/46537552443/"
+  },
+  {
+    "id": "petersburg-self-edge-japanese",
+    "city": "petersburg",
+    "name": "Self Edge Japanese",
+    "address": "ул. Радищева, 34",
+    "cat": 1,
+    "cuisine": "Японская",
+    "price": 3250,
+    "lat": 59.941282,
+    "lng": 30.363415,
+    "dish": "Нигири с гребешком",
+    "reason": "Доверить выбор морепродуктов шефу",
+    "note": "Омакасе на Радищева",
+    "occasions": [
+      2,
+      4,
+      5
+    ],
+    "features": [
+      "Омакасе",
+      "Суши"
+    ],
+    "review": "В ресторане Дмитрия Тяна на улице Радищева есть омакасе, где последовательность блюд выбирает шеф. Если собираете ужин сами, сравните три подачи морепродуктов. Возьмите сашими из хамачи, нигири с гребешком и хенд-ролл с крабом.",
+    "site": "https://selfedge.ru/japanese-saintpetersburg",
+    "sources": [
+      "https://yandex.ru/maps/org/self_edge_japanese/25031157563/",
+      "https://selfedge.ru/japanese-saintpetersburg",
+      "https://ultima.guide/en/russia/petersburg/archive/2025/restaurant/25031157563/",
+      "https://bg.ru/bg/food/food-news/34312-where-to-eat-spb"
+    ],
+    "uncertain": "",
+    "art": 17,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/self_edge_japanese/25031157563/"
+  },
+  {
+    "id": "petersburg-bekitzer",
+    "city": "petersburg",
+    "name": "Бекицер",
+    "address": "ул. Рубинштейна, 40/11",
+    "cat": 5,
+    "cuisine": "Израильская",
+    "price": 700,
+    "lat": 59.926593,
+    "lng": 30.342668,
+    "dish": "Шакшука с питой и хумусом",
+    "reason": "Собрать завтрак из одной сковородки и закусок",
+    "note": "Шакшука на Рубинштейна",
+    "occasions": [
+      1,
+      3,
+      8
+    ],
+    "features": [
+      "Шакшука",
+      "Хумус"
+    ],
+    "review": "Загляните на улицу Рубинштейна за израильским завтраком. К яйцам на овощной основе в «Бекицере» приносят салат, хумус и питу. Оставьте кусочек лепёшки, чтобы собрать соус со сковороды.",
+    "site": "https://bekitzer.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/bekitser/28992281469/",
+      "https://bekitzer.ru/",
+      "https://bekitzer.ru/contacts/",
+      "https://bekitzer.ru/bekitzerru/wp-content/uploads/sites/2/2025/10/%D0%91%D0%95%D0%9A%D0%98%D0%A6%D0%95%D0%A0-%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C25-%D1%81%D0%B0%D0%B8%CC%86%D1%82-.pdf#page=1"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bekitser/28992281469/"
+  },
+  {
+    "id": "petersburg-futurist",
+    "city": "petersburg",
+    "name": "Futurist",
+    "address": "Барочная ул., 6",
+    "cat": 4,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 59.965108,
+    "lng": 30.284544,
+    "dish": "Сырники с кремом из варёной сгущёнки и сабле",
+    "reason": "Устроить неспешный завтрак на Барочной",
+    "note": "Сырники с хрустящим сабле",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки",
+      "Драники"
+    ],
+    "review": "Для сытного завтрака на Барочной попробуйте драник с лососем. Если хочется сладкого, возьмите сырники. К ним здесь добавляют крем из варёной сгущёнки и хрустящее песочное сабле.",
+    "site": "https://futurist.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/futurist/54046467732/",
+      "https://futurist.rest/",
+      "https://delivery.futurist.rest/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/futurist/54046467732/"
+  },
+  {
+    "id": "petersburg-mari-vanna",
+    "city": "petersburg",
+    "name": "Мари Vanna",
+    "address": "Мытнинская наб., 3",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 2500,
+    "lat": 59.948535,
+    "lng": 30.306009,
+    "dish": "Зелёные щи с цыплёнком",
+    "reason": "Пообедать по-домашнему на Мытнинской набережной",
+    "note": "Пирожки с телячьим сердцем",
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Домашняя кухня",
+      "Пирожки"
+    ],
+    "review": "На Мытнинской набережной к зелёным щам с цыплёнком можно заказать пирожки с телячьим сердцем. Если хочется воссоздать домашний праздничный обед, начните с оливье. Здесь его готовят с телятиной.",
+    "site": "https://ginza.ru/spb/restaurant/marivanna",
+    "sources": [
+      "https://yandex.ru/maps/org/mari_vanna/1176308690/",
+      "https://ginza.ru/spb/restaurant/marivanna",
+      "https://ginzadelivery.ru/restaurants/marivanna/stock"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mari_vanna/1176308690/"
+  },
+  {
+    "id": "petersburg-anna-krasovskaia",
+    "city": "petersburg",
+    "name": "Кондитерская Анны Красовской",
+    "address": "ул. Академика Павлова, 7",
+    "cat": 8,
+    "cuisine": "Кондитерская",
+    "price": 0,
+    "lat": 59.977997,
+    "lng": 30.314311,
+    "dish": "Пирожное «Картошка» в карамельном шоколаде",
+    "reason": "Сравнить авторскую «Картошку» со вкусом из детства",
+    "note": "Карамельная корочка",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Кондитерская",
+      "Пирожные"
+    ],
+    "review": "Чтобы найти кондитерскую на улице Академика Павлова, обойдите Avenue Apart с запада. У знакомой с детства «Картошки» здесь есть своя особенность. Снаружи пирожное покрыто корочкой из карамельного шоколада.",
+    "site": "https://krasovskaia.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/konditerskaya_anny_krasovskoy/177922968119/",
+      "https://krasovskaia.com/",
+      "https://krasovskaia.com/contacts",
+      "https://krasovskaia.com/patisserie"
+    ],
+    "uncertain": "",
+    "art": 1,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/konditerskaya_anny_krasovskoy/177922968119/"
+  },
+  {
+    "id": "petersburg-paloma-cantina",
+    "city": "petersburg",
+    "name": "Paloma Cantina",
+    "address": "Гороховая ул., 4",
+    "cat": 6,
+    "cuisine": "Мексиканская",
+    "price": 1100,
+    "lat": 59.936043,
+    "lng": 30.311215,
+    "dish": "Тако аль пастор со свининой",
+    "reason": "Разделить несколько видов тако с друзьями",
+    "note": "Тако и чуррос на Гороховой",
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Тако",
+      "Бар"
+    ],
+    "review": "В мексиканском баре на Гороховой закажите для сравнения тако аль пастор со свининой и вариант с хрустящей креветкой. Завершить ужин можно ещё одной мексиканской уличной сладостью — чуррос.",
+    "site": "https://t.me/paloma_cantina",
+    "sources": [
+      "https://yandex.ru/maps/org/paloma_cantina/229647814780/",
+      "https://t.me/paloma_cantina",
+      "https://paloma-cantina.clients.site/",
+      "https://restaurantguru.ru/Paloma-Cantina-Saint-Petersburg-2"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/paloma_cantina/229647814780/"
+  },
+  {
+    "id": "petersburg-leth",
+    "city": "petersburg",
+    "name": "Leth",
+    "address": "наб. реки Фонтанки, 82/1",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 59.926541,
+    "lng": 30.331968,
+    "dish": "Паштет на дереве",
+    "reason": "Познакомиться с сенсорной кухней на Фонтанке",
+    "note": "Подача на ветвях",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Сенсорная кухня",
+      "Тартар"
+    ],
+    "review": "В Leth на Фонтанке уделяют особое внимание тому, как гость видит блюдо и взаимодействует с ним. Для начала закажите «Паштет на дереве». Второй закуской можно взять тартар из говядины.",
+    "site": "https://leth-spb.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/leth/16724138917/",
+      "https://leth-spb.ru/",
+      "https://www.restoclub.ru/spb/place/leth/menu",
+      "https://t.me/leth_spb"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/leth/16724138917/"
+  },
+  {
+    "id": "petersburg-gogol",
+    "city": "petersburg",
+    "name": "Гоголь",
+    "address": "Малая Морская ул., 8",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 1700,
+    "lat": 59.935726,
+    "lng": 30.313547,
+    "dish": "Котлета по-киевски с белыми грибами",
+    "reason": "Прочитать меню как повесть на Малой Морской",
+    "note": "Грибы в начинке и соусе",
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Русская кухня",
+      "Литературная тема"
+    ],
+    "review": "Меню «Гоголя» на Малой Морской устроено как повесть. Обратите внимание на два блюда с лесными грибами. В котлету по-киевски кладут масло с белыми грибами и зеленью, а к камбале готовят соус из подосиновиков.",
+    "site": "https://restaurant-gogol.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/gogol/1383904176/",
+      "https://restaurant-gogol.ru/",
+      "https://restaurant-gogol.ru/menu"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/gogol/1383904176/"
+  },
+  {
+    "id": "petersburg-nothing-fancy",
+    "city": "petersburg",
+    "name": "Nothing Fancy",
+    "address": "Социалистическая ул., 21",
+    "cat": 4,
+    "cuisine": "Современная",
+    "price": 1200,
+    "lat": 59.920117,
+    "lng": 30.346472,
+    "dish": "Тост с рийетом из тунца",
+    "reason": "Позавтракать в любое время на Социалистической",
+    "note": "Тосты и джус-бар",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки весь день",
+      "Джус-бар"
+    ],
+    "review": "На Социалистической завтраки подают весь день. Попробуйте тост с рийетом из тунца и выберите к нему напиток в джус-баре. Для более плотного обеда подойдёт тёплый боул с цыплёнком харисса.",
+    "site": "https://nothingfancy.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/nothing_fancy/212189878556/",
+      "https://nothingfancy.ru/",
+      "https://nothingfancy.ru/locations.html"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/nothing_fancy/212189878556/"
+  },
+  {
+    "id": "petersburg-subzero",
+    "city": "petersburg",
+    "name": "Subzero",
+    "address": "ул. Рубинштейна, 38",
+    "cat": 6,
+    "cuisine": "Японская",
+    "price": 2100,
+    "lat": 59.927246,
+    "lng": 30.343078,
+    "dish": "Татаки из лосося",
+    "reason": "Заглянуть за маки на улице Рубинштейна",
+    "note": "Татаки и маки",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Суши",
+      "Маки"
+    ],
+    "review": "В Subzero на Рубинштейна удобно собрать короткий ужин из двух блюд. Начните с татаки из лосося, затем выберите маки с тунцом или угрём.",
+    "site": "https://subzerosushi.ru/cities/saint-petersburg",
+    "sources": [
+      "https://yandex.ru/maps/org/subzero/9799669970/",
+      "https://subzerosushi.ru/cities/saint-petersburg",
+      "https://openkitchen.eda.yandex/article/places/cities/v-kakih-restoranah-zakazat-blyuda-na-novyy-god-v-sanktpeterburge-31-dekabrya"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/subzero/9799669970/"
+  },
+  {
+    "id": "krasnodar-kissaten",
+    "city": "krasnodar",
+    "name": "Киссатен",
+    "address": "ул. Разведчика Леонова, 7Б, Японский сад",
+    "lat": 45.044248,
+    "lng": 39.036838,
+    "site": "https://kissaten-coffee.ru/location/",
+    "sources": [
+      "https://kissaten-coffee.ru/location/",
+      "https://yandex.ru/maps/org/kissaten/154854747969/",
+      "https://kissaten-coffee.ru/food/",
+      "https://galitskypark.com/restaurants/kissaten/",
+      "https://www.restoclub.ru/krd/place/kissaten/opinions",
+      "https://restaurantguru.ru/Kissaten-Krasnodar",
+      "https://yandex.ru/maps/org/kissaten/154854747969/menu/"
+    ],
+    "cuisine": "Японская кофейня",
+    "cat": 8,
+    "price": 1000,
+    "dish": "Моти с мороженым матча",
+    "reason": "Прерваться на японский чай у зеркального пруда.",
+    "note": "Матча внутри моти",
+    "review": "В Японском саду парка «Краснодар» ищите кофейню возле зеркального пруда Кагамиикэ и сада с топиариями. Попробуйте моти с мороженым матча, пока тонкая рисовая оболочка держит холодную начинку. К десерту попросите чай кукича. Если гуляете вдвоём, возьмите для сравнения ещё и варабимоти в кокосовой стружке.",
+    "features": [
+      "Японский сад",
+      "Чай",
+      "Десерты"
+    ],
+    "occasions": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kissaten/154854747969/"
+  },
+  {
+    "id": "krasnodar-nonna-rosa",
+    "city": "krasnodar",
+    "name": "Nonna Rosa",
+    "address": "ул. Будённого, 129",
+    "lat": 45.036857,
+    "lng": 38.972084,
+    "site": "https://www.restoclub.ru/krd/place/nonna-rosa",
+    "sources": [
+      "https://www.restoclub.ru/krd/place/nonna-rosa",
+      "https://yandex.ru/maps/org/nonna_rosa/81531240422/",
+      "https://foodfestival.ru/restaurant/nonna-rosa/",
+      "https://edagda.ru/krasnodar/restaurant/nonna-rosa",
+      "https://restaurantguru.ru/Nonna-Rosa-Krasnodar",
+      "https://edagda.ru/krasnodar/article/menyu-osterii-nonna-rosa",
+      "https://yandex.ru/maps/org/nonna_rosa/81531240422/menu/"
+    ],
+    "cuisine": "Итальянская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Лазанья с трюфельным бешамелем",
+    "reason": "Заказать лазанью с двумя соусами к семейному обеду.",
+    "note": "Лазанья на Будённого",
+    "review": "У Nonna Rosa в центре Краснодара есть детская комната, так что сюда удобно прийти всей семьёй. В меню среди пасты и равиоли найдите классическую лазанью. Между листами теста запекают говяжий соус болоньезе, бешамель и моцареллу. Попробуйте один край с томатным соусом, а другой с трюфельным бешамелем.",
+    "features": [
+      "Паста",
+      "Детская комната"
+    ],
+    "occasions": [
+      3,
+      4
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/nonna_rosa/81531240422/"
+  },
+  {
+    "id": "krasnodar-makarony",
+    "city": "krasnodar",
+    "name": "Макароны",
+    "address": "ул. имени М.Е. Соколова, 82",
+    "lat": 45.114406,
+    "lng": 38.986303,
+    "site": "https://macaroni.restaurant/",
+    "sources": [
+      "https://macaroni.restaurant/",
+      "https://yandex.ru/maps/org/makarony/167006627242/",
+      "https://makaronyrest.ru/menu",
+      "https://restaurantguru.ru/Makarony-Krasnodar",
+      "https://www.restoclub.ru/krd/place/makarony",
+      "https://yandex.ru/maps/org/makarony/167006627242/menu/"
+    ],
+    "cuisine": "Итальянская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Паста в головке сыра",
+    "reason": "Сравнить сырную пасту с южным вариантом с рапанами.",
+    "note": "Два блюда из пасты",
+    "review": "В «Макароны» на Соколова стоит ехать вдвоём, чтобы за один обед попробовать две разные пасты. Первую доводят в головке сыра, где горячие макароны покрываются слоем расплавленного сыра. Вторую, мачерони с рапанами, придумали для тех, кому за итальянским обедом хочется вспомнить о Чёрном море.",
+    "features": [
+      "Паста",
+      "Семейный ресторан"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "uncertain": "",
+    "art": 3,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/makarony/167006627242/"
+  },
+  {
+    "id": "krasnodar-teplye-strany",
+    "city": "krasnodar",
+    "name": "Тёплые страны",
+    "address": "Красная ул., 169/1",
+    "lat": 45.056976,
+    "lng": 38.981646,
+    "site": "https://teplyestrany.ru/",
+    "sources": [
+      "https://teplyestrany.ru/",
+      "https://yandex.ru/maps/org/teplyye_strany/198761327695/",
+      "https://teplyestrany.ru/menu",
+      "https://www.restoclub.ru/krd/place/tjoplye-strany",
+      "https://restaurantguru.ru/Teplye-strany-Krasnodar",
+      "https://yandex.ru/maps/org/teplyye_strany/198761327695/menu/"
+    ],
+    "cuisine": "Европейская и южная",
+    "cat": 4,
+    "price": 2300,
+    "dish": "Сырники из рикотты и дорблю",
+    "reason": "Устроить поздний завтрак на Красной в выходной.",
+    "note": "Голубой сыр к мёду",
+    "review": "За сырниками в «Тёплые страны» лучше идти в выходной. Рикотту здесь смешивают с дорблю и к сырникам подают домашний мёд. Отломите сначала кусочек без добавок, а затем попробуйте с каплей мёда. Так легче уловить, как солоноватый сыр меняет вкус привычного завтрака.",
+    "features": [
+      "Завтраки выходного дня",
+      "Терраса"
+    ],
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/teplyye_strany/198761327695/"
+  },
+  {
+    "id": "krasnodar-basturma",
+    "city": "krasnodar",
+    "name": "Бастурма",
+    "address": "Российская ул., 72/1к1",
+    "lat": 45.052366,
+    "lng": 39.01779,
+    "site": "https://basturma-rest.ru/tradizii",
+    "sources": [
+      "https://basturma-rest.ru/tradizii",
+      "https://yandex.ru/maps/org/basturma/1277112404/",
+      "https://www.restoclub.ru/krd/place/basturma-1",
+      "https://www.afisha.ru/krasnodar/restaurant/basturma-88766/",
+      "https://restaurantguru.ru/Basturma-Krasnodar",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298532-d7181499-Reviews-Basturma-Krasnodar_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/basturma/1277112404/menu/"
+    ],
+    "cuisine": "Кавказская",
+    "cat": 6,
+    "price": 1750,
+    "dish": "Ассорти шашлыков и овощей",
+    "reason": "Собрать компанию на большой обед с мангала.",
+    "note": "Полтора килограмма на всех",
+    "review": "В «Бастурме» на Российской сперва посчитайте, сколько вас за столом. Большое ассорти с мангала весит полтора килограмма вместе с овощами и лавашом. Кроме рёбер и свиной шеи в него кладут куриное бедро и два вида люля. Удобный случай попробовать рядом люля из курицы и баранины.",
+    "features": [
+      "Мангал",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      4
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/basturma/1277112404/"
+  },
+  {
+    "id": "krasnodar-balkan-gril",
+    "city": "krasnodar",
+    "name": "Балкан гриль",
+    "address": "Советская ул., 34",
+    "lat": 45.018239,
+    "lng": 38.965028,
+    "site": "https://balkan-gril-sovetskaja-ulitsa.clients.site/",
+    "sources": [
+      "https://balkan-gril-sovetskaja-ulitsa.clients.site/",
+      "https://yandex.ru/maps/org/balkan_gril/1133752925/",
+      "https://prime.travel/restaurants/balkan-gril",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298532-d3838734-Reviews-Balkan_Grill-Krasnodar_Krasnodar_Krai_Southern_District.html",
+      "https://restaurantguru.ru/Balkan-Grill-Krasnodar",
+      "https://www.restoclub.ru/krd/place/balkan-gril-2",
+      "https://yandex.ru/maps/org/balkan_gril/1133752925/menu/"
+    ],
+    "cuisine": "Сербская",
+    "cat": 6,
+    "price": 1750,
+    "dish": "Стейк «Драго» с королевской креветкой",
+    "reason": "Попробовать говядину и морепродукты под одним соусом.",
+    "note": "Стейк с креветкой",
+    "review": "В сербском ресторане на Советской можно долго выбирать между мясом и морепродуктами. Закажите «Драго», и на тарелке окажутся сразу говяжья вырезка и королевская креветка. Объединяет их сливочный соус со сладким перцем, томатами и паприкой.",
+    "features": [
+      "Сербская кухня",
+      "Гриль"
+    ],
+    "occasions": [
+      2,
+      3,
+      4
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/balkan_gril/1133752925/"
+  },
+  {
+    "id": "krasnodar-hleb-da-vinchik",
+    "city": "krasnodar",
+    "name": "Хлеб да Винчи’К",
+    "address": "ул. Мира, 40",
+    "lat": 45.020801,
+    "lng": 38.968685,
+    "site": "https://www.restoclub.ru/krd/place/hleb-da-vinchik",
+    "sources": [
+      "https://www.restoclub.ru/krd/place/hleb-da-vinchik",
+      "https://yandex.ru/maps/org/khleb_da_vinchi_k/44589517098/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298532-d21498685-Reviews-Khleb_da_Vinchi_k-Krasnodar_Krasnodar_Krai_Southern_District.html",
+      "https://restaurantguru.ru/Khleb-da-Vinchik-Krasnodar",
+      "https://tomesto.ru/krasnodar/places/hleb-da-vinchi-k",
+      "https://yandex.ru/maps/org/khleb_da_vinchi_k/44589517098/menu/"
+    ],
+    "cuisine": "Авторская европейская",
+    "cat": 2,
+    "price": 1250,
+    "dish": "Шакшука со страчателлой",
+    "reason": "Начать день с яиц в томатном соусе и свежеиспечённого хлеба.",
+    "note": "Завтрак под сводами",
+    "review": "У ресторана на Мира фактурный потолок напоминает свод пещеры, а за стойкой видны каменные колонны. На завтрак здесь подают два варианта шакшуки, с бараниной и со страчателлой. К сырной версии попросите хлеб собственной выпечки. Оставьте ломтик, чтобы собрать со дна тарелки желток с томатным соусом.",
+    "features": [
+      "Завтраки",
+      "Хлеб",
+      "Необычный интерьер"
+    ],
+    "occasions": [
+      1,
+      2,
+      5
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/khleb_da_vinchi_k/44589517098/"
+  },
+  {
+    "id": "sochi-baran-rapan",
+    "city": "sochi",
+    "name": "Баран-Рапан",
+    "address": "Театральная ул., 11",
+    "lat": 43.573736,
+    "lng": 39.731016,
+    "site": "https://baranrapan.ru/",
+    "sources": [
+      "https://baranrapan.ru/",
+      "https://yandex.ru/maps/org/baran_rapan/142520152684/",
+      "https://baranrapan.ru/kontakty",
+      "https://baranrapan.ru/en/menu",
+      "https://south.wheretoeat.ru/winners_2025/baran-rapan/",
+      "https://www.restoclub.ru/sochi/place/baran-rapan/opinions",
+      "https://yandex.ru/maps/org/baran_rapan/142520152684/menu/"
+    ],
+    "cuisine": "Авторская черноморская",
+    "cat": 1,
+    "price": 3750,
+    "dish": "Рапан по-строгановски",
+    "reason": "Заказать черноморского моллюска по мотивам бефстроганова.",
+    "note": "Рапан вместо говядины",
+    "review": "После прогулки у Зимнего театра загляните в «Баран-Рапан». В местной версии бефстроганова к картофельному пюре повар добавляет рапана. Попробуйте моллюска сначала с пюре, затем с малосольным огурцом. Для хруста на тарелке есть ещё и овощные чипсы.",
+    "features": [
+      "Морепродукты",
+      "Локальные продукты"
+    ],
+    "occasions": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "mountain": false,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/baran_rapan/142520152684/",
+    "art": 11,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-mamai-cale",
+    "city": "sochi",
+    "name": "Мамай-Кале",
+    "address": "Виноградная ул., 284/1",
+    "lat": 43.644975,
+    "lng": 39.70106,
+    "site": "https://mamai-cale.com/",
+    "sources": [
+      "https://mamai-cale.com/",
+      "https://yandex.ru/maps/org/mamai_cale_/86980300063/",
+      "https://mamai-cale.com/contact/",
+      "https://mamai-cale.com/menu/",
+      "https://www.restoclub.ru/sochi/place/mamaj-kale",
+      "https://restaurantguru.ru/Mamai-Cale-Sochi",
+      "https://yandex.ru/maps/org/mamai_cale_/86980300063/menu/"
+    ],
+    "cuisine": "Авторская европейская",
+    "cat": 10,
+    "price": 6000,
+    "dish": "Кролик по-дижонски",
+    "reason": "Выбраться на обед в лес на окраине Сочи.",
+    "note": "Горчица и белое вино",
+    "review": "В «Мамай-Кале» стоит приехать засветло, чтобы разглядеть лес вокруг ресторана. Попробуйте кролика по-дижонски, которого долго томят в горчичном соусе с белым вином. Вместе с мясом в соус попадают лук и жёлтая морковь. Для начала обеда можно разделить мимозу с крабом и зелёным яблоком.",
+    "features": [
+      "Лес",
+      "Семейный обед"
+    ],
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "mountain": false,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mamai_cale_/86980300063/",
+    "art": 15,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-myasnoy-sindikat",
+    "city": "sochi",
+    "name": "Мясной синдикат",
+    "address": "ул. Орджоникидзе, 4Б",
+    "lat": 43.578741,
+    "lng": 39.724361,
+    "site": "https://syndicate.lrgsochi.ru/",
+    "sources": [
+      "https://syndicate.lrgsochi.ru/",
+      "https://yandex.ru/maps/org/myasnoy_sindikat/181145842672/",
+      "https://south.wheretoeat.ru/winners_2026/myasnoy-sindikat-sochi/",
+      "https://syndicate.lrgsochi.ru/events/25jan2026-2773",
+      "https://restaurantguru.ru/Syndicate-Sochi",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298536-d3764846-Reviews-Syndicate_Steak_House-Sochi_Greater_Sochi_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/myasnoy_sindikat/181145842672/menu/"
+    ],
+    "cuisine": "Стейк-хаус",
+    "cat": 6,
+    "price": 2250,
+    "dish": "Стейк мясника",
+    "reason": "Выбрать отруб для гриля в стейк-хаусе с собственной камерой вызревания.",
+    "note": "Стейки на Орджоникидзе",
+    "review": "В «Мясном синдикате» начните ужин с разговора о том, какие отрубы сегодня готовы к грилю. Мясо здесь выдерживают в собственной камере сухого вызревания. Если за столом двое, попросите стейк мясника и рибай. Сравните их по плотности волокон и сочности.",
+    "features": [
+      "Стейки",
+      "Гриль"
+    ],
+    "occasions": [
+      3,
+      4,
+      6
+    ],
+    "mountain": false,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/myasnoy_sindikat/181145842672/",
+    "art": 8,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-nn8",
+    "city": "sochi",
+    "name": "NN.8",
+    "address": "Несебрская ул., 3, стр. 19",
+    "lat": 43.581897,
+    "lng": 39.718408,
+    "site": "https://nn8bistro.ru/",
+    "sources": [
+      "https://nn8bistro.ru/",
+      "https://yandex.ru/maps/org/nn_8/125485346085/",
+      "https://nn8bistro.ru/contact",
+      "https://nn8bistro.ru/breakfast#page=1",
+      "https://openkitchen.eda.yandex/article/places/reviews/nn-8-obzor-morskogo-restorana-v-sochi",
+      "https://south.wheretoeat.ru/winners_2026/nn-8-sochi/",
+      "https://yandex.ru/maps/org/nn_8/125485346085/menu/"
+    ],
+    "cuisine": "Черноморское бистро",
+    "cat": 4,
+    "price": 2000,
+    "dish": "Французский омлет с крабом и авокадо",
+    "reason": "Позавтракать в порту перед прогулкой по набережной.",
+    "note": "Краб к завтраку",
+    "review": "В порту Сочи утро можно начать с французского омлета в NN.8. К нежному яйцу здесь добавляют мясо краба и авокадо. На двоих возьмите ещё оладьи из цукини со щучьей икрой. За завтраком у окна успеете понаблюдать за яхтами.",
+    "features": [
+      "Завтраки",
+      "Морепродукты",
+      "У воды"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "mountain": false,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/nn_8/125485346085/",
+    "art": 2,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-med-kitchen-bar",
+    "city": "sochi",
+    "name": "Мёд kitchen & bar",
+    "address": "Красная Поляна, ул. Пчеловодов, 44/1",
+    "lat": 43.6827,
+    "lng": 40.207564,
+    "site": "https://hillspolyana.ru/restaurants/",
+    "sources": [
+      "https://hillspolyana.ru/restaurants/",
+      "https://yandex.ru/maps/org/myod_kitchen_bar/38766739229/",
+      "https://www.funsochi.ru/top/5-mest-dlya-zavtrakov-v-krasnoy-polyane",
+      "https://restaurantguru.ru/Myod-Kitchen-and-Bar-Krasnaya-Polyana",
+      "https://medkitchenbar.ru/",
+      "https://yandex.ru/maps/org/myod_kitchen_bar/38766739229/menu/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 9,
+    "price": 1850,
+    "dish": "Томлёные щёчки с гречотто",
+    "reason": "Согреться после горной прогулки горячим обедом на Пчеловодов.",
+    "note": "Гречотто в Поляне",
+    "review": "«Мёд» ищите на первом этаже отеля Hills.Polyana. В зале под потолком тянутся яблоневые ветви, а стены украшены мхом. После долгой прогулки закажите говяжьи щёчки с гречотто и шпинатом. Смешайте крупу с оставшимся на тарелке соусом демиглас.",
+    "features": [
+      "В горах",
+      "Интерьер"
+    ],
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "mountain": true,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/myod_kitchen_bar/38766739229/",
+    "art": 10,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-brunello",
+    "city": "sochi",
+    "name": "Брунелло",
+    "address": "Эсто-Садок, Эстонская ул., 51",
+    "lat": 43.684425,
+    "lng": 40.255333,
+    "site": "https://brunellosochi.ru/",
+    "sources": [
+      "https://brunellosochi.ru/",
+      "https://yandex.ru/maps/org/brunello/1905781149/",
+      "https://brunellosochi.ru/menu_page",
+      "https://brunellosochi.ru/rules",
+      "https://krasnayapolyanaresort.ru/restaurants/restoran-brunello",
+      "https://restaurantguru.ru/Brunello-Estosadok",
+      "https://yandex.ru/maps/org/brunello/1905781149/menu/"
+    ],
+    "cuisine": "Авторская европейская",
+    "cat": 1,
+    "price": 5500,
+    "dish": "Пряная утка с морошкой",
+    "reason": "Попробовать утку с северной ягодой в Эсто-Садке.",
+    "note": "Морошка к утке",
+    "review": "«Брунелло» находится на территории «Казино Сочи». Вход с 18 лет, возьмите оригинал паспорта. На ужин попробуйте пряную утку с морошкой. Мягкой ягоде в этом блюде досталась необычная пара — хрустящая пшеница.",
+    "features": [
+      "Высокая кухня",
+      "18+"
+    ],
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "mountain": true,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/brunello/1905781149/",
+    "art": 9,
+    "uncertain": ""
+  },
+  {
+    "id": "sochi-piknik-sredi-gor",
+    "city": "sochi",
+    "name": "Пикник среди гор",
+    "address": "Красная Поляна, Октябрьский пер., 3А",
+    "lat": 43.674411,
+    "lng": 40.200214,
+    "site": "https://picnic-sredigor.ru/",
+    "sources": [
+      "https://picnic-sredigor.ru/",
+      "https://yandex.ru/maps/org/piknik_sredi_gor/231453496685/",
+      "https://piknik-sredi-gor.clients.site/filter-category/fast-fud",
+      "https://restaurantguru.ru/Picnic-Sredi-Gor-Krasnaya-Polyana",
+      "https://restaurantguru.com/Picnic-Sredi-Gor-Krasnaya-Polyana/menu",
+      "https://yandex.ru/maps/org/piknik_sredi_gor/231453496685/menu/"
+    ],
+    "cuisine": "Кавказская",
+    "cat": 5,
+    "price": 700,
+    "dish": "Комбо «Пикник» с куриным шашлыком",
+    "reason": "Зайти за шашлыком в Октябрьском переулке.",
+    "note": "Пикник под крышей",
+    "review": "В Красной Поляне для пикника пригодится адрес в Октябрьском переулке. Здесь готовят мясо на мангале и собирают из него порционные наборы. Попробуйте «Пикник» с куриным шашлыком. Если любите рубленое мясо, спросите про вариант с кебабом.",
+    "features": [
+      "Мангал",
+      "В горах"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mountain": true,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/piknik_sredi_gor/231453496685/",
+    "art": 8,
+    "uncertain": ""
   }
 ];

@@ -2,6 +2,9 @@
 
 // This page stands on its own. The Russian SPA must not replace its content.
 const cityNames={
+  astana:'Astana',bishkek:'Bishkek',baku:'Baku',tashkent:'Tashkent',tula:'Tula',yaroslavl:'Yaroslavl',
+  saratov:'Saratov',tyumen:'Tyumen',samarkand:'Samarkand',bukhara:'Bukhara',shymkent:'Shymkent',karaganda:'Karaganda',
+  tbilisi:'Tbilisi',batumi:'Batumi',vladivostok:'Vladivostok',kaliningrad:'Kaliningrad',
   almaty:'Almaty',chelyabinsk:'Chelyabinsk',ekaterinburg:'Yekaterinburg',kazan:'Kazan',
   krasnodar:'Krasnodar',krasnoyarsk:'Krasnoyarsk',minsk:'Minsk',moscow:'Moscow',
   nizhny:'Nizhny Novgorod',novosibirsk:'Novosibirsk',omsk:'Omsk',perm:'Perm',
@@ -108,7 +111,7 @@ ${shared.join('\n')}
     <div class="copy">
       <div class="eyebrow">About the guide</div>
       <h1>Every city has<br><em>its own flavour<svg viewBox="0 0 315 18" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 13Q138 -3 310 7Q139 1 36 15" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"/><path d="M9 10Q105 1 290 9" stroke="currentColor" opacity=".7"/></svg></em></h1>
-      <p>${escape(brand)} is a free guide to ${places.length.toLocaleString('en-GB')} restaurants, cafés and bakeries in ${cities.length} cities across Russia, Armenia, Belarus and Kazakhstan.</p>
+      <p>${escape(brand)} is a free guide to ${places.length.toLocaleString('en-GB')} restaurants, cafés and bakeries in ${cities.length} cities across Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Russia and Uzbekistan.</p>
       <div class="row"><a class="btn primary" href="/en/about/#cities">Choose a city</a>
         <a class="btn" href="/catalog/" hreflang="ru">All places</a></div>
       <small>The listings, maps and journal are in Russian.</small>

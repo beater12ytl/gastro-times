@@ -19,15 +19,15 @@ window.EDITORIAL = {
       "city": "moscow",
       "kind": "Гастрономические выходные",
       "title": "Два берега, два дня",
-      "text": "В первый день пройдите от Страстного бульвара к Патриаршим. На второй оставьте Замоскворечье, набережную и сморреброд с уткой.",
+      "text": "В субботу пройдите от Страстного бульвара через Столешников переулок к Патриаршим. В воскресенье после завтрака на Моховой перейдите Москву-реку и выйдите к Пятницкой.",
       "days": [
         [
           "moscow-velokafe-salyut",
           "moscow-lepim-i-varim",
-          "moscow-butler"
+          "moscow-grand-cru"
         ],
         [
-          "moscow-hinkali-point",
+          "moscow-dr-zhivago",
           "moscow-bjorn"
         ]
       ]
@@ -923,6 +923,228 @@ window.EDITORIAL = {
           "yerevan-50"
         ]
       ]
+    },
+    {
+      "id": "samarkand-1",
+      "city": "samarkand",
+      "kind": "Один день в городе",
+      "title": "К Регистану через обеденный плов",
+      "text": "Начните с омлета в «Магистре». До обеда оставьте время на прогулку и загляните в Maroqand Osh. Вторую половину дня проведите у Регистана, а к вечеру закажите кебаб в Labi G’or.",
+      "days": [
+        [
+          "samarkand-magistr",
+          "samarkand-maroqand-osh",
+          "samarkand-labi-gor"
+        ]
+      ]
+    },
+    {
+      "id": "bukhara-1",
+      "city": "bukhara",
+      "kind": "Один день в городе",
+      "title": "Чай у торговых куполов",
+      "text": "На обед загляните в «Айван» за пловом. Пройдите от Ляби-Хауза к торговым куполам и сделайте остановку за шафрановым чаем. К ужину возвращайтесь за кайишем в Joy.",
+      "days": [
+        [
+          "bukhara-ayvan",
+          "bukhara-silk-road-tea-house",
+          "bukhara-joy"
+        ]
+      ]
+    },
+    {
+      "id": "tyumen-1",
+      "city": "tyumen",
+      "kind": "Один день в городе",
+      "title": "По центру за рыбником",
+      "text": "Позавтракайте на Ленина и пройдите в сторону Первомайской. В «СибирьСибирь» разделите рыбник. После прогулки по набережной возвращайтесь на улицу Сакко за судаком.",
+      "days": [
+        [
+          "tyumen-kofe-bryut-lenina",
+          "tyumen-sibir-sibir",
+          "tyumen-principle"
+        ]
+      ]
+    },
+    {
+      "id": "saratov-1",
+      "city": "saratov",
+      "kind": "Один день в городе",
+      "title": "С Чапаева к Волге",
+      "text": "Попробуйте гороховый суп в «Тары-Бары». Дойдите до Радищева, возьмите на пробу кусочек «Яблоньки» и спускайтесь за кофе к набережной Космонавтов.",
+      "days": [
+        [
+          "saratov-tary-bary",
+          "saratov-yablonka-radishcheva",
+          "saratov-kofe-eto-frukt"
+        ]
+      ]
+    },
+    {
+      "id": "shymkent-1",
+      "city": "shymkent",
+      "kind": "Один день в городе",
+      "title": "От тандыра к глясе",
+      "text": "Соберите компанию на обед в Jeti Tandir. По дороге на проспект Кунаева остановитесь за глясе в «Мадлен». Вечером разделите порцию плова и шашлык из баранины.",
+      "days": [
+        [
+          "shymkent-jeti-tandir",
+          "shymkent-madlen-ilyaeva",
+          "shymkent-kamshat-family"
+        ]
+      ]
+    },
+    {
+      "id": "karaganda-1",
+      "city": "karaganda",
+      "kind": "Один день в городе",
+      "title": "Между Жангозина и проспектом Назарбаева",
+      "text": "В обед выберите плов из риса аланга. После прогулки остановитесь на проспекте Назарбаева. Закажите тартар из лосося с манго, а для ужина оставьте мясо на горячем камне.",
+      "days": [
+        [
+          "karaganda-viva-la-plov",
+          "karaganda-bratya-mushkiny",
+          "karaganda-line-brew"
+        ]
+      ]
+    },
+    {
+      "id": "tbilisi-1",
+      "city": "tbilisi",
+      "kind": "Один день в городе",
+      "title": "От Веры к Сухому мосту",
+      "text": "Начните с завтрака в здании бывшей типографии. По Руставели доберитесь до обеденной порции лобио, потом переходите реку по Сухому мосту. За мостом возьмите на двоих хачапури с четырьмя сырами.",
+      "days": [
+        [
+          "tbilisi-cafe-stamba",
+          "tbilisi-salobie-bia",
+          "tbilisi-puri-guliani"
+        ]
+      ]
+    },
+    {
+      "id": "batumi-1",
+      "city": "batumi",
+      "kind": "Один день в городе",
+      "title": "Из старого города за хачапури",
+      "text": "Сначала киклико с паштетом в старом городе. Пройдите через бульвар к парку 6 Мая и загляните в Retro за горячей лодочкой. По пути обратно остановитесь в кондитерской Dona.",
+      "days": [
+        [
+          "batumi-chocolatte",
+          "batumi-retro",
+          "batumi-dona"
+        ]
+      ]
+    },
+    {
+      "id": "vladivostok-1",
+      "city": "vladivostok",
+      "kind": "Один день в городе",
+      "title": "Краб на завтрак, гребешок к вечеру",
+      "text": "От бриоши с крабом отправляйтесь в переулки Миллионки. На обед попробуйте скоблянку из оленины с кукумарией, а на вечер оставьте морской сет у Спортивной гавани.",
+      "days": [
+        [
+          "vladivostok-gusto",
+          "vladivostok-millionka",
+          "vladivostok-pyatyy-okean"
+        ]
+      ]
+    },
+    {
+      "id": "kaliningrad-1",
+      "city": "kaliningrad",
+      "kind": "Один день в городе",
+      "title": "На двух берегах Преголи",
+      "text": "Закажите клопсы в «Штайндамм 99» и дойдите до Кафедрального собора. По Медовому мосту переходите в Рыбную деревню. К ужину здесь готовят утиную ножку с фасолью.",
+      "days": [
+        [
+          "kaliningrad-shtayndamm-99",
+          "kaliningrad-madam-bushe"
+        ]
+      ]
+    },
+    {
+      "id": "tula-1",
+      "city": "tula",
+      "kind": "Один день в городе",
+      "title": "Вокруг тульского кремля",
+      "text": "Попробуйте оладьи с пастилой, пройдите вдоль торговых рядов и задержитесь на Казанской набережной. За «белёвскими яблочками» из паштета зайдите на Металлистов. Завершите день тульским борщом на Советской.",
+      "days": [
+        [
+          "tula-svetski",
+          "tula-kulinarnyy-tsekh",
+          "tula-whatelse"
+        ]
+      ]
+    },
+    {
+      "id": "yaroslavl-1",
+      "city": "yaroslavl",
+      "kind": "Один день в городе",
+      "title": "От Которосли к Волге",
+      "text": "Попробуйте рыбные пельмени у Спасо-Преображенского монастыря. Через Стрелку выходите на Волжскую набережную. По дороге сделайте паузу на кофе с трубочкой и к вечеру закажите тельное из судака.",
+      "days": [
+        [
+          "yaroslavl-ioann-vasilevich",
+          "yaroslavl-corner",
+          "yaroslavl-sobranie"
+        ]
+      ]
+    },
+    {
+      "id": "baku-1",
+      "city": "baku",
+      "kind": "Один день в городе",
+      "title": "Старый город и бакинский бульвар",
+      "text": "Закажите яичницу с помидорами у крепостных ворот. Обойдите Старый город, к обеду доберитесь до плова с каштанами у площади Фонтанов, затем выходите к Каспию на ужин в Sahil.",
+      "days": [
+        [
+          "baku-qaynana",
+          "baku-firuze",
+          "baku-sahil"
+        ]
+      ]
+    },
+    {
+      "id": "tashkent-1",
+      "city": "tashkent",
+      "kind": "Один день в городе",
+      "title": "К казанам под телебашней",
+      "text": "После турецкого завтрака возьмите такси к телебашне. Свадебный плов здесь заказывают в первой половине дня. На обратном пути остановитесь в Lali и разделите шашлык уч-панжа.",
+      "days": [
+        [
+          "tashkent-socials",
+          "tashkent-beshqozon",
+          "tashkent-lali"
+        ]
+      ]
+    },
+    {
+      "id": "astana-1",
+      "city": "astana",
+      "kind": "Один день в городе",
+      "title": "Левый берег с запада на восток",
+      "text": "Начните на Сыганаке с чая и баурсаков. К обеду закажите бесбармак и шубат в «Арнау». После прогулки по бульвару Нуржол загляните в Sandyq за мясом на камнях.",
+      "days": [
+        [
+          "astana-tary-syganak",
+          "astana-arnau",
+          "astana-sandyq"
+        ]
+      ]
+    },
+    {
+      "id": "bishkek-1",
+      "city": "bishkek",
+      "kind": "Один день в городе",
+      "title": "От проспекта Манаса к Дубовому парку",
+      "text": "Начните день с вафель в Sierra. Идите в сторону площади Ала-Тоо, загляните в Дубовый парк, а затем займите столик во Frunze и попробуйте бешбармак.",
+      "days": [
+        [
+          "bishkek-sierra-manas",
+          "bishkek-frunze"
+        ]
+      ]
     }
   ],
   "selections": {
@@ -986,7 +1208,23 @@ window.EDITORIAL = {
       "almaty-03",
       "yerevan-01",
       "yerevan-02",
-      "yerevan-03"
+      "yerevan-03",
+      "samarkand-maroqand-osh",
+      "bukhara-silk-road-tea-house",
+      "tyumen-sibir-sibir",
+      "saratov-yablonka-radishcheva",
+      "shymkent-madlen-ilyaeva",
+      "karaganda-bratya-mushkiny",
+      "tbilisi-salobie-bia",
+      "batumi-retro",
+      "vladivostok-millionka",
+      "kaliningrad-madam-bushe",
+      "tula-kulinarnyy-tsekh",
+      "yaroslavl-corner",
+      "baku-firuze",
+      "tashkent-beshqozon",
+      "astana-arnau",
+      "bishkek-frunze"
     ],
     "travel": [
       "moscow-white-rabbit",
@@ -1048,7 +1286,23 @@ window.EDITORIAL = {
       "almaty-06",
       "yerevan-04",
       "yerevan-05",
-      "yerevan-06"
+      "yerevan-06",
+      "samarkand-karimbek",
+      "bukhara-the-plov",
+      "tyumen-chum",
+      "saratov-bavaria",
+      "shymkent-besbarmaq",
+      "karaganda-mezhdu-strok",
+      "tbilisi-barbarestan",
+      "batumi-laguna",
+      "vladivostok-more-seafood",
+      "kaliningrad-seasons",
+      "tula-kulinarnyy-tsekh",
+      "yaroslavl-vanilnoe-nebo",
+      "baku-dolma",
+      "tashkent-afsona",
+      "astana-qazaq-gourmet",
+      "bishkek-faiza-mederova"
     ]
   }
 };

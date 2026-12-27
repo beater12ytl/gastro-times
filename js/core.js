@@ -9,7 +9,7 @@ if(!window.GTPhone&&!document.querySelector('base')){
 const safe=s=>String(s??'').replace(/[<>"'&]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ext=(url,content,cl='')=>/^https?:\/\//.test(url)?`<a class="${cl}" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${content}</a>`:'';
 const currency=key=>cityOf(key)?.currency||'RUB';
-const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸'};
+const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸',GEL:'₾',AZN:'₼',UZS:'сум',KGS:'сом',TJS:'сомони',MDL:'лей',TMT:'ман.'};
 const price=(v,city)=>v?Number(v).toLocaleString('ru-RU')+' '+units[currency(city)]:'Чек не указан';
 const bill=p=>p.price?'≈ '+price(p.price,p.city):'Чек не указан';
 const cityOf=k=>cities.find(c=>c.key===k), find=id=>places.find(p=>p.id===id);
@@ -19,7 +19,13 @@ const count=n=>`${n.toLocaleString("ru-RU")} ${noun(n)}`;
 const niceDate=s=>s.split('-').reverse().join('.');
 const storage={
  get(key){try{return new Set(JSON.parse(localStorage.getItem('pv.v1.'+key)||'[]').filter(find))}catch{return new Set()}},
- put(key,set){try{localStorage.setItem('pv.v1.'+key,JSON.stringify([...set]));return true}catch{return false}}
+ put(key,set){try{
+   const k='pv.v1.'+key;
+   // Keep visits to retired addresses without counting them in the current guide.
+   let retired=[];
+   try{retired=JSON.parse(localStorage.getItem(k)||'[]').filter(id=>typeof id==='string'&&!find(id))}catch{}
+   localStorage.setItem(k,JSON.stringify([...new Set([...set,...retired])]));return true
+ }catch{return false}}
 };
 let saved=storage.get('saved'), been=storage.get('been'), current='',params,activeCity='',destroyMap,toastTimer,viewPlaces=[],pageLimit=12;
 let qs=new URLSearchParams(location.search);
@@ -118,7 +124,7 @@ function collectionGrid(){
 function home(){
  return `<section class="hero"><div class="copy"><div class="eyebrow">Ресторанный гид</div>
  <h1>У каждого города<br><em>свой вкус${underline}</em></h1>
- <p>${places.length.toLocaleString("ru-RU")} мест в ${cities.length} городах. От завтрака до ужина.</p>
+ <p>${count(places.length)} в ${cities.length} ${cities.length%10===1&&cities.length%100!==11?'городе':'городах'}. От завтрака до ужина.</p>
  <div class="row">${btn('roll',icon('random',23)+'Куда пойдём?','btn primary')}${btn('quiz',icon('quiz')+'По настроению','btn')}</div>${nearButton()}</div>
  <div class="scene">${picture('cafe','','Карандашный набросок летнего кафе с красным навесом, кофе и круассаном',false)}</div></section>
  <section class="cities" id="cities"><div class="section-head"><h2>Выберите город</h2><i></i>${link('catalog','Все места','textlink')}</div>
@@ -132,7 +138,7 @@ function about(){
  <p>Gastro Times («Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.</p>
  <h2>Газета Gastro Times</h2><p>${link('paper','Официальный канал','textlink')} можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.</p>
  <p>В гиде ${count(places.length)}. Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.</p>
- <h2>Как собран гид</h2><p>Для карточек мы изучили меню, сайты ресторанов, карты, гастрономические издания и отзывы. В каждом городе можно найти 50 мест. Загляните в галерею, чтобы рассмотреть блюда и интерьер. Под каждым снимком есть ссылка на страницу, откуда он взят.</p>
+ <h2>Как собран гид</h2><p>Изучаем меню, сайты ресторанов, карты, гастрономические издания и отзывы. У каждого города свой список. В карточках с галереей можно рассмотреть блюда и интерьер, а под фотографией открыть её источник. Перед поездкой проверьте часы работы по ссылке на заведение.</p>
  <h2>Чеки и адреса</h2><p>Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Когда данных мало, чек пропускаем. Для кофеен это может быть кофе и десерт, для гастротеатра — стоимость программы. Сезонные позиции, цены и часы работы лучше сверить перед поездкой. Метки указывают на здание или комплекс. В маршрутах указаны расстояния по прямой.</p>
  <p>Последняя сверка по открытым источникам · ${niceDate(G.updated)}</p>
  <h2>Источники по городам</h2>${cities.map(c=>`<details><summary>${c.name}</summary>${places.filter(p=>p.city===c.key).map(p=>`<details><summary>${safe(p.name)}</summary>${sourceList(p)}</details>`).join('')}</details>`).join('')}
@@ -143,7 +149,7 @@ function sourceList(p){
 }
 function detail(p){
  const city=cityOf(p.city),book=G.booking[p.id];
- const mapUrl=`https://yandex.ru/maps/?ll=${p.lng},${p.lat}&z=17&pt=${p.lng},${p.lat},pm2rdm`;
+ const mapUrl=p.mapUrl||`https://yandex.ru/maps/?ll=${p.lng},${p.lat}&z=17&pt=${p.lng},${p.lat},pm2rdm`;
  return `<nav class="crumbs">${link('city/'+p.city,city.name)} / ${link('category/'+p.cat,categories[p.cat],'',{city:p.city})}</nav>
  <article class="detail"><div class="opening"><div class="eyebrow">${safe(p.note)}</div><h1>${safe(p.name)}</h1>
  <div class="info">${safe(p.cuisine)} · ${bill(p)}${p.price?' на человека':''}</div>${p.price?'<small>Ориентировочный чек без алкоголя</small>':''}

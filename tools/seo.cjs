@@ -27,6 +27,25 @@ function loadPaper(){
 }
 function compile(output){
   const guide=data('config'),places=data('data/places'),editorial=data('data/editorial'),photos=data('data/photos');
+  assert(guide.cities.length<=70,'Guide limit exceeded (70 cities)');
+  assert(places.length<=5000,'Guide limit exceeded (5000 venues)');
+  assert.equal(new Set(places.map(p=>p.id)).size,places.length,'Duplicate venue ID');
+  assert.equal(new Set(guide.cities.map(c=>c.key)).size,guide.cities.length,'Duplicate city ID');
+  const cityIds=new Set(guide.cities.map(c=>c.key));
+  const active=new Map(places.map(p=>[p.id,p.city]));
+  for(const p of places){
+    assert(cityIds.has(p.city),'Unknown city for '+p.id);
+    assert(fs.existsSync(path.join(root,'assets','venues',p.id+'.webp')),'Missing cover for '+p.id);
+  }
+  for(const r of editorial.routes)for(const id of r.days.flat()){
+    assert(cityIds.has(r.city)&&active.get(id)===r.city,'Invalid stop '+id+' in '+r.id);
+  }
+  for(const id of Object.values(editorial.selections).flat())assert(active.has(id),'Unknown venue in selection '+id);
+  for(const city of guide.cities){
+    const n=places.filter(p=>p.city===city.key).length;
+    assert(n>0&&n<=100,'Check venue count for '+city.key);
+    assert(fs.existsSync(path.join(root,'assets',city.art+'.webp')),'Missing illustration for '+city.key);
+  }
   const cloudBase=read('js/cloud-settings.js').match(/"base"\s*:\s*"(https:\/\/[a-z0-9.-]+)"/i)?.[1];
   const seo=createGuideSeo(guide,places,editorial,photos,cloudBase);
   const posts=loadPaper().map(post=>{
@@ -76,7 +95,7 @@ function compile(output){
     const heading=`<div class="opening"><div class="eyebrow">${escape(p.note)}</div><h1>${escape(p.name)}</h1><div class="info">${escape(p.cuisine)}${p.price?' · ≈ '+escape(price(p))+' на человека':''}</div><p>${escape(c.name)}, ${escape(p.address)}</p><div class="row">${link('category/'+p.cat,categories[p.cat],'textlink')}</div></div>`;
     const attrs=[['Зачем идти',p.reason],['Что попробовать',p.dish],['Когда идти',p.occasions.map(i=>occasions[i]).join(' · ')],['Особенности',p.features.join(' · ')]];
     const article=`<div class="article"><p class="lead">${escape(p.review)}</p><dl>${attrs.filter(([,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${escape(v)}</dd>`).join('')}</dl>${p.uncertain?'<p class="aside">'+escape(p.uncertain)+'</p>':''}</div>`;
-    const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext('https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm','Яндекс Карты','btn'):'';
+    const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext(p.mapUrl||'https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm','Яндекс Карты','btn'):'';
     const aside=`<aside>${ext(p.site,'Страница заведения','btn primary')}${map}${link('city/'+c.key,'Все места '+c.in,'btn')}${link('routes/'+c.key,'Маршруты '+c.in,'btn')}</aside>`;
     const gallery=photosOf(p);
     return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Акварель · '+p.name,'venue-art',false)}<figcaption>Акварель · Gastro Times</figcaption></figure>${article}${aside}</article>`+

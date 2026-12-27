@@ -12,7 +12,7 @@
   const placeById=new Map(places.map(p=>[p.id,p]));
   const routeById=new Map(routes.map(r=>[r.id,r]));
   const collections=new Map(selections.map(s=>[s.id,s]));
-  const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸'};
+  const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸',GEL:'₾',AZN:'₼',UZS:'сум',KGS:'сом',TJS:'сомони',MDL:'лей',TMT:'ман.'};
   const price=p=>p.price?number(p.price)+' '+(units[cityByKey.get(p.city).currency]||cityByKey.get(p.city).currency):'';
   const number=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
   const plural=(n,one,few,many)=>n%100>=11&&n%100<=14?many:n%10===1?one:n%10>=2&&n%10<=4?few:many;

@@ -29,7 +29,7 @@ const Install=(()=>{
    return `<section class="gt-install"><div class="gt-install-head">
    <img width="112" height="112" src="assets/brand/app-192.png" alt="">
    <div><div class="eyebrow">Gastro Times</div><h1>Гид на телефоне</h1>
-   <p>${ios?(installed()?'Приложение уже открыто.':'Открывайте гид с главного экрана в отдельном окне. Установка бесплатна.'):'В приложении для Android сразу доступны 1 000 мест в 20 городах. Каталог и поиск работают без интернета.'}</p>
+   <p>${ios?(installed()?'Приложение уже открыто.':'Открывайте гид с главного экрана в отдельном окне. Установка бесплатна.'):'На Android каталог и поиск работают без интернета. При подключении к сети гид загружает обновления.'}</p>
    ${direct}
    <div class="row">${installed()?home:methods}</div>
    <p role="status" id="install-status"></p></div></div>

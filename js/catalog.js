@@ -1,6 +1,12 @@
 "use strict";
 const unique=items=>[...new Set(items)].sort((a,b)=>a.localeCompare(b,'ru'));
-const thresholds={RUB:[500,1000,1500,2000,3000,5000,10000],BYN:[15,25,40,60,80,120,200],AMD:[2000,4000,6000,8000,12000,20000,40000],KZT:[2500,5000,7500,10000,15000,25000,50000]};
+const thresholds={
+ RUB:[500,1000,1500,2000,3000,5000,10000],BYN:[15,25,40,60,80,120,200],
+ AMD:[2000,4000,6000,8000,12000,20000,40000],KZT:[2500,5000,7500,10000,15000,25000,50000],
+ GEL:[15,25,40,60,90,150,250],AZN:[10,20,30,50,80,120,200],
+ UZS:[50000,100000,150000,200000,300000,500000,1000000],KGS:[400,800,1200,1600,2400,3500,5000],
+ TJS:[50,100,150,200,300,500,700],MDL:[100,200,300,400,600,1000,1500],TMT:[30,60,100,150,200,300,500]
+};
 function budgetOptions(key){
  const steps=thresholds[currency(key)];
  return [['','Любой чек'],...steps.map(n=>[n,'До '+price(n,key)]),['over','Больше '+price(steps.at(-1),key)]];
@@ -11,10 +17,12 @@ const numbered=a=>a.map((v,i)=>[i||'',v]);
 const factor=(k,title,options,value='')=>`<label class="field ${value?'set':''}"><span>${title}</span><select name="${k}">${options.map(([id,text])=>`<option value="${safe(id)}" ${String(id)===String(value)?'selected':''}>${safe(text)}</option>`).join('')}</select>${icon('down',15)}</label>`;
 const words=new Map(places.map(p=>[p.id,normalize([p.name,p.cuisine,p.address,p.dish,p.reason,p.features.join(' '),p.review,p.city==='sochi'?(p.mountain?'Сочи Красная Поляна горы':'Сочи побережье'):cityOf(p.city).name].join(' '))]));
 const cityTerms=new Map(cities.map(c=>[normalize(c.name),c.key]));
+for(const c of cities)cityTerms.set(c.key,c.key);
 for(const [key,terms] of Object.entries({
  moscow:['мск','москва','moscow'],petersburg:['питер','спб','петербург','санкт петербург','санктпетербург','spb'],
  novosibirsk:['нск','новосиб'],ekaterinburg:['екб'],nizhny:['нн','нижний'],rostov:['ростов','ростов на дону'],
- krasnodar:['крд'],sochi:['сочи'],almaty:['алма ата','алмааты'],yerevan:['ереван']
+ krasnodar:['крд'],sochi:['сочи'],almaty:['алма ата','алмааты'],yerevan:['ереван'],
+ astana:['нур султан','нурсултан'],shymkent:['чимкент'],tashkent:['toshkent'],bukhara:['buxoro'],samarkand:['samarqand']
 }))for(const term of terms)cityTerms.set(term,key);
 const termsByLength=[...cityTerms.keys(),'красная поляна'].sort((a,b)=>b.length-a.length);
 const foodIcons={'🍕':'пицц','🍔':'бургер','🍣':'суши','🍝':'паст','☕':'кофе','🥐':'круассан','🍜':'рамен','🥟':'пельмен','🍰':'десерт'};
