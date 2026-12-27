@@ -45,10 +45,14 @@ jobs:
         run: node tools/paper.cjs fetch
       - name: Build website, structured data and sitemap
         run: node tools/site.cjs public
+      - name: Prepare Android updates for both app versions
+        run: |
+          npm install --prefix "$RUNNER_TEMP/gt-images" --no-audit --no-fund --ignore-scripts --include=optional --no-save sharp@0.35.6
+          NODE_PATH="$RUNNER_TEMP/gt-images/node_modules" node tools/android.cjs "$RUNNER_TEMP/phone" public --prepare
       - name: Sign the offline Android guide
         env:
           GASTRO_CONTENT_KEY: ${{ secrets.GASTRO_CONTENT_KEY }}
-        run: node tools/android.cjs "$RUNNER_TEMP/phone" public
+        run: node tools/android.cjs "$RUNNER_TEMP/phone" public --sign
       - name: Enable reviews for new venue IDs
         env:
           GASTRO_VENUES_SYNC: ${{ secrets.GASTRO_VENUES_SYNC }}

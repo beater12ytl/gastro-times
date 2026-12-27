@@ -12,10 +12,10 @@ const Install=(()=>{
  }
  function page(){
    const home=link('',gtL('На главную',"Go home"),'btn primary');
-   const apk='downloads/Gastro-Times-1.1.0.apk';
+   const apk='downloads/Gastro-Times-1.2.0.apk';
    const direct=ios?'':`<div class="gt-apk">
-    <a class="btn primary" href="${apk}" download="Gastro-Times-1.1.0.apk">${icon('install',20)}${gtL("Скачать","Download")} APK ${gtL("для","for")} Android</a>
-    <small>Android ${gtL("8.0 и новее · 1.1.0 · 19,4 МБ","8.0 and up · 1.1.0 · 19.4 MB")}</small>
+    <a class="btn primary" href="${apk}" download="Gastro-Times-1.2.0.apk">${icon('install',20)}${gtL("Скачать","Download")} APK ${gtL("для","for")} Android</a>
+    <small>Android ${gtL("8.0 и новее · 1.2.0 · 64,5 МБ","8.0 and up · 1.2.0 · 64.5 MB")}</small>
    </div>`;
    const methods=`<button type="button" class="btn ${ios?'primary':''}" data-action="install-go" ${promptEvent?'':'hidden'}>${icon('install',20)}${ios?gtL('Установить',"Install"):gtL('На главный экран',"Add to Home Screen")}</button>${btn('install-copy',icon('copy',18)+gtL('Скопировать ссылку',"Copy link"),'btn')}`;
    const iPhone=`<article><h2>iPhone ${gtL("и","and")} iPad</h2><ol>
@@ -35,8 +35,9 @@ const Install=(()=>{
    <p role="status" id="install-status"></p></div></div>
    ${ios?'':`<div class="gt-apk-help"><h2>${gtL("Как установить","How to install")} APK</h2>
     <p>${gtL("Откройте скачанный файл на телефоне и нажмите «Установить». Если","Open the downloaded file on your phone and tap Install. If")} Android ${gtL("запросит разрешение, дайте его только для этого браузера или файлового менеджера. После установки разрешение можно отключить.","asks for permission, grant it only to this browser or file manager. You can turn it off afterwards.")}</p>
-    <p>${gtL("Если у вас версия 1.0.0, установите этот файл поверх неё. Удалять приложение не нужно.","If you have version 1.0.0, install this file over it. There’s no need to uninstall the app.")}</p>
-    <p>${gtL("Начиная с 1.1.0 приложение само проверяет обновления каталога и интерфейса при запуске. Они загружаются в фоне. Без сети останется последняя рабочая версия. Для синхронизации отметок войдите в свой аккаунт.","From version 1.1.0, the app checks for catalogue and interface updates on startup and downloads them in the background. Offline, it uses the last working version. Sign in to sync your places.")}</p></div>`}
+    <p>${gtL("Если у вас версия 1.0.0 или 1.1.0, установите этот файл поверх неё и выберите «Обновить». Удалять приложение не нужно.","If you have version 1.0.0 or 1.1.0, open this file and tap Update. There’s no need to uninstall the app.")}</p>
+    <p>${gtL("Версия 1.2.0 обновляет каталог и интерфейс отдельно от иллюстраций. При запуске приложение проверяет обновления. Если вы уже листаете гид, изменения появятся при следующем открытии. Без интернета можно пользоваться сохранённой версией.","Version 1.2.0 updates the catalogue and interface separately from illustrations. The app checks for updates on launch. If you’re already browsing, changes appear next time you open it. The saved guide works offline.")}</p>
+    <p>${gtL("В разделе «О гиде» можно проверить обновления и отключить отправку статистики просмотров в Яндекс Метрику.","In About the guide, you can check for updates and turn off screen view analytics from Yandex Metrica.")}</p></div>`}
    ${installed()?'':`<div class="install-hint"><b>${gtL("Открыли из","Opened in")} Telegram?</b> ${gtL("Перейдите в браузер через меню сообщения или скопируйте ссылку и откройте её в","Use the message menu to open a browser, or copy the link and open it in")} Safari ${gtL("либо","or")} Chrome.</div>
    ${ios?'':gtL('<h2 class="gt-web-heading">Добавить сайт на главный экран</h2>',"<h2 class=\"gt-web-heading\">Add the website to your home screen</h2>")}
    <div class="install-platforms">${ios&&!android?iPhone+google:google+iPhone}</div>`}

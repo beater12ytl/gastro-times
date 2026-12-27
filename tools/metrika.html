@@ -5,6 +5,8 @@
   if (location.protocol !== 'https:' || !['gastrotimes.ru','www.gastrotimes.ru'].includes(location.hostname) || window.GTPageView) return;
 
   const counter = 115954424;
+  const standalone = navigator.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches;
+  const visit = {'Платформа':'Сайт','Способ запуска':standalone?'Веб-приложение':'Браузер'};
   const source = 'https://mc.yandex.ru/metrika/tag.js?id=115954424';
   const ym = window.ym = window.ym || function () { (ym.a = ym.a || []).push(arguments); };
   ym.l = ym.l || Date.now();
@@ -64,7 +66,7 @@
     const hit = last ? current.url : landing.href;
     last = current.url;
     try {
-      window.ym(counter, 'hit', hit, {title:current.title || document.title, referer});
+      window.ym(counter, 'hit', hit, {title:current.title || document.title, referer, params:visit});
     } catch {}
     referer = current.url;
   };

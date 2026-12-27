@@ -91,10 +91,19 @@ const id=digest(payload);
 write(path.join(dir,'baseline.json'),JSON.stringify({id,images}));
 return {payload,id};
 }
-function release(site,out,web){
- const {payload,id}=prepare(site,out);
+// The old APK waits for every image. Only that client needs compact local sprite sheets.
+async function bundles(site,out,web){
+ const {payload}=prepare(site,out);
+ fs.writeFileSync(path.join(out,'v2.json'),payload);
+ const legacy=JSON.parse(payload);
+ await require('./legacy-art.cjs')(legacy.files,legacy.images,path.join(out,'assets'),web);
+ new (require('node:vm').Script)(legacy.files['site/js/mobile.js']);
+ fs.writeFileSync(path.join(out,'v1.json'),JSON.stringify(legacy));
+}
+function signPack(payload,web,channel){
+ const id=digest(payload);
  const compressed=zlib.gzipSync(payload,{level:9});
- const target=path.join(web,'android/v1');
+ const target=path.join(web,'android',channel);
  const manifest={schema:1,issued:Date.now(),id,sha256:digest(compressed),length:compressed.length};
  assert(compressed.length<=8*1024*1024&&payload.length<=24*1024*1024);
  const body=Buffer.from(JSON.stringify(manifest));
@@ -107,7 +116,24 @@ function release(site,out,web){
  fs.mkdirSync(target,{recursive:true});
  fs.writeFileSync(path.join(target,id+'.bin'),compressed);
  fs.writeFileSync(path.join(target,'latest.json'),JSON.stringify({body:body.toString('base64'),signature:signature.toString('base64')}));
- console.log('Android content',id,compressed.length,'bytes');
+ console.log('Android content',channel,id,compressed.length,'bytes');
 }
-module.exports={prepare,release};
-if(require.main===module)release(path.resolve(__dirname,'..'),path.resolve(process.argv[2]),path.resolve(process.argv[3]));
+function sign(out,web){
+ const v2=fs.readFileSync(path.join(out,'v2.json')), v1=fs.readFileSync(path.join(out,'v1.json'));
+ const full=JSON.parse(v2), compact=JSON.parse(v1);
+ assert.equal(digest(v2),JSON.parse(fs.readFileSync(path.join(out,'assets/baseline.json'))).id);
+ assert.equal(compact.places,full.places);
+ for(const [name,value] of Object.entries(full.files)){
+   if(name!=='site/js/mobile.js')assert.equal(compact.files[name],value,name);
+ }
+ signPack(v2,web,'v2');
+ signPack(v1,web,'v1');
+}
+async function release(site,out,web){await bundles(site,out,web);sign(out,web)}
+module.exports={prepare,release,bundles,sign};
+if(require.main===module){
+ const [out,web]=process.argv.slice(2,4).map(f=>path.resolve(f)), mode=process.argv[4];
+ if(mode==='--sign')sign(out,web);
+ else (mode==='--prepare'?bundles:release)(path.resolve(__dirname,'..'),out,web)
+   .catch(err=>{console.error(err);process.exitCode=1;});
+}
