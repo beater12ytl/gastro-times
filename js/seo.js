@@ -167,7 +167,8 @@
       alt=(photo?.kind||'Акварель')+' · '+p.name;
       entity={'@type':'FoodEstablishment','@id':urlHere+'#venue',name:p.name,url:urlHere,
         image:origin+image,description:p.review||p.reason,
-        address:{'@type':'PostalAddress',streetAddress:p.address,addressLocality:c.name},
+        address:{'@type':'PostalAddress',streetAddress:p.address,addressLocality:c.name,addressCountry:c.country},
+        ...(p.mapUrl?{hasMap:p.mapUrl}:{}),
         ...(p.cuisine?{servesCuisine:p.cuisine}:{}),
         ...(Number.isFinite(p.lat)&&Number.isFinite(p.lng)?{geo:{'@type':'GeoCoordinates',latitude:p.lat,longitude:p.lng}}:{})};
     }else if(kind==='category'&&/^[1-9]\d*$/.test(key)&&categories[key]){

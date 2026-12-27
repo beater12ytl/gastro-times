@@ -39688,5 +39688,3399 @@ window.PLACES = [
     "mapUrl": "https://yandex.ru/maps/org/piknik_sredi_gor/231453496685/",
     "art": 8,
     "uncertain": ""
+  },
+  {
+    "id": "dushanbe-anzur",
+    "city": "dushanbe",
+    "name": "Anzur",
+    "address": "ул. Дӯстии халқҳо, 10Б",
+    "cat": 3,
+    "cuisine": "Таджикская и европейская",
+    "price": 400,
+    "lat": 38.5765,
+    "lng": 68.80441,
+    "dish": "Плов «Анзур» с говядиной и сезонным салатом",
+    "reason": "Попробовать таджикский плов и сравнить его с казан-кабобом.",
+    "note": "Рис, мясо и салат",
+    "occasions": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "features": [
+      "Веранда",
+      "Плов",
+      "Гриль"
+    ],
+    "review": "У фирменного плова здесь простой спутник — салат из сезонных овощей. Он пригодится и к казан-кабобу, если берёте на компанию второе горячее. А любителям стейков стоит заглянуть на страницу меню с блюдами из угольной печи Josper.",
+    "site": "https://www.anzur.tj/",
+    "sources": [
+      "https://www.anzur.tj/",
+      "https://yandex.tj/maps/org/anzur/183794781138/",
+      "https://www.aviasales.uz/yolovchi/article/gid-po-dushanbe",
+      "https://www.instagram.com/anzur.rest/"
+    ],
+    "uncertain": "На сайте указан дом 10Б, а на Яндекс Картах он обозначен как 106. Ссылка ведёт на точку, указанную самим рестораном.",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/anzur/183794781138/"
+  },
+  {
+    "id": "dushanbe-forel",
+    "city": "dushanbe",
+    "name": "Форель",
+    "address": "ул. Хофизи Шерози, 3",
+    "cat": 7,
+    "cuisine": "Рыбная",
+    "price": 0,
+    "lat": 38.586561,
+    "lng": 68.778062,
+    "dish": "Форель на мангале",
+    "reason": "Разделить с друзьями рыбу, приготовленную на углях.",
+    "note": "Рыба на вес",
+    "occasions": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "features": [
+      "Мангал",
+      "Рыбные блюда"
+    ],
+    "review": "В меню есть два варианта одной рыбы. Форель можно попросить пожарить или отправить на мангал. В первом случае стоит ждать румяной корочки, во втором — лёгкого запаха углей. Цена указана за килограмм, поэтому вес и итоговую стоимость лучше узнать до заказа.",
+    "site": "https://www.sufra.tj/ru/v/restoran-forel/",
+    "sources": [
+      "https://www.sufra.tj/ru/v/restoran-forel/",
+      "https://yandex.tj/maps/org/forel/215178631511/",
+      "https://www.aviasales.uz/yolovchi/article/gid-po-dushanbe",
+      "https://wanderlog.com/place/details/20454153"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/forel/215178631511/"
+  },
+  {
+    "id": "dushanbe-chinor",
+    "city": "dushanbe",
+    "name": "Chinor",
+    "address": "ул. Шириншох Шотемура, 71/1А",
+    "cat": 7,
+    "cuisine": "Таджикская",
+    "price": 0,
+    "lat": 38.578534,
+    "lng": 68.795838,
+    "dish": "Курутоб с мясом",
+    "reason": "Сравнить две версии курутоба на одной кухне.",
+    "note": "Лепёшка вместо ложки",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Курутоб",
+      "Местная кухня"
+    ],
+    "review": "С чего начать знакомство с курутобом, если в меню их сразу два? В классическом варианте легче распробовать, как кисломолочная заправка пропитывает кусочки лепёшки. А если за столом несколько человек, закажите ещё и версию с мясом, чтобы решить, какая вам ближе.",
+    "site": "https://chinor.tj/index.html",
+    "sources": [
+      "https://chinor.tj/index.html",
+      "https://yandex.tj/maps/org/chinor/229843635786/",
+      "https://www.sufra.tj/ru/v/choykhonai-chinor/",
+      "https://www.aviasales.uz/yolovchi/article/gid-po-dushanbe",
+      "https://www.instagram.com/chinor.resto/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/chinor/229843635786/"
+  },
+  {
+    "id": "dushanbe-oshi-barodaron",
+    "city": "dushanbe",
+    "name": "Оши Бародарон",
+    "address": "5-й проезд улицы Хайрулло Мирзоева, 32",
+    "cat": 5,
+    "cuisine": "Таджикская",
+    "price": 0,
+    "lat": 38.572466,
+    "lng": 68.807663,
+    "dish": "Плов и горячий чай",
+    "reason": "Заехать в семейную ошхону к обеду.",
+    "note": "За пловом к братьям",
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "features": [
+      "Плов",
+      "Чай"
+    ],
+    "review": "В названии «Оши Бародарон» уже подсказка, зачем ехать сюда на обед. Берите плов и чай, а порцию для начала закажите одну на двоих. В отзывах гости советуют закладывать время на ожидание, когда зал полон.",
+    "site": "https://yandex.tj/maps/org/oshi_barodaron/175995038288/",
+    "sources": [
+      "https://yandex.tj/maps/org/oshi_barodaron/175995038288/",
+      "https://weproject.media/articles/detail/7-zavedeniy-v-dushanbe-gde-gotovyat-samyy-vkusnyy-plov/",
+      "https://wanderlog.com/ru/place/details/13894844/%D0%BE%D1%88%D0%B8-%D0%B1%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BD",
+      "https://www.aviasales.uz/yolovchi/article/gid-po-dushanbe",
+      "https://www.instagram.com/oshi_barodaron_official/"
+    ],
+    "uncertain": "Перед поездкой уточните, остался ли плов. В карточке этого филиала нет расписания.",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/oshi_barodaron/175995038288/"
+  },
+  {
+    "id": "dushanbe-bon-appetit",
+    "city": "dushanbe",
+    "name": "Bon Appetit",
+    "address": "ул. Садриддина Айни, 29/9",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 0,
+    "lat": 38.56371,
+    "lng": 68.797026,
+    "dish": "Сырники с вишнёвым соусом и сметаной",
+    "reason": "Позавтракать на Айни и выбрать выпечку к кофе.",
+    "note": "Вишня к сырникам",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки",
+      "Выпечка"
+    ],
+    "review": "Пара к горячим сырникам здесь уже придумана. Вишнёвый соус даёт кислинку, сметана смягчает вкус. Если завтрак затянется до обеда, посмотрите ещё на драники из кабачков с лососем и красной икрой.",
+    "site": "https://www.sufra.tj/ru/v/bon-appetit/",
+    "sources": [
+      "https://www.sufra.tj/ru/v/bon-appetit/",
+      "https://yandex.tj/maps/org/bon_appetit/113852644236/",
+      "https://www.restaurants10.com/TJ/Dushanbe/100848744692997/Bon-Appetit-Dushanbe",
+      "https://www.instagram.com/bonappetit.tj/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/bon_appetit/113852644236/"
+  },
+  {
+    "id": "dushanbe-cafe-de-bobo",
+    "city": "dushanbe",
+    "name": "Cafe de BOBO",
+    "address": "ул. Бухоро, 13А",
+    "cat": 8,
+    "cuisine": "Европейская",
+    "price": 0,
+    "lat": 38.567669,
+    "lng": 68.784887,
+    "dish": "Кофе к позднему завтраку и лимонад с ананасом и щавелем",
+    "reason": "Найти на Бухоро место для неспешной встречи за кофе.",
+    "note": "Кислинка щавеля",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Кофе",
+      "Завтраки",
+      "Лимонады"
+    ],
+    "review": "На Бухоро в Cafe de BOBO удобно разделиться во мнениях насчёт завтрака. Одному захочется кофе, другому — пиццу на двоих. А в жаркий день спросите, готовят ли сейчас лимонад с ананасом и щавелем. В этом сочетании зелень хорошо оттеняет сладость фрукта.",
+    "site": "https://yandex.tj/maps/org/cafe_de_bobo/98904727509/",
+    "sources": [
+      "https://yandex.tj/maps/org/cafe_de_bobo/98904727509/",
+      "https://www.ion.tj/en/entertainment/21",
+      "https://www.instagram.com/cafedebobo/",
+      "https://wanderlog.com/place/details/14081507"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.tj/maps/org/cafe_de_bobo/98904727509/"
+  },
+  {
+    "id": "moscow-rihter",
+    "city": "moscow",
+    "name": "Рихтер",
+    "address": "Пятницкая ул., 42",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 3000,
+    "lat": 55.73779,
+    "lng": 37.627966,
+    "dish": "Зелёная гречка со шпинатом и яйцом",
+    "reason": "Начать прогулку по Замоскворечью с завтрака в отеле",
+    "note": "Завтрак на Пятницкой",
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "features": [
+      "Ресторан при отеле",
+      "Завтраки"
+    ],
+    "review": "В отель на Пятницкой стоит заглянуть ради утренней зелёной гречки со шпинатом и яйцом. Если окажетесь здесь к ужину, закажите на двоих маринованные артишоки, а затем запечённого с томатами сибаса.",
+    "site": "https://richterhotel.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/rikhter/227575980951/",
+      "https://richterhotel.com/",
+      "https://thetaste.io/moscow/places/rihter/menu/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/rikhter/227575980951/"
+  },
+  {
+    "id": "moscow-druzhba-cheburechnaya",
+    "city": "moscow",
+    "name": "Чебуречная «Дружба»",
+    "address": "Панкратьевский пер., 2",
+    "cat": 5,
+    "cuisine": "Чебуречная",
+    "price": 0,
+    "lat": 55.771746,
+    "lng": 37.633523,
+    "dish": "Чебурек с мясом",
+    "reason": "Перекусить у Сухаревской в старой московской чебуречной",
+    "note": "Горячие чебуреки в переулке",
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "features": [
+      "Чебуреки",
+      "Быстрый перекус"
+    ],
+    "review": "В Панкратьевском переулке с 1960-х жарят большие чебуреки с мясом. Зал «Дружбы» небольшой, в обед здесь бывает тесно. Дайте начинке немного остыть и берегите бульон внутри.",
+    "site": "https://www.restoclub.ru/msk/place/cheburechnaja-druzhba",
+    "sources": [
+      "https://yandex.ru/maps/org/druzhba/1039045495/",
+      "https://www.restoclub.ru/msk/place/cheburechnaja-druzhba",
+      "https://www.timeout.ru/msk/place/4487"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/druzhba/1039045495/"
+  },
+  {
+    "id": "moscow-sahli",
+    "city": "moscow",
+    "name": "Сахли",
+    "address": "Большой Каретный пер., 6",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 3500,
+    "lat": 55.770691,
+    "lng": 37.616399,
+    "dish": "Сациви из раков",
+    "reason": "Попробовать грузинский ореховый соус с раками",
+    "note": "Сациви в Каретном",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Грузинская кухня",
+      "Мчади"
+    ],
+    "review": "В Большом Каретном переулке начните обед с сациви из раков. К ореховому соусу пригодятся кукурузные лепёшки мчади. Если после закуски хочется блюда погорячее, присмотритесь к мегрельскому харчо.",
+    "site": "https://sahli.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/sakhli/1004413816/",
+      "https://sahli.ru/",
+      "https://www.restorating.ru/msk/catalogue/sahli",
+      "https://www.restoclub.ru/msk/place/sahli"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sakhli/1004413816/"
+  },
+  {
+    "id": "moscow-varenichnaya-1-arbat",
+    "city": "moscow",
+    "name": "Вареничная № 1 на Арбате",
+    "address": "ул. Арбат, 29",
+    "cat": 5,
+    "cuisine": "Домашняя",
+    "price": 1100,
+    "lat": 55.749903,
+    "lng": 37.593265,
+    "dish": "Вареники с вишней",
+    "reason": "Согреться после прогулки по Старому Арбату",
+    "note": "От горшочка до вишни",
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "features": [
+      "Вареники",
+      "Домашняя кухня"
+    ],
+    "review": "Среди клетчатых скатертей и комнатных растений легко задержаться на целый обед. Начните с вареников в горшочке с поджаркой. А на десерт поделите на двоих порцию с вишней.",
+    "site": "https://varenichnaya1.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/varenichnaya_1/134691549184/",
+      "https://varenichnaya1.ru/",
+      "https://varenichnayamsk.ru/arbat",
+      "https://varenichnayamsk.ru/arbat/menu"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/varenichnaya_1/134691549184/"
+  },
+  {
+    "id": "moscow-lado",
+    "city": "moscow",
+    "name": "Ладо",
+    "address": "Кривоколенный пер., 9, стр. 2",
+    "cat": 4,
+    "cuisine": "Современная",
+    "price": 2250,
+    "lat": 55.762808,
+    "lng": 37.637262,
+    "dish": "Овсяная каша с камамбером, клюквой и пеканом",
+    "reason": "Попробовать овсянку с мягким сыром",
+    "note": "Необычная каша в Кривоколенном",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Бистро",
+      "Завтраки"
+    ],
+    "review": "На завтрак в Кривоколенном переулке готовят овсянку с камамбером. Солоноватый сыр здесь уравновешивают вяленая клюква и орехи пекан. Если любите хрустящую картофельную корочку, попробуйте драник с пастрами.",
+    "site": "https://lado.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/lado/68300997210/",
+      "https://lado.moscow/",
+      "https://lado.moscow/breakfast",
+      "https://menu.restorating.ru/lado-na-krivokolennom"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/lado/68300997210/"
+  },
+  {
+    "id": "moscow-jpan-trubnaya",
+    "city": "moscow",
+    "name": "J’PAN на Трубной",
+    "address": "Трубная ул., 21",
+    "cat": 5,
+    "cuisine": "Японская",
+    "price": 1350,
+    "lat": 55.77053,
+    "lng": 37.624864,
+    "dish": "Такояки и тонкацу",
+    "reason": "Собрать обед в японском бистро на Трубной",
+    "note": "Такояки на двоих",
+    "occasions": [
+      2,
+      3,
+      8
+    ],
+    "features": [
+      "Бистро",
+      "Японская кухня"
+    ],
+    "review": "Начните с такояки, горячих шариков из теста с морепродуктами, которые удобно поделить. К ним возьмите тонкацу или миску риса карри. Для сладкого финала поищите в меню тайяки — выпечку в форме рыбки.",
+    "site": "https://jpan.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/j_pan/193489022041/",
+      "https://jpan.moscow/",
+      "https://www.restoclub.ru/msk/place/jpan",
+      "https://edagda.ru/moskva/restaurant/jpan-na-trubnoy"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/j_pan/193489022041/"
+  },
+  {
+    "id": "moscow-sibir-sibir",
+    "city": "moscow",
+    "name": "СибирьСибирь",
+    "address": "Смоленская ул., 8",
+    "cat": 7,
+    "cuisine": "Сибирская",
+    "price": 3500,
+    "lat": 55.746213,
+    "lng": 37.580137,
+    "dish": "Строганина из муксуна и стерляди",
+    "reason": "Сравнить две северные рыбы в тонкой ледяной стружке",
+    "note": "Строганина на Смоленской",
+    "occasions": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Строганина",
+      "Сибирские пельмени"
+    ],
+    "review": "На Смоленской попробуйте строганину из муксуна и стерляди, пока тонкие ломтики сохраняют холод. К рыбе закажите белые грузди в сметане. Горячую часть обеда можно посвятить сибирским пельменям.",
+    "site": "https://moscow.sibirsibir.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/sibirsibir/202999897337/",
+      "https://moscow.sibirsibir.ru/",
+      "https://moscow.sibirsibir.ru/menyu/",
+      "https://moscow.sibirsibir.ru/2026/03/27/obnovlennoe-menyu-restorana-sibirsibir/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sibirsibir/202999897337/"
+  },
+  {
+    "id": "moscow-orda",
+    "city": "moscow",
+    "name": "Орда",
+    "address": "Мясницкая ул., 43, стр. 2",
+    "cat": 7,
+    "cuisine": "Бурятская",
+    "price": 1750,
+    "lat": 55.768447,
+    "lng": 37.642903,
+    "dish": "Буузы с бараниной",
+    "reason": "Устроить обед по-бурятски недалеко от Красных Ворот",
+    "note": "Буузы и чай с цампой",
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "features": [
+      "Буузы",
+      "Бурятская кухня"
+    ],
+    "review": "На Мясницкой закажите буузы с бараниной и попробуйте сначала выпить бульон, осторожно надкусив тесто сбоку. Для знакомства с бурятской кухней спросите про бурятский чай. В «Орде» его готовят с маслом, солью и цампой.",
+    "site": "https://orda-moscow.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/orda/95698283993/",
+      "https://orda-moscow.com/",
+      "https://orda-moscow.com/menu",
+      "https://openkitchen.eda.yandex/article/news/other/v-orde-zapustili-menyu-kod-buryatii",
+      "https://orda-moscow.com/about-us/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/orda/95698283993/"
+  },
+  {
+    "id": "moscow-kavkazskaya-plennitsa",
+    "city": "moscow",
+    "name": "Кавказская пленница",
+    "address": "просп. Мира, 36, стр. 1",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 3750,
+    "lat": 55.778956,
+    "lng": 37.63372,
+    "dish": "Хачапури по-мегрельски",
+    "reason": "Разломить горячий хачапури с двойным слоем сыра",
+    "note": "Мегрельский пирог на проспекте Мира",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Хачапури",
+      "Мангал"
+    ],
+    "review": "На проспекте Мира закажите на стол хачапури по-мегрельски. Сыр в нём и под корочкой, и сверху, поэтому особенно хорош первый горячий кусок. К пирогу возьмите лобио или шашлык с углей.",
+    "site": "https://kavkazskaya-plennica.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/kavkazskaya_plennitsa/1236105373/",
+      "https://kavkazskaya-plennica.ru/",
+      "https://kavkazskaya-plennica.ru/delivery"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kavkazskaya_plennitsa/1236105373/"
+  },
+  {
+    "id": "moscow-moscow-delhi",
+    "city": "moscow",
+    "name": "Москва — Дели",
+    "address": "Ермолаевский пер., 7",
+    "cat": 2,
+    "cuisine": "Индийская",
+    "price": 2750,
+    "lat": 55.764177,
+    "lng": 37.59039,
+    "dish": "Вегетарианское тхали",
+    "reason": "Увидеть, как готовят индийский обед на открытом огне",
+    "note": "Обед на одном подносе",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Вегетарианская кухня",
+      "Открытая кухня"
+    ],
+    "review": "При входе в маленький ресторан в Ермолаевском переулке снимают обувь. Готовят прямо в зале и подают тхали — поднос с рисом и несколькими вегетарианскими блюдами. Состав меняется по сезону.",
+    "site": "https://moscow-delhi.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/moskva_deli/1331690599/",
+      "https://moscow-delhi.ru/",
+      "https://ultima.guide/en/russia/moscow/archive/2025/restaurant/1331690599/",
+      "https://bg.ru/bg/food/restobar/6249-indian-food"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/moskva_deli/1331690599/"
+  },
+  {
+    "id": "moscow-loro",
+    "city": "moscow",
+    "name": "Loro",
+    "address": "Большая Никитская ул., 21/18с1",
+    "cat": 4,
+    "cuisine": "Итальянская",
+    "price": 0,
+    "lat": 55.757187,
+    "lng": 37.600482,
+    "dish": "Зелёная гречка с бурратой и базиликом",
+    "reason": "Попробовать итальянское прочтение утренней каши",
+    "note": "Буррата к гречке",
+    "occasions": [
+      1,
+      2,
+      6
+    ],
+    "features": [
+      "Завтраки",
+      "Итальянская кухня"
+    ],
+    "review": "На Большой Никитской в утреннем меню Loro есть сразу две каши с итальянским сыром. Зелёную гречку подают с бурратой и базиликом, а пшённую кашу заправляют пармезаном. Вдвоём удобно взять обе и сравнить.",
+    "site": "https://loro-nikitskaya.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/loro/149296135368/",
+      "https://loro-nikitskaya.rest/",
+      "https://thetaste.io/moscow/places/loro/menu/",
+      "https://loro-nikitskaya.rest/contact"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/loro/149296135368/"
+  },
+  {
+    "id": "moscow-maroon",
+    "city": "moscow",
+    "name": "Maroon",
+    "address": "Кутузовский просп., 2/1с6",
+    "cat": 6,
+    "cuisine": "Ближневосточная",
+    "price": 0,
+    "lat": 55.75219,
+    "lng": 37.568289,
+    "dish": "Бабагануш из баклажана и перца",
+    "reason": "Разделить ближневосточные закуски на Кутузовском",
+    "note": "От бабагануша до тажина",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Мезе",
+      "Завтраки"
+    ],
+    "review": "В первой половине дня в Maroon стоит заглянуть за ближневосточным завтраком из нескольких блюд. К обеду соберите собственный набор закусок из бабагануша с перцем и дзадзики. На горячее можно поделить тажин.",
+    "site": "https://maroon.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/maroon/103474119190/",
+      "https://maroon.rest/",
+      "https://www.afisha.ru/msk/restaurant/maroon-494262/"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/maroon/103474119190/"
+  },
+  {
+    "id": "moscow-niki",
+    "city": "moscow",
+    "name": "Niki",
+    "address": "Арбатская площадь, 14, стр. 1",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 2750,
+    "lat": 55.752235,
+    "lng": 37.602055,
+    "dish": "Оладьи с палтусом",
+    "reason": "Совместить завтрак выходного дня с походом в кино",
+    "note": "Оладьи в «Художественном»",
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "features": [
+      "Кинотеатр",
+      "Русская кухня"
+    ],
+    "review": "Утренний сеанс в «Художественном» можно совместить с завтраком в Niki, расположенном в самом кинотеатре. В меню выходного дня ищите оладьи с палтусом или блинчики с икрой нерки. Перед покупкой билетов уточните часы подачи завтраков.",
+    "site": "https://niki.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/niki/47128743012/",
+      "https://niki.rest/",
+      "https://openkitchen.eda.yandex/article/news/other/obnovlyonnye-zavtraki-v-niki",
+      "https://www.restoclub.ru/msk/place/niki"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/niki/47128743012/"
+  },
+  {
+    "id": "moscow-remy-malaya-bronnaya",
+    "city": "moscow",
+    "name": "Remy Kitchen Bakery",
+    "address": "Малая Бронная ул., 2, стр. 1",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 3750,
+    "lat": 55.758941,
+    "lng": 37.598699,
+    "dish": "Оладьи из цукини со страчателлой",
+    "reason": "Начать утро на Малой Бронной за кофе и оладьями",
+    "note": "Завтрак при пекарне",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Пекарня",
+      "Завтраки"
+    ],
+    "review": "На Малой Бронной к оладьям из цукини подают мягкую страчателлу. Любителям завтраков с яйцами стоит поискать в меню турецкую яичницу и кунжутный симит. Перед уходом загляните к витрине с выпечкой.",
+    "site": "https://remykitchenbakery.ru/menu/malaya-bronnaya/",
+    "sources": [
+      "https://yandex.ru/maps/org/remy_kitchen_bakery/150765954306/",
+      "https://remykitchenbakery.ru/menu/malaya-bronnaya/",
+      "https://remykitchenbakery.ru/storage/app/media/menu/Bronnaya/3.%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%D0%B8%20.pdf",
+      "https://edagda.ru/moskva/article/menyu-zavtrakov-v-restorane-remy-kitchen-bakery-na-maloy-bronnoy"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/remy_kitchen_bakery/150765954306/"
+  },
+  {
+    "id": "moscow-bibirevo",
+    "city": "moscow",
+    "name": "Бибирево",
+    "address": "Украинский бул., 15",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 2700,
+    "lat": 55.746025,
+    "lng": 37.5671,
+    "dish": "«Наполеон» из стриплойна",
+    "reason": "Попробовать мясную версию слоёного торта",
+    "note": "Гастропаб на Украинском",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Гастропаб",
+      "Мясо"
+    ],
+    "review": "Не дожидайтесь десерта, чтобы заказать в «Бибирево» «Наполеон». В зимнем меню его собирают из стриплойна, а подают с демигласом, томатной сальсой и маринованным луком. К мясу на двоих можно взять большой зелёный салат.",
+    "site": "https://bibirevorest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/bibirevo/157051309120/",
+      "https://bibirevorest.ru/",
+      "https://bibirevorest.ru/menu",
+      "https://openkitchen.eda.yandex/article/news/other/zimnee-obnovlenie-menyu-v-gastropabe-bibirevo"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bibirevo/157051309120/"
+  },
+  {
+    "id": "moscow-galki",
+    "city": "moscow",
+    "name": "Галки",
+    "address": "Страстной бул., 4, стр. 3",
+    "cat": 9,
+    "cuisine": "Авторская",
+    "price": 2100,
+    "lat": 55.764844,
+    "lng": 37.608719,
+    "dish": "Тартар из лосося с персиком и авокадо",
+    "reason": "Устроить обед в подвальном ресторане на Страстном",
+    "note": "Обед среди рисунков на стенах",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Ресторан в подвале",
+      "Тартары"
+    ],
+    "review": "На Страстном бульваре сверните во двор и спуститесь в ресторан с расписанными стенами. На двоих возьмите пару закусок с разной текстурой. К нежному тартару из лосося с персиком и авокадо подойдёт сырный паштет с хрустящими начос.",
+    "site": "https://galki.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/galki/115736401897/",
+      "https://galki.moscow/",
+      "https://galki.moscow/menu",
+      "https://tomesto.ru/moskva/places/galki",
+      "https://www.restorating.ru/msk/catalogue/galky"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/galki/115736401897/"
+  },
+  {
+    "id": "moscow-zhazhda-krovi",
+    "city": "moscow",
+    "name": "Жажда крови",
+    "address": "Лесная ул., 9",
+    "cat": 3,
+    "cuisine": "Мясная",
+    "price": 0,
+    "lat": 55.778758,
+    "lng": 37.588616,
+    "dish": "Рибай и тартар из оленины",
+    "reason": "Разобраться в выдержке стейков на Лесной",
+    "note": "Мясная карта у Белорусской",
+    "occasions": [
+      2,
+      3,
+      4
+    ],
+    "features": [
+      "Стейки",
+      "Мясо на углях"
+    ],
+    "review": "Здесь полезно рассказать официанту, насколько мягким и жирным вы любите стейк. В карте «Жажды крови» отрубы различают по мраморности и выдержке, так что даже у знакомого рибая есть варианты. Пока мясо готовят, попробуйте тартар из оленины.",
+    "site": "https://zhazhdakrovy.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/zhazhda_krovi/149431407678/",
+      "https://zhazhdakrovy.ru/",
+      "https://coffeemania.ru/restaurants/zhazhda-krovi",
+      "https://ultima.guide/russia/moscow/restaurant/149431407678/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zhazhda_krovi/149431407678/"
+  },
+  {
+    "id": "moscow-kitayskaya-gramota",
+    "city": "moscow",
+    "name": "Китайская грамота",
+    "address": "ул. Сретенка, 1, стр. 1",
+    "cat": 6,
+    "cuisine": "Кантонская",
+    "price": 1750,
+    "lat": 55.766661,
+    "lng": 37.630577,
+    "dish": "Утиные язычки",
+    "reason": "Собрать кантонский ужин на Сретенке",
+    "note": "Китайский фарфор и кантонская кухня",
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Китайская кухня",
+      "Коллекция фарфора"
+    ],
+    "review": "В ожидании еды рассмотрите китайский агитационный фарфор середины XX века в шкафах у стен. На компанию к лапше и рыбе стоит взять одну из необычных кантонских закусок. Например, утиные язычки или куриные лапки.",
+    "site": "https://chinagramota.ru/sretenka",
+    "sources": [
+      "https://yandex.ru/maps/org/kitayskaya_gramota/1203520086/",
+      "https://chinagramota.ru/sretenka",
+      "https://ultima.guide/russia/moscow/restaurant/1203520086/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kitayskaya_gramota/1203520086/"
+  },
+  {
+    "id": "moscow-amber",
+    "city": "moscow",
+    "name": "Amber",
+    "address": "Цветной бул., 2",
+    "cat": 10,
+    "cuisine": "Японская",
+    "price": 0,
+    "lat": 55.767318,
+    "lng": 37.623107,
+    "dish": "Сандо с угрём",
+    "reason": "Посмотреть, как работают на угольном гриле под потолком-волной",
+    "note": "Японский гриль у Трубной",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Открытая кухня",
+      "Угольный гриль"
+    ],
+    "review": "С места у открытой кухни хорошо виден гриль, над которым потолок закручивается волной. В меню начните с сандо с угрём. Если хочется продолжить японский ужин морепродуктами, закажите роллы с икрой морского ежа.",
+    "site": "https://amber-rest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/amber/243442380206/",
+      "https://amber-rest.ru/",
+      "https://ultima.guide/russia/moscow/restaurant/243442380206/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/amber/243442380206/"
+  },
+  {
+    "id": "moscow-londri",
+    "city": "moscow",
+    "name": "Londri",
+    "address": "Дмитровский пер., 11",
+    "cat": 10,
+    "cuisine": "Средиземноморская",
+    "price": 5000,
+    "lat": 55.762706,
+    "lng": 37.617208,
+    "dish": "Орзо с крабом",
+    "reason": "Поужинать у окна в тихом Дмитровском переулке",
+    "note": "Мраморная кухня и латунный бар",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Открытая кухня",
+      "Панорамные окна"
+    ],
+    "review": "В Londri можно выбрать вид на Дмитровский переулок через окна в пол или наблюдать за работой кухни в обрамлении мрамора и латуни. На двоих возьмите пиццу с трюфелем и страчателлой. Для основного блюда присмотритесь к орзо с крабом.",
+    "site": "https://londri.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/londri/57068201778/",
+      "https://londri.rest/",
+      "https://ultima.guide/russia/moscow/restaurant/57068201778/"
+    ],
+    "uncertain": "",
+    "art": 9,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/londri/57068201778/"
+  },
+  {
+    "id": "moscow-loona",
+    "city": "moscow",
+    "name": "Loona",
+    "address": "Тверской бул., 24, стр. 1",
+    "cat": 4,
+    "cuisine": "Итальянская",
+    "price": 3500,
+    "lat": 55.762347,
+    "lng": 37.603564,
+    "dish": "Вареники с крабом",
+    "reason": "Заглянуть за необычным завтраком на Тверском бульваре",
+    "note": "Вареники у итальянской печи",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки",
+      "Пицца"
+    ],
+    "review": "На первом этаже Loona хорошо видно печь, в честь которой назвали ресторан. На завтрак здесь готовят вареники с крабом. К кофе можно разделить маковый тирамису.",
+    "site": "https://loona.rest/",
+    "sources": [
+      "https://yandex.ru/maps/org/loona/227167313971/",
+      "https://loona.rest/",
+      "https://ultima.guide/russia/moscow/restaurant/227167313971/"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/loona/227167313971/"
+  },
+  {
+    "id": "moscow-mama-tuta",
+    "city": "moscow",
+    "name": "Мама Тута",
+    "address": "Малая Бронная ул., 24, стр. 1",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 4500,
+    "lat": 55.76331,
+    "lng": 37.594448,
+    "dish": "Мини-хинкали с говядиной в перечном соусе",
+    "reason": "Сравнить грузинские и итальянские способы завернуть начинку в тесто",
+    "note": "Мини-хинкали и равиоли",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Хинкали",
+      "Авторская кухня"
+    ],
+    "review": "На Малой Бронной закажите на двоих мини-хинкали с говядиной в перечном соусе и равиоли с кучмачи. Во втором блюде в тонком тесте спрятана традиционная грузинская закуска из потрохов. Соус удобно собрать кусочком шотис пури.",
+    "site": "https://amdelivery.org/mamatutamsk/",
+    "sources": [
+      "https://yandex.ru/maps/org/mama_tuta/95051173746/",
+      "https://amdelivery.org/mamatutamsk/",
+      "https://ultima.guide/russia/moscow/restaurant/95051173746/"
+    ],
+    "uncertain": "",
+    "art": 7,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mama_tuta/95051173746/"
+  },
+  {
+    "id": "moscow-padron",
+    "city": "moscow",
+    "name": "Padron",
+    "address": "Страстной бул., 7, стр. 1",
+    "cat": 6,
+    "cuisine": "Испано-португальская",
+    "price": 0,
+    "lat": 55.767241,
+    "lng": 37.608557,
+    "dish": "Кролик с шоколадом и апельсином",
+    "reason": "Попробовать кролика с шоколадом и апельсином",
+    "note": "Иберийский ужин на Страстном",
+    "occasions": [
+      2,
+      4,
+      5
+    ],
+    "features": [
+      "Авторская кухня",
+      "Изразцы азулежу"
+    ],
+    "review": "Из основного зала загляните в бар и рассмотрите на изразцах азулежу, как делают портвейн. В меню Адриана Кетгласа начните с эмпанады с крабом и чёрной треской. Для продолжения оставьте кролика с шоколадом и апельсином.",
+    "site": "https://padron-rest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/padron/150776184815/",
+      "https://padron-rest.ru/",
+      "https://ultima.guide/russia/moscow/restaurant/150776184815/"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/padron/150776184815/"
+  },
+  {
+    "id": "moscow-sangre-fresca",
+    "city": "moscow",
+    "name": "Sangre Fresca",
+    "address": "Ермолаевский пер., 10/7",
+    "cat": 6,
+    "cuisine": "Мексиканская",
+    "price": 4250,
+    "lat": 55.763745,
+    "lng": 37.590419,
+    "dish": "Кесадилья с трюфельной рикоттой",
+    "reason": "Заказать мексиканский ужин на двоих в Ермолаевском",
+    "note": "Буррито с крабом и тако с ананасом",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Мексиканская кухня",
+      "Бар"
+    ],
+    "review": "Возьмите на двоих кесадилью с трюфельной рикоттой и тако, в которых за свежую кислинку отвечает ананасовая сальса. Для более сытного ужина добавьте буррито с крабом. На десерт здесь жарят чуррос.",
+    "site": "https://sangre-fresca.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/sangre_fresca/135403898158/",
+      "https://sangre-fresca.com/",
+      "https://ultima.guide/russia/moscow/restaurant/135403898158/"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/sangre_fresca/135403898158/"
+  },
+  {
+    "id": "moscow-smoke-bbq",
+    "city": "moscow",
+    "name": "Smoke BBQ",
+    "address": "Трубная ул., 18",
+    "cat": 2,
+    "cuisine": "Американская",
+    "price": 2750,
+    "lat": 55.769541,
+    "lng": 37.625285,
+    "dish": "Говяжий брискет",
+    "reason": "Узнать, как меняется грудинка за 18 часов в смокере",
+    "note": "Долгое копчение на Трубной",
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Барбекю",
+      "Смокер"
+    ],
+    "review": "В двухэтажном особняке на Трубной закажите брискет. Говяжья грудинка проводит в смокере 18 часов. Если за столом несколько человек, добавьте рёбра, чтобы сравнить вкус и текстуру двух отрубов.",
+    "site": "https://smokebbq.ru/msc",
+    "sources": [
+      "https://yandex.ru/maps/org/smoke_bbq/228563538814/",
+      "https://smokebbq.ru/msc",
+      "https://ultima.guide/russia/moscow/restaurant/228563538814/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/smoke_bbq/228563538814/"
+  },
+  {
+    "id": "moscow-alkobufet-shashlychnaya",
+    "city": "moscow",
+    "name": "Алкобуфет «Шашлычная»",
+    "address": "ул. Сретенка, 36",
+    "cat": 5,
+    "cuisine": "Русская",
+    "price": 0,
+    "lat": 55.771647,
+    "lng": 37.632628,
+    "dish": "Шашлык и форшмак",
+    "reason": "Сделать остановку на Сретенке за шашлыком и бутербродами",
+    "note": "Буфет с ковром и лыжами",
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "features": [
+      "Шашлык",
+      "Рюмочная"
+    ],
+    "review": "В углу у «Шашлычной» стоят лыжи «Карелия», на стене висит ковёр, а за столиками едят шашлык и люля. Пока готовят мясо, закажите форшмак и пару бутербродов. Хорошее место, чтобы передохнуть после прогулки по Сретенке.",
+    "site": "https://taplink.cc/alkobufet.shashlik",
+    "sources": [
+      "https://yandex.ru/maps/org/alkobufet_shashlychnaya/243088808182/",
+      "https://taplink.cc/alkobufet.shashlik",
+      "https://ultima.guide/russia/moscow/bar/243088808182/"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/alkobufet_shashlychnaya/243088808182/"
+  },
+  {
+    "id": "moscow-zhuravli",
+    "city": "moscow",
+    "name": "Журавли",
+    "address": "Столешников пер., 14",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 0,
+    "lat": 55.762966,
+    "lng": 37.615741,
+    "dish": "Чипсы из сельдерея с икрой",
+    "reason": "Познакомиться с местными ягодами в коктейлях и закусками на гжели",
+    "note": "Гжель в Столешниковом",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Гастробар",
+      "Местные ягоды"
+    ],
+    "review": "В «Журавлях» рассмотрите роспись гжельского фарфора, на котором подают чипсы из сельдерея с икрой. Из более сытных закусок есть сэндвич с пастрами. В барной карте ищите знакомые северные ягоды — морошку и клюкву.",
+    "site": "https://zhuravli.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/zhuravli/179700634046/",
+      "https://zhuravli.moscow/",
+      "https://ultima.guide/russia/moscow/bar/179700634046/"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zhuravli/179700634046/"
+  },
+  {
+    "id": "moscow-petrov-i-vasechka",
+    "city": "moscow",
+    "name": "Петров и Васечка",
+    "address": "Цветной бул., 24, корп. 1",
+    "cat": 9,
+    "cuisine": "Европейская",
+    "price": 1450,
+    "lat": 55.771012,
+    "lng": 37.622414,
+    "dish": "Суп с лапшой и рёбра",
+    "reason": "Встретиться с друзьями на Цветном за домашней едой",
+    "note": "Диваны и кино на Цветном",
+    "occasions": [
+      3,
+      6,
+      8
+    ],
+    "features": [
+      "Бар",
+      "Домашняя кухня"
+    ],
+    "review": "Займите диван с видом на экран, где в баре на Цветном показывают кино. После долгой прогулки согрейтесь супом с лапшой. Для ужина на компанию присмотритесь к рёбрам, а за стойкой спросите про фирменную настойку на сгущёнке.",
+    "site": "https://petrovivasechka.tilda.ws/",
+    "sources": [
+      "https://yandex.ru/maps/org/petrov_i_vasechka/123387734060/",
+      "https://petrovivasechka.tilda.ws/",
+      "https://ultima.guide/russia/moscow/bar/123387734060/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/petrov_i_vasechka/123387734060/"
+  },
+  {
+    "id": "moscow-svoboda-2",
+    "city": "moscow",
+    "name": "Свобода-2",
+    "address": "ул. Рождественка, 6/9/20с1",
+    "cat": 5,
+    "cuisine": "Современная",
+    "price": 1350,
+    "lat": 55.762016,
+    "lng": 37.623943,
+    "dish": "Трижды сырный пирог",
+    "reason": "Найти в баре у Кузнецкого Моста полноценный обед",
+    "note": "Сырный пирог на Рождественке",
+    "occasions": [
+      3,
+      6,
+      8
+    ],
+    "features": [
+      "Гастробар",
+      "Летняя терраса"
+    ],
+    "review": "За дверями в цокольном этаже на Рождественке скрывается просторный светлый зал. В длинном меню «Свободы» найдутся и хумус с роти, и шницель. Для дружеских посиделок особенно хорош «Трижды сырный пирог».",
+    "site": "https://svoboda-2.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/svoboda_2/24052983525/",
+      "https://svoboda-2.ru/",
+      "https://ultima.guide/russia/moscow/bar/24052983525/"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/svoboda_2/24052983525/"
+  },
+  {
+    "id": "moscow-bijou",
+    "city": "moscow",
+    "name": "Bijou",
+    "address": "2-я Брестская ул., 39, стр. 3",
+    "cat": 6,
+    "cuisine": "Французская",
+    "price": 2000,
+    "lat": 55.773978,
+    "lng": 37.584602,
+    "dish": "Французский луковый суп",
+    "reason": "Поужинать по-французски недалеко от Белорусского вокзала",
+    "note": "Улитки и суп у Белорусской",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Бистро",
+      "Открытая кухня"
+    ],
+    "review": "Если на улице зябко, зайдите в Bijou за луковым супом. Для ужина вдвоём добавьте улиток и паштет из печени. Разместиться можно на диване напротив бара или в зале с открытой кухней.",
+    "site": "https://bijoubar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/bijou/130868248749/",
+      "https://bijoubar.ru/",
+      "https://ultima.guide/russia/moscow/bar/130868248749/"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bijou/130868248749/"
+  },
+  {
+    "id": "moscow-brodo",
+    "city": "moscow",
+    "name": "Brodo",
+    "address": "ул. Петровка, 28, стр. 1",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 0,
+    "lat": 55.767866,
+    "lng": 37.614566,
+    "dish": "Тартар с бочковыми помидорами",
+    "reason": "Полистать барное меню как модный журнал",
+    "note": "Глянцевые страницы на Петровке",
+    "occasions": [
+      2,
+      5,
+      6
+    ],
+    "features": [
+      "Гастробар",
+      "Авторские десерты"
+    ],
+    "review": "Название бара отсылает к Алексею Бродовичу, арт-директору журнала Harper’s Bazaar. В карте напитков у каждого журнального сюжета своя фотосъёмка. Из кухни попробуйте тартар с бочковыми помидорами, а на десерт закажите «Ваниль и хрен».",
+    "site": "https://brodo.moscow/",
+    "sources": [
+      "https://yandex.ru/maps/org/brodo/141273601239/",
+      "https://brodo.moscow/",
+      "https://ultima.guide/russia/moscow/bar/141273601239/"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/brodo/141273601239/"
+  },
+  {
+    "id": "moscow-michelada",
+    "city": "moscow",
+    "name": "Мичелада",
+    "address": "ул. Маросейка, 4/2с3",
+    "cat": 5,
+    "cuisine": "Мексиканская",
+    "price": 1100,
+    "lat": 55.757244,
+    "lng": 37.634217,
+    "dish": "Фахитос и чуррос",
+    "reason": "Заглянуть в маленькую мексиканскую закусочную у Китай-города",
+    "note": "Два этажа на Маросейке",
+    "occasions": [
+      3,
+      6,
+      8
+    ],
+    "features": [
+      "Закусочная",
+      "Бар"
+    ],
+    "review": "Узкие залы «Мичелады» занимают два этажа, а за стойкой сидят плечом к плечу. С небольшой компанией сюда хорошо прийти за фахитос и кесадильями. Если хочется сладкого, завершите ужин горячими чуррос.",
+    "site": "https://www.michelada.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/michelada/37098848122/",
+      "https://www.michelada.ru/",
+      "https://ultima.guide/russia/moscow/bar/37098848122/"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/michelada/37098848122/"
+  },
+  {
+    "id": "moscow-the-bix",
+    "city": "moscow",
+    "name": "The Bix",
+    "address": "Большой Козихинский пер., 9/12",
+    "cat": 3,
+    "cuisine": "Американская",
+    "price": 2750,
+    "lat": 55.762934,
+    "lng": 37.596882,
+    "dish": "Сэндвич «Рубен»",
+    "reason": "Послушать живой джаз за поздним ужином",
+    "note": "Джаз в Большом Козихинском",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Живая музыка",
+      "Бар"
+    ],
+    "review": "Бар назван в честь джазового трубача Бикса Байдербека, и вечерами здесь звучит живая музыка. Приходите пораньше, чтобы выбрать место поближе к музыкантам. Для ужина возьмите сэндвич «Рубен» или брискет, а к нему макароны с сыром.",
+    "site": "https://thebix.bar/",
+    "sources": [
+      "https://yandex.ru/maps/org/the_bix/57359217153/",
+      "https://thebix.bar/",
+      "https://ultima.guide/russia/moscow/bar/57359217153/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/the_bix/57359217153/"
+  },
+  {
+    "id": "moscow-veladora",
+    "city": "moscow",
+    "name": "Веладора",
+    "address": "ул. Покровка, 2/1с1",
+    "cat": 9,
+    "cuisine": "Мексиканская",
+    "price": 1250,
+    "lat": 55.758229,
+    "lng": 37.639927,
+    "dish": "Севиче из сибаса с яблоком",
+    "reason": "Найти мексиканский бар по зелёной неоновой змее",
+    "note": "Кантина во дворе Покровки",
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Открытая кухня",
+      "Танцы"
+    ],
+    "review": "Во дворах Покровки ориентируйтесь на зелёную неоновую змею. За быстрыми тако идите в узкий зал у открытой кухни, а для ужина пройдите в глубину бара. В кантине попробуйте яблочное севиче с сибасом или ягнёнка барбакоа.",
+    "site": "https://veladora.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/veladora/230993401280/",
+      "https://veladora.ru/",
+      "https://ultima.guide/russia/moscow/bar/230993401280/"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/veladora/230993401280/"
+  },
+  {
+    "id": "petersburg-charlie",
+    "city": "petersburg",
+    "name": "Charlie",
+    "address": "наб. канала Грибоедова, 54",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 2000,
+    "lat": 59.927141,
+    "lng": 30.315726,
+    "dish": "Сашими из тунца с понзу и перчиками пеперончини",
+    "reason": "Заглянуть на канал Грибоедова к Юрию Манчуку за тунцом с сицилийским перцем.",
+    "note": "От завтрака до сашими",
+    "occasions": [
+      1,
+      2,
+      5
+    ],
+    "features": [
+      "Завтраки",
+      "Морепродукты"
+    ],
+    "review": "Charlie на канале Грибоедова знают по завтракам с игристым. К обеду у шефа Юрия Манчука есть другое интересное сочетание — сашими из тунца с томатами и понзу. Лёгкую остроту рыбе придают сицилийские перчики пеперончини.",
+    "site": "https://www.charlierestaurant.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/charlie/1586817364/",
+      "https://www.charlierestaurant.ru/",
+      "https://openkitchen.eda.yandex/article/news/other/v-peterburgskom-charlie-obnovili-osennee-menyu",
+      "https://www.restoclub.ru/spb/place/charlie"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/charlie/1586817364/"
+  },
+  {
+    "id": "petersburg-22bistro",
+    "city": "petersburg",
+    "name": "22Bistro",
+    "address": "Казанская ул., 22",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 1400,
+    "lat": 59.931212,
+    "lng": 30.32003,
+    "dish": "Риет из лосося с копчёным маслом и тартином",
+    "reason": "Начать день с кофе и тартина с лососем в двух шагах от Невского.",
+    "note": "Завтрак на Казанской",
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "features": [
+      "Спешелти-кофе",
+      "Завтраки",
+      "Сезонное меню"
+    ],
+    "review": "У 22Bistro на Казанской к кофе можно взять тартин с риетом из лосося. Небольшая порция копчёного масла добавляет рыбе аромат дымка. А весной загляните в сезонное меню — здесь жарят корюшку и подают её с лимоном и соусом тартар.",
+    "site": "https://tomesto.ru/spb/places/22bistro",
+    "sources": [
+      "https://yandex.ru/maps/org/coffee_22/102145545931/",
+      "https://tomesto.ru/spb/places/22bistro",
+      "https://www.restoclub.ru/spb/place/bistro22/menu",
+      "https://openkitchen.eda.yandex/article/news/other/v-22bistro-poyavilas-koryushka"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/coffee_22/102145545931/"
+  },
+  {
+    "id": "petersburg-zabyli-sahar",
+    "city": "petersburg",
+    "name": "Забыли сахар",
+    "address": "просп. Медиков, 10, корп. 1",
+    "cat": 4,
+    "cuisine": "Европейская",
+    "price": 950,
+    "lat": 59.973457,
+    "lng": 30.315581,
+    "dish": "Большой завтрак с форелью и инжирным конфитюром",
+    "reason": "Разделить круассан между солёной форелью и сладким инжиром.",
+    "note": "Инжир и форель к завтраку",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки",
+      "Кондитерская"
+    ],
+    "review": "На проспекте Медиков закажите большой завтрак с форелью. К скрэмблу и салату дают на выбор круассан или тартин. Оставьте половину для сливочного масла с конфитюром из садового инжира — и десерт к утреннему кофе уже на столе.",
+    "site": "https://xn--80aaac2aiu7bg5b9c.xn--p1ai/places/petrogradskaya",
+    "sources": [
+      "https://yandex.ru/maps/org/zabyli_sakhar/108753005174/",
+      "https://xn--80aaac2aiu7bg5b9c.xn--p1ai/places/petrogradskaya",
+      "https://zabylisahar.ru/",
+      "https://www.restoclub.ru/spb/place/zabyli-sahar/menu"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zabyli_sakhar/108753005174/"
+  },
+  {
+    "id": "petersburg-kofe-na-kuhne",
+    "city": "petersburg",
+    "name": "Кофе на кухне",
+    "address": "наб. реки Фонтанки, 17",
+    "cat": 8,
+    "cuisine": "Кофейня",
+    "price": 500,
+    "lat": 59.935973,
+    "lng": 30.343228,
+    "dish": "Шоколадный вупи и кофе из аэропресса",
+    "reason": "Попробовать кофе петербургской обжарки и шоколадный вупи.",
+    "note": "После прогулки по Летнему саду",
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "features": [
+      "Кофе своей обжарки",
+      "Аэропресс",
+      "Десерты"
+    ],
+    "review": "На Фонтанке недалеко от Летнего сада команда Bolshecoffee Roasters заваривает зерно собственной обжарки. К шоколадному вупи попросите кофе из аэропресса. Если пришли вдвоём, возьмите ещё воронку V60 и сравните, как меняется вкус при другом способе заваривания.",
+    "site": "https://bolshecoffee.ru/contacts",
+    "sources": [
+      "https://yandex.ru/maps/org/kofe_na_kukhne/88108543508/",
+      "https://bolshecoffee.ru/contacts",
+      "https://www.restoclub.ru/spb/place/kofe-na-kuhne",
+      "https://www.afisha.ru/spb/restaurant/kofe-na-kukhne-38656/",
+      "https://tomesto.ru/spb/places/kofe-na-kuhne"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/kofe_na_kukhne/88108543508/"
+  },
+  {
+    "id": "petersburg-teplo",
+    "city": "petersburg",
+    "name": "Тепло",
+    "address": "Большая Морская ул., 45",
+    "cat": 3,
+    "cuisine": "Европейская",
+    "price": 1600,
+    "lat": 59.932145,
+    "lng": 30.305331,
+    "dish": "Брускетты с мортаделлой и печёным перцем",
+    "reason": "Разделить закуски за ужином в семейном ресторане у Исаакиевской площади.",
+    "note": "В гости на Большую Морскую",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Семейный ресторан",
+      "Завтраки"
+    ],
+    "review": "В «Тепле» на Большой Морской вечер можно начать с пары закусок на двоих. Сначала попробуйте брускетты с мортаделлой и сладким печёным перцем. Потом переходите к паштету из куриной печени и решите, какую тарелку стоит повторить.",
+    "site": "https://teplo.family/",
+    "sources": [
+      "https://yandex.ru/maps/org/teplo/126574952980/",
+      "https://teplo.family/",
+      "https://www.restoclub.ru/spb/place/teplo",
+      "https://www.restoclub.ru/spb/place/teplo/menu"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/teplo/126574952980/"
+  },
+  {
+    "id": "petersburg-pirogoviy-dvorik",
+    "city": "petersburg",
+    "name": "Пироговый дворик",
+    "address": "наб. канала Грибоедова, 22",
+    "cat": 5,
+    "cuisine": "Русская",
+    "price": 449,
+    "lat": 59.933856,
+    "lng": 30.326209,
+    "dish": "Пирог с белой рыбой, лососем и картофелем",
+    "reason": "Перекусить рыбным пирогом за столиком с видом на канал Грибоедова.",
+    "note": "Рыбный пирог у канала",
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "features": [
+      "Пироги",
+      "Выпечка",
+      "Вид на канал"
+    ],
+    "review": "В «Пироговом дворике» два зала, и ради вида стоит заглянуть в тот, чьи окна выходят на канал. К чаю возьмите пирог на дрожжевом тесте с белой рыбой и лососем. В начинку добавляют картофель, так что кусок вполне сойдёт за лёгкий обед.",
+    "site": "https://pirogov-dvorik.ru/%D0%BC%D0%B5%D0%BD%D1%8E_%D0%BD%D0%B0_%D1%81%D0%B0%D0%B9%D1%82_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C_2026.pdf#page=35",
+    "sources": [
+      "https://yandex.ru/maps/org/pirogovy_dvorik/1017013943/",
+      "https://pirogov-dvorik.ru/%D0%BC%D0%B5%D0%BD%D1%8E_%D0%BD%D0%B0_%D1%81%D0%B0%D0%B9%D1%82_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C_2026.pdf#page=35",
+      "https://pirogov-dvorik.ru/menu/sytnye-pirogi/",
+      "https://www.restoclub.ru/spb/place/pirogovyj-dvorik"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pirogovy_dvorik/1017013943/"
+  },
+  {
+    "id": "petersburg-brynza",
+    "city": "petersburg",
+    "name": "Брынза",
+    "address": "Пушкинская ул., 1/77",
+    "cat": 5,
+    "cuisine": "Чебуречная",
+    "price": 700,
+    "lat": 59.931106,
+    "lng": 30.357724,
+    "dish": "Чебурек с домашней брынзой, гаудой и зеленью",
+    "reason": "Попробовать чебурек с двумя сырами у площади Восстания.",
+    "note": "Два сыра под хрустящим тестом",
+    "occasions": [
+      3,
+      8
+    ],
+    "features": [
+      "Чебуреки",
+      "Сытный перекус"
+    ],
+    "review": "На углу Невского и Пушкинской о первом заказе подсказывает вывеска. В чебурек с домашней брынзой здесь добавляют гауду и зелень. Откусите сначала уголок, чтобы дать выйти пару, а затем переходите к горячей сырной середине.",
+    "site": "https://cafebrynza.ru/addresses/pushkinskaya-ulitca-d-1/",
+    "sources": [
+      "https://yandex.ru/maps/org/brynza/163284217539/",
+      "https://cafebrynza.ru/addresses/pushkinskaya-ulitca-d-1/",
+      "https://cafebrynza.ru/catalog/chebureki/",
+      "https://www.tbank.ru/reviews/company/cheburechnaya-brynza/15817/point-of-sale/584396/"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/brynza/163284217539/"
+  },
+  {
+    "id": "petersburg-pirozhkovaya-vosstaniya",
+    "city": "petersburg",
+    "name": "Пирожковая на Восстания",
+    "address": "ул. Восстания, 1Б",
+    "cat": 5,
+    "cuisine": "Русская",
+    "price": 0,
+    "lat": 59.932003,
+    "lng": 30.36023,
+    "dish": "Расстегай с форелью",
+    "reason": "Забежать за расстегаем и брусничным морсом по пути на Московский вокзал.",
+    "note": "Расстегай перед поездом",
+    "occasions": [
+      7,
+      8
+    ],
+    "features": [
+      "Пирожки",
+      "Выпечка навынос"
+    ],
+    "review": "На Восстания рядом с вокзалом есть пирожковая, где среди румяной выпечки стоит поискать расстегай с форелью. В открытой серединке видна начинка. К нему возьмите брусничный морс, а в дорогу — пару пирожков с капустой.",
+    "site": "https://pirozhki.spb.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/pirozhkovaya/1736622088/",
+      "https://pirozhki.spb.ru/",
+      "https://www.timeout.ru/spb/place/44868",
+      "https://eatout.ru/spb/place/pirozhkovaya-na-vosstaniya-id100000989/"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pirozhkovaya/1736622088/"
+  },
+  {
+    "id": "petersburg-mama-na-dache",
+    "city": "petersburg",
+    "name": "Мама на Даче",
+    "address": "Невский просп., 106",
+    "cat": 5,
+    "cuisine": "Домашняя",
+    "price": 1250,
+    "lat": 59.931756,
+    "lng": 30.356924,
+    "dish": "Бутерброд с уткой, грушей и горчицей",
+    "reason": "Попробовать, как в одном бутерброде уживаются утка, горчица и груша.",
+    "note": "Дачный обед на Невском",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Семейный ресторан",
+      "Завтраки"
+    ],
+    "review": "На Невском, 106 знакомство с «Мамой на Даче» можно начать с небольшого заказа. Попросите бутерброд с уткой — фруктовую сладость груши здесь уравновешивает горчица. Для обеда на двоих добавьте салат с лососем горячего копчения.",
+    "site": "https://mamanadache.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/mama_na_dache/121389760540/",
+      "https://mamanadache.ru/",
+      "https://www.restoclub.ru/spb/place/mama-na-dache-3/menu",
+      "https://www.restorating.ru/spb/catalogue/mama-na-dache-pr-nevskij-106"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/mama_na_dache/121389760540/"
+  },
+  {
+    "id": "petersburg-petrov-vodkin",
+    "city": "petersburg",
+    "name": "Петров-Водкин",
+    "address": "Адмиралтейский просп., 6",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 2500,
+    "lat": 59.936539,
+    "lng": 30.310813,
+    "dish": "Картофельные драники с красной икрой и сметаной",
+    "reason": "Собрать петербургский стол из горячих драников и холодных закусок.",
+    "note": "Драники на Адмиралтейском",
+    "occasions": [
+      3,
+      7
+    ],
+    "features": [
+      "Русские закуски",
+      "Драники"
+    ],
+    "review": "В «Петрове-Водкине» рядом с Адмиралтейством к картофельным драникам подают сметану и красную икру. Съешьте первый сразу, пока края хрустят, а сметана остаётся прохладной. Из маленьких закусок к ним подойдёт сельдь на хлебе с горчицей.",
+    "site": "https://petrovvodkinrest.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/petrov_vodkin/69164245287/",
+      "https://petrovvodkinrest.ru/",
+      "https://www.restorating.ru/spb/catalogue/petrov-vodkin",
+      "https://www.restoclub.ru/spb/place/petrov-vodkin/menu"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/petrov_vodkin/69164245287/"
+  },
+  {
+    "id": "petersburg-russkaya-ryumochnaya",
+    "city": "petersburg",
+    "name": "Русская Рюмочная № 1",
+    "address": "Конногвардейский бул., 4",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 3250,
+    "lat": 59.932602,
+    "lng": 30.29747,
+    "dish": "Пожарская котлета со сливочно-грибным соусом",
+    "reason": "Пообедать пожарской котлетой и попробовать домашние соленья.",
+    "note": "Пожарская на Конногвардейском",
+    "occasions": [
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Русская кухня",
+      "Домашние соленья"
+    ],
+    "review": "В «Русской Рюмочной № 1» на Конногвардейском готовят пожарскую котлету со сливочно-грибным соусом. Попробуйте один край с соусом, а другой оставьте хрустящим. Сюда же просятся солёные огурцы, которые в ресторане заготавливают сами.",
+    "site": "https://stroganoffgroup.ru/restaurants/russkaya-ryumochnaya-1",
+    "sources": [
+      "https://yandex.ru/maps/org/russkaya_ryumochnaya_1/1221344438/",
+      "https://stroganoffgroup.ru/restaurants/russkaya-ryumochnaya-1",
+      "https://www.restoclub.ru/spb/place/russkaja-rjumochnaja-1",
+      "https://www.afisha.ru/spb/restaurant/russkaia-riumochnaia-no-1-27039/"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/russkaya_ryumochnaya_1/1221344438/"
+  },
+  {
+    "id": "petersburg-myasorubka",
+    "city": "petersburg",
+    "name": "Мясорубка",
+    "address": "Литейный просп., 31",
+    "cat": 5,
+    "cuisine": "Бургерная",
+    "price": 900,
+    "lat": 59.94144,
+    "lng": 30.348193,
+    "dish": "Смоки чизбургер с копчёным сыром и овощами фламбе",
+    "reason": "Зайти за бургером с говяжьей котлетой с открытого огня и овощами фламбе.",
+    "note": "Копчёный сыр на Литейном",
+    "occasions": [
+      3,
+      8
+    ],
+    "features": [
+      "Бургеры",
+      "Открытый огонь"
+    ],
+    "review": "У «Мясорубки» на Литейном интереснее всего разобрать состав «Смоки чизбургера». К мраморной говядине и бекону добавляют копчёный сыр, а за сладость отвечают морковь, перец и красный лук. Всё это собирают в белой булочке собственной выпечки.",
+    "site": "https://myasorubka.spb.ru/liteiniy31",
+    "sources": [
+      "https://yandex.ru/maps/org/myasorubka_angus/181238961972/",
+      "https://myasorubka.spb.ru/liteiniy31",
+      "https://www.restoclub.ru/spb/place/mjasorubka",
+      "https://www.timeout.ru/spb/place/44648"
+    ],
+    "uncertain": "",
+    "art": 14,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/myasorubka_angus/181238961972/"
+  },
+  {
+    "id": "petersburg-smoke-bbq",
+    "city": "petersburg",
+    "name": "Smoke BBQ Backyard",
+    "address": "ул. Рубинштейна, 11",
+    "cat": 6,
+    "cuisine": "Американская",
+    "price": 3750,
+    "lat": 59.929824,
+    "lng": 30.344282,
+    "dish": "Брискет из говяжьей грудинки",
+    "reason": "Сходить на Рубинштейна за грудинкой из техасского смокера.",
+    "note": "Двенадцать часов в дыму",
+    "occasions": [
+      3,
+      5
+    ],
+    "features": [
+      "Барбекю",
+      "Смокер"
+    ],
+    "review": "На Рубинштейна у Smoke BBQ главный заказ — брискет. Говяжья грудинка проводит в коптильне от двенадцати до четырнадцати часов. Начните с ломтика, где тёмная пряная корочка переходит в мягкую мясную середину.",
+    "site": "https://www.smokebbq.ru/spb-backyard",
+    "sources": [
+      "https://yandex.ru/maps/org/smoke_bbq/1751826394/",
+      "https://www.smokebbq.ru/spb-backyard",
+      "https://www.smokebbq.ru/kbzhu-spb-rub",
+      "https://shop.smokebbq.ru/menu/firmennyy-bbq--gril/brisket-05-kg",
+      "https://www.restoclub.ru/spb/place/smoke-bbq/menu"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/smoke_bbq/1751826394/"
+  },
+  {
+    "id": "petersburg-tartarbar",
+    "city": "petersburg",
+    "name": "Tartarbar",
+    "address": "Виленский пер., 15",
+    "cat": 2,
+    "cuisine": "Авторская",
+    "price": 2400,
+    "lat": 59.940036,
+    "lng": 30.366083,
+    "dish": "Тартар из оленины с соусом из оливок и халапеньо",
+    "reason": "Попробовать тартар, где солёные оливки встречаются с острым халапеньо.",
+    "note": "Оленина в Виленском переулке",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Тартары",
+      "Гастробар"
+    ],
+    "review": "В Tartarbar на Виленском переулке к оленине подбирают соус из оливок и халапеньо. Начните с небольшого кусочка тартара, чтобы оценить остроту. Если хочется продолжить вечер в том же духе, присмотритесь к разделу с костным мозгом и языком.",
+    "site": "https://tartarbar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/tartarbar/1736371961/",
+      "https://tartarbar.ru/",
+      "https://www.restoclub.ru/spb/place/tartarbar/menu",
+      "https://tartarbar.ru/contacts"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/tartarbar/1736371961/"
+  },
+  {
+    "id": "petersburg-phali-hinkali",
+    "city": "petersburg",
+    "name": "ПхалиХинкали",
+    "address": "Большая Морская ул., 27",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 850,
+    "lat": 59.933935,
+    "lng": 30.312501,
+    "dish": "Ассорти пхали на шоти",
+    "reason": "Устроить дегустацию грузинских закусок на Большой Морской.",
+    "note": "Четыре пхали на одном хлебе",
+    "occasions": [
+      3,
+      5
+    ],
+    "features": [
+      "Пхали",
+      "Грузинская кухня"
+    ],
+    "review": "В «ПхалиХинкали» на Большой Морской к знакомству с грузинской кухней можно подойти по цветам. На хлебе шоти здесь подают пхали со свёклой, грибами, сладким перцем и баклажаном. На двоих к такой тарелке хорошо взять сациви с курицей.",
+    "site": "https://phali-hinkali.ru/restoran/morskaya",
+    "sources": [
+      "https://yandex.ru/maps/org/phalihinkali/1632208332/",
+      "https://phali-hinkali.ru/restoran/morskaya",
+      "https://phali-hinkali.ru/pdfmenu/phosnovnoe-menu-2026spb-1779779770.pdf#page=6",
+      "https://www.restoclub.ru/spb/place/phali-hinkali-1/menu"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/phalihinkali/1632208332/"
+  },
+  {
+    "id": "petersburg-privet-iz-batumi",
+    "city": "petersburg",
+    "name": "Привет из Батуми",
+    "address": "Садовая ул., 84",
+    "cat": 6,
+    "cuisine": "Грузинская",
+    "price": 725,
+    "lat": 59.919015,
+    "lng": 30.292478,
+    "dish": "Садж с тремя видами шашлыка",
+    "reason": "Собраться с друзьями на Садовой и разделить большой садж.",
+    "note": "К столу в Коломне",
+    "occasions": [
+      3,
+      4
+    ],
+    "features": [
+      "Гриль",
+      "Грузинская кухня"
+    ],
+    "review": "В «Привете из Батуми» один садж избавляет компанию от спора о том, какой шашлык заказать. На общей сковороде встречаются баранина, курица и свинина. К мясу подают лаваш и овощи с гриля.",
+    "site": "https://t.me/s/privetspb",
+    "sources": [
+      "https://yandex.ru/maps/org/privet_iz_batumi/122824917966/",
+      "https://t.me/s/privetspb",
+      "https://restaurantguru.ru/Privet-iz-Batumi-Saint-Petersburg",
+      "https://rting.ru/sankt-peterburg/co/privet_iz_batumi/4193911"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/privet_iz_batumi/122824917966/"
+  },
+  {
+    "id": "petersburg-syrovarnya",
+    "city": "petersburg",
+    "name": "Сыроварня",
+    "address": "Ковенский пер., 5",
+    "cat": 6,
+    "cuisine": "Итальянская",
+    "price": 2250,
+    "lat": 59.936865,
+    "lng": 30.356402,
+    "dish": "Салат с клубникой и страчателлой",
+    "reason": "Попробовать свежий сыр с ягодами в ресторане с собственной сыроварней.",
+    "note": "Сыр из Ковенского переулка",
+    "occasions": [
+      2,
+      3,
+      6
+    ],
+    "features": [
+      "Своя сыроварня",
+      "Дровяная печь"
+    ],
+    "review": "Летом в «Сыроварне» в Ковенском переулке спросите про салат с клубникой и страчателлой. Сливочному сыру особенно идёт кислинка свежих ягод. После лёгкой закуски закажите на двоих пиццу из дровяной печи.",
+    "site": "https://syrovarnya-spb.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/syrovarnya/98123860242/",
+      "https://syrovarnya-spb.ru/",
+      "https://www.restoclub.ru/spb/place/syrovarnja-1",
+      "https://www.restoclub.ru/spb/place/syrovarnja-1/menu"
+    ],
+    "uncertain": "",
+    "art": 16,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/syrovarnya/98123860242/"
+  },
+  {
+    "id": "petersburg-buterbrodsky",
+    "city": "petersburg",
+    "name": "Бутерbrodsky",
+    "address": "наб. Макарова, 16/2",
+    "cat": 2,
+    "cuisine": "Европейская",
+    "price": 2200,
+    "lat": 59.946122,
+    "lng": 30.290298,
+    "dish": "Драники из цукини со слабосолёной форелью",
+    "reason": "Заглянуть на Васильевский за необычными бутербродами и драниками с рыбой.",
+    "note": "Драники на набережной Макарова",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Смёрреброды",
+      "Гастробар"
+    ],
+    "review": "В «Бутерbrodsky» на набережной Макарова в меню соседствуют датские смёрреброды и смуши — нечто среднее между суши и бутербродом. Если за столом хочется горячего, ищите драники из цукини. К ним подают ломтики слабосолёной форели.",
+    "site": "https://www.restoclub.ru/spb/place/buterbrodskybar",
+    "sources": [
+      "https://yandex.ru/maps/org/buterbrodsky_bar/1312904865/",
+      "https://www.restoclub.ru/spb/place/buterbrodskybar",
+      "https://www.restoclub.ru/spb/place/buterbrodskybar/menu",
+      "https://petersburg24.ru/place/buterbrodskybar"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/buterbrodsky_bar/1312904865/"
+  },
+  {
+    "id": "petersburg-hitch",
+    "city": "petersburg",
+    "name": "Hitch",
+    "address": "Московский просп., 179",
+    "cat": 3,
+    "cuisine": "Стейк-хаус",
+    "price": 2000,
+    "lat": 59.85855,
+    "lng": 30.320497,
+    "dish": "Стейк скёрт сухой выдержки",
+    "reason": "Разобраться во вкусе выдержанной говядины на примере одного отруба.",
+    "note": "За стейком на Московский",
+    "occasions": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Стейки",
+      "Сухая выдержка"
+    ],
+    "review": "В Hitch на Московском проспекте можно попробовать скёрт в двух вариантах — обычный и сухой выдержки. Закажите оба на двоих с одинаковой прожаркой. Сравнить плотность волокон и насыщенность вкуса так гораздо проще.",
+    "site": "https://italycommunity.ru/restaurants/hitch",
+    "sources": [
+      "https://yandex.ru/maps/org/hitch/1596031740/",
+      "https://italycommunity.ru/restaurants/hitch",
+      "https://mozhnomne.ru/spb/place/hitch",
+      "https://www.timeout.ru/spb/place/44681"
+    ],
+    "uncertain": "",
+    "art": 8,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/hitch/1596031740/"
+  },
+  {
+    "id": "petersburg-eggsellent",
+    "city": "petersburg",
+    "name": "Eggsellent",
+    "address": "Большой просп. Васильевского острова, 16/14Б",
+    "cat": 4,
+    "cuisine": "Завтраки",
+    "price": 600,
+    "lat": 59.939457,
+    "lng": 30.285965,
+    "dish": "Трюфельный бенедикт с лососем",
+    "reason": "Начать утро на Василеостровском рынке с бенедикта с лососем.",
+    "note": "За яйцом пашот на рынок",
+    "occasions": [
+      1,
+      2,
+      3
+    ],
+    "features": [
+      "Завтраки",
+      "Фуд-корт"
+    ],
+    "review": "На Василеостровском рынке у Eggsellent есть трюфельный бенедикт с лососем. Разрежьте яйцо пашот в самом центре, чтобы желток растёкся по рыбе. Для завтрака на двоих добавьте тост с креветками.",
+    "site": "https://www.vo-market.ru/eggsellent",
+    "sources": [
+      "https://yandex.ru/maps/org/eggsellent/133486533111/",
+      "https://www.vo-market.ru/eggsellent",
+      "https://www.restoclub.ru/spb/place/eggsellent/menu",
+      "https://eggsellent.ru/contact"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/eggsellent/133486533111/"
+  },
+  {
+    "id": "petersburg-du-nord",
+    "city": "petersburg",
+    "name": "Du Nord 1834",
+    "address": "Лиговский просп., 41/83",
+    "cat": 8,
+    "cuisine": "Французская",
+    "price": 1600,
+    "lat": 59.93064,
+    "lng": 30.360341,
+    "dish": "Лимонный тарт",
+    "reason": "Выпить кофе с лимонным тартом у площади Восстания.",
+    "note": "Сладкая остановка у вокзала",
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "features": [
+      "Кондитерская",
+      "Выпечка",
+      "Кофе"
+    ],
+    "review": "У витрины Du Nord на Лиговском легко забыть о времени до поезда. Если приходится выбирать быстро, ищите лимонный тарт с рассыпчатой основой. А в дорогу к чаю хорошо взять калитку с чёрной смородиной.",
+    "site": "https://dunord.spb.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/du_nord_1834/1200512820/",
+      "https://dunord.spb.ru/",
+      "https://dunord.spb.ru/sladkie-novinki.html",
+      "https://2025.spbzavtrak.ru/dunord/"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/du_nord_1834/1200512820/"
+  },
+  {
+    "id": "petersburg-marketplace",
+    "city": "petersburg",
+    "name": "Marketplace",
+    "address": "Невский просп., 22–24",
+    "cat": 5,
+    "cuisine": "Европейская",
+    "price": 1000,
+    "lat": 59.935867,
+    "lng": 30.323776,
+    "dish": "Круассан с куриным филе и соусом цезарь",
+    "reason": "Сделать остановку на Невском и собрать обед на открытой кухне.",
+    "note": "Быстрый обед у Казанского собора",
+    "occasions": [
+      3,
+      8
+    ],
+    "features": [
+      "Открытая кухня",
+      "Самообслуживание"
+    ],
+    "review": "В Marketplace напротив Казанского собора можно пройти вдоль открытой кухни и выбрать, что взять к обеду. Если времени немного, присмотритесь к круассану с курицей и соусом цезарь. Для свежести добавьте греческий салат с брынзой.",
+    "site": "https://marketplace.me/",
+    "sources": [
+      "https://yandex.ru/maps/org/marketplace/1246159816/",
+      "https://marketplace.me/",
+      "https://www.restoclub.ru/spb/place/marketplace-2/menu",
+      "https://www.restoclub.ru/spb/place/marketplace-2"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/marketplace/1246159816/"
+  },
+  {
+    "id": "petersburg-el-copitas",
+    "city": "petersburg",
+    "name": "El Copitas",
+    "address": "Колокольная ул., 2/18",
+    "cat": 2,
+    "cuisine": "Мексиканская",
+    "price": 2000,
+    "lat": 59.929001,
+    "lng": 30.348574,
+    "dish": "Мексиканский тартар с костным мозгом",
+    "reason": "Попасть в мексиканский бар на Колокольной и попробовать тартар с костным мозгом.",
+    "note": "За тартаром на Колокольную",
+    "occasions": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "features": [
+      "Коктейльный бар",
+      "Тако",
+      "Севиче"
+    ],
+    "review": "Для вечера в El Copitas на Колокольной лучше заранее договориться о столике. Закажите мексиканский тартар, к которому здесь добавляют костный мозг. Любопытную пару ему составит севиче с яркой кислинкой.",
+    "site": "https://www.elcopitasbar.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/el_copitas_bar/72067240437/",
+      "https://www.elcopitasbar.com/",
+      "https://thetaste.io/saint-petersburg/places/el-copitas/menu/",
+      "https://ultima.guide/russia/petersburg/bar/72067240437/",
+      "https://www.restoclub.ru/spb/place/el-copitas/menu"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/el_copitas_bar/72067240437/"
+  },
+  {
+    "id": "petersburg-oggi-bistro",
+    "city": "petersburg",
+    "name": "Oggi Bistro",
+    "address": "наб. Адмиралтейского канала, 2Т",
+    "cat": 6,
+    "cuisine": "Итальянская",
+    "price": 1400,
+    "lat": 59.929285,
+    "lng": 30.288197,
+    "dish": "Жареная мортаделла с соусом из пармезана",
+    "reason": "Попробовать мортаделлу со сковороды после прогулки по острову.",
+    "note": "Горячая мортаделла в Новой Голландии",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Бистро",
+      "Итальянская кухня"
+    ],
+    "review": "На Новой Голландии у Oggi к знакомой по бутербродам мортаделле свой подход. Её обжаривают и подают горячей с соусом из пармезана. На двоих к этой закуске стоит заказать буррату с помидорами.",
+    "site": "https://bottlehouse.ru/ru/food/oggi",
+    "sources": [
+      "https://yandex.ru/maps/org/oggi_bistro/11369297500/",
+      "https://bottlehouse.ru/ru/food/oggi",
+      "https://openkitchen.eda.yandex/article/news/other/obnovlenie-menyu-v-oggi-bistro",
+      "https://www.restorating.ru/spb/catalogue/oggi"
+    ],
+    "uncertain": "",
+    "art": 6,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/oggi_bistro/11369297500/"
+  },
+  {
+    "id": "petersburg-na-parah",
+    "city": "petersburg",
+    "name": "На Парах",
+    "address": "7-я линия Васильевского острова, 24",
+    "cat": 2,
+    "cuisine": "Европейская",
+    "price": 850,
+    "lat": 59.93966,
+    "lng": 30.282283,
+    "dish": "Стимбургер на морковной булочке",
+    "reason": "Зайти на 7-ю линию и попробовать бургер, приготовленный на пару.",
+    "note": "Бургер из пароварки",
+    "occasions": [
+      1,
+      3,
+      5
+    ],
+    "features": [
+      "Блюда на пару",
+      "Завтраки"
+    ],
+    "review": "У ресторана «На Парах» на Васильевском необычный способ готовить привычные блюда. В пароварку здесь отправляют даже бургер на морковной булочке. Если хочется рыбы, в том же меню есть окунь с брокколи.",
+    "site": "https://www.restorating.ru/spb/catalogue/na-parah-vasilevskij",
+    "sources": [
+      "https://yandex.ru/maps/org/na_parakh/1711006055/",
+      "https://www.restorating.ru/spb/catalogue/na-parah-vasilevskij",
+      "https://www.timeout.ru/spb/place/45139",
+      "https://eatout.ru/spb/place/na-parah-vasilevskij-ostrov-id100000139/"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/na_parakh/1711006055/"
+  },
+  {
+    "id": "petersburg-bolshaya-kuhnya",
+    "city": "petersburg",
+    "name": "Большая Кухня",
+    "address": "Лиговский просп., 30",
+    "cat": 10,
+    "cuisine": "Европейская",
+    "price": 1450,
+    "lat": 59.928442,
+    "lng": 30.360364,
+    "dish": "Борщ с томлёной говядиной",
+    "reason": "Подняться над Лиговским проспектом за тарелкой горячего борща.",
+    "note": "Город с верхнего этажа «Галереи»",
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "features": [
+      "Панорамный вид",
+      "Семейный ресторан"
+    ],
+    "review": "В «Галерее» у Московского вокзала стоит подняться к панорамным окнам «Большой Кухни». На обед здесь подают борщ с томлёной говядиной. Пока ждёте горячее, разделите тарелку хрустящих баклажанов и попробуйте разглядеть знакомые крыши.",
+    "site": "https://www.big-kitchen.com/",
+    "sources": [
+      "https://yandex.ru/maps/org/bolshaya_kukhnya/1442787522/",
+      "https://www.big-kitchen.com/",
+      "https://www.galeria.spb.ru/shops/bolshaia-kukhnia/",
+      "https://bigkitchenspb.ru/menu"
+    ],
+    "uncertain": "",
+    "art": 4,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bolshaya_kukhnya/1442787522/"
+  },
+  {
+    "id": "petersburg-ferma",
+    "city": "petersburg",
+    "name": "FermA",
+    "address": "Финляндский просп., 1",
+    "cat": 7,
+    "cuisine": "Русская",
+    "price": 1900,
+    "lat": 59.958338,
+    "lng": 30.341753,
+    "dish": "Щучьи котлетки с морковным пюре",
+    "reason": "Пообедать щучьими котлетками с морковным пюре на Выборгской стороне.",
+    "note": "Щука у Сампсониевского моста",
+    "occasions": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "features": [
+      "Речная рыба",
+      "Семейный ресторан"
+    ],
+    "review": "На Финляндском проспекте в FermA к щучьим котлеткам подбирают яркое морковное пюре. Его сладость особенно хорошо заметна рядом с нежной речной рыбой. В холодный день начать такой обед можно с крем-супа из белых грибов.",
+    "site": "https://www.white-group.ru/restaurants/restoran-ferma-na-finlyandskom",
+    "sources": [
+      "https://yandex.ru/maps/org/ferma/1097359456/",
+      "https://www.white-group.ru/restaurants/restoran-ferma-na-finlyandskom",
+      "https://www.restoclub.ru/spb/place/ferma/menu",
+      "https://www.restorating.ru/spb/catalogue/ferma"
+    ],
+    "uncertain": "",
+    "art": 11,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/ferma/1097359456/"
+  },
+  {
+    "id": "petersburg-ferma-benua",
+    "city": "petersburg",
+    "name": "Ферма Бенуа",
+    "address": "Тихорецкий просп., 17Г",
+    "cat": 8,
+    "cuisine": "Европейская",
+    "price": 1750,
+    "lat": 60.019414,
+    "lng": 30.370387,
+    "dish": "Наполеон с брусничным джемом",
+    "reason": "Сравнить два классических торта после прогулки по Саду Бенуа.",
+    "note": "К чаю у Сада Бенуа",
+    "occasions": [
+      2,
+      3,
+      4
+    ],
+    "features": [
+      "Десерты",
+      "Семейный ресторан"
+    ],
+    "review": "На Тихорецком в «Ферме Бенуа» устройте за чаем дегустацию двух тортов. К наполеону здесь добавляют брусничный джем, а к фирменному медовику — грецкий орех. Для начала попробуйте наполеон, чтобы ягодная кислинка не потерялась за насыщенным вкусом мёда.",
+    "site": "https://fermabenua.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/ferma_benua/124792497477/",
+      "https://fermabenua.ru/",
+      "https://www.restoclub.ru/spb/place/ferma-benua/menu",
+      "https://fermabenua.ru/images/menu/menu_ru_13.04.26.pdf#page=1"
+    ],
+    "uncertain": "",
+    "art": 0,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/ferma_benua/124792497477/"
+  },
+  {
+    "id": "petersburg-le-moujik",
+    "city": "petersburg",
+    "name": "Bistrot Le Moujik",
+    "address": "наб. реки Фонтанки, 52",
+    "cat": 4,
+    "cuisine": "Французская",
+    "price": 2500,
+    "lat": 59.930123,
+    "lng": 30.340753,
+    "dish": "Крок-мадам",
+    "reason": "Позавтракать горячим французским сэндвичем с яйцом у окна с видом на реку.",
+    "note": "Парижское утро на Фонтанке",
+    "occasions": [
+      1,
+      2
+    ],
+    "features": [
+      "Завтраки",
+      "Вид на Фонтанку",
+      "Бистро"
+    ],
+    "review": "В бистро на Фонтанке первым делом решите, нужен ли вам на завтрак глазок яичницы. Если да, заказывайте крок-мадам — горячий сэндвич с сыром, ветчиной и яйцом сверху. Его ближайший родственник крок-месье обходится без яичницы.",
+    "site": "https://bistrotlemoujik.ru/fontanka",
+    "sources": [
+      "https://yandex.ru/maps/org/bistrot_le_moujik/111638973647/",
+      "https://bistrotlemoujik.ru/fontanka",
+      "https://www.sobaka.ru/places/3582",
+      "https://o-eda-dostavka.ru/goroda/spb/rest/bistrot_le_moujik/"
+    ],
+    "uncertain": "",
+    "art": 2,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/bistrot_le_moujik/111638973647/"
+  },
+  {
+    "id": "petersburg-italy-na-bolshom",
+    "city": "petersburg",
+    "name": "Italy на Большом",
+    "address": "Большой просп. Петроградской стороны, 58",
+    "cat": 6,
+    "cuisine": "Итальянская",
+    "price": 2400,
+    "lat": 59.96098,
+    "lng": 30.303765,
+    "dish": "Пицца с лососем и маскарпоне",
+    "reason": "Заказать пиццу со сливочным сыром и лососем на Большом проспекте.",
+    "note": "Пицца на Петроградской",
+    "occasions": [
+      2,
+      3
+    ],
+    "features": [
+      "Пицца",
+      "Морепродукты"
+    ],
+    "review": "У Italy на Большом рыба и морепродукты могут стать темой целого ужина. Начните с томатного супа с морепродуктами, а затем разделите пиццу с лососем и маскарпоне. После кислых томатов мягкий сливочный сыр ощущается особенно нежным.",
+    "site": "https://italyco.rest/italy-bolshoy",
+    "sources": [
+      "https://yandex.ru/maps/org/italy/1109377492/",
+      "https://italyco.rest/italy-bolshoy",
+      "https://www.restoclub.ru/spb/place/italy-na-bolshom/menu",
+      "https://www.restoclub.ru/spb/place/italy-na-bolshom"
+    ],
+    "uncertain": "",
+    "art": 5,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/italy/1109377492/"
+  },
+  {
+    "id": "petersburg-pizza-22cm",
+    "city": "petersburg",
+    "name": "Пицца 22 сантиметра",
+    "address": "ул. Льва Толстого, 1–3",
+    "cat": 6,
+    "cuisine": "Неаполитанская",
+    "price": 700,
+    "lat": 59.965195,
+    "lng": 30.312473,
+    "dish": "Пицца с грушей, горгонзолой и суджуком",
+    "reason": "Проверить, как сочетаются груша и голубой сыр в неаполитанской пицце.",
+    "note": "Груша на горячем тесте",
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "features": [
+      "Неаполитанская пицца",
+      "Пиццерия"
+    ],
+    "review": "У площади Льва Толстого загляните в раздел «Новый свет» в меню «22 сантиметров». На одном тесте здесь встречаются сладкая груша, островатая горгонзола и пряный суджук. Если за столом двое, интересно сравнить это трио с простой маргаритой.",
+    "site": "https://delivery.pizza22cm.ru/menu/pitstsi_novii_svet/pitstsa_grushagorgonzolasudzhuk_s_soboi",
+    "sources": [
+      "https://yandex.ru/maps/org/pizza_22_cm/222639992932/",
+      "https://delivery.pizza22cm.ru/menu/pitstsi_novii_svet/pitstsa_grushagorgonzolasudzhuk_s_soboi",
+      "https://bg.ru/bg/food/guide-food/5307-pizza-spb",
+      "https://openkitchen.eda.yandex/article/news/other/v-pizza-22-cm-predstavili-piccy-fevralya",
+      "https://restaurantguru.ru/Pizza-22-cm-Saint-Petersburg-3"
+    ],
+    "uncertain": "",
+    "art": 5,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pizza_22_cm/222639992932/"
+  },
+  {
+    "id": "petersburg-jerome",
+    "city": "petersburg",
+    "name": "Жером",
+    "address": "Большая Морская ул., 25",
+    "cat": 3,
+    "cuisine": "Итальянская",
+    "price": 2750,
+    "lat": 59.934312,
+    "lng": 30.313146,
+    "dish": "Ризотто по-милански",
+    "reason": "Попробовать ризотто и тушёные щёчки неподалёку от Исаакиевской площади.",
+    "note": "Миланский ужин на Большой Морской",
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "features": [
+      "Итальянская кухня",
+      "Паста ручной работы"
+    ],
+    "review": "На Большой Морской в «Жероме» стоит заглянуть в раздел с итальянской классикой. Начните с пармиджаны из баклажанов, а затем закажите ризотто по-милански. Для обстоятельного ужина на двоих к нему хорошо добавить томлёные щёчки стуфато.",
+    "site": "https://jeromerestaurant.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/zherom/149183605547/",
+      "https://jeromerestaurant.ru/",
+      "https://ultima.guide/russia/petersburg/restaurant/149183605547/",
+      "https://www.restorating.ru/spb/catalogue/jerome"
+    ],
+    "uncertain": "",
+    "art": 10,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/zherom/149183605547/"
+  },
+  {
+    "id": "petersburg-pif-paf",
+    "city": "petersburg",
+    "name": "Пиф-Паф",
+    "address": "наб. канала Грибоедова, 31",
+    "cat": 2,
+    "cuisine": "Американская",
+    "price": 500,
+    "lat": 59.931988,
+    "lng": 30.323591,
+    "dish": "Бургер с адыгейским сыром и нори",
+    "reason": "Попробовать необычную начинку в баре с собственной пекарней и парикмахерской.",
+    "note": "Сыр и нори у канала",
+    "occasions": [
+      3,
+      5
+    ],
+    "features": [
+      "Бургеры",
+      "Своя пекарня",
+      "Бар"
+    ],
+    "review": "В «Пиф-Пафе» на канале Грибоедова в одном пространстве уживаются пекарня, бар и парикмахерская. За столом присмотритесь к бургеру с адыгейским сыром и нори. Нежный молодой сыр хорошо подчёркивает солёный морской вкус водорослей.",
+    "site": "https://pifpafbar.ru/",
+    "sources": [
+      "https://yandex.ru/maps/org/pif_paf/68518546681/",
+      "https://pifpafbar.ru/",
+      "https://www.restoclub.ru/spb/place/pif-paf",
+      "https://petersburg24.ru/place/pif-paf"
+    ],
+    "uncertain": "",
+    "art": 15,
+    "checked": "2026-12-27",
+    "mapUrl": "https://yandex.ru/maps/org/pif_paf/68518546681/"
+  },
+  {
+    "id": "krasnodar-balance-cafe",
+    "city": "krasnodar",
+    "name": "Balance Café",
+    "address": "Бородинская ул., 137, корп. 2",
+    "lat": 45.005335,
+    "lng": 39.106755,
+    "site": "https://balance-fit.ru/cafe",
+    "sources": [
+      "https://balance-fit.ru/cafe",
+      "https://yandex.ru/maps/org/balance_kafe/100934533858/",
+      "https://www.restoclub.ru/krd/place/balance-cafe",
+      "https://restaurantguru.ru/Kafe-Balance-food-Krasnodar",
+      "https://yandex.ru/maps/org/balance_kafe/100934533858/menu/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 4,
+    "price": 1000,
+    "dish": "Белковый омлет с сёмгой и спаржей",
+    "reason": "Позавтракать после тренировки у высокого окна.",
+    "note": "Омлет со спаржей",
+    "review": "В кафе при фитнес-клубе Balance стоит присмотреться к завтракам. К омлету из белков здесь подают спаржу и сёмгу собственного посола. Если хочется сладкого, возьмите на двоих ещё и сырники с кубанской сметаной. Перед отдельным визитом уточните у клуба условия входа в кафе.",
+    "features": [
+      "Завтраки",
+      "Кафе при клубе"
+    ],
+    "occasions": [
+      1,
+      3
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/balance_kafe/100934533858/",
+    "art": 2,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-chayka-livingston",
+    "city": "krasnodar",
+    "name": "Чайка Ливингстон",
+    "address": "Восточно-Кругликовская ул., 26",
+    "lat": 45.04881,
+    "lng": 39.027582,
+    "site": "https://tomesto.ru/krasnodar/places/chayka-livingston",
+    "sources": [
+      "https://tomesto.ru/krasnodar/places/chayka-livingston",
+      "https://yandex.ru/maps/org/chayka_livingston/63298353757/",
+      "https://livingstone.eat-and-trip.ru/contacts",
+      "https://www.afisha.ru/krasnodar/restaurant/chaika-livingston-406804/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298532-d13285191-Reviews-Restaurant_Chaika_Livingston-Krasnodar_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/chayka_livingston/63298353757/menu/"
+    ],
+    "cuisine": "Международная",
+    "cat": 4,
+    "price": 1150,
+    "dish": "«Африканский» завтрак",
+    "reason": "Начать прогулку по Восточно-Кругликовской с кукурузной каши.",
+    "note": "Кукуруза и банан",
+    "review": "В «Чайке Ливингстон» попросите столик у большого окна. Из нескольких завтраков особенно любопытен «Африканский». К молочной каше из кукурузной крупы здесь подают банановый салат. Перед поездкой уточните, до какого часа можно заказать утреннее меню.",
+    "features": [
+      "Завтраки",
+      "Панорамные окна"
+    ],
+    "occasions": [
+      1,
+      2,
+      5
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/chayka_livingston/63298353757/",
+    "art": 2,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-golyy-povar",
+    "city": "krasnodar",
+    "name": "Голый повар",
+    "address": "Крылатая ул., 2, OZ Молл, 2-й этаж",
+    "lat": 45.010738,
+    "lng": 39.123067,
+    "site": "https://ozmall.ru/restaurants/restorany/golyy-povar-3341",
+    "sources": [
+      "https://ozmall.ru/restaurants/restorany/golyy-povar-3341",
+      "https://yandex.ru/maps/org/goly_povar/1587284033/",
+      "https://www.restoclub.ru/krd/place/golyj-povar",
+      "https://restaurantguru.ru/Restaurant-Goly-Povar-Krasnodar",
+      "https://yandex.ru/maps/org/goly_povar/1587284033/menu/"
+    ],
+    "cuisine": "Американская и европейская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Говяжий бургер и вафельные трубочки",
+    "reason": "Посмотреть, как работают повара у гриля в OZ Молле.",
+    "note": "От гриля до вафель",
+    "review": "На втором этаже OZ Молла у «Голого повара» можно наблюдать за работой кухни. Состав бургера здесь разрешают дополнить на свой вкус. Начните с говяжьей котлеты, а к чаю оставьте место для вафельных трубочек со сгущёнкой и орехами.",
+    "features": [
+      "Открытая кухня",
+      "Бургеры"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/goly_povar/1587284033/",
+    "art": 8,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-kolumb",
+    "city": "krasnodar",
+    "name": "Гастробар «Колумб»",
+    "address": "ул. Фрунзе, 110",
+    "lat": 45.032241,
+    "lng": 38.964533,
+    "site": "https://gastrobarkolumb.clients.site/",
+    "sources": [
+      "https://gastrobarkolumb.clients.site/",
+      "https://yandex.ru/maps/org/gastrobar_kolumb/244979681086/",
+      "https://www.restoclub.ru/krd/place/kolumb",
+      "https://edagda.ru/krasnodar/restaurant/kolumb",
+      "https://yandex.ru/maps/org/gastrobar_kolumb/244979681086/menu/"
+    ],
+    "cuisine": "Европейская и армянская",
+    "cat": 9,
+    "price": 2250,
+    "dish": "Бораки с мацони",
+    "reason": "Найти армянские бораки в гастробаре с живой музыкой.",
+    "note": "Бораки на Фрунзе",
+    "review": "У «Колумба» на Фрунзе есть сцена, поэтому перед ужином загляните в афишу. Пока ждёте выступления, закажите бораки. Для них повар обжаривает фарш, заворачивает его в тесто и тушит в томатном соусе. Попробуйте горячие бораки с прохладным мацони.",
+    "features": [
+      "Гастробар",
+      "Живая музыка"
+    ],
+    "occasions": [
+      3,
+      5,
+      6
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/gastrobar_kolumb/244979681086/",
+    "art": 10,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-detektiv-gde-vy",
+    "city": "krasnodar",
+    "name": "Детектив, где вы?",
+    "address": "Красноармейская ул., 45",
+    "lat": 45.027094,
+    "lng": 38.973057,
+    "site": "https://www.detectivgdevi.ru/",
+    "sources": [
+      "https://www.detectivgdevi.ru/",
+      "https://yandex.ru/maps/org/detektiv_gde_vy_/131729113350/",
+      "https://www.where2drink.ru/winners_2026_special/detektiv-gde-vy/",
+      "https://ultima.guide/russia/krasnodar/bar/131729113350/",
+      "https://www.tbank.ru/reviews/company/detektiv-gde-vy/320136/",
+      "https://yandex.ru/maps/org/detektiv_gde_vy_/131729113350/menu/"
+    ],
+    "cuisine": "Коктейльный бар",
+    "cat": 2,
+    "price": 2000,
+    "dish": "Креветки панко со сливочным терияки",
+    "reason": "Отыскать бар без вывески в центре Краснодара.",
+    "note": "Вход с загадкой",
+    "review": "На Красноармейской поиски «Детектива» начинаются ещё во дворе. Оставьте несколько минут на загадку у входа и присмотритесь к светящимся подсказкам. За дверью окажетесь в интерьере парижской квартиры двадцатых годов. К напитку попросите креветки в панко со сливочным терияки.",
+    "features": [
+      "Скрытый бар",
+      "Ар-деко"
+    ],
+    "occasions": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/detektiv_gde_vy_/131729113350/",
+    "art": 9,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-pro-khinkali-krasnaya",
+    "city": "krasnodar",
+    "name": "PRO.Хинкали",
+    "address": "Красная ул., 127",
+    "lat": 45.040695,
+    "lng": 38.975666,
+    "site": "https://prokhinkali.com/restaurants/krasnodar/myunkhen",
+    "sources": [
+      "https://prokhinkali.com/restaurants/krasnodar/myunkhen",
+      "https://yandex.ru/maps/org/pro_khinkali_by_novikov/218881477757/",
+      "https://prokhinkali.com/",
+      "https://www.familygarden.su/prohinkalikrasnaya/",
+      "https://www.restoclub.ru/krd/place/pro-hinkali-12",
+      "https://yandex.ru/maps/org/pro_khinkali_by_novikov/218881477757/menu/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Хинкали с говядиной, свининой и кинзой",
+    "reason": "Собраться за грузинским обедом на Красной.",
+    "note": "Хинкали в «Мюнхене»",
+    "review": "В торговом центре «Мюнхен» на Красной начните с классических хинкали. В начинке соединяют говядину, свинину, лук и кинзу. Пока варится следующая порция, разделите хачапури по-аджарски. Обламывайте хрустящие края лодочки и обмакивайте их в горячий сыр.",
+    "features": [
+      "Хинкали",
+      "Хачапури"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/pro_khinkali_by_novikov/218881477757/",
+    "art": 7,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-hachapuri-chekistov",
+    "city": "krasnodar",
+    "name": "Хачапури",
+    "address": "просп. Чекистов, 44/5",
+    "lat": 45.033802,
+    "lng": 38.92145,
+    "site": "https://hachapuri-rest.ru/",
+    "sources": [
+      "https://hachapuri-rest.ru/",
+      "https://yandex.ru/maps/org/khachapuri/123145225401/",
+      "https://tomesto.ru/krasnodar/places/hachapuri",
+      "https://restaurantguru.ru/Khachapuri-Krasnodar-5",
+      "https://yandex.ru/maps/org/khachapuri/123145225401/menu/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 6,
+    "price": 1450,
+    "dish": "Ассорти «Кавказское застолье»",
+    "reason": "Сравнить грузинские овощные закуски за одним обедом.",
+    "note": "Шесть закусок к хачапури",
+    "review": "В «Хачапури» на Чекистов начните с тарелки «Кавказское застолье». В ней шесть закусок, включая пхали, бадриджани и аджапсандали. Попробуйте по очереди две версии баклажана, чтобы почувствовать разницу между холодным рулетиком и тушёными овощами. К ним возьмите свежую выпечку.",
+    "features": [
+      "Грузинская выпечка",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      5
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/khachapuri/123145225401/",
+    "art": 16,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-bolshaya-ryba",
+    "city": "krasnodar",
+    "name": "Большая рыба",
+    "address": "ул. имени Жлобы, 137",
+    "lat": 45.046958,
+    "lng": 39.030241,
+    "site": "https://www.restoclub.ru/krd/place/bolshaja-ryba-2",
+    "sources": [
+      "https://www.restoclub.ru/krd/place/bolshaja-ryba-2",
+      "https://yandex.ru/maps/org/bolshaya_ryba/88898867163/",
+      "https://tomesto.ru/krasnodar/places/bolshaya-ryba",
+      "https://www.afisha.ru/krasnodar/restaurant/bolshaia-ryba-312473/",
+      "https://bigfish.eat-and-trip.ru/",
+      "https://yandex.ru/maps/org/bolshaya_ryba/88898867163/menu/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Форель с соусом альфредо и зразами",
+    "reason": "Зайти за рыбным обедом после прогулки по парку.",
+    "note": "Форель со зразами",
+    "review": "В «Большой рыбе» на улице Жлобы найдите на стене объёмное панно с рыбой. В меню ищите форель со сливочным соусом альфредо. На гарнир к ней подают зразы, так что с дополнительным заказом можно подождать. В тёплую погоду выбирайте крытую террасу среди зелени.",
+    "features": [
+      "Рыба",
+      "Терраса"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/bolshaya_ryba/88898867163/",
+    "art": 6,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "krasnodar-gradus-ballinga",
+    "city": "krasnodar",
+    "name": "Градус Баллинга",
+    "address": "ул. Хакурате, 9",
+    "lat": 45.041684,
+    "lng": 38.980786,
+    "site": "https://www.restoclub.ru/krd/place/gradus-ballinga",
+    "sources": [
+      "https://www.restoclub.ru/krd/place/gradus-ballinga",
+      "https://yandex.ru/maps/org/pivnitsa/1035613471/",
+      "https://gradus-ballinga.ru/",
+      "https://restaurantguru.ru/Pivnisa-Chertovka-Krasnodar-2",
+      "https://edagda.ru/krasnodar/article/top-21-restoranov-s-biznes-lanchem-v-krasnodare",
+      "https://yandex.ru/maps/org/pivnitsa/1035613471/menu/"
+    ],
+    "cuisine": "Европейская и чешская",
+    "cat": 6,
+    "price": 1500,
+    "dish": "Свиная рулька с картофелем и грибами",
+    "reason": "Разделить с друзьями килограммовую порцию рульки.",
+    "note": "Рулька в особняке",
+    "review": "На углу Хакурате и Коммунаров загляните в светлый зал «Градуса Баллинга». Ключевое блюдо здесь удобно заказывать на компанию. Рульку тушат в пиве и приносят с картофелем, грибами и капустой. К первой порции попробуйте горчицу, а ко второй добавьте хрен.",
+    "features": [
+      "Гастробар",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      6
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/pivnitsa/1035613471/",
+    "art": 8,
+    "uncertain": "",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-dom-khinkali",
+    "city": "sochi",
+    "name": "Дом Хинкали",
+    "address": "Навагинская ул., 3/3",
+    "lat": 43.58515,
+    "lng": 39.721426,
+    "site": "https://domhinkali.ru/",
+    "sources": [
+      "https://domhinkali.ru/",
+      "https://yandex.ru/maps/org/dom_hinkali/22014122255/",
+      "https://domhinkali.ru/menyu/",
+      "https://restaurantguru.ru/KhINkali-Sochi-3",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298536-d26683945-Reviews-Dom_Khinkali-Sochi_Greater_Sochi_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/dom_hinkali/22014122255/menu/"
+    ],
+    "cuisine": "Кавказская",
+    "cat": 4,
+    "price": 2000,
+    "dish": "Завтрак по-сочински",
+    "reason": "Устроить поздний завтрак с лососем и икрой на Навагинской.",
+    "note": "Два пашота и чиабатта",
+    "review": "В «Дом Хинкали» можно прийти и за завтраком. На тарелке по-сочински к двум яйцам пашот выкладывают лосось, икру, гуакамоле и салат. Оставьте кусочек чиабатты для желтка. Напиток к завтраку можно выбрать самому.",
+    "features": [
+      "Завтраки",
+      "Кавказская кухня"
+    ],
+    "occasions": [
+      1,
+      2,
+      7
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/dom_hinkali/22014122255/",
+    "art": 2,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-khinkalnaya-na-bytkhe",
+    "city": "sochi",
+    "name": "Хинкальная на Бытхе",
+    "address": "Курортный просп., 94/6",
+    "lat": 43.561314,
+    "lng": 39.760843,
+    "site": "https://hinkalnaja-kurortnyj-prospekt.clients.site/",
+    "sources": [
+      "https://hinkalnaja-kurortnyj-prospekt.clients.site/",
+      "https://yandex.ru/maps/org/khinkalnaya_na_bytkhe/206071446180/",
+      "https://restaurantguru.ru/Khinkalnaya-Sochi-10",
+      "https://www.restoclub.ru/sochi/place/hinkalnaja-61",
+      "https://instyle.ru/lifestyle/food/8-luchshikh-mest-v-sochi-kotorye-vpechatlyat-lyubogo-gurmana/",
+      "https://yandex.ru/maps/org/khinkalnaya_na_bytkhe/206071446180/menu/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 5,
+    "price": 425,
+    "dish": "Хинкали с бараниной",
+    "reason": "Сравнить две начинки в хинкальной на Курортном.",
+    "note": "По пять штук",
+    "review": "В хинкальную на Бытхе удобно прийти вдвоём. Спросите, какие сегодня есть начинки, и попробуйте сравнить баранину со смесью говядины и свинины. Надкусывайте хинкали сбоку, пока бульон ещё внутри. В хорошую погоду попросите стол на веранде.",
+    "features": [
+      "Хинкали",
+      "Веранда"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/khinkalnaya_na_bytkhe/206071446180/",
+    "art": 7,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-surf-coffee-palm",
+    "city": "sochi",
+    "name": "Surf Coffee x Palm",
+    "address": "Навагинская ул., 3/2",
+    "lat": 43.585588,
+    "lng": 39.721873,
+    "site": "https://www.surfcoffee.ru/surf-coffee-stores/sochi-palm",
+    "sources": [
+      "https://www.surfcoffee.ru/surf-coffee-stores/sochi-palm",
+      "https://yandex.ru/maps/org/surf_coffee_x_palm/88111169333/",
+      "https://www.restoclub.ru/sochi/place/surf-coffee-27",
+      "https://ru.restaurantguru.com/Surf-Coffee-x-PALM-Sochi",
+      "https://yandex.ru/maps/org/surf_coffee_x_palm/88111169333/menu/"
+    ],
+    "cuisine": "Кофейня",
+    "cat": 8,
+    "price": 530,
+    "dish": "Малиновый латте и горячий тост",
+    "reason": "Найти двор с пальмами на пешеходной улице.",
+    "note": "Кофе среди досок",
+    "review": "На Навагинской у Surf Coffee несколько кофеен. У точки Palm есть дворик с пальмами и досками для сёрфинга. Захватите туда малиновый латте и горячий тост. В жаркий день стоит спросить о кофе на кране.",
+    "features": [
+      "Кофе",
+      "Внутренний двор"
+    ],
+    "occasions": [
+      1,
+      2,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/surf_coffee_x_palm/88111169333/",
+    "art": 0,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-syrnik",
+    "city": "sochi",
+    "name": "Сырник",
+    "address": "ул. Воровского, 5",
+    "lat": 43.586873,
+    "lng": 39.719725,
+    "site": "https://syrnik-ulitsa-vorovskogo.clients.site/",
+    "sources": [
+      "https://syrnik-ulitsa-vorovskogo.clients.site/",
+      "https://yandex.ru/maps/org/syrnik/66367359209/",
+      "https://www.restoclub.ru/sochi/place/syrnik-1",
+      "https://restaurantguru.ru/Chernyy-Kofe-i-sendvichi-Sochi",
+      "https://yandex.ru/maps/org/syrnik/66367359209/menu/"
+    ],
+    "cuisine": "Кофейня",
+    "cat": 4,
+    "price": 450,
+    "dish": "Сырники с лимонной цедрой и курдом",
+    "reason": "Начать утро в центре Сочи с двойной порции лимона.",
+    "note": "Лимон внутри и снаружи",
+    "review": "В маленьком кафе на Воровского сырники готовят с разными добавками. В лимонной версии цедру добавляют прямо в творог, а к готовым сырникам подают лимонный курд и сметану. Попробуйте один со сметаной, второй с курдом, а на третьем соедините оба вкуса.",
+    "features": [
+      "Сырники",
+      "Завтраки"
+    ],
+    "occasions": [
+      1,
+      2,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/syrnik/66367359209/",
+    "art": 2,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-u-gruzina",
+    "city": "sochi",
+    "name": "У грузина",
+    "address": "Курортный просп., 75Б",
+    "lat": 43.571927,
+    "lng": 39.735222,
+    "site": "https://u-gruzina.clients.site/",
+    "sources": [
+      "https://u-gruzina.clients.site/",
+      "https://yandex.ru/maps/org/u_gruzina/1841581895/",
+      "https://restaurantguru.ru/Stolovaya-U-Gruzina-Sochi",
+      "https://101hotels.com/recreation/russia/sochi/infrastructure/dining_room/stolovaya-u-gruzina",
+      "https://yandex.ru/maps/org/u_gruzina/1841581895/menu/"
+    ],
+    "cuisine": "Грузинская",
+    "cat": 5,
+    "price": 375,
+    "dish": "Домашние купаты с пюре из брокколи",
+    "reason": "Пообедать в столовой с коллекцией кувшинов и национальных костюмов.",
+    "note": "Купаты на Курортном",
+    "review": "В столовой «У грузина» по пути к раздаче присмотритесь к кувшинам и костюмам. К обеду здесь делают купаты из свинины и говядины. Из гарниров к ним стоит выбрать зелёное пюре из брокколи с картофелем.",
+    "features": [
+      "Столовая",
+      "Домашняя кухня"
+    ],
+    "occasions": [
+      3,
+      7,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/u_gruzina/1841581895/",
+    "art": 14,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-sicilia-adler",
+    "city": "sochi",
+    "name": "Сицилия",
+    "address": "Адлер, ул. Кирова, 28А",
+    "lat": 43.423427,
+    "lng": 39.922385,
+    "site": "https://www.afisha.ru/sochi/restaurant/sitsiliia-313308/",
+    "sources": [
+      "https://www.afisha.ru/sochi/restaurant/sitsiliia-313308/",
+      "https://yandex.ru/maps/org/sitsiliya/1791321377/",
+      "https://sochi.pizza-sicilia.ru/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g1956128-d10487401-Reviews-Sicilia-Adler_Adler_District_Sochi_Greater_Sochi_Krasnodar_Krai_Southern_Distri.html",
+      "https://restaurantguru.ru/Sitsiliya-set-pitstseriy-Adler",
+      "https://yandex.ru/maps/org/sitsiliya/1791321377/menu/"
+    ],
+    "cuisine": "Итальянская и европейская",
+    "cat": 6,
+    "price": 850,
+    "dish": "Пицца «Сицилия» с карамелизированным луком",
+    "reason": "Разделить фирменную пиццу на прогулке по Адлеру.",
+    "note": "Сладкий лук и сервелат",
+    "review": "На Кирова в Адлере ищите в меню пиццу с названием самой пиццерии. На сливочную основу кладут ветчину, сервелат, шампиньоны и ломтики томатов. Сладкий карамелизированный лук хорошо оттеняет солоноватую колбасу. Перед заказом уточните размер, в меню их несколько.",
+    "features": [
+      "Пицца",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/sitsiliya/1791321377/",
+    "art": 5,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-gastroport-adler",
+    "city": "sochi",
+    "name": "Гастропорт Адлер",
+    "address": "Адлер, Демократическая ул., 52",
+    "lat": 43.426608,
+    "lng": 39.927359,
+    "site": "https://gastroport-adler.ru/",
+    "sources": [
+      "https://gastroport-adler.ru/",
+      "https://yandex.ru/maps/org/gastroport/36760073866/",
+      "https://restaurantguru.ru/Gastroport-Adler-Food-hall-Nizhneimeretinskaya-Bukhta",
+      "https://www.afisha.ru/sochi/restaurant/gastroport-496795/",
+      "https://yandex.ru/maps/org/gastroport/36760073866/menu/"
+    ],
+    "cuisine": "Фуд-холл",
+    "cat": 2,
+    "price": 575,
+    "dish": "Пицца с креветками и вялеными томатами",
+    "reason": "Устроить общий обед для компании с разными вкусами.",
+    "note": "Вок и пицца за одним столом",
+    "review": "Фуд-холл «Гастропорт» на Демократической удобен для компании, в которой один хочет лапшу, а другой пиццу. Сначала найдите общий стол, а потом разойдитесь за заказами. На всех можно взять пиццу с креветками и вялеными томатами. Тем, кто любит острое, стоит заглянуть в раздел азиатских супов.",
+    "features": [
+      "Фуд-холл",
+      "Для компании"
+    ],
+    "occasions": [
+      3,
+      5,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/gastroport/36760073866/",
+    "art": 5,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-sanremo",
+    "city": "sochi",
+    "name": "Sanremo",
+    "address": "Черноморская ул., 13Г",
+    "lat": 43.566953,
+    "lng": 39.736376,
+    "site": "https://sanremo-restaurant.ru/",
+    "sources": [
+      "https://sanremo-restaurant.ru/",
+      "https://yandex.ru/maps/org/sanremo/1209973448/",
+      "https://www.restoclub.ru/sochi/place/sanremo-1",
+      "https://www.afisha.ru/sochi/restaurant/sanremo-37610/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298536-d5114293-Reviews-Restaurant_Sanremo-Sochi_Greater_Sochi_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/sanremo/1209973448/menu/"
+    ],
+    "cuisine": "Средиземноморская",
+    "cat": 10,
+    "price": 1900,
+    "dish": "Вонголе в винном соусе",
+    "reason": "Сравнить моллюсков за столиком у моря.",
+    "note": "Песок под ногами",
+    "review": "В Sanremo на Черноморской берег начинается прямо в ресторане, часть пола здесь засыпана песком. Вдвоём закажите вонголе и мидии. Выберите для обеих порций соус с белым вином, чтобы за ним легче было различить вкус каждого моллюска.",
+    "features": [
+      "Вид на море",
+      "Морепродукты"
+    ],
+    "occasions": [
+      2,
+      4,
+      6
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/sanremo/1209973448/",
+    "art": 15,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-the-grill",
+    "city": "sochi",
+    "name": "The Grill",
+    "address": "Эсто-Садок, Горная ул., 11, Поляна 960",
+    "lat": 43.66964,
+    "lng": 40.257406,
+    "site": "https://krasnayapolyanaresort.ru/restaurants/the-grill",
+    "sources": [
+      "https://krasnayapolyanaresort.ru/restaurants/the-grill",
+      "https://yandex.ru/maps/org/the_grill/152516512601/",
+      "https://www.restoclub.ru/sochi/place/the-grill",
+      "https://www.afisha.ru/sochi/restaurant/the-grill-61325/",
+      "https://www.restoclub.ru/sochi/place/the-grill/opinions",
+      "https://yandex.ru/maps/org/the_grill/152516512601/menu/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 10,
+    "price": 1500,
+    "dish": "Телячий язык на гриле",
+    "reason": "Пообедать над долиной на высоте 960 метров.",
+    "note": "С гриля на веранду",
+    "review": "Ресторан The Grill ищите на верхнем уровне курорта Красная Поляна, на Горной улице. В ясную погоду попросите столик с видом на горы. Из горячего присмотритесь к телячьему языку на гриле. У него любопытный контраст мягкой середины и подрумяненной поверхности.",
+    "features": [
+      "Гриль",
+      "Вид на горы"
+    ],
+    "occasions": [
+      2,
+      6,
+      7
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/the_grill/152516512601/",
+    "art": 15,
+    "uncertain": "",
+    "mountain": true,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-pshapskiy-dvor",
+    "city": "sochi",
+    "name": "Пацха «Пшапский двор»",
+    "address": "Целинная ул., 5А",
+    "lat": 43.633502,
+    "lng": 39.7101,
+    "site": "https://patsha-pshapskij-dvor.clients.site/",
+    "sources": [
+      "https://patsha-pshapskij-dvor.clients.site/",
+      "https://yandex.ru/maps/org/patskha_pshapskiy_dvor/143655908395/",
+      "https://www.restoclub.ru/sochi/place/pacha-pshapskij-dvor",
+      "https://tomesto.ru/sochi/places/patsha-pshapskiy-dvor",
+      "https://restaurantguru.ru/Patskha-Pshapskiy-Dvor-Sochi",
+      "https://yandex.ru/maps/org/patskha_pshapskiy_dvor/143655908395/menu/"
+    ],
+    "cuisine": "Кавказская",
+    "cat": 7,
+    "price": 1750,
+    "dish": "Эларджи с домашним сыром",
+    "reason": "Попробовать горячую кукурузную кашу с тянущимся сыром.",
+    "note": "Как тянется эларджи",
+    "review": "На Целинной закажите эларджи с домашним сыром. Пока кукурузная каша горячая, поднимите ложку и посмотрите, как далеко за ней потянется сыр. Для обеда на двоих к эларджи хорошо подойдёт хашлама с бараниной.",
+    "features": [
+      "Кавказская кухня",
+      "Семейный обед"
+    ],
+    "occasions": [
+      3,
+      5,
+      7
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/patskha_pshapskiy_dvor/143655908395/",
+    "art": 11,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-vse-li-poeli-navaginskaya",
+    "city": "sochi",
+    "name": "Все ли поели",
+    "address": "Навагинская ул., 9, ТЦ «Атриум»",
+    "lat": 43.587883,
+    "lng": 39.723137,
+    "site": "https://vselipoeli.ru/",
+    "sources": [
+      "https://vselipoeli.ru/",
+      "https://yandex.ru/maps/org/vse_li_poyeli/1792653614/",
+      "https://www.restoclub.ru/sochi/place/vse-li-poeli-1",
+      "https://www.restoclub.ru/sochi/place/vse-li-poeli-1/opinions",
+      "https://yandex.ru/maps/org/vse_li_poyeli/1792653614/menu/"
+    ],
+    "cuisine": "Домашняя",
+    "cat": 5,
+    "price": 500,
+    "dish": "Казацкий борщ",
+    "reason": "Остановиться на недорогой обед по дороге от вокзала к морю.",
+    "note": "Борщ в «Атриуме»",
+    "review": "За домашним обедом на Навагинской загляните в торговый центр «Атриум». Столовую «Все ли поели» легко узнать по красным столам. На раздаче спросите, есть ли сегодня казацкий борщ. Если впереди долгая прогулка, возьмите на второе мясные ёжики.",
+    "features": [
+      "Столовая",
+      "В центре"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/vse_li_poyeli/1792653614/",
+    "art": 4,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-gastrobar-more",
+    "city": "sochi",
+    "name": "Гастробар «Море»",
+    "address": "Приморская ул., 3, стр. 1",
+    "lat": 43.57083,
+    "lng": 39.729268,
+    "site": "https://gastrobar-more.clients.site/",
+    "sources": [
+      "https://gastrobar-more.clients.site/",
+      "https://yandex.ru/maps/org/gastrobar_more/114483724336/",
+      "https://www.restoclub.ru/sochi/place/gastrobar-more",
+      "https://www.afisha.ru/sochi/restaurant/more-494952/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g298536-d23342756-Reviews-Gastrobar_More-Sochi_Greater_Sochi_Krasnodar_Krai_Southern_District.html",
+      "https://yandex.ru/maps/org/gastrobar_more/114483724336/menu/"
+    ],
+    "cuisine": "Черноморская",
+    "cat": 7,
+    "price": 1500,
+    "dish": "Барабулька с дзадзики",
+    "reason": "Попробовать черноморскую рыбу с прохладным огуречным соусом.",
+    "note": "Барабулька у воды",
+    "review": "У «Моря» на Приморской стоит задержаться в разделе закусок. Хрустящую барабульку здесь подают с дзадзики. Попробуйте первую рыбку без добавок, а следующую обмакните в густой огуречный соус. Если хочется продолжить морскую тему, закажите чебурек с крабом.",
+    "features": [
+      "Местная рыба",
+      "Гастробар"
+    ],
+    "occasions": [
+      2,
+      3,
+      7
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/gastrobar_more/114483724336/",
+    "art": 11,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-red-buffet",
+    "city": "sochi",
+    "name": "Red Buffet",
+    "address": "ул. Юных Ленинцев, 10/2",
+    "lat": 43.596198,
+    "lng": 39.727776,
+    "site": "https://www.restoclub.ru/sochi/place/red-buffet",
+    "sources": [
+      "https://www.restoclub.ru/sochi/place/red-buffet",
+      "https://yandex.ru/maps/org/red_buffet/1767069314/",
+      "https://www.afisha.ru/sochi/restaurant/red-buffet-486750/",
+      "https://restaurantguru.ru/Red-Buffet-Sochi",
+      "https://redbuffet.ru/",
+      "https://yandex.ru/maps/org/red_buffet/1767069314/menu/"
+    ],
+    "cuisine": "Европейская",
+    "cat": 5,
+    "price": 500,
+    "dish": "Котлета по-киевски и эклер",
+    "reason": "Успеть пообедать и взять выпечку в дорогу у автовокзала.",
+    "note": "Меню на два этажа",
+    "review": "В Red Buffet на Юных Ленинцев столовая и кондитерская занимают первый этаж. Если торопитесь на автобус, спросите на раздаче про котлету по-киевски и захватите к кофе эклер. Для долгой встречи с друзьями подойдёт ресторан наверху.",
+    "features": [
+      "Столовая",
+      "Выпечка"
+    ],
+    "occasions": [
+      3,
+      8
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/red_buffet/1767069314/",
+    "art": 14,
+    "uncertain": "",
+    "mountain": false,
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "sochi-svoi",
+    "city": "sochi",
+    "name": "Свои",
+    "address": "Красная Поляна, Волоколамская ул., 108/2",
+    "lat": 43.682535,
+    "lng": 40.212026,
+    "site": "https://chefs.club/sochi/restaurant/svoi/",
+    "sources": [
+      "https://chefs.club/sochi/restaurant/svoi/",
+      "https://yandex.ru/maps/org/svoi/199883088426/",
+      "https://www.tripadvisor.ru/Restaurant_Review-g1746883-d19141845-Reviews-Svoi-Krasnaya_Polyana_Adler_District_Sochi_Greater_Sochi_Krasnodar_Krai_Souther.html",
+      "https://riderhelp.ru/rest/krasnaya-polyana/807/",
+      "https://t.me/s/bar_svoi",
+      "https://yandex.ru/maps/org/svoi/199883088426/menu/"
+    ],
+    "cuisine": "Гастробар",
+    "cat": 2,
+    "price": 1690,
+    "dish": "Вафельный сэндвич",
+    "reason": "Перекусить бельгийскими вафлями и послушать джаз в Поляне.",
+    "note": "Вафли под джаз",
+    "review": "В «Своих» на Волоколамской из бельгийских вафель собирают сэндвичи. Попробуйте такой сэндвич тёплым, пока рифлёная корочка ещё хрустит. Для вечерней встречи проверьте афишу заранее, в баре бывают джазовые концерты и камерные выступления.",
+    "features": [
+      "Вафли",
+      "Живая музыка"
+    ],
+    "occasions": [
+      2,
+      3,
+      5
+    ],
+    "mapUrl": "https://yandex.ru/maps/org/svoi/199883088426/",
+    "art": 15,
+    "uncertain": "",
+    "mountain": true,
+    "checked": "2026-12-27"
   }
 ];

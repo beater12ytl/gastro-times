@@ -12,7 +12,7 @@ function budgetOptions(key){
  return [['','Любой чек'],...steps.map(n=>[n,'До '+price(n,key)]),['over','Больше '+price(steps.at(-1),key)]];
 }
 const budgets=budgetOptions('');
-const cityOptions=[['','Все города'],...cities.map(c=>[c.key,c.name])];
+const cityOptions=[['','Все города'],...cities.slice().sort((a,b)=>a.name.localeCompare(b.name,'ru')).map(c=>[c.key,c.name])];
 const numbered=a=>a.map((v,i)=>[i||'',v]);
 const factor=(k,title,options,value='')=>`<label class="field ${value?'set':''}"><span>${title}</span><select name="${k}">${options.map(([id,text])=>`<option value="${safe(id)}" ${String(id)===String(value)?'selected':''}>${safe(text)}</option>`).join('')}</select>${icon('down',15)}</label>`;
 const words=new Map(places.map(p=>[p.id,normalize([p.name,p.cuisine,p.address,p.dish,p.reason,p.features.join(' '),p.review,p.city==='sochi'?(p.mountain?'Сочи Красная Поляна горы':'Сочи побережье'):cityOf(p.city).name].join(' '))]));

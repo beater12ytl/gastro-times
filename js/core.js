@@ -104,7 +104,7 @@ function selection(key){
  return places.filter(p=>({value:p.price&&p.price<=cityOf(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[key])
 }
 function cityTabs(path,active,all=false,collection=false){
- const options=cities.map(c=>[c.key,c.name]);
+ const options=cityOptions.slice(1);
  if(all)options.unshift(['','Все города']);
  return '<div class="city-jump" data-path="'+safe(path)+'" data-all="'+safe(all||'')+'" data-collection="'+(collection?1:0)+'">'+factor('chooseCity','Город',options,active||'')+'</div>';
 }

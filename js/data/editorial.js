@@ -925,6 +925,20 @@ window.EDITORIAL = {
       ]
     },
     {
+      "id": "dushanbe-1",
+      "city": "dushanbe",
+      "kind": "Один день в городе",
+      "title": "От завтрака на Айни к курутобу",
+      "text": "С утра закажите в Bon Appetit сырники с вишней. Затем прогуляйтесь по проспекту Рудаки и сверните на Шотемура к обеду. После прогулки по парку возьмите такси до «Форели» на ужин.",
+      "days": [
+        [
+          "dushanbe-bon-appetit",
+          "dushanbe-chinor",
+          "dushanbe-forel"
+        ]
+      ]
+    },
+    {
       "id": "samarkand-1",
       "city": "samarkand",
       "kind": "Один день в городе",
@@ -1209,6 +1223,7 @@ window.EDITORIAL = {
       "yerevan-01",
       "yerevan-02",
       "yerevan-03",
+      "dushanbe-chinor",
       "samarkand-maroqand-osh",
       "bukhara-silk-road-tea-house",
       "tyumen-sibir-sibir",
@@ -1287,6 +1302,7 @@ window.EDITORIAL = {
       "yerevan-04",
       "yerevan-05",
       "yerevan-06",
+      "dushanbe-oshi-barodaron",
       "samarkand-karimbek",
       "bukhara-the-plov",
       "tyumen-chum",

@@ -25,7 +25,8 @@ window.GUIDE = {
       "art": "moscow",
       "text": "От завтрака в переулках до ужина над крышами. В Москве расстояния велики, поэтому начните с одной улицы.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "petersburg",
@@ -34,7 +35,8 @@ window.GUIDE = {
       "art": "petersburg",
       "text": "Кофейни в проходных дворах, пышки у канала и ужин с видом на город. На прогулку между ними оставьте побольше времени.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "almaty",
@@ -43,7 +45,8 @@ window.GUIDE = {
       "art": "almaty",
       "text": "Утром ищите столик с видом на горы. К обеду выбирайте между лагманом, мясом с тестом и горячей лепёшкой прямо из тандыра.",
       "currency": "KZT",
-      "valueLimit": 6500
+      "valueLimit": 6500,
+      "country": "KZ"
     },
     {
       "key": "minsk",
@@ -52,7 +55,8 @@ window.GUIDE = {
       "art": "minsk",
       "text": "На завтрак загляните в кофейню, на обед оставьте драники с хрустящими краями. На вечер пригодятся адреса у Свислочи.",
       "currency": "BYN",
-      "valueLimit": 35
+      "valueLimit": 35,
+      "country": "BY"
     },
     {
       "key": "novosibirsk",
@@ -61,7 +65,8 @@ window.GUIDE = {
       "art": "novosibirsk",
       "text": "По дороге от театра оперы и балета к Оби попробуйте сибирские пельмени, а на обратном пути сверните к кофейням в центре.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "ekaterinburg",
@@ -70,7 +75,8 @@ window.GUIDE = {
       "art": "ekaterinburg",
       "text": "Вдоль Исети удобно идти от завтрака к обеду. В меню ищите уральские пельмени, грибы и ягоды.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "kazan",
@@ -79,7 +85,8 @@ window.GUIDE = {
       "art": "kazan",
       "text": "На утро оставьте горячую выпечку, к обеду попробуйте токмач. Между Старо-Татарской слободой и Кремлём хватит остановок на весь день.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "krasnoyarsk",
@@ -88,7 +95,8 @@ window.GUIDE = {
       "art": "krasnoyarsk",
       "text": "У Енисея начните с рыбы. Потом посмотрите, как в одной тарелке уживаются лесные ягоды, кедровые орехи и дичь.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "nizhny",
@@ -97,7 +105,8 @@ window.GUIDE = {
       "art": "nizhny",
       "text": "Прогулка от Большой Покровской к Рождественской ведёт под гору. Выберите по пути кофейню и столик для долгого обеда.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "chelyabinsk",
@@ -106,7 +115,8 @@ window.GUIDE = {
       "art": "chelyabinsk",
       "text": "Устройте завтрак в центре, пройдите по Кировке и выберите, чем закончить прогулку. Здесь есть и пельмени, и кухни Азии.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "ufa",
@@ -115,7 +125,8 @@ window.GUIDE = {
       "art": "ufa",
       "text": "Первым делом попробуйте башкирскую выпечку. Оставьте время на сытный обед и чай с мёдом после прогулки у Белой.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "krasnodar",
@@ -124,7 +135,8 @@ window.GUIDE = {
       "art": "krasnodar",
       "text": "На столе кубанские овощи и рыба с юга. Сверните с Красной во двор, загляните в пекарню или задержитесь на террасе.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "samara",
@@ -133,7 +145,8 @@ window.GUIDE = {
       "art": "samara",
       "text": "От набережной Волги сверните в старые кварталы. Там удобно сделать остановку на кофе и наметить место для ужина.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "rostov",
@@ -142,7 +155,8 @@ window.GUIDE = {
       "art": "rostov",
       "text": "На прогулке по Ростову ищите донскую рыбу, раков и спелые помидоры. Длинный вечер оставьте для большого южного стола.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "yerevan",
@@ -151,7 +165,8 @@ window.GUIDE = {
       "art": "yerevan",
       "text": "Сверните с шумного проспекта во двор за горячим лавашем, закажите закуски на всю компанию и оставьте место для гаты.",
       "currency": "AMD",
-      "valueLimit": 5500
+      "valueLimit": 5500,
+      "country": "AM"
     },
     {
       "key": "omsk",
@@ -160,7 +175,8 @@ window.GUIDE = {
       "art": "omsk",
       "text": "Начните с чашки кофе в центре. До обеда можно пройти несколько кварталов и решить, чего хочется больше, пельменей или сибирской рыбы.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "voronezh",
@@ -169,7 +185,8 @@ window.GUIDE = {
       "art": "voronezh",
       "text": "В центре удобно чередовать маленькие кофейни и основательные обеды. Если выбираете мясо, присмотритесь к местной говядине.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "perm",
@@ -178,7 +195,8 @@ window.GUIDE = {
       "art": "perm",
       "text": "Между прогулками по набережной Камы и старому центру попробуйте посикунчики. Заказывайте понемногу, пока они горячие.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "volgograd",
@@ -187,7 +205,8 @@ window.GUIDE = {
       "art": "volgograd",
       "text": "Спуститесь к Волге через центр. На обед ищите рыбу, а после прогулки по набережной возвращайтесь на кофе с десертом.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "sochi",
@@ -196,7 +215,18 @@ window.GUIDE = {
       "art": "sochi",
       "text": "На побережье попробуйте черноморскую рыбу, в горах закажите горячую выпечку. Для Красной Поляны и Розы Хутор выделите отдельный день.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
+    },
+    {
+      "key": "dushanbe",
+      "name": "Душанбе",
+      "in": "в Душанбе",
+      "art": "dushanbe",
+      "text": "За курутобом загляните на Шотемура, за пловом отправляйтесь в ошхону. А в рыбном ресторане на Хофизи Шерози форель жарят на мангале.",
+      "currency": "TJS",
+      "valueLimit": 80,
+      "country": "TJ"
     },
     {
       "key": "samarkand",
@@ -205,7 +235,8 @@ window.GUIDE = {
       "art": "samarkand",
       "text": "У Регистана готовят кебаб из баранины. За самаркандским пловом с казы и перепелиными яйцами отправляйтесь в обед на запад от площади.",
       "currency": "UZS",
-      "valueLimit": 80000
+      "valueLimit": 80000,
+      "country": "UZ"
     },
     {
       "key": "bukhara",
@@ -214,7 +245,8 @@ window.GUIDE = {
       "art": "bukhara",
       "text": "Попробуйте кайиш с сузьмой и бухарский плов оши софи. Между обедом и ужином сверните под торговые купола на чай с шафраном.",
       "currency": "UZS",
-      "valueLimit": 80000
+      "valueLimit": 80000,
+      "country": "UZ"
     },
     {
       "key": "tyumen",
@@ -223,7 +255,8 @@ window.GUIDE = {
       "art": "tyumen",
       "text": "У Туры закажите рыбник с муксуном. Пока он запекается, решите, что ещё успеете попробовать в Тюмени, от строганины до судака с оливковым соусом.",
       "currency": "RUB",
-      "valueLimit": 1000
+      "valueLimit": 1000,
+      "country": "RU"
     },
     {
       "key": "saratov",
@@ -232,7 +265,8 @@ window.GUIDE = {
       "art": "saratov",
       "text": "Раки со сметаной и вафли с лососем соседствуют в городском меню с тортом «Яблонька». За десертом сворачивайте на Радищева.",
       "currency": "RUB",
-      "valueLimit": 900
+      "valueLimit": 900,
+      "country": "RU"
     },
     {
       "key": "shymkent",
@@ -241,7 +275,8 @@ window.GUIDE = {
       "art": "shymkent",
       "text": "Плов, бесбармак из вяленого мяса и тёплая курица из тандыра. В середине жаркого дня загляните за глясе на улицу Иляева.",
       "currency": "KZT",
-      "valueLimit": 3500
+      "valueLimit": 3500,
+      "country": "KZ"
     },
     {
       "key": "karaganda",
@@ -250,7 +285,8 @@ window.GUIDE = {
       "art": "karaganda",
       "text": "Сравните, как в центре города готовят мясо на раскалённом камне и в казане. За пловом из риса аланга идите на Жангозина.",
       "currency": "KZT",
-      "valueLimit": 3500
+      "valueLimit": 3500,
+      "country": "KZ"
     },
     {
       "key": "tbilisi",
@@ -259,7 +295,8 @@ window.GUIDE = {
       "art": "tbilisi",
       "text": "В старых дворах Веры пьют кофе, у Сухого моста режут хачапури, а на левом берегу готовят по кулинарной книге XIX века.",
       "currency": "GEL",
-      "valueLimit": 25
+      "valueLimit": 25,
+      "country": "GE"
     },
     {
       "key": "batumi",
@@ -268,7 +305,8 @@ window.GUIDE = {
       "art": "batumi",
       "text": "В Батуми сразу решите, сколько человек делят одну лодочку хачапури. Тогда после прогулки у моря останется место для медовика.",
       "currency": "GEL",
-      "valueLimit": 25
+      "valueLimit": 25,
+      "country": "GE"
     },
     {
       "key": "vladivostok",
@@ -277,7 +315,8 @@ window.GUIDE = {
       "art": "vladivostok",
       "text": "Краб в бриоши, трубач с икрой ежа и скоблянка с кукумарией. Рыбный обед в Приморье легко собрать совсем без рыбы.",
       "currency": "RUB",
-      "valueLimit": 1200
+      "valueLimit": 1200,
+      "country": "RU"
     },
     {
       "key": "kaliningrad",
@@ -286,7 +325,8 @@ window.GUIDE = {
       "art": "kaliningrad",
       "text": "День у Преголи стоит начать с прогулки по острову Канта. С одной стороны реки ждут кёнигсбергские клопсы, с другой вид на собор.",
       "currency": "RUB",
-      "valueLimit": 1000
+      "valueLimit": 1000,
+      "country": "RU"
     },
     {
       "key": "tula",
@@ -295,7 +335,8 @@ window.GUIDE = {
       "art": "tula",
       "text": "У Тулы к чаю есть и пряник, и белёвская пастила. Последнюю стоит поискать на тарелке с черёмуховыми оладьями.",
       "currency": "RUB",
-      "valueLimit": 1000
+      "valueLimit": 1000,
+      "country": "RU"
     },
     {
       "key": "yaroslavl",
@@ -304,7 +345,8 @@ window.GUIDE = {
       "art": "yaroslavl",
       "text": "Судака здесь прячут в тельное, обжаривают с кабачками и подают у самой Волги. Между обедом и ужином успеете дойти до Стрелки.",
       "currency": "RUB",
-      "valueLimit": 950
+      "valueLimit": 950,
+      "country": "RU"
     },
     {
       "key": "baku",
@@ -313,7 +355,8 @@ window.GUIDE = {
       "art": "baku",
       "text": "В переулках Ичери-шехер ищите яичницу с помидорами. Ближе к бульвару попробуйте, как из грецких орехов и баклажана делают лявянги.",
       "currency": "AZN",
-      "valueLimit": 18
+      "valueLimit": 18,
+      "country": "AZ"
     },
     {
       "key": "tashkent",
@@ -322,7 +365,8 @@ window.GUIDE = {
       "art": "tashkent",
       "text": "От больших казанов у телебашни до маленькой самсы с тонким тестом. На плов лучше отвести середину дня.",
       "currency": "UZS",
-      "valueLimit": 90000
+      "valueLimit": 90000,
+      "country": "UZ"
     },
     {
       "key": "astana",
@@ -331,7 +375,8 @@ window.GUIDE = {
       "art": "astana",
       "text": "Молочный чай с пшеном, бесбармак и манты с форелью. Три разных повода задержаться на левом берегу Ишима.",
       "currency": "KZT",
-      "valueLimit": 4000
+      "valueLimit": 4000,
+      "country": "KZ"
     },
     {
       "key": "bishkek",
@@ -340,7 +385,8 @@ window.GUIDE = {
       "art": "bishkek",
       "text": "В центре Бишкека можно взять кофе с вафлями и пройти через скверы к площади Ала-Тоо. Дальше решайте, готовы ли делить большую тарелку бешбармака.",
       "currency": "KGS",
-      "valueLimit": 600
+      "valueLimit": 600,
+      "country": "KG"
     }
   ],
   "categories": [
