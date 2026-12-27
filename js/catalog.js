@@ -27,6 +27,7 @@ for(const c of cities){
  if(country==='CN')labels.push('China','Китай');
  if(country==='AE')labels.push('ОАЭ','UAE','Emirates','Эмираты');
  if(country==='US')labels.push('США','USA');
+ if(country==='GB')labels.push('UK','Britain','Великобритания');
  for(const name of labels.filter(Boolean)){
   const token=normalize(name);
   if(!countryTerms.has(token))countryTerms.set(token,new Set());

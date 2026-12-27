@@ -65,11 +65,12 @@ const citySearch=()=>`<div class="gt-city-search"><label>${icon('search',18)}<in
 const cityTarget=(c,content,cl='')=>link('city/'+c.key,content,cl).replace('<a ','<a data-city-key="'+c.key+'" ');
 const cityLinks=()=>citySearch()+cities.map(c=>cityTarget(c,c.name)).join('');
 function filterCities(input){
- const bar=input.closest('.gt-city-search'),tokens=normalize(input.value).split(' ').filter(Boolean);
+ const bar=input.closest('.gt-city-search'),query=normalize(input.value),tokens=query.split(' ').filter(Boolean);
+ const exactRegion=countryTerms.get(query);
  let count=0;
  for(const el of $$('[data-city-key]',bar.parentElement)){
   const hay=cityIndex.get(el.dataset.cityKey);
-  el.hidden=!tokens.every(part=>hay.includes(part));
+  el.hidden=exactRegion?!exactRegion.has(el.dataset.cityKey):!tokens.every(part=>hay.includes(part));
   if(!el.hidden)count++;
  }
  $('small',bar).hidden=count>0;

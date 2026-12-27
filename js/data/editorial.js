@@ -1809,6 +1809,656 @@ window.EDITORIAL = {
           "rio-de-janeiro-oteque-2dd71c"
         ]
       ]
+    },
+    {
+      "id": "las-vegas-walk",
+      "city": "las-vegas",
+      "kind": "Два вкуса города",
+      "title": "Pho Ga Bac Bac → Kame Omakase",
+      "text": "Две остановки в Лас-Вегасе, между ними примерно 190 м по прямой. В «Pho Ga Bac Bac» наш выбор — вьетнамский суп фо с курицей. В «Kame Omakase» — дегустационный сет омакасе с нигири. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "las-vegas-pho-ga-bac-bac-a9ae75",
+          "las-vegas-kame-omakase-9df0d4"
+        ]
+      ]
+    },
+    {
+      "id": "shenzhen-walk",
+      "city": "shenzhen",
+      "kind": "Два вкуса города",
+      "title": "Jie Yang Lao Er Guo Tiao Tang → China Lodge",
+      "text": "Две остановки в Шэньчжэне, между ними примерно 750 м по прямой. В «Jie Yang Lao Er Guo Tiao Tang» наш выбор — плоская рисовая лапша по-чаошаньски. В «China Lodge» — свиная грудинка чар сиу с листьями макрут-лайма. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "shenzhen-jie-yang-lao-er-guo-tiao-tang-eec339",
+          "shenzhen-china-lodge-74d0be"
+        ]
+      ]
+    },
+    {
+      "id": "buenos-aires-walk",
+      "city": "buenos-aires",
+      "kind": "Два вкуса города",
+      "title": "La Alacena Trattoria → Don Julio",
+      "text": "Две остановки в Буэнос-Айресе, между ними примерно 870 м по прямой. В «La Alacena Trattoria» наш выбор — равиоли с телятиной и карамелизованным фенхелем. В «Don Julio» — стейк на углях белого кебрачо. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "buenos-aires-la-alacena-trattoria-ddda2f",
+          "buenos-aires-don-julio-29310b"
+        ]
+      ]
+    },
+    {
+      "id": "manila-walk",
+      "city": "manila",
+      "kind": "Два вкуса города",
+      "title": "C.H.E. Bacolod Chicken House Express → Celera",
+      "text": "Две остановки в Маниле, между ними примерно 630 м по прямой. В «C.H.E. Bacolod Chicken House Express» наш выбор — жареная на углях курица с острым кокосовым уксусом. В «Celera» — вечернее дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "manila-c-h-e-bacolod-chicken-house-express-c0b767",
+          "manila-celera-6bf9ff"
+        ]
+      ]
+    },
+    {
+      "id": "houston-walk",
+      "city": "houston",
+      "kind": "Два вкуса города",
+      "title": "Candente → Le Jardinier Houston",
+      "text": "Две остановки в Хьюстоне, между ними примерно 890 м по прямой. В «Candente» наш выбор — энчилада с курицей и зелёным соусом. В «Le Jardinier Houston» — шоколадный кремё. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "houston-candente-655021",
+          "houston-le-jardinier-houston-07a275"
+        ]
+      ]
+    },
+    {
+      "id": "montreal-walk",
+      "city": "montreal",
+      "kind": "Два вкуса города",
+      "title": "Schwartz's Deli → Cabaret l'Enfer",
+      "text": "Две остановки в Монреале, между ними примерно 540 м по прямой. В «Schwartz's Deli» наш выбор — копчёная говядина по-монреальски. В «Cabaret l'Enfer» — гребешки на гриле с шафраном. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "montreal-schwartz-s-deli-43c3b8",
+          "montreal-cabaret-l-enfer-788db0"
+        ]
+      ]
+    },
+    {
+      "id": "phuket-walk",
+      "city": "phuket",
+      "kind": "Два вкуса города",
+      "title": "Roti Thaew Nam → Royd",
+      "text": "Две остановки на Пхукете, между ними примерно 570 м по прямой. В «Roti Thaew Nam» наш выбор — лепёшка роти с куриным карри. В «Royd» — рыбное карри по рецепту из Краби. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "phuket-roti-thaew-nam-74d9ca",
+          "phuket-royd-09805e"
+        ]
+      ]
+    },
+    {
+      "id": "doha-walk",
+      "city": "doha",
+      "kind": "Два вкуса города",
+      "title": "Argan → Liang",
+      "text": "Две остановки в Дохе, между ними примерно 610 м по прямой. В «Argan» наш выбор — марокканский тажин и кускус. В «Liang» — утка по-пекински. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "doha-argan-742529",
+          "doha-liang-3b621e"
+        ]
+      ]
+    },
+    {
+      "id": "riyadh-walk",
+      "city": "riyadh",
+      "kind": "Два вкуса города",
+      "title": "Lusin → The Globe",
+      "text": "Две остановки в Эр-Рияде, между ними примерно 870 м по прямой. В «Lusin» наш выбор — армянский медовик. В «The Globe» — хамур, местный групер в корочке из трав. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "riyadh-lusin-894a22",
+          "riyadh-the-globe-6d31e2"
+        ]
+      ]
+    },
+    {
+      "id": "stockholm-walk",
+      "city": "stockholm",
+      "kind": "Два вкуса города",
+      "title": "Allegrine → Ett Hem",
+      "text": "Две остановки в Стокгольме, между ними примерно 820 м по прямой. В «Allegrine» наш выбор — бланкет из телятины, французское рагу в светлом соусе. В «Ett Hem» — томлёная телячья лопатка с маслом из черемши. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "stockholm-allegrine-a57b80",
+          "stockholm-ett-hem-952beb"
+        ]
+      ]
+    },
+    {
+      "id": "chengdu-walk",
+      "city": "chengdu",
+      "kind": "Два вкуса города",
+      "title": "No.37 Lao Yuan Ba Chao Shou → Li Xuan",
+      "text": "Две остановки в Чэнду, между ними примерно 740 м по прямой. В «No.37 Lao Yuan Ba Chao Shou» наш выбор — пельмени в красном масле чили. В «Li Xuan» — австралийская говядина вагю с лисичками из вока. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "chengdu-no-37-lao-yuan-ba-chao-shou-72f1d2",
+          "chengdu-li-xuan-18f237"
+        ]
+      ]
+    },
+    {
+      "id": "hangzhou-walk",
+      "city": "hangzhou",
+      "kind": "Два вкуса города",
+      "title": "Wu Zi Mian Guan → 28 Hubin Road",
+      "text": "Две остановки в Ханчжоу, между ними примерно 700 м по прямой. В «Wu Zi Mian Guan» наш выбор — лапша с креветками, угрём, грибами и сушёным тофу. В «28 Hubin Road» — пагода из свиной грудинки с каштановыми блинчиками. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "hangzhou-wu-zi-mian-guan-a4fa81",
+          "hangzhou-28-hubin-road-8d9aa6"
+        ]
+      ]
+    },
+    {
+      "id": "busan-walk",
+      "city": "busan",
+      "kind": "Два вкуса города",
+      "title": "Cor Pasta bar → Good morning Hongkong",
+      "text": "Две остановки в Пусане, между ними примерно 740 м по прямой. В «Cor Pasta bar» наш выбор — хану, корейская говядина. В «Good morning Hongkong» — острый томатный суп с лапшой и ветчиной. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "busan-cor-pasta-bar-39d798",
+          "busan-good-morning-hongkong-bd9dbc"
+        ]
+      ]
+    },
+    {
+      "id": "lyon-walk",
+      "city": "lyon",
+      "kind": "Два вкуса города",
+      "title": "Café Terroir → Rustique",
+      "text": "Две остановки в Лионе, между ними примерно 900 м по прямой. В «Café Terroir» наш выбор — улитки с лисичками. В «Rustique» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "lyon-cafe-terroir-c7677c",
+          "lyon-rustique-4a77c4"
+        ]
+      ]
+    },
+    {
+      "id": "zurich-walk",
+      "city": "zurich",
+      "kind": "Два вкуса города",
+      "title": "SÜD → Shin",
+      "text": "Две остановки в Цюрихе, между ними примерно 760 м по прямой. В «SÜD» наш выбор — паста собственного приготовления. В «Shin» — утка по-пекински. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "zurich-sud-0e0cda",
+          "zurich-shin-4a054d"
+        ]
+      ]
+    },
+    {
+      "id": "hamburg-walk",
+      "city": "hamburg",
+      "kind": "Два вкуса города",
+      "title": "Momo Ramen → Arc Restaurant",
+      "text": "Две остановки в Гамбурге, между ними примерно 730 м по прямой. В «Momo Ramen» наш выбор — японские пельмени гёдза. В «Arc Restaurant» — филе ручьевой форели с грибами и пюре из артишока. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "hamburg-momo-ramen-5920a3",
+          "hamburg-arc-restaurant-4c437b"
+        ]
+      ]
+    },
+    {
+      "id": "warsaw-walk",
+      "city": "warsaw",
+      "kind": "Два вкуса города",
+      "title": "Kamanda Lwowska → Bez Gwiazdek",
+      "text": "Две остановки в Варшаве, между ними примерно 850 м по прямой. В «Kamanda Lwowska» наш выбор — гусиная печень в беконе. В «Bez Gwiazdek» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "warsaw-kamanda-lwowska-6c786d",
+          "warsaw-bez-gwiazdek-b41fc5"
+        ]
+      ]
+    },
+    {
+      "id": "naples-walk",
+      "city": "naples",
+      "kind": "Два вкуса города",
+      "title": "Lombardi a Santa Chiara → Il Ristorante Alain Ducasse Napoli",
+      "text": "Две остановки в Неаполе, между ними примерно 840 м по прямой. В «Lombardi a Santa Chiara» наш выбор — неаполитанская пицца. В «Il Ristorante Alain Ducasse Napoli» — шоколадный мусс. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "naples-lombardi-a-santa-chiara-b4fb57",
+          "naples-il-ristorante-alain-ducasse-napoli-3d3de0"
+        ]
+      ]
+    },
+    {
+      "id": "valencia-walk",
+      "city": "valencia",
+      "kind": "Два вкуса города",
+      "title": "Puerta del Mar → Riff",
+      "text": "Две остановки в Валенсии, между ними примерно 820 м по прямой. В «Puerta del Mar» наш выбор — паэлья и мясо на углях. В «Riff» — рыба с местного рынка и овощи на углях. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "valencia-puerta-del-mar-4f2fb1",
+          "valencia-riff-87396b"
+        ]
+      ]
+    },
+    {
+      "id": "porto-walk",
+      "city": "porto",
+      "kind": "Два вкуса города",
+      "title": "Bistrô Severo → Antiqvvm",
+      "text": "Две остановки в Порту, между ними примерно 930 м по прямой. В «Bistrô Severo» наш выбор — голяшка молочного ягнёнка. В «Antiqvvm» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "porto-bistro-severo-6553e3",
+          "porto-antiqvvm-3bcfe8"
+        ]
+      ]
+    },
+    {
+      "id": "austin-walk",
+      "city": "austin",
+      "kind": "Два вкуса города",
+      "title": "Discada → Apt 115",
+      "text": "Две остановки в Остине, между ними примерно 770 м по прямой. В «Discada» наш выбор — тако дискада с говядиной и свининой. В «Apt 115» — кассуле из утки. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "austin-discada-3d99d5",
+          "austin-apt-115-d20614"
+        ]
+      ]
+    },
+    {
+      "id": "dallas-walk",
+      "city": "dallas",
+      "kind": "Два вкуса города",
+      "title": "Commissary → Sushi Kozy",
+      "text": "Две остановки в Далласе, между ними примерно 780 м по прямой. В «Commissary» наш выбор — сэндвич с яйцом и куриной колбаской. В «Sushi Kozy» — дегустационный сет нигири. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "dallas-commissary-0f2ea2",
+          "dallas-sushi-kozy-114f4a"
+        ]
+      ]
+    },
+    {
+      "id": "atlanta-walk",
+      "city": "atlanta",
+      "kind": "Два вкуса города",
+      "title": "Antico Pizza Napoletana → Hayakawa",
+      "text": "Две остановки в Атланте, между ними примерно 510 м по прямой. В «Antico Pizza Napoletana» наш выбор — пицца «Лазанья» с рикоттой. В «Hayakawa» — суши нигири. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "atlanta-antico-pizza-napoletana-2ae7a8",
+          "atlanta-hayakawa-175f76"
+        ]
+      ]
+    },
+    {
+      "id": "new-orleans-walk",
+      "city": "new-orleans",
+      "kind": "Два вкуса города",
+      "title": "Killer PoBoys → Restaurant August",
+      "text": "Две остановки в Новом Орлеане, между ними примерно 710 м по прямой. В «Killer PoBoys» наш выбор — сэндвич по-бой с обжаренными креветками. В «Restaurant August» — тартар из оленины с корнем сельдерея и яблоком. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "new-orleans-killer-poboys-e8ef42",
+          "new-orleans-restaurant-august-944424"
+        ]
+      ]
+    },
+    {
+      "id": "denver-walk",
+      "city": "denver",
+      "kind": "Два вкуса города",
+      "title": "Marco's Coal-Fired → Brutø",
+      "text": "Две остановки в Денвере, между ними примерно 550 м по прямой. В «Marco's Coal-Fired» наш выбор — пицца из угольной печи. В «Brutø» — морской ёж с тыквенным биском. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "denver-marco-s-coal-fired-64e291",
+          "denver-bruto-6f8c29"
+        ]
+      ]
+    },
+    {
+      "id": "philadelphia-walk",
+      "city": "philadelphia",
+      "kind": "Два вкуса города",
+      "title": "Dutch Eating Place → Vetri Cucina",
+      "text": "Две остановки в Филадельфии, между ними примерно 850 м по прямой. В «Dutch Eating Place» наш выбор — панкейки. В «Vetri Cucina» — шпинатные ньокки. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "philadelphia-dutch-eating-place-99bae2",
+          "philadelphia-vetri-cucina-f2f293"
+        ]
+      ]
+    },
+    {
+      "id": "tampa-walk",
+      "city": "tampa",
+      "kind": "Два вкуса города",
+      "title": "Eddie & Sam’s N.Y. Pizza → Ebbe",
+      "text": "Две остановки в Тампе, между ними примерно 550 м по прямой. В «Eddie & Sam’s N.Y. Pizza» наш выбор — пицца с баклажанами пармиджана. В «Ebbe» — томлёный бычий хвост с фуа-гра. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "tampa-eddie-sam-s-n-y-pizza-56557d",
+          "tampa-ebbe-196d0a"
+        ]
+      ]
+    },
+    {
+      "id": "adelaide-walk",
+      "city": "adelaide",
+      "kind": "Два вкуса города",
+      "title": "Part Time Lover → The Kitchen",
+      "text": "Две остановки в Аделаиде, между ними примерно 640 м по прямой. В «Part Time Lover» наш выбор — томлёная баранья лопатка. В «The Kitchen» — австралийская говядина на гриле. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "adelaide-part-time-lover-14066f",
+          "adelaide-the-kitchen-f6a093"
+        ]
+      ]
+    },
+    {
+      "id": "auckland-walk",
+      "city": "auckland",
+      "kind": "Два вкуса города",
+      "title": "Bar Magda → Lillius",
+      "text": "Две остановки в Окленде, между ними примерно 630 м по прямой. В «Bar Magda» наш выбор — тако с запечённой свининой и маринованным красным луком. В «Lillius» — говядина ангус со спаржей. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "auckland-bar-magda-9cbc04",
+          "auckland-lillius-a877e3"
+        ]
+      ]
+    },
+    {
+      "id": "quebec-walk",
+      "city": "quebec",
+      "kind": "Два вкуса города",
+      "title": "Paillard → Laurie Raphaël",
+      "text": "Две остановки в Квебеке, между ними примерно 720 м по прямой. В «Paillard» наш выбор — миндальный круассан. В «Laurie Raphaël» — пралине из квебекского фундука. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "quebec-paillard-080749",
+          "quebec-laurie-raphael-3f8a27"
+        ]
+      ]
+    },
+    {
+      "id": "mendoza-walk",
+      "city": "mendoza",
+      "kind": "Два вкуса города",
+      "title": "El Faro Bistro → Azafrán",
+      "text": "Две остановки в Мендосе, между ними примерно 670 м по прямой. В «El Faro Bistro» наш выбор — эмпанады по-мендосски. В «Azafrán» — дегустационное меню La Finca из четырёх подач. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "mendoza-el-faro-bistro-36a722",
+          "mendoza-azafran-cdf5db"
+        ]
+      ]
+    },
+    {
+      "id": "nanjing-walk",
+      "city": "nanjing",
+      "kind": "Два вкуса города",
+      "title": "Xi Bei Qiao Tou La Mian Da Wang (Gulou) → Jiangnan Wok · Yun",
+      "text": "Две остановки в Нанкине, между ними примерно 730 м по прямой. В «Xi Bei Qiao Tou La Mian Da Wang (Gulou)» наш выбор — жареные пельмени с говядиной и зелёным луком. В «Jiangnan Wok · Yun» — тушёный голубь с морским ушком. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "nanjing-xi-bei-qiao-tou-la-mian-da-wang-gulou-319fdd",
+          "nanjing-jiangnan-wok-yun-692186"
+        ]
+      ]
+    },
+    {
+      "id": "xiamen-walk",
+      "city": "xiamen",
+      "kind": "Два вкуса города",
+      "title": "Fu Yu Da Tong Ya Rou Zhou → Xian Xiong Qi",
+      "text": "Две остановки в Сямыне, между ними примерно 750 м по прямой. В «Fu Yu Da Tong Ya Rou Zhou» наш выбор — рисовая каша с уткой. В «Xian Xiong Qi» — тушёные брюшко и печень ковровой акулы. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "xiamen-fu-yu-da-tong-ya-rou-zhou-b31cd5",
+          "xiamen-xian-xiong-qi-941624"
+        ]
+      ]
+    },
+    {
+      "id": "suzhou-walk",
+      "city": "suzhou",
+      "kind": "Два вкуса города",
+      "title": "Gu Su Qiao (Diyi Tianmen) → Pingjiangsong",
+      "text": "Две остановки в Сучжоу, между ними примерно 780 м по прямой. В «Gu Su Qiao (Diyi Tianmen)» наш выбор — булочки со свининой, обжаренные на сковороде. В «Pingjiangsong» — маринованный рак-богомол с икрой. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "suzhou-gu-su-qiao-diyi-tianmen-8ba66d",
+          "suzhou-pingjiangsong-2d6385"
+        ]
+      ]
+    },
+    {
+      "id": "nara-walk",
+      "city": "nara",
+      "kind": "Два вкуса города",
+      "title": "toi Inshokuten → Matsuki",
+      "text": "Две остановки в Наре, между ними примерно 820 м по прямой. В «toi Inshokuten» наш выбор — тхали, ассорти из нескольких видов карри. В «Matsuki» — сезонные овощи с ферм Ямато. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "nara-toi-inshokuten-fc8c50",
+          "nara-matsuki-696c21"
+        ]
+      ]
+    },
+    {
+      "id": "chiang-mai-walk",
+      "city": "chiang-mai",
+      "kind": "Два вкуса города",
+      "title": "Roti Pa Day (Tha Phae Road) → Belén by Paulo Airaudo",
+      "text": "Две остановки в Чиангмае, между ними примерно 590 м по прямой. В «Roti Pa Day (Tha Phae Road)» наш выбор — лепёшка роти с яйцом и бананом. В «Belén by Paulo Airaudo» — флан из козьего сыра с сезонными фруктами. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "chiang-mai-roti-pa-day-tha-phae-road-c44289",
+          "chiang-mai-belen-by-paulo-airaudo-50b569"
+        ]
+      ]
+    },
+    {
+      "id": "da-nang-walk",
+      "city": "da-nang",
+      "kind": "Два вкуса города",
+      "title": "Bếp Hên → Olivia's Prime",
+      "text": "Две остановки в Дананге, между ними примерно 760 м по прямой. В «Bếp Hên» наш выбор — жареные креветки с чесноком. В «Olivia's Prime» — чизкейк. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "da-nang-bep-hen-891674",
+          "da-nang-olivia-s-prime-da9a18"
+        ]
+      ]
+    },
+    {
+      "id": "george-town-walk",
+      "city": "george-town",
+      "kind": "Два вкуса города",
+      "title": "Bridge Street Prawn Noodle → Au Jardin",
+      "text": "Две остановки в Джорджтауне, между ними примерно 770 м по прямой. В «Bridge Street Prawn Noodle» наш выбор — пран ми, лапша с креветками. В «Au Jardin» — пенангская утка, выдержанная в сене. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "george-town-bridge-street-prawn-noodle-54c0a3",
+          "george-town-au-jardin-ff484b"
+        ]
+      ]
+    },
+    {
+      "id": "taichung-walk",
+      "city": "taichung",
+      "kind": "Два вкуса города",
+      "title": "Fu Juang Yuan → JL STUDIO",
+      "text": "Две остановки в Тайчжуне, между ними примерно 1,0 км по прямой. В «Fu Juang Yuan» наш выбор — свиные ножки, тушённые в соевом соусе. В «JL STUDIO» — краб в соусе чили. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "taichung-fu-juang-yuan-a11bac",
+          "taichung-jl-studio-390e1f"
+        ]
+      ]
+    },
+    {
+      "id": "tainan-walk",
+      "city": "tainan",
+      "kind": "Два вкуса города",
+      "title": "Small Park Danzai Noodles → Liang Liang Table",
+      "text": "Две остановки в Тайнане, между ними примерно 860 м по прямой. В «Small Park Danzai Noodles» наш выбор — суп с лапшой и бархатными креветками. В «Liang Liang Table» — ризотто. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "tainan-small-park-danzai-noodles-c2f73d",
+          "tainan-liang-liang-table-649dd7"
+        ]
+      ]
+    },
+    {
+      "id": "kaohsiung-walk",
+      "city": "kaohsiung",
+      "kind": "Два вкуса города",
+      "title": "Caizong Li → GEN",
+      "text": "Две остановки в Гаосюне, между ними примерно 1,3 км по прямой. В «Caizong Li» наш выбор — мисо-суп. В «GEN» — молодой голубь с хрустящей кожицей с юга Тайваня. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "kaohsiung-caizong-li-ec7754",
+          "kaohsiung-gen-481c5f"
+        ]
+      ]
+    },
+    {
+      "id": "nice-walk",
+      "city": "nice",
+      "kind": "Два вкуса города",
+      "title": "Comptoir du Marché → Les Agitateurs",
+      "text": "Две остановки в Ницце, между ними примерно 830 м по прямой. В «Comptoir du Marché» наш выбор — паштет в тесте. В «Les Agitateurs» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "nice-comptoir-du-marche-736d5f",
+          "nice-les-agitateurs-a0a739"
+        ]
+      ]
+    },
+    {
+      "id": "bordeaux-walk",
+      "city": "bordeaux",
+      "kind": "Два вкуса города",
+      "title": "Il Vicolo Rosso → Soléna",
+      "text": "Две остановки в Бордо, между ними примерно 680 м по прямой. В «Il Vicolo Rosso» наш выбор — маккерони с сыром и чёрным перцем. В «Soléna» — вечернее меню-сюрприз. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "bordeaux-il-vicolo-rosso-18d3af",
+          "bordeaux-solena-064d0a"
+        ]
+      ]
+    },
+    {
+      "id": "antwerp-walk",
+      "city": "antwerp",
+      "kind": "Два вкуса города",
+      "title": "Ciro's → Le Pristine",
+      "text": "Две остановки в Антверпене, между ними примерно 760 м по прямой. В «Ciro's» наш выбор — крокеты с креветками. В «Le Pristine» — тирамису. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "antwerp-ciro-s-83ec87",
+          "antwerp-le-pristine-c4d86c"
+        ]
+      ]
+    },
+    {
+      "id": "turin-walk",
+      "city": "turin",
+      "kind": "Два вкуса города",
+      "title": "Insieme Dal Clandestino → Del Cambio",
+      "text": "Две остановки в Турине, между ними примерно 840 м по прямой. В «Insieme Dal Clandestino» наш выбор — венецианский крем из трески. В «Del Cambio» — телятина с соусом из тунца. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "turin-insieme-dal-clandestino-1ddb47",
+          "turin-del-cambio-16a50e"
+        ]
+      ]
+    },
+    {
+      "id": "geneva-walk",
+      "city": "geneva",
+      "kind": "Два вкуса города",
+      "title": "Zem → De la Cigogne",
+      "text": "Две остановки в Женеве, между ними примерно 860 м по прямой. В «Zem» наш выбор — фалафель с булгуром и мезе. В «De la Cigogne» — сезонное меню французской кухни. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "geneva-zem-bb907f",
+          "geneva-de-la-cigogne-aaf5fc"
+        ]
+      ]
+    },
+    {
+      "id": "edinburgh-walk",
+      "city": "edinburgh",
+      "kind": "Два вкуса города",
+      "title": "Pizza Posto → Argile",
+      "text": "Две остановки в Эдинбурге, между ними примерно 1,0 км по прямой. В «Pizza Posto» наш выбор — неаполитанская пицца. В «Argile» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "edinburgh-pizza-posto-2f389c",
+          "edinburgh-argile-77a03b"
+        ]
+      ]
+    },
+    {
+      "id": "tallinn-walk",
+      "city": "tallinn",
+      "kind": "Два вкуса города",
+      "title": "Restoran Trofé → Riva",
+      "text": "Две остановки в Таллине, между ними примерно 740 м по прямой. В «Restoran Trofé» наш выбор — томлёная утка. В «Riva» — котлета из судака с гороховым пюре и соусом буйабес. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "tallinn-restoran-trofe-cbe401",
+          "tallinn-riva-4a7cff"
+        ]
+      ]
+    },
+    {
+      "id": "cologne-walk",
+      "city": "cologne",
+      "kind": "Два вкуса города",
+      "title": "MaXimA → NeoBiota",
+      "text": "Две остановки в Кёльне, между ними примерно 770 м по прямой. В «MaXimA» наш выбор — польские пироги с начинкой. В «NeoBiota» — грибной шашлык с брокколи и елью. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "cologne-maxima-efa4e3",
+          "cologne-neobiota-437bd3"
+        ]
+      ]
+    },
+    {
+      "id": "helsinki-walk",
+      "city": "helsinki",
+      "kind": "Два вкуса города",
+      "title": "Yeastie Boi → Latitude 25",
+      "text": "Две остановки в Хельсинки, между ними примерно 590 м по прямой. В «Yeastie Boi» наш выбор — поджаренные бейглы с разными начинками. В «Latitude 25» — копчёный лосось. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "helsinki-yeastie-boi-84adbd",
+          "helsinki-latitude-25-865c43"
+        ]
+      ]
     }
   ],
   "selections": {
@@ -1939,7 +2589,57 @@ window.EDITORIAL = {
       "vancouver-hawksworth-restaurant-c8e944",
       "mexico-city-bella-aurora-7b5424",
       "sao-paulo-ryo-gastronomia-5d6ab9",
-      "rio-de-janeiro-oteque-2dd71c"
+      "rio-de-janeiro-oteque-2dd71c",
+      "las-vegas-kame-omakase-9df0d4",
+      "shenzhen-china-lodge-74d0be",
+      "buenos-aires-don-julio-29310b",
+      "manila-celera-6bf9ff",
+      "houston-le-jardinier-houston-07a275",
+      "montreal-cabaret-l-enfer-788db0",
+      "phuket-royd-09805e",
+      "doha-liang-3b621e",
+      "riyadh-the-globe-6d31e2",
+      "stockholm-ett-hem-952beb",
+      "chengdu-li-xuan-18f237",
+      "hangzhou-28-hubin-road-8d9aa6",
+      "busan-good-morning-hongkong-bd9dbc",
+      "lyon-rustique-4a77c4",
+      "zurich-shin-4a054d",
+      "hamburg-arc-restaurant-4c437b",
+      "warsaw-bez-gwiazdek-b41fc5",
+      "naples-il-ristorante-alain-ducasse-napoli-3d3de0",
+      "valencia-riff-87396b",
+      "porto-antiqvvm-3bcfe8",
+      "austin-apt-115-d20614",
+      "dallas-sushi-kozy-114f4a",
+      "atlanta-hayakawa-175f76",
+      "new-orleans-restaurant-august-944424",
+      "denver-bruto-6f8c29",
+      "philadelphia-vetri-cucina-f2f293",
+      "tampa-ebbe-196d0a",
+      "adelaide-the-kitchen-f6a093",
+      "auckland-lillius-a877e3",
+      "quebec-laurie-raphael-3f8a27",
+      "mendoza-azafran-cdf5db",
+      "nanjing-jiangnan-wok-yun-692186",
+      "xiamen-xian-xiong-qi-941624",
+      "suzhou-pingjiangsong-2d6385",
+      "nara-matsuki-696c21",
+      "chiang-mai-belen-by-paulo-airaudo-50b569",
+      "da-nang-olivia-s-prime-da9a18",
+      "george-town-au-jardin-ff484b",
+      "taichung-jl-studio-390e1f",
+      "tainan-liang-liang-table-649dd7",
+      "kaohsiung-gen-481c5f",
+      "nice-les-agitateurs-a0a739",
+      "bordeaux-solena-064d0a",
+      "antwerp-le-pristine-c4d86c",
+      "turin-del-cambio-16a50e",
+      "geneva-de-la-cigogne-aaf5fc",
+      "edinburgh-argile-77a03b",
+      "tallinn-riva-4a7cff",
+      "cologne-neobiota-437bd3",
+      "helsinki-latitude-25-865c43"
     ],
     "travel": [
       "moscow-white-rabbit",
@@ -2068,7 +2768,57 @@ window.EDITORIAL = {
       "vancouver-moltaqa-moroccan-restaurant-93372e",
       "mexico-city-tacos-del-valle-c5c150",
       "sao-paulo-capim-santo-8a8821",
-      "rio-de-janeiro-brota-96745f"
+      "rio-de-janeiro-brota-96745f",
+      "las-vegas-pho-ga-bac-bac-a9ae75",
+      "shenzhen-jie-yang-lao-er-guo-tiao-tang-eec339",
+      "buenos-aires-la-alacena-trattoria-ddda2f",
+      "manila-c-h-e-bacolod-chicken-house-express-c0b767",
+      "houston-candente-655021",
+      "montreal-schwartz-s-deli-43c3b8",
+      "phuket-roti-thaew-nam-74d9ca",
+      "doha-argan-742529",
+      "riyadh-lusin-894a22",
+      "stockholm-allegrine-a57b80",
+      "chengdu-no-37-lao-yuan-ba-chao-shou-72f1d2",
+      "hangzhou-wu-zi-mian-guan-a4fa81",
+      "busan-cor-pasta-bar-39d798",
+      "lyon-cafe-terroir-c7677c",
+      "zurich-sud-0e0cda",
+      "hamburg-momo-ramen-5920a3",
+      "warsaw-kamanda-lwowska-6c786d",
+      "naples-lombardi-a-santa-chiara-b4fb57",
+      "valencia-puerta-del-mar-4f2fb1",
+      "porto-bistro-severo-6553e3",
+      "austin-discada-3d99d5",
+      "dallas-commissary-0f2ea2",
+      "atlanta-antico-pizza-napoletana-2ae7a8",
+      "new-orleans-killer-poboys-e8ef42",
+      "denver-marco-s-coal-fired-64e291",
+      "philadelphia-dutch-eating-place-99bae2",
+      "tampa-eddie-sam-s-n-y-pizza-56557d",
+      "adelaide-part-time-lover-14066f",
+      "auckland-bar-magda-9cbc04",
+      "quebec-paillard-080749",
+      "mendoza-el-faro-bistro-36a722",
+      "nanjing-xi-bei-qiao-tou-la-mian-da-wang-gulou-319fdd",
+      "xiamen-fu-yu-da-tong-ya-rou-zhou-b31cd5",
+      "suzhou-gu-su-qiao-diyi-tianmen-8ba66d",
+      "nara-toi-inshokuten-fc8c50",
+      "chiang-mai-roti-pa-day-tha-phae-road-c44289",
+      "da-nang-bep-hen-891674",
+      "george-town-bridge-street-prawn-noodle-54c0a3",
+      "taichung-fu-juang-yuan-a11bac",
+      "tainan-small-park-danzai-noodles-c2f73d",
+      "kaohsiung-caizong-li-ec7754",
+      "nice-comptoir-du-marche-736d5f",
+      "bordeaux-il-vicolo-rosso-18d3af",
+      "antwerp-ciro-s-83ec87",
+      "turin-insieme-dal-clandestino-1ddb47",
+      "geneva-zem-bb907f",
+      "edinburgh-pizza-posto-2f389c",
+      "tallinn-restoran-trofe-cbe401",
+      "cologne-maxima-efa4e3",
+      "helsinki-yeastie-boi-84adbd"
     ]
   }
 };
