@@ -111,6 +111,14 @@ function signPack(payload,web,channel){
  const compressed=zlib.gzipSync(payload,{level:9});
  const target=path.join(web,'android',channel);
  const manifest={schema:1,issued:Date.now(),id,sha256:digest(compressed),length:compressed.length};
+ if(channel==='v2'){
+   // Sign the exact APK advertised in this content release. No circular digest in the APK itself.
+   const mobile=JSON.parse(payload).files['site/js/mobile.js'];
+   const version=mobile.match(/const release='(\d+\.\d+\.\d+)'/)[1];
+   const apk=fs.readFileSync(path.join(web,'downloads','Gastro-Times-'+version+'.apk'));
+   assert(apk.length>500000&&apk.length<=128*1024*1024);
+   manifest.apk={version,sha256:digest(apk),length:apk.length};
+ }
  assert(compressed.length<=8*1024*1024&&payload.length<=24*1024*1024);
  const body=Buffer.from(JSON.stringify(manifest));
  const secret=process.env.GASTRO_CONTENT_KEY;

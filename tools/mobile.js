@@ -23,7 +23,19 @@ const GTPhone=window.GTPhone=(()=>{
     return false;
   }
   const available=!!installed&&newer(release,installed);
-  const updateLink=()=>`<a href="${download}" class="btn primary" data-apk-update>${icon('install',20)}${gtL('Обновить','Update')}</a>`;
+  let native;
+  function updater(){
+    if(native===undefined)native=request('updater')==='native';
+    return native;
+  }
+  function updateLink(){
+    const label=icon('install',20)+gtL('Обновить','Update');
+    return updater()?`<button type="button" class="btn primary" data-apk-update>${label}</button>`:
+      `<a href="${download}" class="btn primary" data-apk-update>${label}</a>`;
+  }
+  const steps=()=>updater()
+    ?gtL('Gastro Times скачает и проверит обновление. Подтвердите установку в окне Android.','Gastro Times will download and verify the update. Confirm installation when Android asks.')
+    :gtL('Скачайте APK, откройте файл и подтвердите обновление. Удалять приложение не нужно.','Download and open the APK, then confirm the update. There’s no need to uninstall the app.');
   let offered=false;
   // Only on startup, never on a rerender or when returning from the browser.
   function offerUpdate(){
@@ -33,7 +45,7 @@ const GTPhone=window.GTPhone=(()=>{
       <img src="assets/brand/app-192.png" width="56" height="56" alt="">
       <div class="eyebrow">${gtL('Новая версия','New version')}</div>
       <h2 id="gt-release-title" tabindex="-1">Gastro Times ${release}</h2>
-      <p>${gtL('Скачайте APK, откройте файл и подтвердите обновление. Удалять приложение не нужно.','Download and open the APK, then confirm the update. There’s no need to uninstall the app.')}</p>
+      <p>${steps()}</p>
       <div class="stack">${updateLink()}${btn('close',gtL('Позже','Later'),'textlink')}</div>
     </div>`,'gt-app-release-dialog');
     dialog.setAttribute('aria-labelledby','gt-release-title');
@@ -99,7 +111,7 @@ const GTPhone=window.GTPhone=(()=>{
     });
     return `<section class="install-hint"><b>${gtL('Gastro Times для Android','Gastro Times for Android')}${installed?' · '+safe(installed):''}</b>
      ${available?`<div class="gt-apk"><strong>${gtL('Доступна версия','New version')} ${release}</strong>
-       ${updateLink()}<small>${gtL('Откройте скачанный APK и подтвердите обновление.','Open the downloaded APK and confirm the update.')}</small></div>`:''}
+       ${updateLink()}<small>${steps()}</small></div>`:''}
      <p>${gtL('Городов','Cities')} · ${cities.length} &nbsp; ${gtL('Заведений','Places')} · ${places.length}</p>
      <p id="gt-content-state">${safe(state)}</p>
      <p>${gtL('Каталог и оформление обновляются при запуске. Без сети доступна последняя сохранённая версия.','The guide and its interface update when you open the app. You can use the last saved version offline.')}</p>
@@ -110,11 +122,19 @@ const GTPhone=window.GTPhone=(()=>{
   }
   document.addEventListener('click',e=>{
     if(e.target.id==='gt-refresh')request('check');
-    if(e.target.closest('a[data-apk-update]')){
+    if(available&&e.target.closest('[data-apk-update]')){
       if(dialog.open)dialog.close();
       if(navigator.onLine===false){
         e.preventDefault();
         toast(gtL('Для скачивания APK подключитесь к интернету','Connect to the internet to download the APK'));
+      }else if(updater()){
+        e.preventDefault();
+        const theme=window.GTPrefs?.theme==='dark'?'dark':'light';
+        // Paint the guide after closing the notice, before Android opens its progress window.
+        requestAnimationFrame(()=>requestAnimationFrame(()=>{
+          if(!document.hidden&&request('apk',[release,window.GTEN?'en':'ru',theme].join('|'))!=='ok')
+            toast(gtL('Повторите попытку в разделе «О гиде»','Try again in About the guide'));
+        }));
       }
     }
   });
