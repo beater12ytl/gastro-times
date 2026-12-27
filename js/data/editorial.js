@@ -1159,6 +1159,656 @@ window.EDITORIAL = {
           "bishkek-frunze"
         ]
       ]
+    },
+    {
+      "id": "paris-walk",
+      "city": "paris",
+      "kind": "Два вкуса города",
+      "title": "Kodawari Ramen - Yokochō → Sola",
+      "text": "Два адреса на один день в Париже. В «Kodawari Ramen - Yokochō» наш выбор — рамен, пшеничная лапша в бульоне. В «Sola» — омакасэ, меню на выбор шефа. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "paris-kodawari-ramen-yokocho-5a82eb",
+          "paris-sola-eb1d3f"
+        ]
+      ]
+    },
+    {
+      "id": "london-walk",
+      "city": "london",
+      "kind": "Два вкуса города",
+      "title": "Bao → Michael Caines at The Stafford",
+      "text": "Два адреса на один день в Лондоне. В «Bao» наш выбор — говядина на гриле с тайваньским рисом чишан. В «Michael Caines at The Stafford» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "london-bao-3eaf2a",
+          "london-michael-caines-at-the-stafford-dffe86"
+        ]
+      ]
+    },
+    {
+      "id": "new-york-walk",
+      "city": "new-york",
+      "kind": "Два вкуса города",
+      "title": "C as in Charlie → Dirt Candy",
+      "text": "Два адреса на один день в Нью-Йорке. В «C as in Charlie» наш выбор — банановый пудинг с мисо. В «Dirt Candy» — сезонный овощной дегустационный сет. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "new-york-c-as-in-charlie-a50672",
+          "new-york-dirt-candy-cc857d"
+        ]
+      ]
+    },
+    {
+      "id": "dubai-walk",
+      "city": "dubai",
+      "kind": "Два вкуса города",
+      "title": "Fi'lia → JARA by Martín Berasategui",
+      "text": "Два адреса на один день в Дубае. В «Fi'lia» наш выбор — спагетти карбонара. В «JARA by Martín Berasategui» — тартар из томатов. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "dubai-fi-lia-0fcd81",
+          "dubai-jara-by-martin-berasategui-b92a31"
+        ]
+      ]
+    },
+    {
+      "id": "tokyo-walk",
+      "city": "tokyo",
+      "kind": "Два вкуса города",
+      "title": "Ginza HARU CHAN Ramen → Sushi Kanesaka",
+      "text": "Два адреса на один день в Токио. В «Ginza HARU CHAN Ramen» наш выбор — сио-рамэн, суп с лапшой на солёном бульоне. В «Sushi Kanesaka» — суши. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "tokyo-ginza-haru-chan-ramen-6e3125",
+          "tokyo-sushi-kanesaka-d7db25"
+        ]
+      ]
+    },
+    {
+      "id": "rome-walk",
+      "city": "rome",
+      "kind": "Два вкуса города",
+      "title": "CiPASSO → Il Ristorante Alain Ducasse Roma",
+      "text": "Два адреса на один день в Риме. В «CiPASSO» наш выбор — тирамису. В «Il Ristorante Alain Ducasse Roma» — ризотто. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "rome-cipasso-77ebd8",
+          "rome-il-ristorante-alain-ducasse-roma-1cc0c6"
+        ]
+      ]
+    },
+    {
+      "id": "barcelona-walk",
+      "city": "barcelona",
+      "kind": "Два вкуса города",
+      "title": "Trü → Angle",
+      "text": "Два адреса на один день в Барселоне. В «Trü» наш выбор — каталонский хлеб с томатом. В «Angle» — равиоли. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "barcelona-tru-8460f5",
+          "barcelona-angle-179b42"
+        ]
+      ]
+    },
+    {
+      "id": "abu-dhabi-walk",
+      "city": "abu-dhabi",
+      "kind": "Два вкуса города",
+      "title": "Byblos Sur Mer → Oak Room",
+      "text": "Два адреса на один день в Абу-Даби. В «Byblos Sur Mer» наш выбор — машави мшаккале — ассорти мяса на гриле. В «Oak Room» — фиш-энд-чипс — рыба в кляре с картофелем фри. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "abu-dhabi-byblos-sur-mer-bfb16b",
+          "abu-dhabi-oak-room-42a1a8"
+        ]
+      ]
+    },
+    {
+      "id": "beijing-walk",
+      "city": "beijing",
+      "kind": "Два вкуса города",
+      "title": "Pang Mei Noodles (Xiang'er Hutong) → Mansion Cuisine by Jingyan",
+      "text": "Два адреса на один день в Пекине. В «Pang Mei Noodles (Xiang'er Hutong)» наш выбор — суп с говядиной и лапшой. В «Mansion Cuisine by Jingyan» — утка по-пекински. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "beijing-pang-mei-noodles-xiang-er-hutong-008c09",
+          "beijing-mansion-cuisine-by-jingyan-0dd256"
+        ]
+      ]
+    },
+    {
+      "id": "shanghai-walk",
+      "city": "shanghai",
+      "kind": "Два вкуса города",
+      "title": "Chun → Fabula",
+      "text": "Два адреса на один день в Шанхае. В «Chun» наш выбор — речные креветки во фритюре. В «Fabula» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "shanghai-chun-bb6bfc",
+          "shanghai-fabula-599b9c"
+        ]
+      ]
+    },
+    {
+      "id": "hong-kong-walk",
+      "city": "hong-kong",
+      "kind": "Два вкуса города",
+      "title": "Cheung Hing Kee (Tsim Sha Tsui) → Sushi Wadatsumi",
+      "text": "Два адреса на один день в Гонконге. В «Cheung Hing Kee (Tsim Sha Tsui)» наш выбор — вонтоны, китайские пельмени с начинкой. В «Sushi Wadatsumi» — суши. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "hong-kong-cheung-hing-kee-tsim-sha-tsui-e20bc8",
+          "hong-kong-sushi-wadatsumi-968370"
+        ]
+      ]
+    },
+    {
+      "id": "singapore-walk",
+      "city": "singapore",
+      "kind": "Два вкуса города",
+      "title": "Song Fa Bak Kut Teh (New Bridge Road) → Shoukouwa",
+      "text": "Два адреса на один день в Сингапуре. В «Song Fa Bak Kut Teh (New Bridge Road)» наш выбор — бак кут тех, суп из свиных рёбрышек. В «Shoukouwa» — суши. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "singapore-song-fa-bak-kut-teh-new-bridge-road-168b02",
+          "singapore-shoukouwa-563d2c"
+        ]
+      ]
+    },
+    {
+      "id": "istanbul-walk",
+      "city": "istanbul",
+      "kind": "Два вкуса города",
+      "title": "Tershane → Nicole",
+      "text": "Два адреса на один день в Стамбуле. В «Tershane» наш выбор — кебабы с гриля. В «Nicole» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "istanbul-tershane-10ad84",
+          "istanbul-nicole-24e8e2"
+        ]
+      ]
+    },
+    {
+      "id": "los-angeles-walk",
+      "city": "los-angeles",
+      "kind": "Два вкуса города",
+      "title": "Maccheroni Republic → Bar Sawa",
+      "text": "Два адреса на один день в Лос-Анджелесе. В «Maccheroni Republic» наш выбор — паста биголи с рагу из говядины и колбасок. В «Bar Sawa» — суши-сет омакасе. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "los-angeles-maccheroni-republic-76d80c",
+          "los-angeles-bar-sawa-449544"
+        ]
+      ]
+    },
+    {
+      "id": "bangkok-walk",
+      "city": "bangkok",
+      "kind": "Два вкуса города",
+      "title": "K. Panich → POTONG",
+      "text": "Два адреса на один день в Бангкоке. В «K. Panich» наш выбор — клейкий рис с манго. В «POTONG» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "bangkok-k-panich-bb388d",
+          "bangkok-potong-8943e6"
+        ]
+      ]
+    },
+    {
+      "id": "seoul-walk",
+      "city": "seoul",
+      "kind": "Два вкуса города",
+      "title": "Pildong Myeonok → La Yeon",
+      "text": "Два адреса на один день в Сеуле. В «Pildong Myeonok» наш выбор — гречневая лапша. В «La Yeon» — пулькоги, жареное маринованное мясо. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "seoul-pildong-myeonok-8ddd36",
+          "seoul-la-yeon-dc84e3"
+        ]
+      ]
+    },
+    {
+      "id": "madrid-walk",
+      "city": "madrid",
+      "kind": "Два вкуса города",
+      "title": "Fismuler → Coque",
+      "text": "Два адреса на один день в Мадриде. В «Fismuler» наш выбор — тортилья с сардинами на гриле и домашним софрито. В «Coque» — сырный пирог. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "madrid-fismuler-33d683",
+          "madrid-coque-01a768"
+        ]
+      ]
+    },
+    {
+      "id": "amsterdam-walk",
+      "city": "amsterdam",
+      "kind": "Два вкуса города",
+      "title": "Watergang → CUE",
+      "text": "Два адреса на один день в Амстердаме. В «Watergang» наш выбор — меню-сюрприз из пяти подач. В «CUE» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "amsterdam-watergang-d27868",
+          "amsterdam-cue-5daeae"
+        ]
+      ]
+    },
+    {
+      "id": "lisbon-walk",
+      "city": "lisbon",
+      "kind": "Два вкуса города",
+      "title": "Os Tibetanos → 2Monkeys",
+      "text": "Два адреса на один день в Лиссабоне. В «Os Tibetanos» наш выбор — стейк из сейтана с грибным соусом. В «2Monkeys» — тяван-муси, японский паровой яичный крем с луком. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "lisbon-os-tibetanos-9df6d0",
+          "lisbon-2monkeys-889755"
+        ]
+      ]
+    },
+    {
+      "id": "vienna-walk",
+      "city": "vienna",
+      "kind": "Два вкуса города",
+      "title": "Zum weissen Rauchfangkehrer → HAUSBAR Wien",
+      "text": "Два адреса на один день в Вене. В «Zum weissen Rauchfangkehrer» наш выбор — венский шницель. В «HAUSBAR Wien» — меню шефа из пяти подач. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "vienna-zum-weissen-rauchfangkehrer-6bc423",
+          "vienna-hausbar-wien-cbc697"
+        ]
+      ]
+    },
+    {
+      "id": "prague-walk",
+      "city": "prague",
+      "kind": "Два вкуса города",
+      "title": "Dergi Praha → Reason",
+      "text": "Два адреса на один день в Праге. В «Dergi Praha» наш выбор — грузинские хинкали с разными начинками. В «Reason» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "prague-dergi-praha-76afb7",
+          "prague-reason-35e1c3"
+        ]
+      ]
+    },
+    {
+      "id": "florence-walk",
+      "city": "florence",
+      "kind": "Два вкуса города",
+      "title": "Trattoria l'Oriuolo → Il Palagio",
+      "text": "Два адреса на один день во Флоренции. В «Trattoria l'Oriuolo» наш выбор — паштет из куриной печени. В «Il Palagio» — ризотто. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "florence-trattoria-l-oriuolo-fb6bde",
+          "florence-il-palagio-e7ccf6"
+        ]
+      ]
+    },
+    {
+      "id": "milan-walk",
+      "city": "milan",
+      "kind": "Два вкуса города",
+      "title": "La Cucina de' Mibabbo → Autem*",
+      "text": "Два адреса на один день в Милане. В «La Cucina de' Mibabbo» наш выбор — стейк на Т-образной кости. В «Autem*» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "milan-la-cucina-de-mibabbo-bbad7a",
+          "milan-autem-e451ee"
+        ]
+      ]
+    },
+    {
+      "id": "berlin-walk",
+      "city": "berlin",
+      "kind": "Два вкуса города",
+      "title": "Fukagawa Ramen XBerg → Horváth",
+      "text": "Два адреса на один день в Берлине. В «Fukagawa Ramen XBerg» наш выбор — рамен, пшеничная лапша в бульоне. В «Horváth» — дегустационное меню с подбором напитков из овощных соков. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "berlin-fukagawa-ramen-xberg-28d540",
+          "berlin-horvath-cbcda7"
+        ]
+      ]
+    },
+    {
+      "id": "athens-walk",
+      "city": "athens",
+      "kind": "Два вкуса города",
+      "title": "Nolan → SENSE",
+      "text": "Два адреса на один день в Афинах. В «Nolan» наш выбор — фирменная жареная курица Nolan. В «SENSE» — вегетарианское дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "athens-nolan-f6a23b",
+          "athens-sense-4d0d2e"
+        ]
+      ]
+    },
+    {
+      "id": "venice-walk",
+      "city": "venice",
+      "kind": "Два вкуса города",
+      "title": "Sullaluna → Osteria da Fiore",
+      "text": "Два адреса на один день в Венеции. В «Sullaluna» наш выбор — кростини с разными сырами. В «Osteria da Fiore» — равиоли. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "venice-sullaluna-371acf",
+          "venice-osteria-da-fiore-1f43ef"
+        ]
+      ]
+    },
+    {
+      "id": "munich-walk",
+      "city": "munich",
+      "kind": "Два вкуса города",
+      "title": "Das Tschecherl → Brothers",
+      "text": "Два адреса на один день в Мюнхене. В «Das Tschecherl» наш выбор — австрийский шницель и гуляш. В «Brothers» — дегустационное меню из шести подач. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "munich-das-tschecherl-f96f5f",
+          "munich-brothers-bb018f"
+        ]
+      ]
+    },
+    {
+      "id": "copenhagen-walk",
+      "city": "copenhagen",
+      "kind": "Два вкуса города",
+      "title": "Aamanns 1921 → a|o|c",
+      "text": "Два адреса на один день в Копенгагене. В «Aamanns 1921» наш выбор — равиоли. В «a|o|c» — устрицы. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "copenhagen-aamanns-1921-2f889a",
+          "copenhagen-a-o-c-0dc932"
+        ]
+      ]
+    },
+    {
+      "id": "dublin-walk",
+      "city": "dublin",
+      "kind": "Два вкуса города",
+      "title": "Amy Austin → Patrick Guilbaud",
+      "text": "Два адреса на один день в Дублине. В «Amy Austin» наш выбор — тирамису. В «Patrick Guilbaud» — ромовая баба фламбе с ромом на выбор. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "dublin-amy-austin-2f9d51",
+          "dublin-patrick-guilbaud-28454d"
+        ]
+      ]
+    },
+    {
+      "id": "brussels-walk",
+      "city": "brussels",
+      "kind": "Два вкуса города",
+      "title": "El Fontan → senzanome",
+      "text": "Два адреса на один день в Брюсселе. В «El Fontan» наш выбор — колбаски чоризо в сидре. В «senzanome» — ризотто с соусом из морского ежа и маслом с травами. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "brussels-el-fontan-11759f",
+          "brussels-senzanome-d37f4c"
+        ]
+      ]
+    },
+    {
+      "id": "budapest-walk",
+      "city": "budapest",
+      "kind": "Два вкуса города",
+      "title": "MoszkvaTéЯ Bisztró → Costes Downtown",
+      "text": "Два адреса на один день в Будапеште. В «MoszkvaTéЯ Bisztró» наш выбор — котлета по-киевски и пельмени. В «Costes Downtown» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "budapest-moszkvate-bisztro-27d352",
+          "budapest-costes-downtown-0d7bc9"
+        ]
+      ]
+    },
+    {
+      "id": "kyoto-walk",
+      "city": "kyoto",
+      "kind": "Два вкуса города",
+      "title": "Kyogoku Kaneyo → Sushi Rakumi",
+      "text": "Два адреса на один день в Киото. В «Kyogoku Kaneyo» наш выбор — пресноводный угорь. В «Sushi Rakumi» — морской угорь. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "kyoto-kyogoku-kaneyo-9144bb",
+          "kyoto-sushi-rakumi-44cc73"
+        ]
+      ]
+    },
+    {
+      "id": "osaka-walk",
+      "city": "osaka",
+      "kind": "Два вкуса города",
+      "title": "Sobadokoro Toki → HAJIME",
+      "text": "Два адреса на один день в Осаке. В «Sobadokoro Toki» наш выбор — мисо-суп. В «HAJIME» — дегустационное меню с подбором напитков. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "osaka-sobadokoro-toki-9e706c",
+          "osaka-hajime-53486f"
+        ]
+      ]
+    },
+    {
+      "id": "hanoi-walk",
+      "city": "hanoi",
+      "kind": "Два вкуса города",
+      "title": "Mr Bảy Miền Tây → T.U.N.G dining",
+      "text": "Два адреса на один день в Ханое. В «Mr Bảy Miền Tây» наш выбор — спринг-роллы. В «T.U.N.G dining» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "hanoi-mr-bay-mien-tay-980c8f",
+          "hanoi-t-u-n-g-dining-6b7936"
+        ]
+      ]
+    },
+    {
+      "id": "ho-chi-minh-walk",
+      "city": "ho-chi-minh",
+      "kind": "Два вкуса города",
+      "title": "Bếp Mẹ ỉn (Le Thanh Ton Street) → The Monkey Gallery Dining",
+      "text": "Два адреса на один день в Хошимине. В «Bếp Mẹ ỉn (Le Thanh Ton Street)» наш выбор — жареный рис. В «The Monkey Gallery Dining» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "ho-chi-minh-bep-me-in-le-thanh-ton-street-083081",
+          "ho-chi-minh-the-monkey-gallery-dining-7247ad"
+        ]
+      ]
+    },
+    {
+      "id": "taipei-walk",
+      "city": "taipei",
+      "kind": "Два вкуса города",
+      "title": "Tien Hsia San Chueh → EMBERS",
+      "text": "Два адреса на один день в Тайбэе. В «Tien Hsia San Chueh» наш выбор — суп с говядиной и лапшой. В «EMBERS» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "taipei-tien-hsia-san-chueh-f3f837",
+          "taipei-embers-a231c2"
+        ]
+      ]
+    },
+    {
+      "id": "kuala-lumpur-walk",
+      "city": "kuala-lumpur",
+      "kind": "Два вкуса города",
+      "title": "Limapulo → Hide",
+      "text": "Два адреса на один день в Куала-Лумпуре. В «Limapulo» наш выбор — лакса, пряный суп с лапшой. В «Hide» — дегустационное меню. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "kuala-lumpur-limapulo-34d7e4",
+          "kuala-lumpur-hide-9611d0"
+        ]
+      ]
+    },
+    {
+      "id": "guangzhou-walk",
+      "city": "guangzhou",
+      "kind": "Два вкуса города",
+      "title": "Enning Liu Fu Ji (Donghua East Road) → Yong",
+      "text": "Два адреса на один день в Гуанчжоу. В «Enning Liu Fu Ji (Donghua East Road)» наш выбор — вонтоны, китайские пельмени с начинкой. В «Yong» — холодная пятицветная лапша с лангустом. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "guangzhou-enning-liu-fu-ji-donghua-east-road-a1fb62",
+          "guangzhou-yong-62de14"
+        ]
+      ]
+    },
+    {
+      "id": "macau-walk",
+      "city": "macau",
+      "kind": "Два вкуса города",
+      "title": "Yi Shun (Macau) → Robuchon au Dôme",
+      "text": "Два адреса на один день в Макао. В «Yi Shun (Macau)» наш выбор — сладкий суп из семян лотоса с яйцом. В «Robuchon au Dôme» — десерты на выбор с сервировочной тележки. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "macau-yi-shun-macau-e4ebc8",
+          "macau-robuchon-au-dome-917f5a"
+        ]
+      ]
+    },
+    {
+      "id": "san-francisco-walk",
+      "city": "san-francisco",
+      "kind": "Два вкуса города",
+      "title": "Frances → Ken",
+      "text": "Два адреса на один день в Сан-Франциско. В «Frances» наш выбор — паста в форме ракушек с рагу из вагю. В «Ken» — суши. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "san-francisco-frances-bcead6",
+          "san-francisco-ken-3e151c"
+        ]
+      ]
+    },
+    {
+      "id": "miami-walk",
+      "city": "miami",
+      "kind": "Два вкуса города",
+      "title": "Tam Tam → Elcielo Miami",
+      "text": "Два адреса на один день в Майами. В «Tam Tam» наш выбор — свиные рёбра в тамариндовой глазури. В «Elcielo Miami» — буньюэло — жареный шарик из теста с белыми грибами и чёрным трюфелем. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "miami-tam-tam-cd3bbd",
+          "miami-elcielo-miami-9dd543"
+        ]
+      ]
+    },
+    {
+      "id": "chicago-walk",
+      "city": "chicago",
+      "kind": "Два вкуса города",
+      "title": "Taqueria Chingón → All Well",
+      "text": "Два адреса на один день в Чикаго. В «Taqueria Chingón» наш выбор — тако с кровяной колбасой и острой сальсой мача. В «All Well» — перепёлка с трюфельной начинкой. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "chicago-taqueria-chingon-69130c",
+          "chicago-all-well-cedcf2"
+        ]
+      ]
+    },
+    {
+      "id": "washington-walk",
+      "city": "washington",
+      "kind": "Два вкуса города",
+      "title": "Astoria DC → Obelisk",
+      "text": "Два адреса на один день в Вашингтоне. В «Astoria DC» наш выбор — баранина с зирой. В «Obelisk» — телячья отбивная на двоих. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "washington-astoria-dc-eb8e34",
+          "washington-obelisk-11cc24"
+        ]
+      ]
+    },
+    {
+      "id": "orlando-walk",
+      "city": "orlando",
+      "kind": "Два вкуса города",
+      "title": "UniGirl → June",
+      "text": "Два адреса на один день в Орландо. В «UniGirl» наш выбор — онигири с жареной курицей. В «June» — тостады с крабом. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "orlando-unigirl-e8b0c4",
+          "orlando-june-ec3f11"
+        ]
+      ]
+    },
+    {
+      "id": "san-diego-walk",
+      "city": "san-diego",
+      "kind": "Два вкуса города",
+      "title": "LOLA 55 → Kingfisher",
+      "text": "Два адреса на один день в Сан-Диего. В «LOLA 55» наш выбор — тако со свиной грудинкой и ананасом. В «Kingfisher» — рисовая каша конджи с лесными грибами. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "san-diego-lola-55-84c537",
+          "san-diego-kingfisher-31570b"
+        ]
+      ]
+    },
+    {
+      "id": "toronto-walk",
+      "city": "toronto",
+      "kind": "Два вкуса города",
+      "title": "Bar Goa → Jacobs & Co. Steakhouse",
+      "text": "Два адреса на один день в Торонто. В «Bar Goa» наш выбор — карри из бычьего хвоста по-хайдарабадски. В «Jacobs & Co. Steakhouse» — воздушные булочки с выдержанным чеддером. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "toronto-bar-goa-a6f444",
+          "toronto-jacobs-co-steakhouse-d0efa4"
+        ]
+      ]
+    },
+    {
+      "id": "vancouver-walk",
+      "city": "vancouver",
+      "kind": "Два вкуса города",
+      "title": "Moltaqa Moroccan Restaurant → Hawksworth Restaurant",
+      "text": "Два адреса на один день в Ванкувере. В «Moltaqa Moroccan Restaurant» наш выбор — баклажан с начинкой из грецких орехов. В «Hawksworth Restaurant» — бараньи котлеты на кости с хариссой. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "vancouver-moltaqa-moroccan-restaurant-93372e",
+          "vancouver-hawksworth-restaurant-c8e944"
+        ]
+      ]
+    },
+    {
+      "id": "mexico-city-walk",
+      "city": "mexico-city",
+      "kind": "Два вкуса города",
+      "title": "Tacos del Valle → Bella Aurora",
+      "text": "Два адреса на один день в Мехико. В «Tacos del Valle» наш выбор — тако со свининой с вертела. В «Bella Aurora» — тирамису. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "mexico-city-tacos-del-valle-c5c150",
+          "mexico-city-bella-aurora-7b5424"
+        ]
+      ]
+    },
+    {
+      "id": "sao-paulo-walk",
+      "city": "sao-paulo",
+      "kind": "Два вкуса города",
+      "title": "Capim Santo → Ryo Gastronomia",
+      "text": "Два адреса на один день в Сан-Паулу. В «Capim Santo» наш выбор — равиоли из тапиоки с сыром канастра. В «Ryo Gastronomia» — тихоокеанский желтохвост. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "sao-paulo-capim-santo-8a8821",
+          "sao-paulo-ryo-gastronomia-5d6ab9"
+        ]
+      ]
+    },
+    {
+      "id": "rio-de-janeiro-walk",
+      "city": "rio-de-janeiro",
+      "kind": "Два вкуса города",
+      "title": "Brota → Oteque",
+      "text": "Два адреса на один день в Рио-де-Жанейро. В «Brota» наш выбор — тайское карри с рисом басмати. В «Oteque» — сезонный дегустационный сет. Проверьте расписание обеих кухонь перед прогулкой.",
+      "days": [
+        [
+          "rio-de-janeiro-brota-96745f",
+          "rio-de-janeiro-oteque-2dd71c"
+        ]
+      ]
     }
   ],
   "selections": {
@@ -1239,7 +1889,57 @@ window.EDITORIAL = {
       "baku-firuze",
       "tashkent-beshqozon",
       "astana-arnau",
-      "bishkek-frunze"
+      "bishkek-frunze",
+      "paris-sola-eb1d3f",
+      "london-michael-caines-at-the-stafford-dffe86",
+      "new-york-dirt-candy-cc857d",
+      "dubai-jara-by-martin-berasategui-b92a31",
+      "tokyo-sushi-kanesaka-d7db25",
+      "rome-il-ristorante-alain-ducasse-roma-1cc0c6",
+      "barcelona-angle-179b42",
+      "abu-dhabi-oak-room-42a1a8",
+      "beijing-mansion-cuisine-by-jingyan-0dd256",
+      "shanghai-fabula-599b9c",
+      "hong-kong-sushi-wadatsumi-968370",
+      "singapore-shoukouwa-563d2c",
+      "istanbul-nicole-24e8e2",
+      "los-angeles-bar-sawa-449544",
+      "bangkok-potong-8943e6",
+      "seoul-la-yeon-dc84e3",
+      "madrid-coque-01a768",
+      "amsterdam-cue-5daeae",
+      "lisbon-2monkeys-889755",
+      "vienna-hausbar-wien-cbc697",
+      "prague-reason-35e1c3",
+      "florence-il-palagio-e7ccf6",
+      "milan-autem-e451ee",
+      "berlin-horvath-cbcda7",
+      "athens-sense-4d0d2e",
+      "venice-osteria-da-fiore-1f43ef",
+      "munich-brothers-bb018f",
+      "copenhagen-a-o-c-0dc932",
+      "dublin-patrick-guilbaud-28454d",
+      "brussels-senzanome-d37f4c",
+      "budapest-costes-downtown-0d7bc9",
+      "kyoto-sushi-rakumi-44cc73",
+      "osaka-hajime-53486f",
+      "hanoi-t-u-n-g-dining-6b7936",
+      "ho-chi-minh-the-monkey-gallery-dining-7247ad",
+      "taipei-embers-a231c2",
+      "kuala-lumpur-hide-9611d0",
+      "guangzhou-yong-62de14",
+      "macau-robuchon-au-dome-917f5a",
+      "san-francisco-ken-3e151c",
+      "miami-elcielo-miami-9dd543",
+      "chicago-all-well-cedcf2",
+      "washington-obelisk-11cc24",
+      "orlando-june-ec3f11",
+      "san-diego-kingfisher-31570b",
+      "toronto-jacobs-co-steakhouse-d0efa4",
+      "vancouver-hawksworth-restaurant-c8e944",
+      "mexico-city-bella-aurora-7b5424",
+      "sao-paulo-ryo-gastronomia-5d6ab9",
+      "rio-de-janeiro-oteque-2dd71c"
     ],
     "travel": [
       "moscow-white-rabbit",
@@ -1318,7 +2018,57 @@ window.EDITORIAL = {
       "baku-dolma",
       "tashkent-afsona",
       "astana-qazaq-gourmet",
-      "bishkek-faiza-mederova"
+      "bishkek-faiza-mederova",
+      "paris-kodawari-ramen-yokocho-5a82eb",
+      "london-bao-3eaf2a",
+      "new-york-c-as-in-charlie-a50672",
+      "dubai-fi-lia-0fcd81",
+      "tokyo-ginza-haru-chan-ramen-6e3125",
+      "rome-cipasso-77ebd8",
+      "barcelona-tru-8460f5",
+      "abu-dhabi-byblos-sur-mer-bfb16b",
+      "beijing-pang-mei-noodles-xiang-er-hutong-008c09",
+      "shanghai-chun-bb6bfc",
+      "hong-kong-cheung-hing-kee-tsim-sha-tsui-e20bc8",
+      "singapore-song-fa-bak-kut-teh-new-bridge-road-168b02",
+      "istanbul-tershane-10ad84",
+      "los-angeles-maccheroni-republic-76d80c",
+      "bangkok-k-panich-bb388d",
+      "seoul-pildong-myeonok-8ddd36",
+      "madrid-fismuler-33d683",
+      "amsterdam-watergang-d27868",
+      "lisbon-os-tibetanos-9df6d0",
+      "vienna-zum-weissen-rauchfangkehrer-6bc423",
+      "prague-dergi-praha-76afb7",
+      "florence-trattoria-l-oriuolo-fb6bde",
+      "milan-la-cucina-de-mibabbo-bbad7a",
+      "berlin-fukagawa-ramen-xberg-28d540",
+      "athens-nolan-f6a23b",
+      "venice-sullaluna-371acf",
+      "munich-das-tschecherl-f96f5f",
+      "copenhagen-aamanns-1921-2f889a",
+      "dublin-amy-austin-2f9d51",
+      "brussels-el-fontan-11759f",
+      "budapest-moszkvate-bisztro-27d352",
+      "kyoto-kyogoku-kaneyo-9144bb",
+      "osaka-sobadokoro-toki-9e706c",
+      "hanoi-mr-bay-mien-tay-980c8f",
+      "ho-chi-minh-bep-me-in-le-thanh-ton-street-083081",
+      "taipei-tien-hsia-san-chueh-f3f837",
+      "kuala-lumpur-limapulo-34d7e4",
+      "guangzhou-enning-liu-fu-ji-donghua-east-road-a1fb62",
+      "macau-yi-shun-macau-e4ebc8",
+      "san-francisco-frances-bcead6",
+      "miami-tam-tam-cd3bbd",
+      "chicago-taqueria-chingon-69130c",
+      "washington-astoria-dc-eb8e34",
+      "orlando-unigirl-e8b0c4",
+      "san-diego-lola-55-84c537",
+      "toronto-bar-goa-a6f444",
+      "vancouver-moltaqa-moroccan-restaurant-93372e",
+      "mexico-city-tacos-del-valle-c5c150",
+      "sao-paulo-capim-santo-8a8821",
+      "rio-de-janeiro-brota-96745f"
     ]
   }
 };

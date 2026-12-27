@@ -127,6 +127,7 @@ document.addEventListener('submit',e=>{
  if(e.target.id==='global')navigate('catalog',{q:$('#global input').value})
 });
 document.addEventListener('input',e=>{
+ if(e.target.closest('.gt-city-search'))filterCities(e.target);
  if(e.target.closest('#global'))searchResults();
  if(e.target.matches('#filters input'))refresh(true)
 });
@@ -146,7 +147,7 @@ document.addEventListener('change',e=>{
   }else refresh(true)
  }
  if(e.target.matches('#roll select')){
-   if(e.target.name==='city')$('#roll select[name=budget]').closest('label').outerHTML=factor('budget',gtL('Средний чек',"Average bill"),budgetOptions(e.target.value));
+   if(e.target.name==='city')$('#roll select[name=budget]').closest('label').outerHTML=factor('budget',budgetLabel(e.target.value),budgetOptions(e.target.value));
    pool()
  }
 });

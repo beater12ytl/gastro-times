@@ -15,13 +15,14 @@ const cityNames={
 };
 const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-function aboutEnglish({guide,places,template}){
+function aboutEnglish({guide,places,template,translations}){
+  for(const [id,c] of Object.entries(translations||{}))cityNames[id]=c.name;
   const origin='https://gastrotimes.ru/';
   const url=origin+'en/about/',ru=origin+'about/',image=origin+'assets/cafe.webp';
   const brand=guide.title;
   const cities=guide.cities.slice().sort((a,b)=>(cityNames[a.key]||a.name).localeCompare(cityNames[b.key]||b.name,'en'));
   const title=`About ${brand} | A dining guide to ${cities.length} cities`;
-  const description=`Explore ${brand}, a free restaurant guide to ${cities.length} cities. Find places to eat, see what to order and learn how to search the Russian-language listings.`;
+  const description=`Explore ${brand}, a free restaurant guide to ${cities.length} cities. Find places to eat, see what to order and plan a food walk in English or Russian.`;
   const alt='A watercolour illustration of a street café';
   const schema={'@context':'https://schema.org','@graph':[
     {'@type':'WebSite','@id':origin+'#site',name:brand,url:origin,inLanguage:['ru','en']},
@@ -112,10 +113,10 @@ ${shared.join('\n')}
     <div class="copy">
       <div class="eyebrow">About the guide</div>
       <h1>Every city has<br><em>its own flavour<svg viewBox="0 0 315 18" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 13Q138 -3 310 7Q139 1 36 15" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"/><path d="M9 10Q105 1 290 9" stroke="currentColor" opacity=".7"/></svg></em></h1>
-      <p>${escape(brand)} is a free guide to ${places.length.toLocaleString('en-GB')} restaurants, cafés and bakeries in ${cities.length} cities across Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Russia, Tajikistan and Uzbekistan.</p>
+      <p>${escape(brand)} is a free guide to ${places.length.toLocaleString('en-GB')} restaurants, cafés and bakeries in ${cities.length} cities across Europe, Asia and the Americas.</p>
       <div class="row"><a class="btn primary" href="/en/about/#cities">Choose a city</a>
         <a class="btn" href="/catalog/" hreflang="ru">All places</a></div>
-      <small>The listings, maps and journal are in Russian.</small>
+      <small>Switch between English and Russian in the guide settings.</small>
     </div>
     <div class="scene"><img src="assets/cafe.webp" alt="${alt}" width="1536" height="1024"></div>
   </section>
@@ -123,7 +124,7 @@ ${shared.join('\n')}
     <section>
       <h2>How we choose</h2>
       <p>Our editors look for dishes that tell you something about a city. In Minsk, try the potato pancakes with porcini sauce at ${venue('minsk-01','Litviny')}. In Yerevan, start with the beef kebab with tarragon sauce at ${venue('yerevan-01','Mov')}.</p>
-      <p>Each listing gives you an address and a dish to try. Prices, where available, are estimates in local currency. Check the latest menu with the venue before you go.</p>
+      <p>Listings include an address and suggestions for choosing a dish. Prices are local estimates or relative price bands. Check the latest menu with the venue before you go.</p>
     </section>
     <section>
       <h2>How to search</h2>

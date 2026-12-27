@@ -52,6 +52,7 @@
     const where=p.name+' '+cityIn(c);
     const address=clean(p.address).replace(/[.]+$/,'');
     const full=where+', '+address+'.';
+    if(p.menuTip)return trim(full+' '+p.cuisine+'. '+p.reason+'. Адрес, карта и контакты.');
     const dish=clean(p.dish).replace(/[.]+$/,'')+'.';
     const pick=({4:'Что взять на завтрак?',6:'Что попробовать?',7:'Что попробовать из местного меню?',8:'Что попробовать?'})[p.cat]||'Что заказать?';
     const order=pick+' '+dish;
@@ -121,7 +122,7 @@
   }
   function inCollection(id){
     if(editorial.selections[id])return editorial.selections[id].map(k=>placeById.get(k)).filter(Boolean);
-    return places.filter(p=>({value:p.price&&p.price<=cityByKey.get(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[id]);
+    return places.filter(p=>({value:p.priceLevel===1||p.price&&p.price<=cityByKey.get(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[id]);
   }
   function forPath(rawPath,post){
     const path=normalizePath(rawPath);
@@ -141,7 +142,7 @@
       type='CollectionPage';
       name='Все места';
       title='Каталог ресторанов, кафе и пекарен';
-      description=`${count(places.length)} в ${cityCount} с адресами и фотографиями. Найдите заведение по названию, типу кухни, бюджету или поводу.`;
+      description=`${count(places.length)} в ${cityCount} с адресами и картой. Найдите заведение по названию, типу кухни, бюджету или поводу.`;
     }else if(kind==='city'&&cityByKey.has(key)){
       type='CollectionPage';
       const c=cityByKey.get(key);
@@ -157,7 +158,7 @@
       const feature=clean(p.features?.[0]);
       const topic=/кухня$|^завтраки|^пекарня$|^кондитерская$|^кофейня$|^кафе$|^дегустационный сет$/i.test(feature)
         && !p.name.toLowerCase().includes(feature.toLowerCase())?feature.toLowerCase():'';
-      const suffix=[topic,cost?'адрес и средний чек':'что заказать']
+      const suffix=[topic,cost?'адрес и средний чек':p.menuTip?'кухня и адрес':'что заказать']
         .find(s=>s&&title.length+s.length<=48);
       if(suffix)title+=' — '+suffix;
       description=venueSummary(p,c,cost,topic);
@@ -169,6 +170,7 @@
         image:origin+image,description:p.review||p.reason,
         address:{'@type':'PostalAddress',streetAddress:p.address,addressLocality:c.name,addressCountry:c.country},
         ...(p.mapUrl?{hasMap:p.mapUrl}:{}),
+        ...(p.priceLevel?{priceRange:'$'.repeat(p.priceLevel)}:{}),
         ...(p.cuisine?{servesCuisine:p.cuisine}:{}),
         ...(Number.isFinite(p.lat)&&Number.isFinite(p.lng)?{geo:{'@type':'GeoCoordinates',latitude:p.lat,longitude:p.lng}}:{})};
     }else if(kind==='category'&&/^[1-9]\d*$/.test(key)&&categories[key]){
@@ -199,7 +201,7 @@
       title=name;
       const trips=routes.filter(r=>r.city===key);
       const example=trips.find(r=>r.days.length===1)||trips[0];
-      description=example?`Где поесть на прогулке ${cityIn(c)}? Начните с маршрута «${example.title}». В гиде есть адреса, расстояния между остановками и примерный бюджет.`:
+      description=example?`Где поесть на прогулке ${cityIn(c)}? Начните с маршрута «${example.title}». В гиде есть адреса, карта и расстояния между остановками.`:
         'Идеи для прогулок '+cityIn(c)+' с остановками в кафе и ресторанах.';
       cityCrumb(c);
       art(c);

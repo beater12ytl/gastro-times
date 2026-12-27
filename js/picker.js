@@ -5,7 +5,7 @@ function roulette(reset=true){
  popup(`<div class="eyebrow">${gtL("Случайное открытие","Surprise me")}</div><h2>${gtL("Куда пойдём?","Where shall we go?")}</h2>
  <form id="roll"><div class="stack">
  ${factor('city',gtL('Город',"City"),cityOptions,rollForm.city)}
- ${factor('budget',gtL('Средний чек',"Average bill"),budgetOptions(rollForm.city),rollForm.budget)}
+ ${factor('budget',budgetLabel(rollForm.city),budgetOptions(rollForm.city),rollForm.budget)}
  ${factor('mood',gtL('Настроение',"Mood"),numbered(occasions),rollForm.mood)}
  </div><div id="pool" aria-live="polite"></div><button class="btn primary">${icon('random')} ${gtL("Выбрать место","Choose a place")}</button></form>`);
  pool()
@@ -40,7 +40,7 @@ function answers(){
  const rank=places.filter(p=>(!quiz.city||quiz.city===p.city)&&affordable(p,quiz.budget,quiz.city)).map(p=>{
  const occasion=p.occasions.includes(+quiz.mood),newTaste=([1,2,9].includes(p.cat)||p.occasions.includes(5));
  const match=quiz.taste==='either'||newTaste===(quiz.taste==='new');
- return {p,score:(occasion?10:0)+(match?5:0)+(quiz.budget?p.price/Number(quiz.budget):0),occasion,match}
+ return {p,score:(occasion?10:0)+(match?5:0)+(Number(quiz.budget)?p.price/Number(quiz.budget):0),occasion,match}
  }).sort((a,b)=>b.score-a.score).slice(0,3);
  popup(`<div class="eyebrow">${gtL("По настроению","By mood")}</div><h2>${rank.length===3?gtL('Ваша тройка',"Your top three"):gtL('Похожие варианты',"Similar options")}</h2>
  ${rank.map(({p,occasion,match})=>`<div class="match">${compact(p)}<p>${occasion?gtL('Можно ',"Try ")+occasions[quiz.mood].toLowerCase()+'. ':gtL('Подходит по бюджету, немного другой повод. ',"Within budget, for a slightly different occasion. ")}${safe(p.reason.replace(/[.]$/,''))}.${match&&quiz.taste==='new'?gtL('<br><small>Из меню · ',"<br><small>On the menu · ")+safe(p.dish)+'</small>':''}</p></div>`).join('')||gtL('<p>Попробуйте увеличить бюджет.</p>',"<p>Try a higher budget.</p>")}

@@ -27,9 +27,9 @@ function loadPaper(){
 }
 function compile(output){
   const guide=data('config'),places=data('data/places'),editorial=data('data/editorial'),photos=data('data/photos');
-  assert(guide.cities.length<=70,'Guide limit exceeded (70 cities)');
+  assert(guide.cities.length>0,'Missing cities');
   assert(places.length>=2500,'Guide requires at least 2500 venues');
-  assert(places.length<=5000,'Guide limit exceeded (5000 venues)');
+  // Publishing requires complete city records, with no arbitrary global ceiling.
   const major=new Set('moscow petersburg almaty minsk novosibirsk ekaterinburg kazan krasnoyarsk nizhny chelyabinsk ufa krasnodar samara rostov yerevan omsk voronezh perm volgograd dushanbe shymkent tbilisi baku tashkent astana bishkek'.split(' '));
   const en=JSON.parse(read('js/data/english.js').replace(/^window\.GTEnglish\s*=\s*/,'').replace(/;\s*$/,''));
   assert.equal(new Set(places.map(p=>p.id)).size,places.length,'Duplicate venue ID');
@@ -38,6 +38,7 @@ function compile(output){
   const active=new Map(places.map(p=>[p.id,p.city]));
   for(const p of places){
     assert(cityIds.has(p.city),'Unknown city for '+p.id);
+    assert(/^[a-z0-9-]{1,60}$/.test(p.id),'Invalid review ID '+p.id);
     const translated=en.places[p.id];
     assert(translated&&['name','address','dish','cuisine','reason','review','note'].every(k=>translated[k]?.trim())&&Array.isArray(translated.features),'Missing English venue data for '+p.id);
     assert(fs.existsSync(path.join(root,'assets','venues',p.id+'.webp')),'Missing cover for '+p.id);
@@ -48,7 +49,7 @@ function compile(output){
   for(const id of Object.values(editorial.selections).flat())assert(active.has(id),'Unknown venue in selection '+id);
   for(const city of guide.cities){
     const n=places.filter(p=>p.city===city.key).length;
-    assert(n>=(major.has(city.key)?50:20)&&n<=100,'Check venue count for '+city.key);
+    assert(n>=(major.has(city.key)?50:30),'Check venue count for '+city.key);
     assert(en.cities[city.key]?.name&&en.cities[city.key]?.text,'Missing English city data for '+city.key);
     assert(fs.existsSync(path.join(root,'assets',city.art+'.webp')),'Missing illustration for '+city.key);
   }
@@ -98,11 +99,11 @@ function compile(output){
   const photosOf=p=>(photos[p.id]||[]).map(photo=>`<figure><img src="${escape(photo.file)}" alt="${escape(photo.kind)} · ${escape(p.name)}" loading="lazy" decoding="async"><figcaption>${ext(photo.source,'Источник снимка')}${photo.author?' · '+escape(photo.author):''}${photo.licenseUrl?' · '+ext(photo.licenseUrl,photo.license):''}</figcaption></figure>`).join('');
   function venue(p){
     const c=byCity.get(p.city);
-    const heading=`<div class="opening"><div class="eyebrow">${escape(p.note)}</div><h1>${escape(p.name)}</h1><div class="info">${escape(p.cuisine)}${p.price?' · ≈ '+escape(price(p))+' на человека':''}</div><p>${escape(c.name)}, ${escape(p.address)}</p><div class="row">${link('category/'+p.cat,categories[p.cat],'textlink')}</div></div>`;
-    const attrs=[['Зачем идти',p.reason],['Что попробовать',p.dish],['Когда идти',p.occasions.map(i=>occasions[i]).join(' · ')],['Особенности',p.features.join(' · ')]];
+    const heading=`<div class="opening"><div class="eyebrow">${escape(p.note)}</div><h1>${escape(p.name)}</h1><div class="info">${escape(p.cuisine)}${p.price?' · ≈ '+escape(price(p))+' на человека':p.priceLevel?' · '+['','Недорого','Средние цены','Выше среднего','Высокие цены'][p.priceLevel]:''}</div><p>${escape(c.name)}, ${escape(p.address)}</p><div class="row">${link('category/'+p.cat,categories[p.cat],'textlink')}</div></div>`;
+    const attrs=[['Зачем идти',p.menuTip||p.dish===p.reason?'':p.reason],[p.menuTip?'Как выбрать':'Что попробовать',c.world&&!p.menuTip?'':p.dish],['Когда идти',p.occasions.map(i=>occasions[i]).join(' · ')],['Особенности',p.features.join(' · ')]];
     const article=`<div class="article"><p class="lead">${escape(p.review)}</p><dl>${attrs.filter(([,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${escape(v)}</dd>`).join('')}</dl>${p.uncertain?'<p class="aside">'+escape(p.uncertain)+'</p>':''}</div>`;
-    const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext(p.mapUrl||'https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm','Яндекс Карты','btn'):'';
-    const aside=`<aside>${ext(p.site,'Страница заведения','btn primary')}${map}${link('city/'+c.key,'Все места '+c.in,'btn')}${link('routes/'+c.key,'Маршруты '+c.in,'btn')}</aside>`;
+    const map=Number.isFinite(p.lng)&&Number.isFinite(p.lat)?ext(p.mapUrl||'https://yandex.ru/maps/?ll='+p.lng+','+p.lat+'&z=17&pt='+p.lng+','+p.lat+',pm2rdm',p.mapLabel||'Яндекс Карты','btn'):'';
+    const aside=`<aside>${ext(p.site,'Страница заведения','btn primary')}${map}${link('city/'+c.key,'Все места '+c.in,'btn')}${link('routes/'+c.key,'Маршруты '+c.in,'btn')}${p.sources.some(url=>url.includes('openstreetmap.org/'))?ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink'):''}</aside>`;
     const gallery=photosOf(p);
     return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,'Карандаш и акварель · '+p.name,'venue-art',false)}<figcaption>Карандаш и акварель · Gastro Times</figcaption></figure>${article}${aside}</article>`+
       (gallery?`<section class="section">${section('Фотографии')}<div class="cards">${gallery}</div></section>`:'');
@@ -153,7 +154,7 @@ function compile(output){
       case 'collections':return head('Идеи для прогулки','Подборки редакции')+groups();
       case 'paper':return paperContents(meta);
       case 'collection':return head('Подборка редакции',meta.name,byCollection.get(key).text)+rows(seo.inCollection(key));
-      case 'routes':return head('Гастрономические маршруты',c.name,'Бюджет складывается из примерных чеков. Цены и часы работы лучше уточнить перед прогулкой.')+
+      case 'routes':return head('Гастрономические маршруты',c.name,c.world?'Два адреса для прогулки. Расстояния указаны по прямой.':'Бюджет складывается из примерных чеков. Цены и часы работы лучше уточнить перед прогулкой.')+
         `<div class="itineraries">${cityRoutes(c).map(r=>trip(r)).join('')}</div>`;
       case 'route':{
         const r=byRoute.get(key);
@@ -224,7 +225,7 @@ function compile(output){
   }
   for(const meta of pages)write(meta.path?meta.path+'/index.html':'index.html',pageHTML(meta));
   const {aboutEnglish}=require('./english.cjs');
-  write('en/about/index.html',aboutEnglish({guide,places,template}));
+  write('en/about/index.html',aboutEnglish({guide,places,template,translations:en.cities}));
   pages.push({url:seo.aboutLanguages.en});
   const entries=pages.map(meta=>'  <url><loc>'+escape(meta.url)+'</loc>'+
     (meta.story?'<lastmod>'+meta.story.modified+'</lastmod>':'')+'</url>');

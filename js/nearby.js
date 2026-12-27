@@ -22,8 +22,8 @@ function nearbySection(place){
     link('map/'+place.city,icon('map',17)+gtL(' На карте'," On the map"),'textlink',{pin:place.id})+
     '</div><div class="near-list">'+stops.map(({p,m})=>{
       const distance=Math.round(m/10)*10;
-      const map='https://yandex.ru/maps/?rtt=pd&rtext='+place.lat+','+place.lng+'~'+p.lat+','+p.lng;
-      const item=link('place/'+p.id,venuePicture(p)+'<div><div class="near-note">'+(p.cat===8?gtL('Кофе и десерты',"Coffee & desserts"):safe(p.cuisine))+' · '+distance+gtL(' м по прямой</div><h3>'," m in a straight line</div><h3>")+safe(p.name)+'</h3><p>'+safe(p.dish)+'</p><small>'+safe(p.address)+'</small></div>','near-card',preview);
+      const map=cityOf(p.city).world?'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+place.lat+','+place.lng+'&destination='+p.lat+','+p.lng:'https://yandex.ru/maps/?rtt=pd&rtext='+place.lat+','+place.lng+'~'+p.lat+','+p.lng;
+      const item=link('place/'+p.id,venuePicture(p)+'<div><div class="near-note">'+(p.cat===8?gtL('Кофе и десерты',"Coffee & desserts"):safe(p.cuisine))+' · '+distance+gtL(' м по прямой</div><h3>'," m in a straight line</div><h3>")+safe(p.name)+'</h3><p>'+safe(p.menuTip?p.cuisine:p.dish)+'</p><small>'+safe(p.address)+'</small></div>','near-card',preview);
       return '<article>'+item+ext(map,icon('route',17)+gtL(' Пеший маршрут'," Walking route"),'textlink')+'</article>';
     }).join('')+'</div></section>';
 }

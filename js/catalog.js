@@ -8,23 +8,42 @@ const thresholds={
  TJS:[50,100,150,200,300,500,700],MDL:[100,200,300,400,600,1000,1500],TMT:[30,60,100,150,200,300,500]
 };
 function budgetOptions(key){
- const steps=thresholds[currency(key)];
+ if(cityOf(key)?.world)return [['',gtL('Любой бюджет','Any budget')],...[1,2,3,4].map(n=>['tier'+n,priceTier(n)])];
+ const steps=thresholds[currency(key)]||thresholds.RUB;
  return [['',gtL('Любой чек',"Any budget")],...steps.map(n=>[n,gtL('До ',"Up to ")+price(n,key)]),['over',gtL('Больше ',"Over ")+price(steps.at(-1),key)]];
 }
 const budgets=budgetOptions('');
 const cityOptions=[['',gtL('Все города',"All cities")],...cities.slice().sort((a,b)=>a.name.localeCompare(b.name,GTLocale)).map(c=>[c.key,c.name])];
 const numbered=a=>a.map((v,i)=>[i||'',v]);
 const factor=(k,title,options,value='')=>`<label class="field ${value?'set':''}"><span>${title}</span><select name="${k}">${options.map(([id,text])=>`<option value="${safe(id)}" ${String(id)===String(value)?'selected':''}>${safe(text)}</option>`).join('')}</select>${icon('down',15)}</label>`;
-const words=new Map(places.map(p=>[p.id,normalize([p.also,p.name,p.cuisine,p.address,p.dish,p.reason,p.features.join(' '),p.review,p.city==='sochi'?(p.mountain?'Сочи Красная Поляна горы':'Сочи побережье'):cityOf(p.city).name].join(' '))]));
+const words=new Map(places.map(p=>[p.id,normalize([p.also,p.name,p.cuisine,p.address,p.dish,p.reason,p.features.join(' '),p.review,p.city==='sochi'?(p.mountain?'Сочи Красная Поляна горы':'Сочи побережье'):cityIndex.get(p.city)].join(' '))]));
 const cityTerms=new Map(cities.map(c=>[normalize(c.name),c.key]));
-for(const c of cities){cityTerms.set(c.key,c.key);cityTerms.set(normalize(c.also),c.key)}
+const countryTerms=new Map();
+for(const c of cities){
+ cityTerms.set(normalize(c.key),c.key);
+ cityTerms.set(normalize(c.also),c.key);
+ const country=['HK','MO'].includes(c.country)?'CN':c.country;
+ const labels=regionNames.map(n=>n?.of(country));
+ if(country==='CN')labels.push('China','Китай');
+ if(country==='AE')labels.push('ОАЭ','UAE','Emirates','Эмираты');
+ if(country==='US')labels.push('США','USA');
+ for(const name of labels.filter(Boolean)){
+  const token=normalize(name);
+  if(!countryTerms.has(token))countryTerms.set(token,new Set());
+  countryTerms.get(token).add(c.key);
+ }
+ for(const alias of (c.aliases||'').split('|').filter(Boolean)){
+  const token=normalize(alias);
+  if(!countryTerms.has(token))cityTerms.set(token,c.key);
+ }
+}
 for(const [key,terms] of Object.entries({
  moscow:['мск','москва','moscow'],petersburg:['питер','спб','st petersburg','saint petersburg','петербург','санкт петербург','санктпетербург','spb'],
  novosibirsk:['нск','новосиб'],ekaterinburg:['екб'],nizhny:['нн','нижний'],rostov:['ростов','ростов на дону'],
  krasnodar:['крд'],sochi:['сочи','sochi coast'],almaty:['алма ата','алмааты'],yerevan:['ереван'],
  astana:['нур султан','нурсултан'],shymkent:['чимкент'],tashkent:['toshkent'],bukhara:['buxoro'],samarkand:['samarqand']
 }))for(const term of terms)cityTerms.set(term,key);
-const termsByLength=[...cityTerms.keys(),'krasnaya polyana','красная поляна'].sort((a,b)=>b.length-a.length);
+const termsByLength=[...cityTerms.keys(),...countryTerms.keys(),'krasnaya polyana','красная поляна'].sort((a,b)=>b.length-a.length);
 const foodIcons={'🍕':'пицц','🍔':'бургер','🍣':'суши','🍝':'паст','☕':'кофе','🥐':'круассан','🍜':'рамен','🥟':'пельмен','🍰':'десерт'};
 let lastQuery,parsedQuery;
 function parseSearch(q){
@@ -36,16 +55,18 @@ function parseSearch(q){
  const city=mountain?'sochi':cityTerms.get(term);
  if(term)text=(text.startsWith(term)?text.slice(term.length):text.slice(0,-term.length)).trim();
  text=text.replace(/(^| )ваи[йи]?т рэббит(?= |$)/g,'$1white rabbit');
- parsedQuery={city,mountain,tokens:text?text.split(' '):[],valid:!!(city||text)};
+ const region=city?null:countryTerms.get(term);
+ parsedQuery={city,region,mountain,tokens:text?text.split(' '):[],valid:!!(city||region||text)};
  return parsedQuery;
 }
 const matches=(p,q)=>{
  if(!q||!q.trim())return true;
- const {city,mountain,tokens,valid}=parseSearch(q);
- if(!valid||(city&&p.city!==city)||(mountain&&!p.mountain))return false;
+ const {city,region,mountain,tokens,valid}=parseSearch(q);
+ if(!valid||(city&&p.city!==city)||(region&&!region.has(p.city))||(mountain&&!p.mountain))return false;
  return tokens.every(w=>words.get(p.id).includes(w));
 };
-const affordable=(p,b,city)=>!b||Boolean(p.price&&currency(p.city)===currency(city)&&(b==='over'?p.price>thresholds[currency(city)].at(-1):p.price<=Number(b)));
+const budgetLabel=key=>cityOf(key)?.world?gtL('Цены','Price range'):gtL('Средний чек','Average bill');
+const affordable=(p,b,city)=>!b||Boolean(p.priceLevel&&b==='tier'+p.priceLevel)||Boolean(p.price&&currency(p.city)===currency(city)&&(b==='over'?p.price>thresholds[currency(city)].at(-1):p.price<=Number(b)));
 const filtered=(list,f)=>list.filter(p=>(!f.city||p.city===f.city)&&(!f.area||p.mountain===(f.area==="mountain"))&&(!f.cat||p.cat===+f.cat)&&affordable(p,f.budget,f.city)&&(!f.cuisine||p.cuisine===f.cuisine||p.alsoCuisine===f.cuisine)&&(!f.mood||p.occasions.includes(+f.mood))&&(!f.tag||p.features.includes(f.tag)||p.alsoFeatures.includes(f.tag))&&matches(p,f.q));
 const filterValues=()=>Object.fromEntries(new FormData($('#filters')));
 const input=(q='')=>`<label class="searchbar ym-hide-content">${icon('search')}<input class="ym-disable-keys" type="search" name="q" aria-label="${gtL("Поиск по названию, блюду, кухне","Search by name, dish or cuisine")}" placeholder="${gtL("Название, блюдо или кухня","Name, dish or cuisine")}" value="${safe(q)}" autocomplete="off"></label>`;
@@ -73,7 +94,7 @@ function catPage(city,category,isMap){
  <div class="fields">
  ${city?'':factor('city',gtL('Город',"City"),cityOptions,cityKey)}
  ${factor('cat',gtL('Категория',"Category"),numbered(categories),cat)}
- ${factor('budget',gtL('Средний чек',"Average bill"),budgetOptions(cityKey),f.get('budget'))}
+ ${factor('budget',budgetLabel(cityKey),budgetOptions(cityKey),f.get('budget'))}
  ${factor('cuisine',gtL('Кухня',"Cuisine"),opts(set.map(p=>p.cuisine),f.get('cuisine'),'cuisine'),f.get('cuisine'))}
  ${factor('mood',gtL('Повод',"Occasion"),numbered(occasions),f.get('mood'))}
  ${factor('tag',gtL('Особенности',"Features"),opts(set.flatMap(p=>p.features),f.get('tag')),f.get('tag'))}
@@ -120,6 +141,7 @@ function displayMore(){
 }
 function routeDetail(r){
  const days=r.days.map(day=>day.map(find));
+ const abroad=cityOf(r.city)?.world;
  const known=days.flat().filter(p=>p.price);
  const sum=known.reduce((s,p)=>s+p.price,0);
  const total=days.flat().length;
@@ -127,16 +149,16 @@ function routeDetail(r){
   const rad=Math.PI/180;
   const h=Math.sin((b.lat-a.lat)*rad/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((b.lng-a.lng)*rad/2)**2;
   const m=12742000*Math.asin(Math.sqrt(h));
-  return m>=1000?(m/1000).toFixed(1).replace('.',',')+gtL(' км'," km"):Math.round(m/10)*10+gtL(' м'," m")
+  return m>=1000?(m/1000).toLocaleString(GTLocale,{maximumFractionDigits:1})+gtL(' км'," km"):Math.round(m/10)*10+gtL(' м'," m")
  };
  return `<article class="itinerary"><div class="eyebrow">${r.kind}</div><h2>${r.title}</h2><p>${r.text}</p>
- ${known.length===total?'<strong>≈ '+price(sum,r.city)+gtL(' на человека</strong>'," per person</strong>"):known.length?'<strong>≈ '+price(sum,r.city)+gtL(' за '," for ")+known.length+gtL(' из '," of ")+total+gtL(' остановок</strong><p class="hint">Для остальных остановок чек неизвестен.</p>'," stops</strong><p class=\"hint\">Prices are unavailable for the remaining stops.</p>"):gtL('<p class="hint">Пока нет данных о стоимости маршрута.</p>',"<p class=\"hint\">No price estimates for this route yet.</p>")}
+ ${abroad?'':known.length===total?'<strong>≈ '+price(sum,r.city)+gtL(' на человека</strong>'," per person</strong>"):known.length?'<strong>≈ '+price(sum,r.city)+gtL(' за '," for ")+known.length+gtL(' из '," of ")+total+gtL(' остановок</strong><p class="hint">Для остальных остановок чек неизвестен.</p>'," stops</strong><p class=\"hint\">Prices are unavailable for the remaining stops.</p>"):gtL('<p class="hint">Пока нет данных о стоимости маршрута.</p>',"<p class=\"hint\">No price estimates for this route yet.</p>")}
  ${days.map((day,d)=>`<div class="day">${days.length>1?gtL('<h3>День ',"<h3>Day ")+(d+1)+'</h3>':''}${day.map((p,i)=>`${i?`<small class="distance">${icon('route',17)} ${dist(day[i-1],p)} ${gtL("по прямой","in a straight line")}</small>`:''}${compact(p)}`).join('')}
- ${ext('https://yandex.ru/maps/?rtt=pd&rtext='+day.map(p=>p.lat+','+p.lng).join('~'),icon('map',18)+gtL('Пеший путь в Яндекс Картах',"Walking route on Yandex Maps"),'textlink')}</div>`).join('')}${shareBtn('route/'+r.id,gtL('Поделиться маршрутом',"Share route"))}</article>`
+ ${ext(abroad?'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+day[0].lat+','+day[0].lng+'&destination='+day.at(-1).lat+','+day.at(-1).lng:'https://yandex.ru/maps/?rtt=pd&rtext='+day.map(p=>p.lat+','+p.lng).join('~'),icon('map',18)+(abroad?gtL('Пеший путь в Google Картах','Walking route on Google Maps'):gtL('Пеший путь в Яндекс Картах',"Walking route on Yandex Maps")),'textlink')}</div>`).join('')}${shareBtn('route/'+r.id,gtL('Поделиться маршрутом',"Share route"))}</article>`
 }
 function routesPage(key,r){
  const c=cityOf(key);
- return heading(gtL('Гастрономические маршруты',"Food routes"),c.name,gtL('Бюджет складывается из примерных чеков. Между остановками указано расстояние по прямой, пеший путь может быть длиннее.',"The budget is based on estimated bills. Distances are measured in a straight line. The walk may be longer."))+
+ return heading(gtL('Гастрономические маршруты',"Food routes"),c.name,c.world?gtL('На карточках указан уровень цен. Расстояния между заведениями даны по прямой, пеший путь может быть длиннее.','Each stop shows its price band. Walking distances may be longer than the straight-line distances shown.'):gtL('Бюджет складывается из примерных чеков. Между остановками указано расстояние по прямой, пеший путь может быть длиннее.',"The budget is based on estimated bills. Distances are measured in a straight line. The walk may be longer."))+
  cityTabs('routes',key)+`<div class="itineraries ${r?'single':''}">${(r?[r]:routes.filter(v=>v.city===key)).map(routeDetail).join('')}</div>`
 }
 function passport(){

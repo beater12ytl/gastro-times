@@ -16,10 +16,11 @@ const patch=(f,edits)=>{
 const places=json('js/data/places.js'),guide=json('js/config.js');
 const city=new Map(guide.cities.map(c=>[c.key,c.name]));
 const norm=s=>s.toLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-zа-я0-9]+/g,' ').trim();
+const en=json('js/data/english.js');
 const index=places.map(p=>{
  const where=city.get(p.city)+' · '+p.address;
  assert(/^[a-z0-9_-]+$/.test(p.id)&&city.has(p.city)&&fs.existsSync(path.join(site,'assets/venues',p.id+'.webp')),p.id);
- const data=[p.name,where,p.dish,p.cuisine,guide.categories[p.cat],p.note,...(p.features||[])].join(' ');
+ const data=[p.name,where,p.dish,p.cuisine,guide.categories[p.cat],p.note,en.cities[p.city].name,en.places[p.id].name,en.places[p.id].cuisine,en.places[p.id].dish,...(p.features||[])].join(' ');
  return [p.id,p.name,where,norm(p.name),norm(data)].map(x=>x.replace(/[\n\r\t]/g,' ')).join('\t');
 });
 write(path.join(out,'assets/search.tsv'),index.join('\n'));

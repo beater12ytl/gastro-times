@@ -528,13 +528,51 @@ const Paper=(()=>{
         node.innerHTML=`<div class="pp-player"><video controls playsinline loop muted preload="none" aria-label="${safe(p.title||m.caption||t('Видео Gastro Times','Gastro Times video'))}"></video><span class="pp-video-error"></span></div>
           <div class="pp-film-info"><div class="pp-film-text"><strong>${link(postPath(p),safe(p.title||t('К публикации','View post')),'pp-link')}</strong>${m.caption?'<small>'+safe(m.caption)+'</small>':''}${text?'<p>'+safe(text)+'</p>':''}${guideLinks(links)}</div>
             ${actions(p)}<p class="pp-note" role="alert"></p></div>`;
+        const box=node.querySelector('.pp-player'),video=box.querySelector('video');
+        // A single decoder feeds both the uncropped player and a tiny blurred backdrop.
+        // Never read pixels back. Cross-origin media can be drawn without a second fetch.
+        const canvas=document.createElement('canvas');
+        canvas.className='pp-ambient';canvas.setAttribute('aria-hidden','true');
+        box.prepend(canvas);
+        const context=canvas.getContext('2d');
+        let painted=false,last=0;
+        const paint=()=>{
+          if(!context||video.readyState<2||!video.videoWidth||!d.open||document.hidden)return;
+          if(painted&&(video.paused||performance.now()-last<650||matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+          if(!painted){
+            const scale=96/Math.max(video.videoWidth,video.videoHeight);
+            canvas.width=Math.max(1,Math.round(video.videoWidth*scale));
+            canvas.height=Math.max(1,Math.round(video.videoHeight*scale));
+          }
+          try{context.drawImage(video,0,0,canvas.width,canvas.height);painted=true;last=performance.now()}catch{}
+        };
+        video.addEventListener('loadeddata',()=>{
+          box.querySelector('.pp-video-error').textContent='';
+          paint();
+        });
+        video.addEventListener('timeupdate',paint);
+        video.addEventListener('seeked',()=>{painted=false;paint()});
+        video.addEventListener('loadedmetadata',()=>fit(video));
         rail.append(node);
       }
       const player=i=>rail.children[i]?.querySelector('video');
+      function fit(v){
+        if(!v?.videoWidth||!v.videoHeight)return;
+        const box=v.parentElement;
+        const scale=Math.min(box.clientWidth/v.videoWidth,box.clientHeight/v.videoHeight);
+        if(scale>0){
+          v.style.width=Math.round(v.videoWidth*scale)+'px';
+          v.style.height=Math.round(v.videoHeight*scale)+'px';
+        }
+      }
+      const sizing=typeof ResizeObserver==='function'?new ResizeObserver(entries=>{
+        for(const e of entries)fit(e.target.querySelector('video'));
+      }):null;
       function play(video){
         if(!video||!d.open||document.hidden||stack.at(-1)!==d)return;
         video.muted=muted;
-        video.play().catch(()=>{
+        video.play().catch(error=>{
+          if(error?.name!=='NotAllowedError'||document.hidden)return;
           if(!d.open||video!==player(index)||stack.at(-1)!==d||video.error||!video.paused)return;
           if(!video.muted){video.muted=muted=true;video.play().catch(()=>{})}
         });
@@ -563,7 +601,7 @@ const Paper=(()=>{
         i=Math.max(0,Math.min(sequence.length-1,i));
         if(i===index||!d.open)return;
         const old=player(index);
-        if(old){muted=old.muted;old.pause()}
+        if(old){sizing?.unobserve(old.parentElement);muted=old.muted;old.pause()}
         index=i;
         for(let j=0;j<sequence.length;j++){
           const v=player(j);
@@ -572,6 +610,7 @@ const Paper=(()=>{
           }
         }
         const v=player(i);
+        sizing?.observe(v.parentElement);fit(v);
         if(!v.hasAttribute('src'))v.src=mediaURL(sequence[i].media[0]);
         play(v);controls();
         if(i>=sequence.length-2&&!retry)more();
@@ -604,6 +643,7 @@ const Paper=(()=>{
       d.reveal=()=>{if(playingBeforeDialog&&live())play(player(index))};
       d.dispose=()=>{
         document.removeEventListener('visibilitychange',visibility);
+        sizing?.disconnect();
         if(tick!==null)cancelAnimationFrame(tick);
         for(const v of $$('video',d)){v.pause();v.removeAttribute('src');v.load()}
       };

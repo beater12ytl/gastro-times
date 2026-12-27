@@ -19,6 +19,7 @@ for(const name of fs.readdirSync(root)){
    copy(path.join(root,name),path.join(out,name));
 }
 const count=require('./seo.cjs').compile(out);
+emit('catalog-sources.txt',read('catalog-sources.txt'));
 const refs=[...read('index.html').matchAll(/(?:src|href)="((?:js\/|assets\/|[\w-]+\.css|site\.webmanifest)[^"?]*)(\?v=[^"]*)?"/g)];
 const versions=new Map(refs.map(([,file,version])=>{
  const stamp=sha(fs.readFileSync(path.join(out,file)));
