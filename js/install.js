@@ -49,7 +49,7 @@ const Install=(()=>{
    const line=$('#install-status',main);
    if(!line)return;
    if(k==='install-copy'){
-     const url=ios?root.href:linkURL('install');
+     const url=ios?linkURL(''):linkURL('install');
      try{await navigator.clipboard.writeText(url);line.textContent=gtL('Ссылка скопирована',"Link copied")}
      catch{line.textContent=url}
    }else if(k==='install-go'&&promptEvent){

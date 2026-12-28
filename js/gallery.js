@@ -1,16 +1,68 @@
 "use strict";
 const Gallery=(()=>{
+ function source(place){
+  if(place.photoPage)return place.photoPage;
+  if(/^https:\/\/yandex\.(?:ru|com|uz|kz|by|tj)\/maps\/(?:ru\/)?(?:\d+\/[^/]+\/)?org\/(?:[^/?]+\/)?\d+\/?$/.test(place.mapUrl))return place.mapUrl.replace(/\/?$/,'/gallery/');
+  return place.sources.find(u=>/^https:\/\/guide\.michelin\.com\/.+\/restaurant\//.test(u))
+    ||place.sources.find(u=>/^https:\/\/(?:www\.)?wanderlog\.com\/(?:\w+\/)?place\/details\//.test(u))
+    ||place.site;
+ }
+ if(typeof module==='object'&&module.exports)return module.exports={source};
  const requested=qs.get('photos');
  const inline=(['inline','sheet'].includes(requested)?requested:window.GALLERY_VARIANT||G.galleryMode)==='inline';
  const control=(name,label,mark,cl='')=>`<button type="button" class="album-control ${cl}" data-photo="${name}" aria-label="${label}" title="${label}">${mark}</button>`;
  const cap=(lo,x,hi)=>Math.max(lo,Math.min(x,hi));
  const domain=url=>new URL(url).hostname.replace(/^www\./,'');
- const photoLink=p=>ext(p.source,safe(domain(p.source))+' ↗')+
-   (p.author?' · '+safe(p.author):'')+(p.licenseUrl?' · '+ext(p.licenseUrl,safe(p.license)):'');
+ const photoLink=p=>ext(p.source,(p.photoTitle?`<span title="${safe(p.photoTitle)}" aria-label="${safe(p.photoTitle)}">Wikimedia Commons</span>`:safe(domain(p.source)))+' ↗')+
+   (p.author?' · '+safe(p.author):'')+(p.licenseUrl?' · '+ext(p.licenseUrl,safe(p.license),'photo-licence'):'');
+ // The full gallery stays on its owner's site. Third-party previews load on request only.
+ const labels={
+  room:gtL('Интерьер','Interior'),venue:gtL('Заведение','Venue'),outside:gtL('Фасад или терраса','Exterior or terrace'),
+  food:gtL('Блюдо','Dish'),drink:gtL('Напитки','Drinks'),cooks:gtL('Кухня','Kitchen')
+ };
+ function provider(url){
+  const host=domain(url);
+  if(/^yandex\./.test(host))return gtL('Яндекс Карты','Yandex Maps');
+  if(host==='guide.michelin.com')return gtL('Гид Мишлен','MICHELIN Guide');
+  if(host==='wanderlog.com')return 'Wanderlog';
+  return host;
+ }
+ async function remote(place,signal){
+  const url=new URL('venue-photos/'+encodeURIComponent(place.city)+'.json',rootURL);
+  const response=await fetch(url,{signal,credentials:'omit',referrerPolicy:'no-referrer'});
+  if(!response.ok)throw Error('photo index');
+  const data=await response.json(),list=data?.[place.id];
+  if(!Array.isArray(list))throw Error('no previews');
+  const allowed=u=>typeof u==='string'&&/^https:\/\/[^/@?#\\<>"\s]+(?:\/[^\\<>"\s]*)?$/i.test(u);
+  return list.slice(0,3).filter(a=>Array.isArray(a)&&allowed(a[0])&&allowed(a[1])&&Object.hasOwn(labels,a[2]))
+   .map(([src,source,kind,author,license,licenseUrl,title,year])=>{
+    const entry={src,source,kind:labels[kind]};
+    if(kind==='venue'&&source.startsWith('https://commons.wikimedia.org/wiki/File:')&&allowed(licenseUrl)&&licenseUrl.startsWith('https://creativecommons.org/')){
+     const date=year?' · '+year:'';
+     Object.assign(entry,{kind:entry.kind+date,photoTitle:title+date,author,license,licenseUrl});
+    }
+    return entry;
+   });
+ }
  let dispose;
  function mount(place){
-  const root=$('#venue-photos'),photos=window.PHOTOS[place.id]||[];
-  if(!photos.length){root.remove();return}
+  const root=$('#venue-photos'),originals=window.PHOTOS[place.id]||[];
+  let photos=originals;
+  const online=!originals.length,linkTo=source(place),canLoad=online&&place.onlinePhotos&&!window.GTPhone&&location.protocol!=='file:';
+  if(!root)return;
+  const openLabel=gtL('Смотреть фото','View photos');
+  if(online){
+   const gallery=ext(linkTo,safe(provider(linkTo))+' ↗','textlink photo-origin');
+   const jump=window.GTPhone&&place.onlinePhotos?linkURL('place/'+place.id,{photos:'open'},true):'';
+   const preview=canLoad?`<button type="button" class="btn photo-call" data-photo="load" aria-haspopup="dialog">${icon('camera',21)}${openLabel}<span>${Number(place.onlinePhotos)}</span></button>`:
+    jump?ext(jump,icon('camera',21)+gtL('Фото на сайте','Photos on the web')+' ↗','btn photo-call'):'';
+   root.innerHTML=`<section class="photo-page photo-outside" aria-label="${gtL('Фотографии заведения','Venue photos')}">
+    <div><h2>${gtL('Фотографии','Photos')}</h2>${preview?'':'<p>'+gtL('Галерея на внешнем сайте','Gallery on an external site')+'</p>'}</div>
+    <div class="photo-buttons">${preview}${preview?gallery:ext(linkTo,icon('camera',21)+safe(provider(linkTo))+' ↗','btn photo-call')}</div>
+    <div class="photo-load-note" role="status"></div>
+   </section>`;
+   if(!canLoad)return;
+  }
   let items=[],current=null,viewer=null,stage,preview,rail,credit,counter,alive=true,started=false;
   let scale=1,tx=0,ty=0,closeTimer,origin,previousTap=0,pinch;
   const fingers=new Map(),timers=new Set(),events=new AbortController();
@@ -25,15 +77,35 @@ const Gallery=(()=>{
    alive=false;clearTimeout(closeTimer);events.abort();clearImages();
    if(viewer){viewer.close();viewer.remove()}
   };
-  if(inline){
+  if(inline&&!online){
    root.innerHTML=`<section class="photo-page" aria-label="${gtL("Фотографии заведения","Venue photos")}">
     <div class="photo-label"><h2>${gtL("Фотографии","Photos")}</h2><button type="button" data-photo="open" class="photo-all">${icon('focus',17)}<span>${gtL("Смотреть все","View all")}</span></button></div>
     <div class="photo-row"></div></section>`;
-  }else{
+  }else if(!online){
    $('.opening .row',main).prepend(root);
    root.innerHTML=`<button class="btn photo-call" type="button" data-photo="open" aria-haspopup="dialog">${icon('camera',21)}${gtL("Фотографии","Photos")}<span>${photos.length}</span></button>`;
   }
   const row=$('.photo-row',root);
+  async function loadWeb(){
+   if(photos.length){open();return}
+   const button=$('[data-photo=load]',root),status=$('.photo-load-note',root);
+   if(!button||button.disabled)return;
+   button.disabled=true;button.setAttribute('aria-busy','true');
+   status.textContent=gtL('Открываем фото…','Opening photos…');
+   const request=new AbortController(),timeout=setTimeout(()=>request.abort(),12000),cancel=()=>request.abort();
+   events.signal.addEventListener('abort',cancel,{once:true});
+   try{
+    photos=await remote(place,request.signal);
+    if(!alive)return;
+    if(!photos.length)throw Error('empty');
+    status.textContent='';open();
+   }catch{
+    if(alive)status.textContent=gtL('Снимки сейчас недоступны. Попробуйте ещё раз или откройте ссылку на галерею.','Photos are unavailable. Try again or follow the gallery link.');
+   }finally{
+    clearTimeout(timeout);events.signal.removeEventListener('abort',cancel);
+    if(alive){button.disabled=false;button.removeAttribute('aria-busy')}
+   }
+  }
   function load(){
    if(started)return;
    started=true;
@@ -88,7 +160,7 @@ const Gallery=(()=>{
    }
   }
   function unavailable(){
-   const links=Array.from(new Set(photos.flatMap(p=>p.fallback?[p.source,p.fallback.source]:[p.source]))).map(url=>ext(url,safe(domain(url))+' ↗')).join(' · ');
+   const links=Array.from(new Set([linkTo,...photos.flatMap(p=>p.fallback?[p.source,p.fallback.source]:[p.source])])).map(url=>ext(url,safe(domain(url))+' ↗')).join(' · ');
    const msg=`<div role="status" class="photo-message">${icon('camera',28)}<p>${gtL("Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.","Could not open the photos. Try again or view the originals.")}</p>
     <div>${links}</div><button class="btn" type="button" data-photo="retry">${gtL("Загрузить ещё раз","Try again")}</button></div>`;
    if(row){row.classList.add('unavailable');row.innerHTML=msg;$('.photo-all',root).hidden=true}
@@ -250,6 +322,7 @@ const Gallery=(()=>{
   }
   function act(key){
    switch(key){
+    case 'load':loadWeb();break;
     case 'open':open();break;
     case 'close':close();break;
     case 'next':step(1);break;
@@ -271,7 +344,10 @@ const Gallery=(()=>{
    }else act(el.dataset.photo);
   }
   on(root,'click',handle);
-  if(inline)load();
+  if(!online&&inline)load();
+  if(new URLSearchParams(location.search).get('photos')==='open'){
+   if(canLoad)loadWeb();else if(!online)open();
+  }
  }
- return {mount,destroy(){dispose?.();dispose=null}};
+ return {mount,source,destroy(){dispose?.();dispose=null}};
 })();

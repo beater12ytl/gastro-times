@@ -7,7 +7,7 @@
   const latY = lat => (1 - Math.asinh(Math.tan(clamp(lat, -85.051, 85.051) * Math.PI / 180)) / Math.PI) / 2;
   const yLat = y => Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180 / Math.PI;
   const rub = new Intl.NumberFormat(GTLocale);
-  const cost = p => bill(p);
+  const cost = p => p.walkNote || bill(p);
   const node = (tag, cls, value) => {
     const el = document.createElement(tag);
     el.className = cls;
@@ -30,7 +30,7 @@
     }
     return groups;
   }
-  window.makeMap = function makeMap(container, places, selectedId, onOpen, picker=null) {
+  window.makeMap = function makeMap(container, places, selectedId, onOpen, picker=null, track=null) {
     const root = node('div','pvmap');
     container.replaceChildren(root);
     const points = places.filter(p => p.lat!=null && p.lng!=null && Number.isFinite(+p.lat) && Number.isFinite(+p.lng))
@@ -69,6 +69,17 @@
     fitBtn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><circle cx="12" cy="12" r="2.6"/></svg>';
     controls.append(plus,minus,fitBtn);
     stage.append(tiles,markers);
+    // Route traces use the same projection, scale and clipping as the place pins.
+    const trace=track?.map(([lat,lng])=>({x:(lng+180)/360,y:latY(lat)}));
+    let strokes;
+    if(trace?.length){
+      root.classList.add('pvmap-walk');
+      const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+      svg.classList.add('walk-line');
+      svg.setAttribute('aria-hidden','true');
+      strokes=[0,1].map(()=>{const path=document.createElementNS(ns,'path');svg.append(path);return path});
+      stage.insertBefore(svg,markers);
+    }
     const target=picker?node('span','geo-crosshair'):null;
     const fix=picker?.device?node('span','geo-fix'):null;
     if(target){
@@ -111,8 +122,8 @@
     const updateStatus = () => {
       const offline = !web || !navigator.onLine || failed;
       status.hidden = !offline;
-      attribution.hidden = offline;
-      hint.textContent = picker?gtL('Нет карты. Выберите адрес ниже.',"Map unavailable. Choose an address below."):gtL('Схема без подложки',"Pins only");
+      attribution.hidden = offline && !trace;
+      hint.textContent = trace?gtL('Карта недоступна. Показан путь.','Map unavailable. Showing the walking path.'):picker?gtL('Нет карты. Выберите адрес ниже.',"Map unavailable. Choose an address below."):gtL('Карта недоступна. Показаны места.',"Map unavailable. Showing pins only.");
       return offline;
     };
     function removeImage(img) {
@@ -154,6 +165,10 @@
       const ox=Math.round(cx*s-w/2), oy=Math.round(cy*s-h/2);
       stage.style.backgroundPosition=(-ox%100)+'px '+(-oy%100)+'px';
       drawTiles(ox,oy,s);
+      if(strokes){
+        const d='M'+trace.map(q=>(q.x*s-ox).toFixed(1)+' '+(q.y*s-oy).toFixed(1)).join('L');
+        for(const path of strokes)path.setAttribute('d',d);
+      }
       const hash=z+':'+(active?.i??'');
       if(grouping!==hash) {
         grouping=hash;
@@ -174,6 +189,10 @@
             n===1?showPlace(g.items[0]):showList(g);
           });
           el.dataset.count=String(n);
+          if(trace&&n===1){
+            el.textContent=String(g.items[0].i+1);
+            el.setAttribute('aria-label',el.textContent+' · '+label);
+          }
           symbols.set(key,el);
           markers.append(el);
         }
@@ -205,7 +224,8 @@
       hide();
       selected(false);
       fitted=arr===points;
-      const xs=arr.map(q=>q.x), ys=arr.map(q=>q.y);
+      const framePoints=trace&&fitted?trace.concat(arr):arr;
+      const xs=framePoints.map(q=>q.x), ys=framePoints.map(q=>q.y);
       const l=Math.min(...xs), r=Math.max(...xs), t=Math.min(...ys), b=Math.max(...ys);
       const ratio=Math.min(Math.max(1,w-114)/(r-l),Math.max(1,h-128)/(b-t));
       const desired=Math.floor(Math.log2(ratio/256));
@@ -228,6 +248,12 @@
       active=q;
       const p=q.p;
       reveal(q,p.name);
+      if(trace&&p.walkHref){
+        panel.append(node('p','pvmap-address',p.walkNote||p.address||''));
+        const a=node('a','pvmap-read',gtL('Открыть на карте','Open on map'));
+        a.href=p.walkHref;a.target='_blank';a.rel='noopener noreferrer';
+        panel.append(a);panel.scrollTop=0;return;
+      }
       const action=button(gtL('Читать рецензию о ',"Read about ")+p.name,'pvmap-read',gtL('Читать рецензию',"Read review"),()=>onOpen(p.id));
       panel.append(node('p','pvmap-address',p.address),node('p','pvmap-meta',[p.cuisine,cost(p)].filter(Boolean).join(' · ')),action);
       panel.scrollTop=0;

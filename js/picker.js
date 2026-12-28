@@ -12,7 +12,7 @@ function roulette(reset=true){
 }
 function pool(){
  rollForm=Object.fromEntries(new FormData($('#roll')));let possible=filtered(places,rollForm);
- $('#pool').textContent=possible.length?gtL('Подходит ',"Matches ")+count(possible.length):gtL('Такого сочетания нет. Измените чек или настроение.',"No match for this combination. Try another budget or mood.");
+ $('#pool').textContent=possible.length?gtL('Подходит ',"Matches ")+count(possible.length):gtL('Такого сочетания нет. Измените бюджет или настроение.',"No match for this combination. Try another budget or mood.");
  $('#roll .primary').disabled=!possible.length;return possible
 }
 let lastRoll='';
@@ -27,7 +27,7 @@ function roll(){
 const questions=[
  ['city',gtL('Где ищем?',"Where are we looking?"),cityOptions],
  ['mood',gtL('Как хочется провести день?',"How would you like to spend the day?"),numbered(occasions).slice(1)],
- ['budget',gtL('Сколько на одного?',"Budget per person?"),budgets.filter(([k])=>!['over',500].includes(k))],
+ ['budget',gtL('Какой бюджет?',"Budget per person?"),budgets.filter(([k])=>!['over',500].includes(k))],
  ['taste',gtL('Что сегодня ближе?',"What are you in the mood for?"), [['familiar',gtL('Знакомая еда',"Something familiar")],['new',gtL('Хочу удивиться',"Surprise me")],['either',gtL('Готов к любому варианту',"Anything goes")]]]
 ];
 function ask(){
@@ -63,12 +63,9 @@ function share(path){
   const short=items.map(p=>p.name+' · '+p.address+' · '+bill(p)).join('\n');
   const single=items.length===1;
   const title=single?items[0].name+' · '+cityOf(items[0].city).name+'\n'+items[0].address+'\n'+items[0].dish+'\n'+bill(items[0]):label+'\n'+short;
-  const url=r?'https://yandex.ru/maps/?rtt=pd&rtext='+r.days[0].map(id=>find(id)).map(p=>p.lat+','+p.lng).join('~'):single?items[0].site:'https://yandex.ru/maps/?text='+encodeURIComponent(cityOf(activeCity)?.name||gtL('Россия',"Russia"));
-  const body=r&&r.days.length>1?label+'\n'+r.days.map((day,i)=>{
-   const stops=day.map(find);
-   const map='https://yandex.ru/maps/?rtt=pd&rtext='+stops.map(p=>p.lat+','+p.lng).join('~');
-   return gtL('День ',"Day ")+(i+1)+'\n'+stops.map(p=>p.name+' · '+p.address+' · '+bill(p)).join('\n')+'\n'+map;
-  }).join('\n\n'):null;
+  const walk=r?walkPlan(r):null;
+  const url=walk?walk.mapURL:single?items[0].site:'https://yandex.ru/maps/?text='+encodeURIComponent(cityOf(activeCity)?.name||gtL('Россия','Russia'));
+  const body=walk?[label,walkLength(r.metres[0]+r.metres[1]),...walk.stops.map(p=>[p.name,p.address,p.order||p.walkNote].filter(Boolean).join(' · ')),url].join('\n'):null;
   const value=body||title+'\n'+url;
   const telegramLink='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(body?body.replace(url,''):title);
   popup(`<h2>${gtL("Поделиться","Share")}</h2><div class="stack"><textarea id="shareurl" aria-label="${gtL("Текст для отправки","Text to share")}" rows="7" readonly>${safe(value)}</textarea>

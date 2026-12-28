@@ -2,6 +2,36 @@
 // Hand-translated editions. Only the matching revision is used for display.
 // Links, image credits and the editor continue to use the published originals.
 window.GTPaperEnglish = {
+  '3df440f6-3cee-8a99-a58c-94fc2bf1b8bc': {
+    changed: '2026-12-28T15:00:00.114406+00:00',
+    title: 'Where to try dumplings with tomato jam in Rostov-on-Don',
+    paragraphs: [
+      'At Kazak, 92/196 Chekhov Avenue in Rostov-on-Don, the sauerkraut vareniki come with tomato jam.',
+      'The trick is in the accompaniments. A creamy sauce brings together the tang of the cabbage and the sweetness of the jam. Try the first dumpling with just the sauce, then add a little jam to the second.',
+      'If that puts you in the mood for dessert, stay on the same page of the menu. Kazak also serves cherry vareniki with homemade kaymak, a rich clotted cream.'
+    ],
+    captions: ['Dumplings in a light sauce with fresh herbs.']
+  },
+  'd4615c28-680a-8cb2-a0a1-305518faaa0d': {
+    changed: '2026-12-28T07:00:00.132047+00:00',
+    title: 'Where to have breakfast at 8 am in Samara',
+    paragraphs: [
+      'By eight in the morning, Beloturka at 99 Kuybysheva Street is already open. For a quick breakfast in central Samara, order coffee and a croissant. For something savoury, look for the cheese and bacon twist in the display case.',
+      'What does Beloturka mean? It was the name of a variety of durum wheat once grown in the Samara region. Millers used it to make a coarse flour called krupchatka. Even the bakery’s name tells a little of the city’s history.',
+      'Eat the croissant while it’s crisp and take a loaf of sourdough with you for the road.'
+    ],
+    captions: ['A croissant and coffee at Beloturka in Samara.', 'The open bakery behind the bread counter.']
+  },
+  'eca1baba-56e3-8b86-a441-7a6ef0ca35a1': {
+    changed: '2026-12-27T15:00:00.067133+00:00',
+    title: 'Oven-baked kystyby at Azyk-Tulek in Ufa',
+    paragraphs: [
+      'Kystyby is a thin flatbread folded in half around a filling. At Azyk-Tulek, 3B Karla Marksa Street in Ufa, look for it under “Dishes from the oven”.',
+      'For dinner for two, try two different fillings and cut each flatbread across the middle. That way you both get some of the soft centre and a piece of the edge browned in the oven.',
+      'Which two to order? One comes with pulled horse meat, vegetable salad and adjika. The other combines curd cheese, brined cheese and herbs, with a yoghurt sauce on the side. If you’re booking ahead, check the seating options on the restaurant’s website. You can even reserve a yurt.'
+    ],
+    captions: ['Flatbreads and starters at Azyk-Tulek.', 'Painted room dividers and dolls in traditional dress.']
+  },
   'fa68212f-f6d9-8463-ab40-b0d7c402ab0c': {
     changed: '2026-12-27T07:00:00.085048+00:00',
     title: "Breakfast in Yekaterinburg with a shanga from the Urals",

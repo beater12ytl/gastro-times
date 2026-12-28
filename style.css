@@ -638,3 +638,86 @@ dialog.album-full.leaving{animation:albumFade .21s ease both reverse}
 .near-note{font-size:.85rem;color:var(--red)}
 .near-list article>.textlink{margin:12px 0 0 28%;font-size:.9rem}
 @media(max-width:760px){.near-list{grid-template-columns:1fr;gap:0}.near-list article+article{border-top:1px dotted var(--line)}.next-stops .section-head{margin-bottom:0}.near-note{font-size:.79rem}}
+
+/* Prices and walking routes */
+.entry .card-bot{flex-wrap:wrap;align-items:baseline;row-gap:4px}
+.entry .card-bot span:first-child{white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+.opening .gt-bill{flex-wrap:wrap;column-gap:12px;row-gap:3px;line-height:1.45}
+.opening .gt-bill span:last-child{font-family:var(--serif);font-style:italic;color:var(--red)}
+.gt-bill-note{display:block;margin-top:3px}
+.itineraries .gt-walk,.walk-focus .gt-walk{min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.gt-walk h2 a:hover,.gt-walk .walk-stop:hover b{color:var(--red)}
+.gt-walk h2{overflow-wrap:anywhere;line-height:1.08;letter-spacing:-.03em}
+.walk-stats,.walk-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--muted)}
+.walk-stats{margin-top:14px;font-size:.93rem}
+.walk-stats svg{color:var(--red);margin-right:1px}
+.walk-stops{list-style:none;padding:0;margin:20px 0 24px}
+.walk-stops li{position:relative}
+.walk-stops li:not(:first-child)::before{content:"";position:absolute;left:13px;border-left:1px dashed var(--line);top:0;height:100%}
+.walk-stops li:first-child::before{content:"";position:absolute;left:13px;border-left:1px dashed var(--line);top:25px;bottom:0}
+.walk-stops li:last-child::before{height:56px}
+.walk-gap{display:block;font:italic 1rem/1.3 var(--serif);margin-left:39px;padding:14px 0;color:var(--muted)}
+.walk-stop{display:grid;grid-template-columns:27px minmax(0,1fr) clamp(55px,5.2vw,78px);gap:12px;align-items:start}
+.walk-number{position:relative;border:1px solid currentColor;background:var(--paper);border-radius:50%;font:italic 1.06rem/25px var(--serif);width:27px;height:27px;color:var(--red);text-align:center}
+.walk-copy{display:grid;gap:5px;line-height:1.45;font-size:.97rem;overflow-wrap:anywhere}
+.walk-copy b{font:600 1.22rem/1.25 var(--serif);letter-spacing:-.02em}
+.walk-stop .venue-art{width:100%;height:auto;aspect-ratio:1;align-self:center}
+.walk-sight,.walk-extra{grid-template-columns:27px minmax(0,1fr)}
+.walk-sight .walk-number{color:var(--paper);background:var(--red);border-color:var(--red)}
+.walk-sight .walk-copy b{font-weight:400;font-style:italic;color:var(--red)}
+.walk-sight .walk-copy>span{font:1.045rem/1.5 var(--serif)}
+.walk-actions{margin-top:auto;gap:4px 16px;padding-top:12px;border-top:1px solid var(--line)}
+.walk-actions .textlink{font-size:.92rem;min-height:36px}
+.walk-credit{margin-top:0}
+.walk-credit .textlink{display:inline}
+.walk-focus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:clamp(28px,5vw,68px);margin-top:26px}
+.walk-focus .walk-copy{font-size:1.04rem}
+.walk-focus .walk-copy b{font-size:1.42rem}
+.walk-focus .walk-sight .walk-copy>span{font-size:1.17rem}
+.walk-map-column{min-width:0}
+.walk-map-column .hint{margin:14px 0 8px;max-width:62ch}
+#walk-map{height:clamp(340px,63vh,630px);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.walk-line{position:absolute;width:100%;height:100%;inset:0;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.walk-line path:first-child{stroke:var(--pvm-paper);stroke-width:7;opacity:.94}
+.walk-line path:last-child{stroke:var(--pvm-red);stroke-width:3.6}
+.pvmap-walk .pvmap-pin::after{display:none}
+.pvmap-walk .pvmap-pin::before{width:30px;height:30px;border-radius:50%}
+.pvmap-walk .pvmap-status{max-width:calc(100% - 81px)}
+.pvmap-walk .pvmap-coords{display:none}
+@media(min-width:901px){
+ .itineraries .gt-walk h2{min-height:2.16em}
+ .walk-map-column{position:sticky;top:24px;align-self:start}
+}
+@media(max-width:900px){
+ .walk-focus{grid-template-columns:minmax(0,1fr);gap:5px}
+ .walk-actions{gap:4px 20px}
+ #walk-map{height:clamp(320px,53vh,480px)}
+}
+@media(max-width:520px){
+ .walk-focus .walk-copy b{font-size:1.23rem}
+ .walk-focus .walk-sight .walk-copy>span{font-size:1.075rem}
+ .walk-actions{column-gap:14px}
+ .walk-focus{margin-top:10px}
+ .itineraries .gt-walk{padding:18px 0}
+ .walk-gap{padding-block:12px}
+ .opening .gt-bill{font-size:1.08rem}
+}
+.photo-outside{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:20px 0}
+.photo-outside h2{font-size:clamp(1.7rem,2.4vw,2.2rem);margin:0}
+.photo-outside p,.photo-load-note{font:400 .94rem/1.45 var(--sans,Arial,sans-serif);color:var(--muted);margin:4px 0 0}
+.photo-load-note{grid-column:1/-1}
+.photo-load-note:empty{display:none}
+.photo-buttons{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;justify-content:flex-end;min-width:0}
+.photo-buttons a,.photo-buttons button{overflow-wrap:anywhere;white-space:normal;max-width:100%;text-align:left}
+.photo-buttons .btn[aria-busy=true]{cursor:progress;opacity:.72}
+.photo-buttons a.photo-origin{min-height:40px}
+@media(max-width:720px){
+ .photo-outside{grid-template-columns:minmax(0,1fr);padding-block:14px}
+ .photo-buttons{justify-content:flex-start;gap:6px 16px}
+}
+.walk-offer{display:grid;gap:7px;line-height:1.35;overflow-wrap:anywhere;border-block:1px solid var(--line);padding:16px 3px;margin-top:8px;font-size:.95rem}
+.walk-offer b{font:600 1.36rem/1.18 var(--serif)}
+.walk-offer .walk-lead{display:flex;align-items:center;gap:8px;color:var(--red)}
+.walk-offer:hover b,.walk-offer:focus-visible b{text-decoration:underline;text-underline-offset:.18em}
+.album-credit{max-height:5.1em;overflow:auto;line-height:1.4}
+.album-credit .photo-licence{white-space:nowrap}

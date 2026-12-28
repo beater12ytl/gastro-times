@@ -1,7 +1,7 @@
 'use strict';
 const appRoot = new URL('./',self.registration.scope);
 const prefix = 'gastro-times:'+appRoot.pathname+':';
-const shell=prefix+'shell-v4a',images=prefix+'images-v4';
+const shell=prefix+'shell-v4a',images=prefix+'images-v5';
 const local=path=>new URL(path,appRoot).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(shell);
@@ -55,6 +55,7 @@ self.addEventListener('fetch',event=>{
  const r=event.request,u=new URL(r.url);
  if(r.method!=='GET'||u.origin!==appRoot.origin||!u.pathname.startsWith(appRoot.pathname))return;
  const path=u.pathname.slice(appRoot.pathname.length);
- if(r.mode==='navigate'&&(path===''||path==='index.html'||/^(?:(?:catalog|install|about|collections|paper)|(?:city|place|routes|route|collection|category|paper)\/[^/]+)\/(?:index\.html)?$/.test(path)))event.respondWith(documentPage(r));
+ const route=path.replace(/^en(?:\/|$)/,'');
+ if(r.mode==='navigate'&&(route===''||route==='index.html'||/^(?:(?:catalog|install|about|collections|paper)|(?:city|place|routes|route|collection|category|paper)\/[^/]+)\/(?:index\.html)?$/.test(route)))event.respondWith(documentPage(r));
  else if(/^(?:assets\/|js\/|[a-z-]+\.css$|site\.webmanifest$)/.test(path))event.respondWith(asset(r));
 });

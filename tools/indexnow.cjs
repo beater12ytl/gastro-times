@@ -35,6 +35,8 @@ function pageHash(html, url) {
   const canonical = [...head.matchAll(/<link\b[^>]*>/gi)].map(m=>attributes(m[0]))
     .filter(link=>link.rel === 'canonical');
   check(title && canonical.length===1 && canonical[0].href===url,'Sitemap and canonical URL disagree');
+  const alternates = [...head.matchAll(/<link\b[^>]*>/gi)].map(m=>attributes(m[0]))
+    .filter(link=>link.rel === 'alternate' && link.hreflang).map(link=>[link.hreflang,link.href]).sort();
   const tags = [...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>{
     const a=attributes(m[0]);
     return [a.name || a.property,a.content];
@@ -49,7 +51,7 @@ function pageHash(html, url) {
         .filter(k=>k in attrs).map(k=>[k,attrs[k]]);
       return '<'+name+(data.length ? JSON.stringify(data) : '')+'>';
     }).replace(/>\s+</g,'><').trim();
-  return hash(JSON.stringify([url,title,tags,schema,content],(_,value)=>{
+  return hash(JSON.stringify([url,title,tags,schema,content,alternates],(_,value)=>{
     if (typeof value === 'string') return semantic(value);
     if (!value || Array.isArray(value) || typeof value !== 'object') return value;
     return Object.fromEntries(Object.keys(value).sort().map(k=>[k,value[k]]));

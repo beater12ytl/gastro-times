@@ -19,8 +19,19 @@
     return true;
   }
   let theme = read('theme') === 'dark' ? 'dark' : 'light';
-  // The standalone English article has its own language and no app renderer.
-  let lang = root.lang === 'en' || read('lang') === 'en' ? 'en' : 'ru';
+  // A shared deep link selects its own locale. Keep the saved choice on first
+  // launch from the app icon and when opening the service worker's fallback.
+  const web=/^https?:$/.test(location.protocol)&&location.hostname!=='appassets.androidplatform.net'&&!!document.querySelector('base');
+  const onEnglishPath=/^\/en(?:\/|$)/.test(location.pathname);
+  const home=/^\/(?:index\.html)?$/.test(location.pathname);
+  let lang=web?(onEnglishPath||(home&&read('lang')==='en')?'en':'ru'):(read('lang')==='en'?'en':'ru');
+  function localizedURL(language){
+    const u=new URL(location.href);
+    const plain=u.pathname.replace(/^\/en(?=\/|$)/,'')||'/';
+    u.pathname=(language==='en'?'/en':'')+plain;
+    return u.href;
+  }
+  if(web&&home&&lang==='en')history.replaceState(history.state,'',localizedURL('en'));
   function paint() {
     root.dataset.theme = theme;
     root.style.colorScheme = theme;
@@ -38,10 +49,13 @@
   }
   function setLang(value) {
     if ((value !== 'en' && value !== 'ru') || value === lang) return;
-    if (save('lang', value)) {
-      lang = value;
-      location.reload();
-    }
+    const saved=save('lang', value);
+    if(web){
+      if(value==='en'&&/^\/paper\/[a-f0-9-]+\/?$/i.test(location.pathname)&&!Paper.hasEdition(location.pathname.split('/')[2])){
+        const u=new URL(localizedURL(value));u.searchParams.set('page',location.pathname.slice(1).replace(/\/$/,''));u.pathname='/en/';
+        location.replace(u.href);
+      }else location.replace(localizedURL(value));
+    }else if(saved){lang=value;location.reload()}
   }
   addEventListener('storage', event => {
     if (event.key === keys.theme) {

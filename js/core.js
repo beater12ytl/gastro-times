@@ -10,9 +10,25 @@ const safe=s=>String(s??'').replace(/[<>"'&]/g,c=>({'&':'&amp;','<':'&lt;','>':'
 const ext=(url,content,cl='')=>/^https?:\/\//.test(url)?`<a class="${cl}" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${content}</a>`:'';
 const currency=key=>cityOf(key)?.currency||'RUB';
 const units={RUB:'₽',BYN:'BYN',AMD:'֏',KZT:'₸',GEL:'₾',AZN:'₼',UZS:gtL('сум',"UZS"),KGS:gtL('сом',"KGS"),TJS:gtL('сомони',"TJS"),MDL:gtL('лей',"MDL"),TMT:gtL('ман.',"TMT")};
-const price=(v,city)=>v?Number(v).toLocaleString(GTLocale)+' '+units[currency(city)]:gtL('Чек не указан',"Price unavailable");
-const priceTier=n=>['',gtL('Недорого','Inexpensive'),gtL('Средние цены','Moderate'),gtL('Выше среднего','Upscale'),gtL('Высокие цены','High-end')][n];
-const bill=p=>p.priceLevel?priceTier(p.priceLevel):p.price?'≈ '+price(p.price,p.city):gtL('Чек не указан',"Price unavailable");
+const price=(v,city)=>v?Number(v).toLocaleString(GTLocale)+' '+(units[currency(city)]||currency(city)):'';
+const priceTier=n=>['',gtL('Недорого','Inexpensive'),gtL('Средние цены','Moderate'),gtL('Выше среднего','Above average'),gtL('Дорого','Expensive')][n]||'';
+function priceText(p){
+ if(!p.price)return '';
+ const [lo,hi]=p.priceBand||[p.price,0];
+ const amount=n=>Number(n).toLocaleString(GTLocale);
+ const amountText=!lo?gtL('до ','up to ')+amount(hi):hi===-1?gtL('от ','from ')+amount(lo):hi?amount(lo)+'–'+amount(hi):amount(lo);
+ const kind=({set:gtL('сет ','set menu '),ticket:gtL('программа ','ticket '),hour:gtL('за час ','per hour '),dish:gtL('блюдо ','dish ')})[p.priceKind]||'';
+ return kind+((p.estimate||(!hi&&!p.priceKind))?'≈ ':'')+amountText+' ₽';
+}
+const bill=p=>[priceTier(p.priceLevel),priceText(p)].filter(Boolean).join(' · ');
+function priceNote(p){
+ if(p.priceKind==='set')return gtL('Стоимость дегустационного меню на одного гостя','Tasting menu price per guest');
+ if(p.priceKind==='ticket')return gtL('Стоимость программы для одного гостя','Programme price per guest');
+ if(p.priceKind==='hour')return gtL('Стоимость часа для одного гостя зависит от дня недели','The hourly rate per guest varies by day');
+ if(p.priceKind==='dish')return gtL('Ориентир за одно основное блюдо','Typical cost of one main course');
+ if(p.estimate)return p.price?gtL('Оценка на человека по чекам похожих заведений','Per-person estimate based on similar places'):gtL('Оценка по похожим заведениям в городе','Estimate based on similar places in the city');
+ return p.price?gtL('Ориентировочный чек на человека','Estimated bill per person'):gtL('Уровень цен по местным меркам','Price band relative to local venues');
+}
 const guideCities=new Map(cities.map(c=>[c.key,c])),guidePlaces=new Map(places.map(p=>[p.id,p]));
 const cityOf=k=>guideCities.get(k),find=id=>guidePlaces.get(id);
 const normalize=t=>t.toLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -33,6 +49,10 @@ let saved=storage.get('saved'), been=storage.get('been'), current='',params,acti
 let qs=new URLSearchParams(location.search);
 const utm=Object.fromEntries([...qs].filter(([k])=>/^utm_[a-z0-9_]+$/i.test(k)));
 if(Object.keys(utm).length)try{sessionStorage.setItem('pv.campaign',JSON.stringify(utm))}catch{}
+// Keep review, passport and asset IDs stable when correcting a public address.
+const publicVenuePaths=new Map(places.filter(p=>p.slug).map(p=>['place/'+p.id,'place/'+p.slug]));
+const storedVenuePaths=new Map([...publicVenuePaths].map(([id,path])=>[path,id]));
+const internalPath=path=>storedVenuePaths.get(path)||path;
 const publicPaths=new Set(['catalog','about','collections','install','paper',
  ...cities.flatMap(c=>['city/'+c.key,'routes/'+c.key]),...places.map(p=>'place/'+p.id),
  ...routes.map(r=>'route/'+r.id),...G.selections.map(s=>'collection/'+s.id),
@@ -40,8 +60,12 @@ const publicPaths=new Set(['catalog','about','collections','install','paper',
 const isPaperPost=path=>/^paper\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(path);
 const isPublicPath=path=>publicPaths.has(path)||isPaperPost(path);
 const linkURL=(path='',query={},share=false)=>{
+ path=internalPath(path);
  const url=share&&window.GTPhone?new URL('https://gastrotimes.ru/'):new URL(rootURL.href);
- if(isPublicPath(path)&&(!window.GTPhone||share)&&url.protocol!=='file:')url.pathname+=path+'/';
+ const web=(!window.GTPhone||share)&&url.protocol!=='file:';
+ const untranslated=GTEN&&isPaperPost(path)&&!Paper.hasEdition(path.slice(6));
+ if(web&&GTEN&&!(untranslated&&share))url.pathname+='en/';
+ if(web&&isPublicPath(path)&&(!untranslated||share))url.pathname+=(publicVenuePaths.get(path)||path)+'/';
  else if(path)url.searchParams.set('page',path);
  for(let [k,v] of Object.entries({...utm,...query}))if(k!=='page'&&v!==''&&v!=null)url.searchParams.set(k,v);
  return url.href;
@@ -127,7 +151,7 @@ function popup(html,cl=''){
 const shareBtn=(path,text=gtL('Поделиться',"Share"))=>btn('share',icon('share',18)+text,'textlink',path,text);
 function selection(key){
  if(selections[key])return selections[key].map(find).filter(Boolean);
- return places.filter(p=>({value:p.priceLevel===1||p.price&&p.price<=cityOf(p.city).valueLimit,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[key])
+ return places.filter(p=>({value:p.priceLevel===1,unexpected:p.cat===2,evening:p.cat===3||p.cat===10})[key])
 }
 function cityTabs(path,active,all=false,collection=false){
  const options=cityOptions.slice(1);
@@ -145,7 +169,7 @@ function compact(p){
  return link('place/'+p.id,`${venuePicture(p)}<span><b>${safe(p.name)}</b><small>${cityOf(p.city).name} · ${safe(p.cuisine)} · ${bill(p)}</small></span>`,'compact')
 }
 function collectionGrid(){
- return `<div class="collections">${G.selections.map(c=>link('collection/'+c.id,`${picture(c.art)}<div><h3>${c.title}</h3><p>${c.text}</p></div>`)).join('')}${btn('roll',picture(0)+gtL('<div><h3>Случайное открытие</h3><p>Выберите город и чек. Остальное доверьте случаю.</p></div>',"<div><h3>Surprise me</h3><p>Pick a city and a budget. Leave the rest to chance.</p></div>"))}</div>`
+ return `<div class="collections">${G.selections.map(c=>link('collection/'+c.id,`${picture(c.art)}<div><h3>${c.title}</h3><p>${c.text}</p></div>`)).join('')}${btn('roll',picture(0)+gtL('<div><h3>Случайное открытие</h3><p>Выберите город и бюджет. Остальное доверьте случаю.</p></div>',"<div><h3>Surprise me</h3><p>Pick a city and a budget. Leave the rest to chance.</p></div>"))}</div>`
 }
 function home(){
  return `<section class="hero"><div class="copy"><div class="eyebrow">${gtL("Ресторанный гид","Restaurant guide")}</div>
@@ -161,14 +185,15 @@ function home(){
 function about(){
  return heading(G.title,gtL('О гиде',"About the guide"))+`<div class="article prose">
  ${window.GTPageView?`<p>${gtL('На сайте работает Яндекс Метрика с Вебвизором. Мы используем статистику просмотров, кликов и записи сеансов, чтобы улучшать гид.','We use Yandex Metrica with Session Replay to understand page views, clicks and visits and improve the guide.')} ${ext('https://yandex.ru/support/metrica/'+(GTEN?'en':'ru')+'/general/user-opt-out',gtL('Как отключить сбор статистики','How to opt out'),'textlink')}</p>`:''}
- ${GTEN?'':'<a class="textlink" lang="en" hreflang="en" href="https://gastrotimes.ru/en/about/">Read about Gastro Times in English</a>'}
+ ${window.GTPhone?'':GTEN?'<a class="textlink" lang="ru" hreflang="ru" href="/about/">О гиде на русском</a>':'<a class="textlink" lang="en" hreflang="en" href="/en/about/">Read about Gastro Times in English</a>'}
  <p>Gastro Times ${gtL("(«Гастротаймс») — гастрономический гид по ресторанам, кафе и пекарням. Здесь можно выбрать место, узнать, что заказать, и составить маршрут по городу.","is a guide to restaurants, cafés and bakeries. Find a place, decide what to order and plan a route through the city.")}</p>
  <h2>${gtL("Газета Gastro Times","Gastro Times Journal")}</h2><p>${link('paper',gtL('Официальный канал',"Official channel"),'textlink')} ${gtL("можно читать без регистрации. Войдите в профиль, чтобы поставить лайк или оставить комментарий.","is free to read without an account. Sign in to like a post or leave a comment.")}</p>
  <p>${gtL("В гиде","The guide covers")} ${count(places.length)}${gtL(". Мы отбирали их по меню и тому, что они рассказывают о городе. Небольшая пышечная и ресторан с длинным сетом здесь на равных.",". We choose places for their menus and the stories they tell about the city. A tiny doughnut shop gets as much attention as a restaurant with a long tasting menu.")}</p>
- <h2>${gtL("Как собран гид","How we choose places")}</h2><p>${gtL("Изучаем меню, сайты ресторанов, карты, гастрономические издания и отзывы. У каждого города свой список. В карточках с галереей можно рассмотреть блюда и интерьер, а под фотографией открыть её источник. Перед поездкой проверьте часы работы по ссылке на заведение.","We study menus, restaurant websites, maps, food publications and reviews. Each city has its own list. Where a gallery is available, you can browse photos of the food and interior and follow the source link under each image. Check the venue’s hours before your trip.")}</p>
- <h2>${gtL("Чеки и адреса","Prices and addresses")}</h2><p>${gtL("Средний чек на человека указан в местной валюте. Ориентиром служит середина опубликованного диапазона, нижняя граница цены или типичный заказ по меню. Когда данных мало, чек пропускаем. Для кофеен это может быть кофе и десерт, для гастротеатра — стоимость программы. Сезонные позиции, цены и часы работы лучше сверить перед поездкой. Метки указывают на здание или комплекс. В маршрутах указаны расстояния по прямой.","The average bill per person is in local currency. We use the midpoint or lower end of a published range, or the cost of a typical order. Where information is scarce, we leave the price out. A café estimate might cover coffee and dessert. At a dinner show it may cover the whole programme. Check seasonal dishes, prices and opening hours before you visit. Pins indicate buildings or complexes. Route distances are measured in a straight line.")}</p>
+ <h2>${gtL("Как собран гид","How we choose places")}</h2><p>${gtL("Изучаем меню, сайты ресторанов, карты, гастрономические издания и отзывы. У каждого города свой список. У каждого заведения есть раздел с фотографиями. Часть снимков открывается в гиде, остальные можно посмотреть на сайте источника. По кнопке «Смотреть фото» браузер может загрузить снимки напрямую с внешнего сайта. Перед поездкой проверьте часы работы по ссылке на заведение.","We study menus, restaurant websites, maps, food publications and reviews. Each city has its own list. Each venue has a photo section. Some photos open in the guide, others on the source website. When you tap “View photos”, your browser may load images directly from an external website. Check the venue’s hours before your trip.")}</p>
+ <h2>${gtL("Как читать цены","Understanding prices")}</h2><p>${gtL("Четыре уровня цен помогают сравнить заведения внутри города. Для России рядом с уровнем указан примерный чек на человека в рублях. До 1 000 ₽ считаем недорогим, до 2 000 ₽ — средним, до 3 500 ₽ — выше среднего. Более высокий чек отмечаем как «Дорого». Для диапазона берём середину, для открытой цены — указанную границу.","Four price bands help you compare places in the same city. In Russia we also show an approximate cost per person in roubles. Up to ₽1,000 is inexpensive, up to ₽2,000 is moderate and up to ₽3,500 is above average. Higher bills are marked expensive. We use the midpoint of a range or the quoted limit for open-ended prices.")}</p>
+ <p>${gtL("Ориентируемся на меню, карточки заведений и ресторанные справочники. Отдельно подписываем цену одного блюда, сета или программы. Когда прямых данных нет, отмечаем оценку по похожим заведениям. Перед поездкой сверьте цены и часы работы с заведением.","We use menus, venue listings and restaurant guides. A single dish, tasting menu or event is labelled separately. Where direct information is scarce, we mark estimates based on similar places. Check prices and opening hours with the venue before going.")}</p>
  <p>${gtL("Последняя сверка по открытым источникам ·","Last checked against public sources ·")} ${niceDate(G.updated)}</p>
- <p>${gtL("Для зарубежных городов используем четыре категории цен, от недорогих до высоких по местным меркам. Подсказки по кухне помогают ориентироваться в меню. Состав блюд и цены могут меняться.","For international destinations we use four local price bands from inexpensive to high-end. Cuisine tips help you explore a menu. Dishes and prices may change.")}</p>
+ <h2>${gtL("Пешие прогулки","Food walks")}</h2><p>${gtL("У каждой прогулки есть две остановки с едой и ориентир между ними. Длину считаем по улицам и пешеходным дорожкам. Время в пути указано без отдыха и еды. Некоторые кофейни и пекарни отмечены только на маршруте. Маршрут в навигаторе может отличаться из-за временных перекрытий или выбранного входа.","Every walk combines two food stops with a landmark in between. Distances follow streets and footpaths. Walking time excludes meals and breaks. Some cafés and bakeries appear only on a walk. Your map app may use a different entrance or account for temporary closures.")} ${ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink')}</p>
  <p>${gtL('В отборе использованы','Selection sources include')} ${ext('https://guide.michelin.com/','MICHELIN Guide','textlink')}, ${ext('https://github.com/ngshiheng/michelin-my-maps','Michelin My Maps','textlink')} (${ext('https://gastrotimes.ru/catalog-sources.txt','MIT','textlink')}), ${ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink')} ${gtL('и сайты заведений. Ссылки собраны по городам.','and venue websites. See the sources for each city below.')}</p>
  <h2>${gtL("Источники по городам","Sources by city")}</h2>${cities.map(c=>`<details data-sources="${c.key}"><summary>${c.name}</summary></details>`).join('')}
  <h2>${gtL("Ваши отметки","Your saved places")}</h2><p>${Account.banner()} ${gtL("Можно пользоваться гидом и без регистрации.","You can use the guide without an account.")}</p><h2>${gtL("Рядом со мной","Near me")}</h2><p>${gtL("Нажмите «Моя геопозиция» или укажите точку на карте. Гид считает расстояния по прямой. Путь пешком может быть длиннее. Кнопка «Проверить точку» показывает на карте, где вас определил браузер. Если точка ошибочная, поставьте метку в нужном месте. Гид запоминает выбранный город в этом браузере. Координаты в профиль не передаются. Кнопка «Сбросить выбор» удаляет сохранённый город.","Tap “My location” or choose a point on the map. The guide measures straight-line distances, so your walk may be longer. Tap “Check location” to see the position your browser reported. If it’s off, move the pin. This browser remembers your chosen city. Coordinates are never sent to your profile. Tap “Reset selection” to forget the city.")}</p></div>`
@@ -182,12 +207,21 @@ document.addEventListener('toggle',event=>{
 function sourceList(p){
  return `<p>${gtL("Проверено","Checked")} ${niceDate(p.checked)}</p><ol class="sources">${p.sources.map(url=>`<li>${ext(url,safe(new URL(url).hostname.replace(/^www\./,'')))}</li>`).join('')}</ol>`
 }
+const walksForPlace=new Map(routes.flatMap(r=>r.days.flat().map(id=>[id,r])));
+function walkOffer(p){
+ const r=walksForPlace.get(p.id);
+ if(!r)return '';
+ const {stops}=walkPlan(r),total=r.metres[0]+r.metres[1],first=stops[0].id===p.id;
+ const other=first?stops[2]:stops[0];
+ return link('route/'+r.id,`<span class="walk-lead">${icon('route',18)}${gtL('Пеший маршрут','Food walk')} · ${walkLength(total)}</span>
+  <b>${safe(r.title)}</b><span>${first?gtL('Финиш','Finish'):gtL('Старт','Start')} · ${safe(other.name)}</span>`,'walk-offer');
+}
 function detail(p){
  const city=cityOf(p.city),book=G.booking[p.id];
  const mapUrl=p.mapUrl||`https://yandex.ru/maps/?ll=${p.lng},${p.lat}&z=17&pt=${p.lng},${p.lat},pm2rdm`;
  return `<nav class="crumbs">${link('city/'+p.city,city.name)} / ${link('category/'+p.cat,categories[p.cat],'',{city:p.city})}</nav>
  <article class="detail"><div class="opening"><div class="eyebrow">${safe(p.note)}</div><h1>${safe(p.name)}</h1>
- <div class="info">${safe(p.cuisine)} · ${bill(p)}${p.price?gtL(' на человека'," per person"):''}</div>${p.price?gtL('<small>Ориентировочный чек без алкоголя</small>',"<small>Estimated bill excluding alcohol</small>"):''}
+ <div class="info gt-bill"><span>${safe(p.cuisine)}</span><span>${bill(p)}</span></div><small class="gt-bill-note">${priceNote(p)}</small>
  <p>${icon('pin',18)} ${safe(p.address)}</p>
  ${p.phone&&/^\+[1-9]\d{6,14}$/.test(p.phone)?'<a class="textlink" href="tel:'+p.phone+'">'+p.phone+'</a>':''}
  <div class="row">${saveBtn(p,true)}${btn('visit',icon('visit')+gtL('<span>Уже был здесь</span>',"<span>I’ve been here</span>"),'btn',p.id)}${btn('share',icon('share'),'ico','place/'+p.id,gtL('Поделиться',"Share"))}</div></div>
@@ -197,5 +231,5 @@ function detail(p){
  <dl>${[[gtL('Зачем идти',"Why go"),p.menuTip?p.dish:p.reason],[p.menuTip?gtL('Как выбрать','Choosing a dish'):gtL('Что попробовать',"What to try"),p.dish],[gtL('Когда идти',"When to go"),p.occasions.map(n=>occasions[n]).join(' · ')],[gtL('Особенности',"Features"),p.features.join(' · ')]].filter(([k,v])=>k===gtL('Зачем идти',"Why go")?normalize(v)!==normalize(p.dish):!city.world||p.menuTip||k!==gtL('Что попробовать','What to try')).map(([k,v])=>`<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')}</dl>
  ${p.uncertain?`<p class="aside">${safe(p.uncertain)}</p>`:''}
  </div>
- <aside>${ext(p.site, p.guideLink?gtL('Карточка в гиде','Guide listing'):(p.site.includes('://t.me/')||p.site.includes('yandex.'))?gtL('Страница заведения',"Venue page"):gtL('Сайт или меню',"Website or menu"),'btn primary')}${link('map/'+p.city,icon('map')+gtL('На карте гида',"Guide map"),'btn',{pin:p.id})}${ext(mapUrl,p.mapLabel||gtL('Яндекс Карты',"Yandex Maps"),'btn')}${book?ext(book.url,safe(book.disclosure)+gtL(' · Забронировать'," · Book a table"),'sponsor'):''}</aside>${city.world?'<details class="gt-references"><summary>'+gtL('Источники и дата проверки','Sources and date checked')+'</summary>'+sourceList(p)+(p.sources.some(u=>u.includes('openstreetmap.org/'))?ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink'):'')+'</details>':''}</article>${Reviews.container(p)}${nearbySection(p)}`
+ <aside>${ext(p.site, p.guideLink?gtL('Карточка в гиде','Guide listing'):(p.site.includes('://t.me/')||p.site.includes('yandex.'))?gtL('Страница заведения',"Venue page"):gtL('Сайт или меню',"Website or menu"),'btn primary')}${link('map/'+p.city,icon('map')+gtL('На карте гида',"Guide map"),'btn',{pin:p.id})}${ext(mapUrl,p.mapLabel||gtL('Яндекс Карты',"Yandex Maps"),'btn')}${book?ext(book.url,safe(book.disclosure)+gtL(' · Забронировать'," · Book a table"),'sponsor'):''}${walkOffer(p)}</aside>${city.world?'<details class="gt-references"><summary>'+gtL('Источники и дата проверки','Sources and date checked')+'</summary>'+sourceList(p)+(p.sources.some(u=>u.includes('openstreetmap.org/'))?ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors','textlink'):'')+'</details>':''}</article>${Reviews.container(p)}${nearbySection(p)}`
 }

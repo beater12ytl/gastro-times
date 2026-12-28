@@ -21,7 +21,7 @@ const Awards=(()=>{
   groups.sort((a,b)=>b.count-a.count || a.city.name.localeCompare(b.city.name,GTLocale));
   const placesCount=visited.length,towns=groups.filter(g=>g.count>0).length;
   const byCategory=id=>categoriesHit.get(id)||0;
-  const matching=routes.filter(r=>r.days.flat().every(id=>been.has(id))).length;
+  const matching=routes.filter(r=>r.days.flat().length>=2&&r.days.flat().every(id=>been.has(id))).length;
   const solo=towns===1?groups[0].count:0;
   const city=solo>=30?groups[0].city.name:'';
   const values=[
@@ -38,7 +38,7 @@ const Awards=(()=>{
    ['breakfast',gtL('Ранняя пташка',"Early bird"),gtL('Заглянуть в 3 места из «Лучших завтраков»',"Visit 3 places in Best breakfasts"),'sunrise',byCategory(4),3],
    ['coffee',gtL('Кофейный след',"Coffee trail"),gtL('Отметить 5 мест в категории «Кофе и десерты»',"Visit 5 places in Coffee & desserts"),'cup',byCategory(8),5],
    ['hidden',gtL('Тайный адрес',"Secret address"),gtL('Найти 3 «Скрытые жемчужины»',"Find 3 Hidden gems"),'pin',byCategory(9),3],
-   ['tour',gtL('По пути',"Along the way"),gtL('Пройти все остановки одного маршрута из гида',"Visit every stop on a route"),'route',matching,1],
+   ['tour',gtL('По пути',"Along the way"),gtL('Отметить оба места на маршруте с двумя карточками заведений',"Visit both places on a walk with two venue listings"),'route',matching,1],
    ['variety',gtL('Всё меню',"The full menu"),gtL('Отметить хотя бы одно место в каждой категории',"Visit at least one place in every category"),'quiz',categoriesHit.size,categories.length-1]
   ].map(([id,title,desc,mark,n,target],i)=>({id,title,desc,mark,n:Math.min(n,target),target,earned:n>=target,color:i%5}));
   return {values,groups,total:placesCount,towns,earned:values.filter(a=>a.earned)};

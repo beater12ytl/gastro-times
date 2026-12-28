@@ -60,8 +60,6 @@ function compact(files){
 // Only omit originals present with this exact SHA-256 in all three packages.
 // Brand assets and new or changed covers remain in the signed download index.
 function changedImages(images){
- const result=Object.fromEntries(Object.entries(images).filter(([key,sha])=>builtIn[key]!==sha));
- assert(Object.keys(result).length<=10000,'Too many images for Android v2');
- return result;
+ return Object.fromEntries(Object.entries(images).filter(([key,sha])=>builtIn[key]!==sha));
 }
 module.exports={compact,changedImages};

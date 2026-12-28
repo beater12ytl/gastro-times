@@ -26,6 +26,7 @@ const index=places.map(p=>{
 write(path.join(out,'assets/search.tsv'),index.join('\n'));
 for(const name of fs.readdirSync(site).filter(f=>f.endsWith('.css')))save(name,read(name));
 fs.cpSync(path.join(site,'js'),path.join(root,'js'),{recursive:true,filter:f=>path.basename(f)!=='seo.js'});
+if(process.env.GT_PAPER_FILE)save('js/paper-en.js',require('./seo.cjs').publishedPaper().client);
 for(const f of fs.readdirSync(path.join(site,'assets'))){
   if(f==='photos')continue;
   fs.cpSync(path.join(site,'assets',f),path.join(root,'assets',f),{recursive:true});
@@ -104,7 +105,9 @@ async function bundles(site,out,web){
  const legacy=JSON.parse(payload);
  const {compact,changedImages}=require('./compact.cjs');
  compact(legacy.files);
- const current={...legacy,images:changedImages(legacy.images)};
+ const current={...legacy,files:{...legacy.files},images:changedImages(legacy.images)};
+ await require('./phone-art.cjs')(current.files,current.images,path.join(out,'assets'),web);
+ assert(Object.keys(current.images).length<=10000,'Too many images for Android v2');
  const packed=Buffer.from(JSON.stringify(current));
  fs.writeFileSync(path.join(out,'v2.json'),packed);
  fs.writeFileSync(path.join(out,'assets','baseline.json'),JSON.stringify({id:digest(packed),images:legacy.images}));

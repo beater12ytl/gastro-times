@@ -30,6 +30,6 @@ function gtL(ru, en) { return GTEN ? en : ru; }
   for (const photos of Object.values(window.PHOTOS || {})) {
     for (const p of photos) p.kind = kinds[p.kind] || 'Venue';
   }
-  document.querySelector('meta[name=description]')?.setAttribute('content',
+  if(!document.getElementById('gt-seo-json'))document.querySelector('meta[name=description]')?.setAttribute('content',
     'Gastro Times restaurant guide. Find a café, explore local dishes and plan a food walk through the city.');
 })();

@@ -6,7 +6,9 @@ fs.mkdirSync(out,{recursive:true});
 const emit=(name,s)=>fs.writeFileSync(path.join(out,name),s);
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 const sha=x=>crypto.createHash('sha256').update(x).digest('hex').slice(0,14);
+const seo=require('./seo.cjs'),paper=seo.publishedPaper();
 const copy=(from,to)=>{
+ if(from===path.join(root,'js','paper-en.js'))return emit('js/paper-en.js',paper.client);
  const st=fs.lstatSync(from);assert(!st.isSymbolicLink(),'Unexpected link '+from);
  if(st.isDirectory()){
   fs.mkdirSync(to,{recursive:true});
@@ -15,10 +17,9 @@ const copy=(from,to)=>{
  else fs.copyFileSync(from,to);
 };
 for(const name of fs.readdirSync(root)){
- if(['assets','downloads','js','site.webmanifest','CNAME','.nojekyll'].includes(name)||/^[\w-]+\.css$|^[0-9a-f]{32}\.txt$/.test(name))
+ if(['assets','venue-photos','downloads','js','site.webmanifest','CNAME','.nojekyll'].includes(name)||/^[\w-]+\.css$|^[0-9a-f]{32}\.txt$/.test(name))
    copy(path.join(root,name),path.join(out,name));
 }
-const count=require('./seo.cjs').compile(out);
 emit('catalog-sources.txt',read('catalog-sources.txt'));
 const refs=[...read('index.html').matchAll(/(?:src|href)="((?:js\/|assets\/|[\w-]+\.css|site\.webmanifest)[^"?]*)(\?v=[^"]*)?"/g)];
 const versions=new Map(refs.map(([,file,version])=>{
@@ -26,16 +27,18 @@ const versions=new Map(refs.map(([,file,version])=>{
  return [file+(version||''),file+'?v='+stamp];
 }));
 // Inject only in public HTML. The Android WebView and standalone local sources stay offline.
-const counter=read('tools/metrika.html').replace(/\r\n/g,'\n').trim();
+const source=read('tools/metrika.html').replace(/\r\n/g,'\n').trim();
+const metrics=source.match(/<script>([\s\S]+?)<\/script>/)[1];
+emit('js/metrics.js',metrics);
+const counter=source.replace(/<script>[\s\S]*?<\/script>/,'<script src="js/metrics.js?v='+sha(metrics)+'"></script>');
 const release=sha(JSON.stringify([...versions])+read('index.html')+read('tools/seo.cjs')+counter);
 const versioned=html=>html.replace(/((?:src|href)=")([^"]+)"/g,(match,pre,url)=>versions.has(url)?pre+versions.get(url)+'"':match);
-for(const file of fs.readdirSync(out,{recursive:true})){
-  if(!file.endsWith('.html'))continue;
-  const page=versioned(fs.readFileSync(path.join(out,file),'utf8'));
-  const html=page.replace('<body>',()=>'<body>\n'+counter);
+const count=seo.compile(out,(raw,file)=>{
+  if(raw.includes('<meta http-equiv="refresh"'))return raw; // count only the destination
+  const html=versioned(raw).replace('<body>',()=>'<body>\n'+counter);
   assert.equal(html.split('<!-- Yandex.Metrika counter -->').length,2,'Expected one Metrika counter in '+file);
-  emit(file,html);
-}
+  return html;
+},paper);
 emit('sw.js',read('sw.js').replace('shell-v4a','shell-'+release));
 const apk=read('js/install.js').match(/downloads\/[\w.-]+\.apk/)[0];
 assert(fs.statSync(path.join(out,apk)).size>500000);

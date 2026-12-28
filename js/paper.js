@@ -1,7 +1,7 @@
 'use strict';
 const Paper=(()=>{
-  // Static rendering imports these parsers from Node, where the locale is Russian.
-  const english=globalThis.GTEN??(globalThis.GTPrefs?.lang==='en');
+  // The client and the static HTML builder share caption parsing and translations.
+  function forLanguage(english){
   const t=(ru,en)=>english?en:ru;
   // Only a final, separate paragraph of one or two known guide URLs is navigation.
   // Keep the original body for the editor and snapshots, including any unrecognised text.
@@ -13,10 +13,10 @@ const Paper=(()=>{
     const lines=body.slice(at+2).split('\n'),links=[];
     if(lines.length>2)return plain;
     for(const line of lines){
-      const match=/^https:\/\/gastrotimes\.ru\/(place|route|category)\/([a-z0-9_-]+)\/$/.exec(line);
+      const match=/^https:\/\/gastrotimes\.ru\/(?:en\/)?(place|route|category)\/([a-z0-9_-]+)\/$/.exec(line);
       if(!match)return plain;
       const [,type,id]=match;
-      const name=type==='place'?places.find(p=>p.id===id)?.name:
+      const name=type==='place'?places.find(p=>p.id===id||p.slug===id)?.name:
         type==='route'?routes.find(r=>r.id===id)?.title:/^[1-9]\d*$/.test(id)&&categories[id];
       if(!name)return plain;
       const path=type+'/'+id;
@@ -57,8 +57,27 @@ const Paper=(()=>{
     const info=[escape(credit),links.join(' · ')].filter(Boolean).join(' ');
     return escape(caption)+(info?`<details class="pp-source"><summary>${t('Об источнике','Photo credits')}</summary><div>`+info+'</div></details>':'');
   }
-  // The static generator uses the same parser. The Android app does not load seo.js.
-  if(typeof module==='object'&&module.exports){module.exports={splitBody,parsePhoto,photoMarkup};return}
+  function localized(post,editions,places,routes,categories){
+    const edition=english&&editions?.[post.id];
+    if(!edition||edition.changed!==post.changed||edition.captions.length!==post.media?.length)return post;
+    const links=splitBody(post.body,places,routes,categories).links.map(item=>'https://gastrotimes.ru/'+item.path+'/');
+    const body=edition.paragraphs.join('\n\n')+(links.length?'\n\n'+links.join('\n'):'');
+    const media=post.media.map((item,index)=>{
+      const translated=edition.captions[index];
+      if(item.type==='video')return {...item,caption:translated};
+      const source=item.caption||'',description=parsePhoto(source,'').caption;
+      // Replace the descriptive sentence only. The byline, licence and source
+      // URL must follow the photo into the gallery and the page metadata.
+      return {...item,caption:description?source.replace(description,()=>translated):translated};
+    });
+    return {...post,title:edition.title,body,media};
+  }
+  return {splitBody,parsePhoto,photoMarkup,localized};
+  }
+  if(typeof module==='object'&&module.exports){module.exports={...forLanguage(false),forLanguage};return}
+  const english=globalThis.GTEN??(globalThis.GTPrefs?.lang==='en');
+  const t=(ru,en)=>english?en:ru;
+  const {splitBody,parsePhoto,photoMarkup,localized}=forLanguage(english);
   let active;
   const marks={
     seal:'<path fill="currentColor" stroke="none" d="M12 1l3 2 4-.1 1 4 3 2-1 4 1 3-4 2-1 4-4-.5-2 2-3-2-4 .2-1-4-3-2 1-4-1-3 4-2 1-4 4 .5z"/><path stroke="white" d="m7.7 12.2 2.8 2.8 5.7-6"/>',
@@ -84,20 +103,12 @@ const Paper=(()=>{
   const bodyOf=p=>splitBody(p.body,places,routes,categories);
   // Keep the originals in the store, including raw captions and links. Only
   // localize a copy for readers, and never apply an old translation to an edit.
+  const expired=new Set();
+  function hasEdition(id){return !!window.GTPaperEnglish?.[id]&&!expired.has(id)}
   function forReader(post){
-    const edition=english&&window.GTPaperEnglish?.[post.id];
-    if(!edition||edition.changed!==post.changed||edition.captions.length!==post.media?.length)return post;
-    const links=bodyOf(post).links.map(item=>'https://gastrotimes.ru/'+item.path+'/');
-    const body=edition.paragraphs.join('\n\n')+(links.length?'\n\n'+links.join('\n'):'');
-    const media=post.media.map((item,index)=>{
-      const translated=edition.captions[index];
-      if(item.type==='video')return {...item,caption:translated};
-      const source=item.caption||'',description=parsePhoto(source,'').caption;
-      // Replace the descriptive sentence only. The byline, licence and source
-      // URL must follow the photo into the gallery and the page metadata.
-      return {...item,caption:description?source.replace(description,()=>translated):translated};
-    });
-    return {...post,title:edition.title,body,media};
+    const edition=window.GTPaperEnglish?.[post.id];
+    if(edition&&(edition.changed!==post.changed||edition.captions?.length!==post.media?.length))expired.add(post.id);
+    return localized(post,window.GTPaperEnglish,places,routes,categories);
   }
   const guideLinks=links=>links.length?'<div class="pp-guide-links">'+links.map(l=>link(l.path,safe(l.label))).join('')+'</div>':'';
   const isVideo=p=>p.media?.[0]?.type==='video';
@@ -286,7 +297,7 @@ const Paper=(()=>{
       const path=postPath(p);
       if(!isPaperPost(path))return;
       // Share a stable public address, including from the local Android origin.
-      const url='https://gastrotimes.ru/'+path+'/';
+      const url='https://gastrotimes.ru/'+(english&&hasEdition(p.id)?'en/':'')+path+'/';
       if(window.GTPhone?.request){
         try{if(window.GTPhone.request('share',url)!=null)return}catch{}
       }
@@ -332,7 +343,8 @@ const Paper=(()=>{
         stories.set(id,copy);
         const view=forReader(copy);
         feed.innerHTML=article(view,false,true,true);
-        if(english)document.title=postTitle(view)+' · '+G.title;
+        if(window.GTSeo)GTSeo.paperPost(copy);
+        else document.title=postTitle(view)+' · '+G.title;
         foot.innerHTML=`<p>${t('Показана сохранённая копия. Для обновления и комментариев нужен интернет.','You’re reading a saved copy. Connect to the internet for updates and comments.')}</p>`+action('retry',t('Повторить','Try again'),'btn');
         restoreScroll();return;
       }
@@ -352,7 +364,7 @@ const Paper=(()=>{
       feed.innerHTML=article(view,owner,true);
       foot.textContent='';
       document.title=postTitle(view)+' · '+G.title;
-      window.GTSeo?.paperPost?.(view);
+      window.GTSeo?.paperPost?.(p);
       restoreScroll();
     }
     async function loadPost(){
@@ -787,5 +799,5 @@ const Paper=(()=>{
     finally{URL.revokeObjectURL(src)}
   }
   function destroy(){const state=active;active=null;state?.drop()}
-  return {page,mount,destroy,splitBody,parsePhoto,back:()=>active?.back()||false};
+  return {page,mount,destroy,splitBody,parsePhoto,localized,hasEdition,back:()=>active?.back()||false};
 })();

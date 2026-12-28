@@ -1,10 +1,10 @@
 "use strict";
 history.scrollRestoration='manual';
 function pathOf(url){
- if(url.searchParams.has('page'))return url.searchParams.get('page');
+ if(url.searchParams.has('page'))return internalPath(url.searchParams.get('page'));
  if(window.GTPhone||url.protocol==='file:')return window.START_PATH||'';
  const path=url.pathname.slice(rootURL.pathname.length).replace(/(?:index\.html)?\/?$/,'').replace(/\/$/,'');
- try{return decodeURIComponent(path)}catch{return path}
+ try{return internalPath(decodeURIComponent(path).replace(/^en(?:\/|$)/,''))}catch{return path}
 }
 const startPath=()=>pathOf(new URL(location.href));
 if(!window.GTPhone&&qs.has('page')&&isPublicPath(qs.get('page'))){
@@ -52,11 +52,12 @@ function render(scroll=0){
  main.classList.remove('arrive');main.innerHTML=content;main.dataset.page=kind||'home';
  if(!personal)main.classList.remove('ym-hide-content','ym-disable-clickmap');
  if(kind==='place'&&place)Gallery.mount(place);
+ if(kind==='route'&&route)mountWalk(route);
  Reviews.mount();
  refresh();updateBadges();
  const headingText=kind==='profile'?gtL('Профиль','Profile'):$('h1',main)?.textContent;
  document.title=(kind&&headingText?headingText:gtL('Гастрономический гид',"Restaurant guide"))+' · '+G.title;
- if(window.GTSeo&&!GTEN)GTSeo.update(current,params);
+ if(window.GTSeo)GTSeo.update(current,params);
  if(kind==='paper')Paper.mount(current,scroll);
  window.GTPageView?.();
  main.getBoundingClientRect();main.classList.add('arrive');window.scrollTo(0,scroll)
