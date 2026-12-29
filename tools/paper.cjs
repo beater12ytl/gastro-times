@@ -59,6 +59,17 @@ async function main(mode,request=fetch){
   assert(file && !path.resolve(file).startsWith(path.resolve('public')+path.sep),'Set a private GT_PAPER_FILE');
   if(mode==='fetch'){
     const {id,items}=await snapshot(request);
+    // Only the server can release an edition. A changed or withdrawn story
+    // must not be re-created in translation by a subsequent static build.
+    const editions=await rpc('gt_paper_editions',{},request);
+    assert(editions&&typeof editions==='object'&&!Array.isArray(editions));
+    for(const post of items){
+      const e=editions[post.id];
+      if(!e||e.changed!==post.changed||!Array.isArray(e.captions)||e.captions.length!==post.media.length)continue;
+      assert(typeof e.title==='string'&&e.title.trim()&&Array.isArray(e.paragraphs)&&e.paragraphs.length);
+      assert([...e.captions,...e.paragraphs].every(v=>typeof v==='string'&&v.trim()));
+      post.edition={title:e.title,changed:e.changed,captions:e.captions,paragraphs:e.paragraphs};
+    }
     fs.writeFileSync(file,JSON.stringify(items));
     fs.writeFileSync(file+'.revision',id);
     console.log('Public newspaper snapshot',items.length,'articles');return;

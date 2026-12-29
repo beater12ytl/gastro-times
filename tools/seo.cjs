@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const assert=require('node:assert/strict');
 const createGuideSeo=require('../js/seo.js');
-const {source:gallerySource}=require('../js/gallery.js');
+
 const {englishGuide}=require('./english.cjs');
 const root=path.resolve(__dirname,'..');
 const read=f=>fs.readFileSync(path.join(root,f),'utf8').replace(/\r\n/g,'\n');
@@ -30,7 +30,7 @@ function publishedPaper(){
   const news=loadPaper(),translations={},editions={};
   require('node:vm').runInNewContext(read('js/paper-en.js'),{window:translations});
   for(const post of news){
-    const edition=translations.GTPaperEnglish?.[post.id];
+    const edition=post.edition||translations.GTPaperEnglish?.[post.id];
     if(edition&&edition.changed===post.changed&&edition.captions?.length===post.media?.length){
       assert(edition.title&&Array.isArray(edition.paragraphs),'Incomplete translation '+post.id);
       editions[post.id]=edition;
@@ -154,10 +154,10 @@ function render({guide,places,editorial,photos},english,{news,entries,urls,title
       [t('Когда идти','When to go'),p.occasions.map(i=>occasions[i]).join(' · ')],[t('Особенности','Features'),p.features.join(' · ')]];
     const article=`<div class="article"><p class="lead">${escape(p.review)}</p><dl>${attrs.filter(([,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${escape(v)}</dd>`).join('')}</dl>${p.uncertain?'<p class="aside">'+escape(p.uncertain)+'</p>':''}</div>`;
     const gallery=photosOf(p);
-    const photo=gallery?'':ext(gallerySource(p),t('Фотографии места','Venue photos'),'btn');
+
     const map=ext(p.mapUrl,t('На карте','View map'),'btn');
     const walks=(walkOffers.get(p.id)||[]).join(' · ');
-    const aside=`<aside>${ext(p.site,t('Страница заведения','Venue website'),'btn primary')}${map}${photo}${link('routes/'+c.key,t('Маршруты','Food walks'),'btn')}${walks}${p.sources.some(url=>url.includes('openstreetmap.org/'))?osm:''}</aside>`;
+    const aside=`<aside>${ext(p.site,t('Страница заведения','Venue website'),'btn primary')}${map}${link('routes/'+c.key,t('Маршруты','Food walks'),'btn')}${walks}${p.sources.some(url=>url.includes('openstreetmap.org/'))?osm:''}</aside>`;
     return `<article class="detail">${heading}<figure>${picture('venues/'+p.id,t('Карандашный рисунок · ','Pencil sketch · ')+p.name,'venue-art',false)}</figure>${article}${aside}</article>`+
       (gallery?`<section class="section">${section(t('Фотографии','Photos'))}<div class="cards">${gallery}</div></section>`:'');
   }

@@ -143,5 +143,5 @@ const GTPhone=window.GTPhone=(()=>{
   document.addEventListener('change',e=>{
     if(e.target.id==='gt-analytics')e.target.checked=request('analytics',e.target.checked?'on':'off')==='on';
   });
-  return Object.freeze({session,open,back:dismiss,request,about,offerUpdate});
+  return Object.freeze({session,open,back:dismiss,request,about,offerUpdate,updateLink,canShowPhotos:!!installed&&!newer("1.3.2",installed)});
 })();

@@ -38149,7 +38149,8 @@ window.PLACES = [
     "art": 7,
     "checked": "2026-12-27",
     "mapUrl": "https://yandex.ru/maps/org/pryanosti_radosti/1306904126/",
-    "priceLevel": 3
+    "priceLevel": 3,
+    "onlinePhotos": 1
   },
   {
     "id": "tula-petr-petrovich",
@@ -38274,7 +38275,8 @@ window.PLACES = [
     "priceBand": [
       1490,
       -1
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "tula-toto",
@@ -38315,7 +38317,8 @@ window.PLACES = [
     "priceBand": [
       650,
       1000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "tula-mr-cup-sovetskaya",
@@ -41079,7 +41082,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "saratov-myasnoy-1",
@@ -41123,7 +41127,8 @@ window.PLACES = [
     "priceBand": [
       750,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "saratov-yablonka-radishcheva",
@@ -42144,7 +42149,8 @@ window.PLACES = [
     "mapUrl": "https://yandex.com/maps/org/magistr/2963844812/",
     "art": 2,
     "uncertain": "",
-    "priceLevel": 2
+    "priceLevel": 2,
+    "onlinePhotos": 1
   },
   {
     "id": "samarkand-emirhan",
@@ -42813,7 +42819,8 @@ window.PLACES = [
     "priceBand": [
       5000,
       6000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "moscow-maya",
@@ -43118,7 +43125,8 @@ window.PLACES = [
     "priceBand": [
       2000,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "moscow-margarita-bistro",
@@ -43231,7 +43239,8 @@ window.PLACES = [
     "art": 16,
     "checked": "2026-12-27",
     "mapUrl": "https://yandex.ru/maps/org/probka/1230088751/",
-    "priceLevel": 4
+    "priceLevel": 4,
+    "onlinePhotos": 1
   },
   {
     "id": "petersburg-reborn",
@@ -43313,7 +43322,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "petersburg-self-edge-japanese",
@@ -43742,7 +43752,8 @@ window.PLACES = [
     "art": 0,
     "checked": "2026-12-27",
     "mapUrl": "https://yandex.ru/maps/org/kissaten/154854747969/",
-    "priceLevel": 1
+    "priceLevel": 1,
+    "onlinePhotos": 1
   },
   {
     "id": "krasnodar-nonna-rosa",
@@ -44375,7 +44386,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "mapUrl": "https://yandex.tj/maps/org/forel/215178631511/",
     "priceLevel": 3,
-    "estimate": true
+    "estimate": true,
+    "onlinePhotos": 1
   },
   {
     "id": "dushanbe-chinor",
@@ -45419,7 +45431,8 @@ window.PLACES = [
     "priceBand": [
       3000,
       4000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "moscow-sangre-fresca",
@@ -46513,7 +46526,8 @@ window.PLACES = [
     "priceBand": [
       2000,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "petersburg-buterbrodsky",
@@ -47352,7 +47366,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "krasnodar-pro-khinkali-krasnaya",
@@ -48105,7 +48120,8 @@ window.PLACES = [
     "priceBand": [
       1400,
       1980
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "dushanbe-syrovarnya",
@@ -48225,7 +48241,8 @@ window.PLACES = [
     "note": "Мясное меню",
     "reason": "На выбор — кебаб с йогуртом или говяжья сач тава.",
     "review": "С чего начать в ресторане «Султанбей» в Душанбе? Вот два варианта — кебаб с йогуртом или говяжья сач тава. Спросите, что входит в подачу. Если гарнир подают отдельно, на двоих удобно взять один и оставить место для закуски.",
-    "priceLevel": 2
+    "priceLevel": 2,
+    "onlinePhotos": 1
   },
   {
     "id": "dushanbe-shvili",
@@ -49311,7 +49328,8 @@ window.PLACES = [
     "review": "С чего начать в кафе «Зира» в Душанбе? Вот два варианта — бриошь с форелью или драники с форелью. Если выбираете рыбу, спросите, как её подают сегодня и что входит в гарнир. По расписанию заведение открыто ежедневно с 07:00 до 22:00.",
     "priceLevel": 1,
     "estimate": true,
-    "photoPage": "https://www.sufra.tj/ru/v/zira-cafe/"
+    "photoPage": "https://www.sufra.tj/ru/v/zira-cafe/",
+    "onlinePhotos": 1
   },
   {
     "id": "dushanbe-oshkhonai-91",
@@ -49803,7 +49821,8 @@ window.PLACES = [
     "note": "Семейный стол",
     "reason": "Тост «Бенедикт» с лососем. Другой вариант — сырники с вишнёвым соусом.",
     "review": "Тост «Бенедикт» с лососем — повод зайти в «ТиБон». Ещё один вариант — сырники с вишнёвым соусом. Для маленьких гостей есть отдельное меню.",
-    "priceLevel": 3
+    "priceLevel": 3,
+    "onlinePhotos": 1
   },
   {
     "id": "samarkand-stumari",
@@ -53711,7 +53730,8 @@ window.PLACES = [
     "priceBand": [
       1300,
       1600
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "tyumen-chito-grito",
@@ -55077,7 +55097,8 @@ window.PLACES = [
     "priceBand": [
       450,
       -1
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "saratov-pivkultura",
@@ -55927,7 +55948,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "saratov-ember",
@@ -62332,7 +62354,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "vladivostok-tbilissimo",
@@ -63289,7 +63312,8 @@ window.PLACES = [
     "note": "Утренний стол",
     "reason": "Овсяная каша с фруктами. Другой вариант — салат с ростбифом.",
     "review": "Овсяная каша с фруктами — повод зайти в «Шале». Ещё один вариант — салат с ростбифом. В выходные часы завтрака могут меняться. Проверьте их перед тем, как планировать утреннюю прогулку. По расписанию заведение открыто ежедневно с 10:00 до 02:00.",
-    "priceLevel": 2
+    "priceLevel": 2,
+    "onlinePhotos": 1
   },
   {
     "id": "vladivostok-syrovarnya",
@@ -63540,7 +63564,8 @@ window.PLACES = [
     "priceBand": [
       2700,
       -1
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "vladivostok-kitayskiye-slukhi-gril",
@@ -64276,7 +64301,8 @@ window.PLACES = [
     "note": "С детьми",
     "reason": "На пробу — папарделле с креветками или спагетти с кальмарами и грибами.",
     "review": "Папарделле с креветками — повод зайти в «Пеперончино». Ещё один вариант — спагетти с кальмарами и грибами. Для детей есть отдельная комната. При бронировании можно попросить столик поближе.",
-    "priceLevel": 1
+    "priceLevel": 1,
+    "onlinePhotos": 1
   },
   {
     "id": "kaliningrad-kaiser-wurst",
@@ -65174,7 +65200,8 @@ window.PLACES = [
     "priceBand": [
       500,
       800
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "kaliningrad-tri-kholma",
@@ -66910,7 +66937,8 @@ window.PLACES = [
     "priceBand": [
       800,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "tula-vkusnov",
@@ -67783,7 +67811,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       2000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "yaroslavl-dyadyushka-joe",
@@ -70113,7 +70142,8 @@ window.PLACES = [
     "note": "Утренний стол",
     "reason": "Омлет с авокадо и шпинатом. Другой вариант — овсянка с печёным яблоком и орехами.",
     "review": "С чего начать в кафе «Gazelli cafe» в Баку? Вот два варианта — омлет с авокадо и шпинатом или овсянка с печёным яблоком и орехами. В выходные часы завтрака могут меняться. Проверьте их перед тем, как планировать утреннюю прогулку.",
-    "priceLevel": 3
+    "priceLevel": 3,
+    "onlinePhotos": 1
   },
   {
     "id": "baku-terrace-145",
@@ -71315,7 +71345,8 @@ window.PLACES = [
     "note": "Рис и пряности",
     "reason": "На выбор — самаркандский плов или лагман по-узбекски.",
     "review": "Что попробовать в ресторане «Музей Плова» в Ташкенте? Для первого визита мы выбрали два варианта — самаркандский плов и лагман по-узбекски. За пловом лучше заглянуть к обеду и спросить, когда открывают следующий казан.",
-    "priceLevel": 3
+    "priceLevel": 3,
+    "onlinePhotos": 1
   },
   {
     "id": "tashkent-jungle-family-club",
@@ -74155,7 +74186,8 @@ window.PLACES = [
     "reason": "На пробу — фузилли с лососем и брокколи или яичная лапша с креветками в соусе том-ям.",
     "review": "Фузилли с лососем и брокколи — повод зайти в «Ant’s». Ещё один вариант — яичная лапша с креветками в соусе том-ям. В тёплый день попросите столик на веранде.",
     "priceLevel": 2,
-    "estimate": true
+    "estimate": true,
+    "onlinePhotos": 1
   },
   {
     "id": "bishkek-navat",
@@ -75844,7 +75876,8 @@ window.PLACES = [
     "priceBand": [
       800,
       1200
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "chelyabinsk-khachapuri-vypechka-i-vino",
@@ -75888,7 +75921,8 @@ window.PLACES = [
     "priceBand": [
       1200,
       1400
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "samara-gruzinskiye-istorii",
@@ -75977,7 +76011,8 @@ window.PLACES = [
     "priceBand": [
       2000,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "rostov-gavrosh",
@@ -76916,7 +76951,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "rostov-larisa-zharit",
@@ -77143,7 +77179,8 @@ window.PLACES = [
     "priceBand": [
       1400,
       2000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "voronezh-koptilnya",
@@ -77233,7 +77270,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "nizhny-italyanka",
@@ -77588,7 +77626,8 @@ window.PLACES = [
     "priceBand": [
       800,
       1000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "kazan-kitap-club",
@@ -77810,7 +77849,8 @@ window.PLACES = [
     "priceBand": [
       700,
       1000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "nizhny-il-tempo",
@@ -78127,7 +78167,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "voronezh-bryugger",
@@ -78790,7 +78831,8 @@ window.PLACES = [
     "note": "С детьми",
     "reason": "На выбор — хрустящие баклажаны с томатами и кинзой или жареные хинкали со свининой и говядиной.",
     "review": "Для знакомства с кухней в ресторане «Нино» подойдут два блюда — хрустящие баклажаны с томатами и кинзой и жареные хинкали со свининой и говядиной. Для детей есть отдельная комната. При бронировании можно попросить столик поближе.",
-    "priceLevel": 1
+    "priceLevel": 1,
+    "onlinePhotos": 1
   },
   {
     "id": "ekaterinburg-khochu-puri",
@@ -79450,7 +79492,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       5000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "minsk-zaslonov",
@@ -80379,7 +80422,8 @@ window.PLACES = [
     "priceBand": [
       900,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "almaty-hachap-r-h-nkalev-ch",
@@ -80734,7 +80778,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       2000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "ekaterinburg-befstroganov-gril",
@@ -81430,7 +81475,8 @@ window.PLACES = [
     "priceBand": [
       1900,
       -1
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "volgograd-knyagininskiy-dvor",
@@ -83365,7 +83411,8 @@ window.PLACES = [
     "priceBand": [
       1800,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "chelyabinsk-bryut",
@@ -83902,7 +83949,8 @@ window.PLACES = [
     "note": "Закуски на стол",
     "reason": "Долма в виноградных листьях. Другой вариант — летняя долма.",
     "review": "Если вы впервые в ресторане «Долма» в Ереване, рекомендуем начать с такого заказа — долма в виноградных листьях. На следующий раз можно оставить другое блюдо — летняя долма. Начните с небольшой порции на общий стол, а с горячим определитесь после первой пробы. По расписанию заведение открыто ежедневно с 10:00 до 00:00.",
-    "priceLevel": 2
+    "priceLevel": 2,
+    "onlinePhotos": 1
   },
   {
     "id": "chelyabinsk-papa-karlo",
@@ -86362,7 +86410,8 @@ window.PLACES = [
     "note": "Слоёное утро",
     "reason": "Круассан с ветчиной. Другой вариант — круассан с форелью.",
     "review": "Для знакомства с кухней в кофейне «Кофе и Культура» подойдут два блюда — круассан с ветчиной и круассан с форелью. Уточните, когда будет следующая выпечка. Свежий круассан легко узнать по тому, сколько крошек он оставляет на тарелке.",
-    "priceLevel": 1
+    "priceLevel": 1,
+    "onlinePhotos": 1
   },
   {
     "id": "tula-sakura",
@@ -86709,7 +86758,8 @@ window.PLACES = [
     "priceBand": [
       700,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "ufa-ben-emir",
@@ -86914,7 +86964,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       2000
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "volgograd-zolotaya-praga",
@@ -88185,7 +88236,8 @@ window.PLACES = [
     "priceBand": [
       1000,
       1500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "minsk-malevich",
@@ -89796,7 +89848,8 @@ window.PLACES = [
     "priceBand": [
       400,
       900
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "omsk-grilyazh-gastro-khaus",
@@ -90956,7 +91009,8 @@ window.PLACES = [
     "priceBand": [
       1500,
       2500
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "saratov-kalinka",
@@ -91497,7 +91551,8 @@ window.PLACES = [
     "priceBand": [
       500,
       700
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "volgograd-tamada",
@@ -94629,7 +94684,8 @@ window.PLACES = [
     "priceBand": [
       300,
       600
-    ]
+    ],
+    "onlinePhotos": 1
   },
   {
     "id": "omsk-frank-by-basta",
@@ -97368,7 +97424,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Шоколадный мусс",
     "review": "Наш выбор в «Baca'v par Gilles Choukroun» — шоколадный мусс.",
-    "phone": "+33147079125"
+    "phone": "+33147079125",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-brigade-du-tigre-21f6eb",
@@ -99874,7 +99931,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ньокки, итальянские клёцки",
     "review": "Наш выбор в «Cord by Le Cordon Bleu» — ньокки, итальянские клёцки.",
-    "phone": "+442031436365"
+    "phone": "+442031436365",
+    "onlinePhotos": 1
   },
   {
     "id": "london-upstairs-at-trinity-27c338",
@@ -100337,7 +100395,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Равиоли",
     "review": "Наш выбор в «Clos Maggiore» — равиоли.",
-    "phone": "+442045801174"
+    "phone": "+442045801174",
+    "onlinePhotos": 1
   },
   {
     "id": "london-j-sheekey-d0805b",
@@ -100451,7 +100510,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Бирьяни, пряный рис",
     "review": "Ориентир для первого визита в «Darjeeling Express» — бирьяни, пряный рис. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
-    "phone": "+442033753772"
+    "phone": "+442033753772",
+    "onlinePhotos": 1
   },
   {
     "id": "london-hoppers-c38edc",
@@ -100646,7 +100706,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Паста собственного приготовления",
     "review": "Наш выбор в «Mezzogiorno by Francesco Mazzei» — паста собственного приготовления.",
-    "phone": "+442079308181"
+    "phone": "+442079308181",
+    "onlinePhotos": 1
   },
   {
     "id": "london-smokestak-b4b1bb",
@@ -102257,7 +102318,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Корейские пельмени манду с фазаном, фуа-гра и сморчками",
     "review": "Ориентир для первого визита в «Joo Ok» — корейские пельмени манду с фазаном, фуа-гра и сморчками. Прежде чем заказывать дополнительные закуски, узнайте, какие панчханы уже входят в подачу.",
-    "phone": "+13327333841"
+    "phone": "+13327333841",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-masa-28e3a6",
@@ -102295,7 +102357,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Нигири с фуа-гра",
     "review": "В центре внимания в «Masa» — нигири с фуа-гра. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+12128239807"
+    "phone": "+12128239807",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-odo-876750",
@@ -103581,7 +103644,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Жареная курица с корейскими закусками панчхан",
     "review": "Наш выбор в «Coqodaq» — жареная курица с корейскими закусками панчхан.",
-    "phone": "+16464905099"
+    "phone": "+16464905099",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-covacha-5da1ee",
@@ -104457,7 +104521,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Букатини с соусом из томатов санголд",
-    "review": "Ориентир для первого визита в «Roberta's» — букатини с соусом из томатов санголд. Обратите внимание на край пиццы. По нему проще всего сравнить, как тесто поднялось и пропеклось в печи."
+    "review": "Ориентир для первого визита в «Roberta's» — букатини с соусом из томатов санголд. Обратите внимание на край пиццы. По нему проще всего сравнить, как тесто поднялось и пропеклось в печи.",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-rolo-s-daa429",
@@ -105736,7 +105801,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Рыба с прилавка морепродуктов",
-    "review": "Ориентир для первого визита в «Ibn Albahr» — рыба с прилавка морепродуктов."
+    "review": "Ориентир для первого визита в «Ibn Albahr» — рыба с прилавка морепродуктов.",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-jara-by-martin-berasategui-b92a31",
@@ -106217,7 +106283,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Крудо — закуска из сырой рыбы",
-    "review": "Ориентир для первого визита в «Pierre's TT» — крудо — закуска из сырой рыбы. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего."
+    "review": "Ориентир для первого визита в «Pierre's TT» — крудо — закуска из сырой рыбы. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-ramen-hisa-214033",
@@ -106514,7 +106581,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Утка по-пекински",
     "review": "В центре внимания в «Shang Palace» — утка по-пекински. Для общего стола удобно выбрать одно блюдо на пару и одно из вока. О размере порций лучше спросить заранее.",
-    "phone": "+97144052703"
+    "phone": "+97144052703",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-shinobi-d663c6",
@@ -106736,7 +106804,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Уэльский тост с сыром и трюфелем",
     "review": "В центре внимания в «The Spaniel» — уэльский тост с сыром и трюфелем. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+97145543728"
+    "phone": "+97145543728",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-window-1c3d9d",
@@ -107245,7 +107314,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Рис с трюфелем",
     "review": "Наш выбор в «Azabu Kadowaki» — рис с трюфелем.",
-    "phone": "+81357722553"
+    "phone": "+81357722553",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-hamacho-kaneko-c668b3",
@@ -112001,7 +112071,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Жареные артишоки из Эль-Прата",
     "review": "В центре внимания в «Bar Cañete» — жареные артишоки из Эль-Прата. Спросите о последних поставках с ферм и начните с блюда, в котором сезонный продукт играет главную роль.",
-    "phone": "+34932703458"
+    "phone": "+34932703458",
+    "onlinePhotos": 1
   },
   {
     "id": "barcelona-capet-6aed5f",
@@ -112039,7 +112110,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Крокет из курицы с кимчи",
     "review": "Ориентир для первого визита в «Capet» — крокет из курицы с кимчи.",
-    "phone": "+34937204421"
+    "phone": "+34937204421",
+    "onlinePhotos": 1
   },
   {
     "id": "barcelona-imprevisto-39ffb8",
@@ -112715,7 +112787,8 @@ window.PLACES = [
     "note": "Необычные концепции",
     "reason": "Омакасэ, меню на выбор шефа",
     "review": "В центре внимания в «Mantis» — омакасэ, меню на выбор шефа.",
-    "phone": "+34690271057"
+    "phone": "+34690271057",
+    "onlinePhotos": 1
   },
   {
     "id": "barcelona-casa-fiero-75eac0",
@@ -114125,7 +114198,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Вителло тоннато — телятина с соусом из тунца",
     "review": "Наш выбор в «Novikov Abu Dhabi» — вителло тоннато — телятина с соусом из тунца.",
-    "phone": "+97125632937"
+    "phone": "+97125632937",
+    "onlinePhotos": 1
   },
   {
     "id": "abu-dhabi-oak-room-42a1a8",
@@ -115504,7 +115578,8 @@ window.PLACES = [
     "reason": "Утка по-пекински",
     "review": "В центре внимания в «Xin Rong Ji (Xinyuan South Road)» — утка по-пекински.",
     "guideLink": true,
-    "phone": "+861065015501"
+    "phone": "+861065015501",
+    "onlinePhotos": 1
   },
   {
     "id": "beijing-tong-he-ju-yuetan-south-street-edd985",
@@ -115542,7 +115617,8 @@ window.PLACES = [
     "reason": "Тушёная икра каракатицы в кисло-острой глазури",
     "review": "В центре внимания в «Tong He Ju (Yuetan South Street)» — тушёная икра каракатицы в кисло-острой глазури.",
     "guideLink": true,
-    "phone": "+861068522917"
+    "phone": "+861068522917",
+    "onlinePhotos": 3
   },
   {
     "id": "beijing-poetry-wine-dongsanhuan-middle-road-56e0ef",
@@ -119066,7 +119142,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Жареная курица",
     "review": "Наш выбор в «Uncle Quek» — жареная курица.",
-    "phone": "+85295216179"
+    "phone": "+85295216179",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-the-legacy-house-849b08",
@@ -119340,7 +119417,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "Ориентир для первого визита в «Ta Vie» — дегустационное меню.",
-    "phone": "+85226686488"
+    "phone": "+85226686488",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-cristal-room-by-anne-sophie-pic-2f50ea",
@@ -119654,7 +119732,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Дегустационное меню",
     "review": "Ориентир для первого визита в «Juno» — дегустационное меню. Уточните, какие овощи сейчас в сезоне. Начать можно с нескольких небольших тарелок на весь стол.",
-    "phone": "+85227035188"
+    "phone": "+85227035188",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-hung-s-delicacies-7a0d49",
@@ -119731,7 +119810,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Говядина вагю",
     "review": "Ориентир для первого визита в «Ryota Kappou Modern» — говядина вагю. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+85226281899"
+    "phone": "+85226281899",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-sun-tung-lok-b52f1f",
@@ -119848,7 +119928,8 @@ window.PLACES = [
     "reason": "Лапша и холодные закуски",
     "review": "Ориентир для первого визита в «Wang Fu» — лапша и холодные закуски.",
     "guideLink": true,
-    "phone": "+85221218006"
+    "phone": "+85221218006",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-yat-lok-central-8f7b99",
@@ -119887,7 +119968,8 @@ window.PLACES = [
     "reason": "Ча сиу, запечённая свинина в глазури",
     "review": "Наш выбор в «Yat Lok (Central)» — ча сиу, запечённая свинина в глазури.",
     "guideLink": true,
-    "phone": "+85225243882"
+    "phone": "+85225243882",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-mono-376b87",
@@ -120120,7 +120202,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Пицца «Маргарита» из каменной печи",
     "review": "В центре внимания в «Little Napoli» — пицца «Маргарита» из каменной печи. Обратите внимание на край пиццы. По нему проще всего сравнить, как тесто поднялось и пропеклось в печи.",
-    "phone": "+85268821823"
+    "phone": "+85268821823",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-lau-sum-kee-fuk-wing-street-8f99b8",
@@ -120317,7 +120400,8 @@ window.PLACES = [
     "reason": "Запечённый гусь",
     "review": "В центре внимания в «Kam's Roast Goose» — запечённый гусь. Если есть димсамы, начните с одной корзинки на пару и одной жареной, так проще сравнить текстуры.",
     "guideLink": true,
-    "phone": "+85225201110"
+    "phone": "+85225201110",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-vea-017c3d",
@@ -120512,7 +120596,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Димсамы, небольшие закуски к общему столу",
     "review": "Наш выбор в «Above & Beyond» — димсамы, небольшие закуски к общему столу.",
-    "phone": "+85234001318"
+    "phone": "+85234001318",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-carna-by-dario-cecchini-d5f367",
@@ -120666,7 +120751,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Бирьяни, рис с пряностями",
     "review": "Наш выбор в «Bismillah Biryani (Little India)» — бирьяни, рис с пряностями.",
-    "phone": "+6569351326"
+    "phone": "+6569351326",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-seroja-44c63e",
@@ -122491,7 +122577,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Молочный поросёнок",
     "review": "Наш выбор в «Esquina» — молочный поросёнок.",
-    "phone": "+6562221616"
+    "phone": "+6562221616",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-hamamoto-a412d5",
@@ -123870,7 +123957,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Солёная пеламида с кремом из красного лука и укропом",
     "review": "Ориентир для первого визита в «BİZ İstanbul» — солёная пеламида с кремом из красного лука и укропом. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+902128060766"
+    "phone": "+902128060766",
+    "onlinePhotos": 1
   },
   {
     "id": "istanbul-st-regis-brasserie-a4aeef",
@@ -124863,7 +124951,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Осьминог с острой корейской пастой кочуджан",
     "review": "Ориентир для первого визита в «Restaurant Ki» — осьминог с острой корейской пастой кочуджан. Прежде чем заказывать дополнительные закуски, узнайте, какие панчханы уже входят в подачу.",
-    "phone": "+12137863154"
+    "phone": "+12137863154",
+    "onlinePhotos": 1
   },
   {
     "id": "los-angeles-n-naka-43c487",
@@ -125693,7 +125782,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Суши-сет омакасе",
     "review": "Ориентир для первого визита в «Bar Sawa» — суши-сет омакасе. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+13233815858"
+    "phone": "+13233815858",
+    "onlinePhotos": 1
   },
   {
     "id": "los-angeles-baroo-62c584",
@@ -126706,7 +126796,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Салат из зелёной папайи",
     "review": "В центре внимания в «Phed Phed Bistro» — салат из зелёной папайи.",
-    "phone": "+66650929690"
+    "phone": "+66650929690",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-aksorn-ec07b7",
@@ -126826,7 +126917,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «THARN» — дегустационное меню. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
-    "phone": "+66963215678"
+    "phone": "+66963215678",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-gokfayuen-652851",
@@ -127335,7 +127427,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Вегетарианское меню",
     "review": "В центре внимания в «Mia» — вегетарианское меню. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+66988629659"
+    "phone": "+66988629659",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-pad-thai-fai-ta-lu-phra-nakhon-e46219",
@@ -127526,7 +127619,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Манду, корейские пельмени",
     "review": "В центре внимания в «I-SANG» — манду, корейские пельмени. Прежде чем заказывать дополнительные закуски, узнайте, какие панчханы уже входят в подачу.",
-    "phone": "+66820904999"
+    "phone": "+66820904999",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-bisou-56be4c",
@@ -127951,7 +128045,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Вегетарианское меню",
     "review": "Наш выбор в «Khum Hom» — вегетарианское меню.",
-    "phone": "+6626663333"
+    "phone": "+6626663333",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-potong-8943e6",
@@ -129731,7 +129826,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "Ориентир для первого визита в «VINHO» — дегустационное меню. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+821096772302"
+    "phone": "+821096772302",
+    "onlinePhotos": 1
   },
   {
     "id": "seoul-geumdwaeji-sikdang-87f692",
@@ -131996,7 +132092,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Цесарка с осенним трюфелем",
     "review": "В центре внимания в «CEBO» — цесарка с осенним трюфелем. Спросите, с какой подачи шеф советует начинать знакомство с меню и какую деталь в ней стоит заметить.",
-    "phone": "+34917877770"
+    "phone": "+34917877770",
+    "onlinePhotos": 3
   },
   {
     "id": "madrid-yugo-the-bunker-5c6733",
@@ -133219,7 +133316,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Традиционное воскресное жаркое",
     "review": "Ориентир для первого визита в «Café Caron» — традиционное воскресное жаркое. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+31206758668"
+    "phone": "+31206758668",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-r21-a1d825",
@@ -133450,7 +133548,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Обновляемый сет из трёх или четырёх подач",
     "review": "В центре внимания в «Alba» — обновляемый сет из трёх или четырёх подач. Спросите, с какой подачи шеф советует начинать знакомство с меню и какую деталь в ней стоит заметить.",
-    "phone": "+31202390895"
+    "phone": "+31202390895",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-serre-restaurant-85b9f5",
@@ -133489,7 +133588,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Сезонный сет из пяти подач для компаний",
     "review": "Ориентир для первого визита в «Serre Restaurant» — сезонный сет из пяти подач для компаний. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+31206788300"
+    "phone": "+31206788300",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-rijsel-178c0c",
@@ -134162,7 +134262,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Говяжий тартар с анчоусами, желтком и шнитт-луком",
     "review": "Ориентир для первого визита в «Zoldering» — говяжий тартар с анчоусами, желтком и шнитт-луком. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+31207651212"
+    "phone": "+31207651212",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-mos-9f61e5",
@@ -135063,7 +135164,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Меню без деления на закуски и основные блюда",
     "review": "Ориентир для первого визита в «Boon & De Koot» — меню без деления на закуски и основные блюда. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+31202246425"
+    "phone": "+31202246425",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-watergang-d27868",
@@ -135717,7 +135819,8 @@ window.PLACES = [
     "note": "Необычные концепции",
     "reason": "Глазированный молочный поросёнок с жареным рисом, манго и креветками",
     "review": "Ориентир для первого визита в «Eleven» — глазированный молочный поросёнок с жареным рисом, манго и креветками. Спросите, с какой подачи шеф советует начинать знакомство с меню и какую деталь в ней стоит заметить.",
-    "phone": "+351213862211"
+    "phone": "+351213862211",
+    "onlinePhotos": 1
   },
   {
     "id": "lisbon-omakase-wa-47cadc",
@@ -136860,7 +136963,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Устрицы",
     "review": "В центре внимания в «Fuhrmann» — устрицы.",
-    "phone": "+4319442145"
+    "phone": "+4319442145",
+    "onlinePhotos": 1
   },
   {
     "id": "vienna-tian-bistro-am-spittelberg-8c52dc",
@@ -137783,7 +137887,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Сибас, запечённый в соляной корочке",
     "review": "Ориентир для первого визита в «Trattoria Martinelli» — сибас, запечённый в соляной корочке. Уточните, какие овощи сейчас в сезоне. Начать можно с нескольких небольших тарелок на весь стол.",
-    "phone": "+4315336721"
+    "phone": "+4315336721",
+    "onlinePhotos": 3
   },
   {
     "id": "vienna-o-boufes-80c7f4",
@@ -138283,7 +138388,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «Léontine» — дегустационное меню. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+436508566999"
+    "phone": "+436508566999",
+    "onlinePhotos": 1
   },
   {
     "id": "vienna-edvard-0bd3c6",
@@ -139410,7 +139516,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Буйабес, французский рыбный суп",
     "review": "Наш выбор в «Pot au Feu» — буйабес, французский рыбный суп.",
-    "phone": "+420739654884"
+    "phone": "+420739654884",
+    "onlinePhotos": 1
   },
   {
     "id": "prague-aromi-dfbeb6",
@@ -140581,7 +140688,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "Ориентир для первого визита в «Zlatá Praha» — дегустационное меню. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+420292333207"
+    "phone": "+420292333207",
+    "onlinePhotos": 1
   },
   {
     "id": "prague-le-petit-beefbar-8cc09c",
@@ -142282,7 +142390,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто с морепродуктами",
     "review": "Ориентир для первого визита в «Fuor d'acqua» — ризотто с морепродуктами. Спросите про сегодняшний улов и как его готовят. Цену целой рыбы лучше уточнить с учётом веса.",
-    "phone": "+39055222299"
+    "phone": "+39055222299",
+    "onlinePhotos": 1
   },
   {
     "id": "florence-palle-d-oro-dd8de5",
@@ -144402,7 +144511,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Лингвини с соусом песто",
     "review": "Наш выбор в «Ceresio 7» — лингвини с соусом песто.",
-    "phone": "+390231039221"
+    "phone": "+390231039221",
+    "onlinePhotos": 1
   },
   {
     "id": "milan-da-giannino-l-angolo-d-abruzzo-bc1671",
@@ -144862,7 +144972,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Гаспачо, холодный испанский суп",
     "review": "Наш выбор в «Lorenz Adlon Esszimmer» — гаспачо, холодный испанский суп.",
-    "phone": "+493022611960"
+    "phone": "+493022611960",
+    "onlinePhotos": 1
   },
   {
     "id": "berlin-mastan-57e8b4",
@@ -146142,7 +146253,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «Cookies Cream» — дегустационное меню. Спросите, какой овощ шеф выбрал главным в этом сезоне и как меняет его вкус при приготовлении.",
-    "phone": "+493027492940"
+    "phone": "+493027492940",
+    "onlinePhotos": 1
   },
   {
     "id": "berlin-golvet-f8d10a",
@@ -146493,7 +146605,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Японские суши и современные европейские блюда",
     "review": "Наш выбор в «VOX Restaurant» — японские суши и современные европейские блюда.",
-    "phone": "+493025531566"
+    "phone": "+493025531566",
+    "onlinePhotos": 1
   },
   {
     "id": "berlin-jaja-0977ab",
@@ -147533,7 +147646,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Паста собственного приготовления",
     "review": "Наш выбор в «Esthiō» — паста собственного приготовления.",
-    "phone": "+302130452865"
+    "phone": "+302130452865",
+    "onlinePhotos": 1
   },
   {
     "id": "athens-vezene-4ba35c",
@@ -148187,7 +148301,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Кефтедес, мясные шарики из говядины со свежей мятой",
     "review": "Ориентир для первого визита в «To Kafeneio» — кефтедес, мясные шарики из говядины со свежей мятой. Присмотритесь к разделу мезе. Несколько закусок на компанию позволят сравнить разные вкусы за один обед.",
-    "phone": "+302103246916"
+    "phone": "+302103246916",
+    "onlinePhotos": 1
   },
   {
     "id": "athens-filema-6332c0",
@@ -149903,7 +150018,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Домашние тальятелле с утиным рагу",
     "review": "В центре внимания в «Birraria La Corte» — домашние тальятелле с утиным рагу. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+390412750570"
+    "phone": "+390412750570",
+    "onlinePhotos": 1
   },
   {
     "id": "venice-wenice-38fa8b",
@@ -150017,7 +150133,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто с красными креветками и трюфельным кремом",
     "review": "В центре внимания в «Osteria Fanal del Codega» — ризотто с красными креветками и трюфельным кремом. Спросите про сегодняшний улов и как его готовят. Цену целой рыбы лучше уточнить с учётом веса.",
-    "phone": "+390413031244"
+    "phone": "+390413031244",
+    "onlinePhotos": 1
   },
   {
     "id": "venice-antico-gatoleto-66d824",
@@ -152175,7 +152292,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Устрицы",
     "review": "Ориентир для первого визита в «Pluto» — устрицы. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+4533160016"
+    "phone": "+4533160016",
+    "onlinePhotos": 1
   },
   {
     "id": "copenhagen-no-2-472407",
@@ -154281,7 +154399,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Ньокки, итальянские клёцки",
-    "review": "Наш выбор в «Forêt» — ньокки, итальянские клёцки."
+    "review": "Наш выбор в «Forêt» — ньокки, итальянские клёцки.",
+    "onlinePhotos": 1
   },
   {
     "id": "dublin-la-gordita-ea462a",
@@ -155195,7 +155314,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Томлённая в сливочном масле треска с биском из морепродуктов",
     "review": "Наш выбор в «Bastible» — томлённая в сливочном масле треска с биском из морепродуктов.",
-    "phone": "+35314737409"
+    "phone": "+35314737409",
+    "onlinePhotos": 1
   },
   {
     "id": "dublin-amai-by-viktor-786bab",
@@ -158258,7 +158378,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Севиче, закуска в цитрусовом маринаде",
     "review": "В центре внимания в «Babel» — севиче, закуска в цитрусовом маринаде. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+36706000800"
+    "phone": "+36706000800",
+    "onlinePhotos": 1
   },
   {
     "id": "budapest-felix-kitchen-bar-5a6148",
@@ -158413,7 +158534,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Дегустация венгерской и сибирской икры",
     "review": "Ориентир для первого визита в «Arany Kaviár» — дегустация венгерской и сибирской икры. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+36306856000"
+    "phone": "+36306856000",
+    "onlinePhotos": 1
   },
   {
     "id": "budapest-salt-94c5a7",
@@ -158606,7 +158728,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Котлета по-киевски и пельмени",
     "review": "В центре внимания в «MoszkvaTéЯ Bisztró» — котлета по-киевски и пельмени.",
-    "phone": "+36301851103"
+    "phone": "+36301851103",
+    "onlinePhotos": 1
   },
   {
     "id": "budapest-bibo-budapest-ebca95",
@@ -160948,7 +161071,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Омакасэ, меню на выбор шеф-повара",
     "review": "Наш выбор в «Muromachi Yui» — омакасэ, меню на выбор шеф-повара.",
-    "phone": "+81752518877"
+    "phone": "+81752518877",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-oimatsu-hisano-fedc9d",
@@ -162041,7 +162165,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Морепродукты с сальсой верде, зелёным соусом из трав",
     "review": "В центре внимания в «Donostia» — морепродукты с сальсой верде, зелёным соусом из трав. Если выбираете закуски к общему столу, уточните разницу между tapa и ración. Вторая порция обычно заметно больше.",
-    "phone": "+81661365500"
+    "phone": "+81661365500",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-oryori-yamada-261fc1",
@@ -164074,7 +164199,8 @@ window.PLACES = [
     "note": "Необычные концепции",
     "reason": "Сезонное меню по предварительной записи",
     "review": "Ориентир для первого визита в «Vien Dining» — сезонное меню по предварительной записи.",
-    "phone": "+84388451919"
+    "phone": "+84388451919",
+    "onlinePhotos": 1
   },
   {
     "id": "hanoi-hibana-by-koki-d46171",
@@ -165020,7 +165146,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Бо кхо, тушёная говядина со специями",
     "review": "Ориентир для первого визита в «Bò Kho Gánh» — бо кхо, тушёная говядина со специями.",
-    "phone": "+84772727177"
+    "phone": "+84772727177",
+    "onlinePhotos": 1
   },
   {
     "id": "ho-chi-minh-pho-le-an-ong-0b1437",
@@ -166376,7 +166503,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Каппеллетти с копчёным костным мозгом",
     "review": "Наш выбор в «Quince Eatery» — каппеллетти с копчёным костным мозгом.",
-    "phone": "+842838218661"
+    "phone": "+842838218661",
+    "onlinePhotos": 1
   },
   {
     "id": "ho-chi-minh-hong-phat-ban-co-19c657",
@@ -166566,7 +166694,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «Truffle» — дегустационное меню. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+84988783353"
+    "phone": "+84988783353",
+    "onlinePhotos": 1
   },
   {
     "id": "ho-chi-minh-la-fontaine-afddeb",
@@ -167837,7 +167966,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Острые пельмени с тофу в сычуаньском стиле",
     "review": "Ориентир для первого визита в «Little Tree Food (Da'an Road)» — острые пельмени с тофу в сычуаньском стиле. Спросите, какой овощ шеф выбрал главным в этом сезоне и как меняет его вкус при приготовлении.",
-    "phone": "+886227782277"
+    "phone": "+886227782277",
+    "onlinePhotos": 1
   },
   {
     "id": "taipei-embers-a231c2",
@@ -173077,7 +173207,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Курица по-африкански в стиле Макао",
     "review": "Ориентир для первого визита в «A Lorcha» — курица по-африкански в стиле Макао.",
-    "phone": "+85328313193"
+    "phone": "+85328313193",
+    "onlinePhotos": 1
   },
   {
     "id": "macau-the-eight-6f3ad2",
@@ -173793,7 +173924,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Карри из королевского краба с тремя видами чили",
     "review": "Наш выбор в «Saffron» — карри из королевского краба с тремя видами чили.",
-    "phone": "+85388836061"
+    "phone": "+85388836061",
+    "onlinePhotos": 1
   },
   {
     "id": "macau-8-1-2-otto-e-mezzo-bombana-55c65a",
@@ -175083,7 +175215,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Аньолотти с белой спаржей",
     "review": "В центре внимания в «Quince» — аньолотти с белой спаржей. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+14157758500"
+    "phone": "+14157758500",
+    "onlinePhotos": 3
   },
   {
     "id": "san-francisco-acquerello-6f54c2",
@@ -175121,7 +175254,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Испанская макрель со спаржей",
     "review": "Ориентир для первого визита в «Acquerello» — испанская макрель со спаржей. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+14155675432"
+    "phone": "+14155675432",
+    "onlinePhotos": 3
   },
   {
     "id": "san-francisco-birdsong-e87078",
@@ -175197,7 +175331,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Устрицы с соусом миньонет из крыжовника",
-    "review": "Ориентир для первого визита в «Lazy Bear» — устрицы с соусом миньонет из крыжовника. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "Ориентир для первого визита в «Lazy Bear» — устрицы с соусом миньонет из крыжовника. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 2
   },
   {
     "id": "san-francisco-saison-520659",
@@ -175234,7 +175369,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Седло кролика со сморчками",
     "review": "Ориентир для первого визита в «Saison» — седло кролика со сморчками.",
-    "phone": "+14158287990"
+    "phone": "+14158287990",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-sons-daughters-c601a0",
@@ -175504,7 +175640,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Филе-миньон из вагю с выдержанным кимчи",
     "review": "Наш выбор в «Niku Steakhouse» — филе-миньон из вагю с выдержанным кимчи.",
-    "phone": "+14158297817"
+    "phone": "+14158297817",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-nisei-49ffb1",
@@ -175916,7 +176053,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Адобо из свиной грудинки с ананасом",
     "review": "Ориентир для первого визита в «Abacá» — адобо из свиной грудинки с ананасом.",
-    "phone": "+14154860788"
+    "phone": "+14154860788",
+    "onlinePhotos": 2
   },
   {
     "id": "san-francisco-aziza-2d24e2",
@@ -176141,7 +176279,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационный сет из пасты",
     "review": "Наш выбор в «Flour + Water» — дегустационный сет из пасты.",
-    "phone": "+14158267000"
+    "phone": "+14158267000",
+    "onlinePhotos": 2
   },
   {
     "id": "san-francisco-four-kings-2baeec",
@@ -176443,7 +176582,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Суши",
     "review": "В центре внимания в «Ken» — суши. Сравните первые нигири без добавок. Температура риса и количество уксуса здесь так же важны, как сама рыба.",
-    "phone": "+16288677113"
+    "phone": "+16288677113",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-kokkari-estiatorio-c97eb6",
@@ -178731,7 +178871,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Пани-пури — полые хрустящие шарики с начинкой",
-    "review": "Ориентир для первого визита в «Indienne» — пани-пури — полые хрустящие шарики с начинкой. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ."
+    "review": "Ориентир для первого визита в «Indienne» — пани-пури — полые хрустящие шарики с начинкой. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-mako-4ff76b",
@@ -180070,7 +180211,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Раздавленный картофель с соком от запекания курицы",
     "review": "Ориентир для первого визита в «GG's Chicken Shop» — раздавленный картофель с соком от запекания курицы.",
-    "phone": "+17738197671"
+    "phone": "+17738197671",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-gaijin-8ec69e",
@@ -180526,7 +180668,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Фисташковый кекс с клубничным мороженым",
     "review": "Наш выбор в «S.K.Y.» — фисташковый кекс с клубничным мороженым.",
-    "phone": "+13128461077"
+    "phone": "+13128461077",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-the-gundis-522ca9",
@@ -180869,7 +181012,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Крудо из арбуза",
     "review": "Наш выбор в «MITA» — крудо из арбуза.",
-    "phone": "+12029297792"
+    "phone": "+12029297792",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-masseria-f78ec1",
@@ -181214,7 +181358,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Куриные кебабы из тандыра с голубым сыром",
     "review": "Наш выбор в «Daru» — куриные кебабы из тандыра с голубым сыром.",
-    "phone": "+12023881848"
+    "phone": "+12023881848",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-dauphine-s-4b9cb0",
@@ -181440,7 +181585,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Лаосское карри из курицы с укропом и баклажанами",
     "review": "Наш выбор в «Laos in Town» — лаосское карри из курицы с укропом и баклажанами.",
-    "phone": "+12028646687"
+    "phone": "+12028646687",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-lapis-4da8a7",
@@ -181512,7 +181658,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ньокки с рагу из ягнёнка",
     "review": "Ориентир для первого визита в «L’Ardente» — ньокки с рагу из ягнёнка. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+12024480450"
+    "phone": "+12024480450",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-maketto-4e15e3",
@@ -182984,7 +183131,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Клейкий рис с дурианом",
     "review": "Наш выбор в «Isan Zaap» — клейкий рис с дурианом.",
-    "phone": "+14072031868"
+    "phone": "+14072031868",
+    "onlinePhotos": 1
   },
   {
     "id": "orlando-otto-s-high-dive-fdfcc5",
@@ -184439,7 +184587,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Цыплёнок под прессом с белой фасолью",
     "review": "В центре внимания в «A.R. Valentien» — цыплёнок под прессом с белой фасолью. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+18587776635"
+    "phone": "+18587776635",
+    "onlinePhotos": 1
   },
   {
     "id": "san-diego-artifact-at-mingei-04e352",
@@ -186046,7 +186195,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Бургер с котлетой из говяжьей щеки",
     "review": "В центре внимания в «Rasa» — бургер с котлетой из говяжьей щеки. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+16473508221"
+    "phone": "+16473508221",
+    "onlinePhotos": 1
   },
   {
     "id": "toronto-ricky-olivia-5d9716",
@@ -187694,7 +187844,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Паровой яичный пудинг с красным крабом и юдзу",
-    "review": "В центре внимания в «Sumibiyaki Arashi» — паровой яичный пудинг с красным крабом и юдзу. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета."
+    "review": "В центре внимания в «Sumibiyaki Arashi» — паровой яичный пудинг с красным крабом и юдзу. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-sushi-masuda-2243f5",
@@ -187883,7 +188034,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Кукурузный хлеб на закваске",
     "review": "Ориентир для первого визита в «Farmer's Apprentice» — кукурузный хлеб на закваске. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+16046202070"
+    "phone": "+16046202070",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-good-thief-7d14f6",
@@ -187995,7 +188147,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Клейкий рис со свининой, курицей и ягодами годжи",
     "review": "Наш выбор в «Little Bird Dim Sum + Craft Beer» — клейкий рис со свининой, курицей и ягодами годжи.",
-    "phone": "+16043258132"
+    "phone": "+16043258132",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-lunch-lady-a08353",
@@ -188971,7 +189124,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Ролл с канадским омаром в темпуре и авокадо",
     "review": "В центре внимания в «Octopus' Garden» — ролл с канадским омаром в темпуре и авокадо. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+16047348971"
+    "phone": "+16047348971",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-ophelia-598a95",
@@ -189082,7 +189236,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Корейские рисовые клёцки",
     "review": "В центре внимания в «PiDGiN» — корейские рисовые клёцки. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+16046209400"
+    "phone": "+16046209400",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-suyo-modern-peruvian-46ba45",
@@ -189119,7 +189274,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Шоколадный торт «Три молока» с ягодами",
     "review": "Наш выбор в «SUYO Modern Peruvian» — шоколадный торт «Три молока» с ягодами.",
-    "phone": "+16043221588"
+    "phone": "+16043221588",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-sushi-bar-maumi-f803d4",
@@ -189156,7 +189312,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Нигири с креветкой ботан",
     "review": "Ориентир для первого визита в «Sushi Bar Maumi» — нигири с креветкой ботан. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+16046092286"
+    "phone": "+16046092286",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-sushi-jin-f7ff40",
@@ -189230,7 +189387,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Рифовый кальмар с юдзу",
     "review": "Ориентир для первого визита в «Tetsu Sushi Bar» — рифовый кальмар с юдзу. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+16044285775"
+    "phone": "+16044285775",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-the-acorn-d94c1d",
@@ -190477,7 +190635,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Говяжье ребро с томатной сальсой чирмоль",
     "review": "В центре внимания в «Carmela y Sal» — говяжье ребро с томатной сальсой чирмоль. Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду.",
-    "phone": "+525520777107"
+    "phone": "+525520777107",
+    "onlinePhotos": 3
   },
   {
     "id": "mexico-city-entremar-3d6137",
@@ -191028,7 +191187,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Тако гаонера с тонко нарезанной обжаренной говядиной",
     "review": "Ориентир для первого визита в «Taquería El Califa de León» — тако гаонера с тонко нарезанной обжаренной говядиной. Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду.",
-    "guideLink": true
+    "guideLink": true,
+    "onlinePhotos": 1
   },
   {
     "id": "sao-paulo-evvai-e3b634",
@@ -191634,7 +191794,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Катаеф — блинчики с ореховой начинкой и лимонным сиропом",
     "review": "Ориентир для первого визита в «Brasserie Victória» — катаеф — блинчики с ореховой начинкой и лимонным сиропом.",
-    "phone": "+551130408897"
+    "phone": "+551130408897",
+    "onlinePhotos": 1
   },
   {
     "id": "sao-paulo-capim-santo-8a8821",
@@ -191670,7 +191831,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Равиоли из тапиоки с сыром канастра",
-    "review": "Наш выбор в «Capim Santo» — равиоли из тапиоки с сыром канастра."
+    "review": "Наш выбор в «Capim Santo» — равиоли из тапиоки с сыром канастра.",
+    "onlinePhotos": 1
   },
   {
     "id": "sao-paulo-ecully-deac6d",
@@ -193605,7 +193767,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Фейжоада — тушёная фасоль с морепродуктами",
     "review": "Наш выбор в «Escama» — фейжоада — тушёная фасоль с морепродуктами.",
-    "phone": "+5521997536126"
+    "phone": "+5521997536126",
+    "onlinePhotos": 1
   },
   {
     "id": "rio-de-janeiro-giuseppe-grill-leblon-67bffb",
@@ -195033,7 +195196,8 @@ window.PLACES = [
     "reason": "Ростбиф на кости",
     "review": "Ориентир для первого визита в «Andiamo Italian Steakhouse» — ростбиф на кости. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
     "phone": "+17023882220",
-    "photoPage": "https://fremontstreetexperience.com/casino-hotels/the-d-casino/andiamo-steakhouse/"
+    "photoPage": "https://fremontstreetexperience.com/casino-hotels/the-d-casino/andiamo-steakhouse/",
+    "onlinePhotos": 1
   },
   {
     "id": "las-vegas-gordon-ramsay-steak-589fc1",
@@ -195341,7 +195505,8 @@ window.PLACES = [
     "reason": "Омлет с сыром, колбаской и грибами",
     "review": "Наш выбор в «Peppermill Restaurant» — омлет с сыром, колбаской и грибами.",
     "phone": "+17027354177",
-    "photoPage": "https://www.peppermilllasvegas.com/photos"
+    "photoPage": "https://www.peppermilllasvegas.com/photos",
+    "onlinePhotos": 2
   },
   {
     "id": "las-vegas-viva-las-arepas-77a6a5",
@@ -197695,7 +197860,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Стейк на углях белого кебрачо",
-    "review": "Ориентир для первого визита в «Don Julio» — стейк на углях белого кебрачо. Перед заказом узнайте, что готовят на углях и какие гарниры входят в порцию."
+    "review": "Ориентир для первого визита в «Don Julio» — стейк на углях белого кебрачо. Перед заказом узнайте, что готовят на углях и какие гарниры входят в порцию.",
+    "onlinePhotos": 3
   },
   {
     "id": "buenos-aires-han-a080e8",
@@ -198571,7 +198737,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Дегустация аргентинского асадо",
-    "review": "В центре внимания в «Fogón Asado» — дегустация аргентинского асадо. Перед заказом узнайте, что готовят на углях и какие гарниры входят в порцию."
+    "review": "В центре внимания в «Fogón Asado» — дегустация аргентинского асадо. Перед заказом узнайте, что готовят на углях и какие гарниры входят в порцию.",
+    "onlinePhotos": 1
   },
   {
     "id": "buenos-aires-gioia-cocina-botanica-0a42c3",
@@ -199120,7 +199287,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Мальки угря с чесноком в оливковом масле",
     "review": "В центре внимания в «Cirkulo» — мальки угря с чесноком в оливковом масле. Если выбираете закуски к общему столу, уточните разницу между tapa и ración. Вторая порция обычно заметно больше.",
-    "phone": "+63288102763"
+    "phone": "+63288102763",
+    "onlinePhotos": 1
   },
   {
     "id": "manila-hapag-1ca4a0",
@@ -199440,7 +199608,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Инихав на тенга, свиные ушки на гриле",
     "review": "Наш выбор в «Digámo» — инихав на тенга, свиные ушки на гриле.",
-    "phone": "+639196483941"
+    "phone": "+639196483941",
+    "onlinePhotos": 1
   },
   {
     "id": "manila-kong-27f2c2",
@@ -199601,7 +199770,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сезонный сет с акцентом на овощах в первые три недели месяца",
     "review": "Ориентир для первого визита в «Tandem» — сезонный сет с акцентом на овощах в первые три недели месяца. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+639060036112"
+    "phone": "+639060036112",
+    "onlinePhotos": 1
   },
   {
     "id": "manila-the-test-kitchen-afc2d3",
@@ -201424,7 +201594,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Пельмени с лобстером и икрой",
     "review": "В центре внимания в «Kitchen Rumors» — пельмени с лобстером и икрой.",
-    "phone": "+18326805075"
+    "phone": "+18326805075",
+    "onlinePhotos": 1
   },
   {
     "id": "houston-mala-sichuan-bistro-4cd6be",
@@ -201461,7 +201632,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Курица гунбао",
-    "review": "В центре внимания в «Mala Sichuan Bistro» — курица гунбао. Для общего стола удобно выбрать одно блюдо на пару и одно из вока. О размере порций лучше спросить заранее."
+    "review": "В центре внимания в «Mala Sichuan Bistro» — курица гунбао. Для общего стола удобно выбрать одно блюдо на пару и одно из вока. О размере порций лучше спросить заранее.",
+    "onlinePhotos": 1
   },
   {
     "id": "houston-maximo-0c9b0a",
@@ -201499,7 +201671,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Копчёный батат с сальсой мача из тыквенных семечек",
     "review": "В центре внимания в «Maximo» — копчёный батат с сальсой мача из тыквенных семечек. Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду.",
-    "phone": "+17138787774"
+    "phone": "+17138787774",
+    "onlinePhotos": 2
   },
   {
     "id": "houston-murray-s-pizza-wine-36b44f",
@@ -201650,7 +201823,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Глазированные рёбра в стиле Сент-Луиса",
     "review": "В центре внимания в «Pinkerton's Barbecue» — глазированные рёбра в стиле Сент-Луиса.",
-    "phone": "+17138022000"
+    "phone": "+17138022000",
+    "onlinePhotos": 1
   },
   {
     "id": "houston-rosie-cannonball-e40ca1",
@@ -202676,7 +202850,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Гребешок с пюре из корня козлобородника",
     "review": "Ориентир для первого визита в «Mastard» — гребешок с пюре из корня козлобородника. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+15148432152"
+    "phone": "+15148432152",
+    "onlinePhotos": 3
   },
   {
     "id": "montreal-sabayon-df4fcf",
@@ -202975,7 +203150,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Яйца с майонезом и лобстером",
-    "review": "Наш выбор в «Parapluie» — яйца с майонезом и лобстером."
+    "review": "Наш выбор в «Parapluie» — яйца с майонезом и лобстером.",
+    "onlinePhotos": 1
   },
   {
     "id": "montreal-rotisserie-la-lune-419ef3",
@@ -203972,7 +204148,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Паста собственного приготовления",
     "review": "В центре внимания в «Mon Lapin» — паста собственного приготовления. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+15143794550"
+    "phone": "+15143794550",
+    "onlinePhotos": 3
   },
   {
     "id": "montreal-monarque-5c31ec",
@@ -204303,7 +204480,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Копчёная говядина по-монреальски",
     "review": "В центре внимания в «Schwartz's Deli» — копчёная говядина по-монреальски.",
-    "phone": "+15148424813"
+    "phone": "+15148424813",
+    "onlinePhotos": 2
   },
   {
     "id": "montreal-toque-72830f",
@@ -205417,7 +205595,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Французский дегустационный сет с азиатскими акцентами",
     "review": "В центре внимания в «L'Arôme by the Sea» — французский дегустационный сет с азиатскими акцентами. Спросите, с какой подачи шеф советует начинать знакомство с меню и какую деталь в ней стоит заметить.",
-    "phone": "+66652392111"
+    "phone": "+66652392111",
+    "onlinePhotos": 1
   },
   {
     "id": "phuket-ton-mayom-0bfc41",
@@ -209023,7 +209202,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Рыбная похлёбка с креветками, мидиями и айоли",
     "review": "Наш выбор в «Rolfs Kök» — рыбная похлёбка с креветками, мидиями и айоли.",
-    "phone": "+468101696"
+    "phone": "+468101696",
+    "onlinePhotos": 1
   },
   {
     "id": "stockholm-arla-ab047f",
@@ -209214,7 +209394,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Буйабес с лососем, треской, креветками и мидиями",
     "review": "Наш выбор в «Ulla Winbladh» — буйабес с лососем, треской, креветками и мидиями.",
-    "phone": "+46853489701"
+    "phone": "+46853489701",
+    "onlinePhotos": 3
   },
   {
     "id": "stockholm-allegrine-a57b80",
@@ -216167,7 +216348,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Панна-котта из артишока с крабом и лисичками",
     "review": "Наш выбор в «Le Jean Moulin» — панна-котта из артишока с крабом и лисичками.",
-    "phone": "+33478373797"
+    "phone": "+33478373797",
+    "onlinePhotos": 1
   },
   {
     "id": "lyon-le-zeste-gourmand-f87d90",
@@ -216520,7 +216702,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Яйцо, приготовленное при низкой температуре",
     "review": "Наш выбор в «Brutal» — яйцо, приготовленное при низкой температуре.",
-    "phone": "+33980758052"
+    "phone": "+33980758052",
+    "onlinePhotos": 1
   },
   {
     "id": "lyon-carpe-diem-eb0d64",
@@ -218490,7 +218673,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Традиционное воскресное жаркое",
     "review": "В центре внимания в «Eden Kitchen & Bar» — традиционное воскресное жаркое. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+41442662525"
+    "phone": "+41442662525",
+    "onlinePhotos": 1
   },
   {
     "id": "zurich-gandria-262b50",
@@ -219895,7 +220079,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Севиче, закуска в цитрусовом маринаде",
-    "review": "Наш выбор в «GRETA OTO Hamburg» — севиче, закуска в цитрусовом маринаде."
+    "review": "Наш выбор в «GRETA OTO Hamburg» — севиче, закуска в цитрусовом маринаде.",
+    "onlinePhotos": 1
   },
   {
     "id": "hamburg-xo-seafoodbar-429c58",
@@ -219932,7 +220117,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Фирменная паста Krabbe",
     "review": "В центре внимания в «XO Seafoodbar» — фирменная паста Krabbe. Спросите про сегодняшний улов и как его готовят. Цену целой рыбы лучше уточнить с учётом веса.",
-    "phone": "+4915172423046"
+    "phone": "+4915172423046",
+    "onlinePhotos": 1
   },
   {
     "id": "hamburg-piment-4e4320",
@@ -221182,7 +221368,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Сезонный сет по старинным польским рецептам",
     "review": "Ориентир для первого визита в «WYRAJ» — сезонный сет по старинным польским рецептам. Уточните, какое блюдо здесь готовят по местному рецепту и какой гарнир к нему принято заказывать.",
-    "phone": "+48570010570"
+    "phone": "+48570010570",
+    "onlinePhotos": 1
   },
   {
     "id": "warsaw-rusiko-19e0ee",
@@ -222159,7 +222346,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Римская пицца",
     "review": "Ориентир для первого визита в «Amanti» — римская пицца. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+48696270539"
+    "phone": "+48696270539",
+    "onlinePhotos": 1
   },
   {
     "id": "warsaw-gospoda-kwiaty-polskie-3cbbb4",
@@ -222652,7 +222840,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто с лисичками",
     "review": "Ориентир для первого визита в «Chianti» — ризотто с лисичками. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+48228280222"
+    "phone": "+48228280222",
+    "onlinePhotos": 1
   },
   {
     "id": "warsaw-patelnia-patera-c087b8",
@@ -224111,7 +224300,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Овощи в темпуре с кремом из белых грибов",
     "review": "Наш выбор в «Vuelve Carolina» — овощи в темпуре с кремом из белых грибов.",
-    "phone": "+34963218686"
+    "phone": "+34963218686",
+    "onlinePhotos": 1
   },
   {
     "id": "valencia-karak-69a0b1",
@@ -225662,7 +225852,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «Liz» — дегустационное меню. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+351226168024"
+    "phone": "+351226168024",
+    "onlinePhotos": 1
   },
   {
     "id": "porto-dop-ce4b40",
@@ -225889,7 +226080,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Фалафель и хумус",
     "review": "В центре внимания в «Cult of Pita» — фалафель и хумус. Спросите, какой овощ шеф выбрал главным в этом сезоне и как меняет его вкус при приготовлении.",
-    "phone": "+351222086438"
+    "phone": "+351222086438",
+    "onlinePhotos": 1
   },
   {
     "id": "porto-noshi-1dfd74",
@@ -226760,7 +226952,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Говяжья колбаска",
-    "review": "Наш выбор в «Briscuits» — говяжья колбаска."
+    "review": "Наш выбор в «Briscuits» — говяжья колбаска.",
+    "onlinePhotos": 1
   },
   {
     "id": "austin-cuantos-tacos-d61821",
@@ -227097,7 +227290,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Копчёная грудинка",
     "review": "Наш выбор в «Micklethwait Craft Meats» — копчёная грудинка.",
-    "phone": "+15129533549"
+    "phone": "+15129533549",
+    "onlinePhotos": 1
   },
   {
     "id": "austin-nixta-taqueria-871118",
@@ -228089,7 +228283,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Сет омакасе в стиле эдомаэ",
-    "review": "В центре внимания в «Tatsu Dallas» — сет омакасе в стиле эдомаэ. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета."
+    "review": "В центре внимания в «Tatsu Dallas» — сет омакасе в стиле эдомаэ. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
+    "onlinePhotos": 1
   },
   {
     "id": "dallas-cattleack-barbeque-3c8f2c",
@@ -229333,7 +229528,8 @@ window.PLACES = [
     "reason": "Котлета на кости из беркширской свинины",
     "review": "Ориентир для первого визита в «Slow Bone» — котлета на кости из беркширской свинины.",
     "phone": "+12143777727",
-    "photoPage": "https://www.cntraveler.com/restaurants/dallas/dallas/the-slow-bone"
+    "photoPage": "https://www.cntraveler.com/restaurants/dallas/dallas/the-slow-bone",
+    "onlinePhotos": 1
   },
   {
     "id": "dallas-s-d-oyster-company-b6d63f",
@@ -229450,7 +229646,8 @@ window.PLACES = [
     "reason": "Жареная курица с вафлями",
     "review": "В центре внимания в «Oddfellows» — жареная курица с вафлями.",
     "phone": "+12149445958",
-    "photoPage": "https://www.oddfellowsdallas.com/"
+    "photoPage": "https://www.oddfellowsdallas.com/",
+    "onlinePhotos": 1
   },
   {
     "id": "dallas-garden-cafe-d841ed",
@@ -229527,7 +229724,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Пицца по мотивам вьетнамского сэндвича бань ми",
     "review": "Наш выбор в «NEONY Pizza Works» — пицца по мотивам вьетнамского сэндвича бань ми.",
-    "photoPage": "https://www.neonypizza.com/"
+    "photoPage": "https://www.neonypizza.com/",
+    "onlinePhotos": 1
   },
   {
     "id": "atlanta-atlas-731336",
@@ -229712,7 +229910,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Кобия с красным мисо",
     "review": "Наш выбор в «Mujō» — кобия с красным мисо.",
-    "phone": "+14044006832"
+    "phone": "+14044006832",
+    "onlinePhotos": 3
   },
   {
     "id": "atlanta-o-by-brush-1a281e",
@@ -230743,7 +230942,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Спагетти китарра с сыром и чёрным перцем",
-    "review": "В центре внимания в «Storico Fresco Alimentari» — спагетти китарра с сыром и чёрным перцем. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi."
+    "review": "В центре внимания в «Storico Fresco Alimentari» — спагетти китарра с сыром и чёрным перцем. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
+    "onlinePhotos": 1
   },
   {
     "id": "atlanta-superica-6f83be",
@@ -231343,7 +231543,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Жареная курица в южном стиле",
     "review": "Ориентир для первого визита в «Dooky Chase» — жареная курица в южном стиле.",
-    "phone": "+15048210600"
+    "phone": "+15048210600",
+    "onlinePhotos": 3
   },
   {
     "id": "new-orleans-hungry-eyes-5f7939",
@@ -231573,7 +231774,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Сэндвич с жареной варёной колбасой и чипсами",
     "review": "Ориентир для первого визита в «Turkey and the Wolf» — сэндвич с жареной варёной колбасой и чипсами.",
-    "phone": "+15042187428"
+    "phone": "+15042187428",
+    "onlinePhotos": 2
   },
   {
     "id": "new-orleans-addis-nola-bd2d8a",
@@ -231647,7 +231849,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Яйца бенедикт с крабовой котлетой",
     "review": "Ориентир для первого визита в «Atchafalaya» — яйца бенедикт с крабовой котлетой.",
-    "phone": "+15048919626"
+    "phone": "+15048919626",
+    "onlinePhotos": 2
   },
   {
     "id": "new-orleans-clancy-s-8a2957",
@@ -231832,7 +232035,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Спагетти с гуанчале и яичницей",
-    "review": "Ориентир для первого визита в «Herbsaint» — спагетти с гуанчале и яичницей. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "Ориентир для первого визита в «Herbsaint» — спагетти с гуанчале и яичницей. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 2
   },
   {
     "id": "new-orleans-jewel-of-the-south-f51165",
@@ -232169,7 +232373,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Козлятина масала с чесночным нааном",
-    "review": "Наш выбор в «Saffron NOLA» — козлятина масала с чесночным нааном."
+    "review": "Наш выбор в «Saffron NOLA» — козлятина масала с чесночным нааном.",
+    "onlinePhotos": 1
   },
   {
     "id": "new-orleans-saint-claire-841a2d",
@@ -232279,7 +232484,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Баранина с рисовой лапшой",
     "review": "Ориентир для первого визита в «The Kingsway» — баранина с рисовой лапшой.",
-    "phone": "+15045069272"
+    "phone": "+15045069272",
+    "onlinePhotos": 1
   },
   {
     "id": "new-orleans-willie-mae-s-nola-e9da0a",
@@ -234309,7 +234515,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Перепёлка с паштетом",
     "review": "В центре внимания в «Friday Saturday Sunday» — перепёлка с паштетом. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+12155464232"
+    "phone": "+12155464232",
+    "onlinePhotos": 2
   },
   {
     "id": "philadelphia-her-place-supper-club-08b54d",
@@ -234346,7 +234553,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Паста китарра с моллюсками",
-    "review": "Ориентир для первого визита в «Her Place Supper Club» — паста китарра с моллюсками. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "Ориентир для первого визита в «Her Place Supper Club» — паста китарра с моллюсками. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 1
   },
   {
     "id": "philadelphia-provenance-d04754",
@@ -236140,7 +236348,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Стейк сухой выдержки",
     "review": "В центре внимания в «Bern’s Steak House» — стейк сухой выдержки. Уточните вес отруба и способ приготовления. У мяса на кости в общий вес порции входит и кость.",
-    "phone": "+18132512421"
+    "phone": "+18132512421",
+    "onlinePhotos": 1
   },
   {
     "id": "tampa-big-ray-s-fish-camp-c67f6d",
@@ -238767,7 +238976,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Хрустящий рис с томлёной говядиной",
     "review": "В центре внимания в «Thai Room» — хрустящий рис с томлёной говядиной. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
-    "phone": "+61881988045"
+    "phone": "+61881988045",
+    "onlinePhotos": 1
   },
   {
     "id": "adelaide-the-kitchen-f6a093",
@@ -241093,7 +241303,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню из сезонных фермерских продуктов",
     "review": "Наш выбор в «Coteau» — дегустационное меню из сезонных фермерских продуктов.",
-    "phone": "+14186921022"
+    "phone": "+14186921022",
+    "onlinePhotos": 1
   },
   {
     "id": "quebec-kundah-hotel-c6f2a4",
@@ -241243,7 +241454,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Копчёная утиная фуа-гра с яблоком",
     "review": "Ориентир для первого визита в «Le 101 Restaurant» — копчёная утиная фуа-гра с яблоком. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+14186141168"
+    "phone": "+14186141168",
+    "onlinePhotos": 1
   },
   {
     "id": "quebec-le-hobbit-09079a",
@@ -241762,7 +241974,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Путин Tout Cochon с картофелем и сыром",
     "review": "В центре внимания в «Cochon Dingue – Champlain» — путин Tout Cochon с картофелем и сыром.",
-    "photoPage": "https://www.bonjourquebec.com/fr/repertoire/restaurants/le-cochon-dingue-champlain-quebec-boul-champlain/0t1q"
+    "photoPage": "https://www.bonjourquebec.com/fr/repertoire/restaurants/le-cochon-dingue-champlain-quebec-boul-champlain/0t1q",
+    "onlinePhotos": 1
   },
   {
     "id": "quebec-chez-temporel-853df5",
@@ -241998,7 +242211,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Локальная гастрономия",
     "reason": "Паппарделле с лососем собственного копчения",
-    "review": "Наш выбор в «Anna Bistró» — паппарделле с лососем собственного копчения."
+    "review": "Наш выбор в «Anna Bistró» — паппарделле с лососем собственного копчения.",
+    "onlinePhotos": 1
   },
   {
     "id": "mendoza-brutal-c50413",
@@ -243497,7 +243711,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Мильфей с карамелью и малиновым джемом",
     "review": "Ориентир для первого визита в «L'Arôme in the sky» — мильфей с карамелью и малиновым джемом. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+862586888682"
+    "phone": "+862586888682",
+    "onlinePhotos": 1
   },
   {
     "id": "nanjing-du-shi-li-de-xiang-cun-3ff22c",
@@ -247189,7 +247404,8 @@ window.PLACES = [
     "reason": "Крабовое мясо, обжаренное с икрой краба",
     "review": "В центре внимания в «Xin Ju Feng Cai Guan (Taijianlane)» — крабовое мясо, обжаренное с икрой краба.",
     "guideLink": true,
-    "phone": "+8651265219940"
+    "phone": "+8651265219940",
+    "onlinePhotos": 1
   },
   {
     "id": "suzhou-ge-jia-wu-farmer-s-house-66a3fb",
@@ -249459,7 +249675,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Салат из курицы на гриле с кинзой",
     "review": "В центре внимания в «Kiti Panit» — салат из курицы на гриле с кинзой. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
-    "phone": "+66801917996"
+    "phone": "+66801917996",
+    "onlinePhotos": 1
   },
   {
     "id": "chiang-mai-tue-ka-ko-na-prince-0b821b",
@@ -249849,7 +250066,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сезонный сет из тайских продуктов в скандинавской технике",
     "review": "Ориентир для первого визита в «Cuisine de Garden» — сезонный сет из тайских продуктов в скандинавской технике.",
-    "phone": "+66656615646"
+    "phone": "+66656615646",
+    "onlinePhotos": 1
   },
   {
     "id": "chiang-mai-kang-jing-jai-d7621e",
@@ -253337,7 +253555,8 @@ window.PLACES = [
     "reason": "Домашний тофу во фритюре с сушёными анчоусами",
     "review": "В центре внимания в «Teksen» — домашний тофу во фритюре с сушёными анчоусами. Если есть димсамы, начните с одной корзинки на пару и одной жареной, так проще сравнить текстуры.",
     "guideLink": true,
-    "phone": "+60129815117"
+    "phone": "+60129815117",
+    "onlinePhotos": 1
   },
   {
     "id": "george-town-my-own-cafe-43d061",
@@ -253614,7 +253833,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Речные креветки на гриле с зеленью и сладко-острым соусом",
     "review": "В центре внимания в «Sood by Chef Ton» — речные креветки на гриле с зеленью и сладко-острым соусом. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
-    "phone": "+60198982131"
+    "phone": "+60198982131",
+    "onlinePhotos": 1
   },
   {
     "id": "george-town-sambal-a5b9b6",
@@ -260242,7 +260462,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Свинина в тайском бульоне том-кха-кай",
     "review": "Наш выбор в «L'Alchimie» — свинина в тайском бульоне том-кха-кай.",
-    "phone": "+33493546185"
+    "phone": "+33493546185",
+    "onlinePhotos": 1
   },
   {
     "id": "nice-olive-artichaut-3e097d",
@@ -260856,7 +261077,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Омакасэ, меню на выбор шефа",
     "review": "Ориентир для первого визита в «Kōyō» — омакасэ, меню на выбор шефа. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+33685848430"
+    "phone": "+33685848430",
+    "onlinePhotos": 1
   },
   {
     "id": "nice-tina-trattoria-3c57bd",
@@ -261683,7 +261905,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Бо-бун, рисовая лапша с говядиной",
     "review": "Наш выбор в «Bienvenue en Asie» — бо-бун, рисовая лапша с говядиной.",
-    "phone": "+33493040643"
+    "phone": "+33493040643",
+    "onlinePhotos": 1
   },
   {
     "id": "bordeaux-le-pressoir-d-argent-gordon-ramsay-376379",
@@ -266174,7 +266397,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Панцеротти, апулийские пирожки с начинкой",
     "review": "Ориентир для первого визита в «La Panzerotteria» — панцеротти, апулийские пирожки с начинкой.",
-    "phone": "+393297860288"
+    "phone": "+393297860288",
+    "onlinePhotos": 1
   },
   {
     "id": "turin-osteria-rabezzana-cb08a8",
@@ -267666,7 +267890,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Фондю из грюйера",
     "review": "В центре внимания в «Café du Soleil» — фондю из грюйера.",
-    "phone": "+41227333417"
+    "phone": "+41227333417",
+    "onlinePhotos": 1
   },
   {
     "id": "geneva-zem-bb907f",
@@ -269320,7 +269545,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Креп-сюзетт, тонкие блинчики с цитрусовым соусом",
     "review": "Наш выбор в «Lore Bistroo» — креп-сюзетт, тонкие блинчики с цитрусовым соусом.",
-    "phone": "+3725118613"
+    "phone": "+3725118613",
+    "onlinePhotos": 1
   },
   {
     "id": "tallinn-fume-ee026c",
@@ -269889,7 +270115,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ягнятина с овощным рагу, фетой и зелёным соусом",
     "review": "В центре внимания в «R14» — ягнятина с овощным рагу, фетой и зелёным соусом. Уточните, какие овощи сейчас в сезоне. Начать можно с нескольких небольших тарелок на весь стол.",
-    "phone": "+37258558120"
+    "phone": "+37258558120",
+    "onlinePhotos": 1
   },
   {
     "id": "tallinn-sadu-eee318",
@@ -270181,7 +270408,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Севиче, закуска в цитрусовом маринаде",
     "review": "Ориентир для первого визита в «Art Priori» — севиче, закуска в цитрусовом маринаде. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+37253599895"
+    "phone": "+37253599895",
+    "onlinePhotos": 1
   },
   {
     "id": "tallinn-olde-hansa-c29718",
@@ -270218,7 +270446,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Графский суп из лесных грибов",
     "review": "Наш выбор в «Olde Hansa» — графский суп из лесных грибов.",
-    "phone": "+3726279020"
+    "phone": "+3726279020",
+    "onlinePhotos": 3
   },
   {
     "id": "tallinn-peppersack-c4d3e3",
@@ -270709,7 +270938,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Украинский борщ",
     "review": "В центре внимания в «Odesa» — украинский борщ.",
-    "phone": "+37253025557"
+    "phone": "+37253025557",
+    "onlinePhotos": 1
   },
   {
     "id": "tallinn-paris-705448",
@@ -273494,7 +273724,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Хачапури, грузинская лепёшка с сыром",
     "review": "Ориентир для первого визита в «Georgian Kitchen» — хачапури, грузинская лепёшка с сыром.",
-    "phone": "+358503833228"
+    "phone": "+358503833228",
+    "onlinePhotos": 1
   },
   {
     "id": "helsinki-yeastie-boi-84adbd",
@@ -274046,7 +274277,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сет из шести подач с рыбой, мясом и сырами",
     "review": "Наш выбор в «Trente-Trois» — сет из шести подач с рыбой, мясом и сырами.",
-    "phone": "+33145056800"
+    "phone": "+33145056800",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-anona-760fb4",
@@ -274085,7 +274317,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Единый сет из нескольких блюд на ужин",
     "review": "Наш выбор в «Anona» — единый сет из нескольких блюд на ужин.",
-    "phone": "+33184790115"
+    "phone": "+33184790115",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-le-jules-verne-abc2c4",
@@ -274316,7 +274549,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Обед из блюда дня и десерта",
     "review": "В центре внимания в «Coretta» — обед из блюда дня и десерта. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+33142265555"
+    "phone": "+33142265555",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-bistrot-des-fables-93b191",
@@ -275124,7 +275358,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто из полбы с вёшенками и сыром конте",
     "review": "Ориентир для первого визита в «Aux Lyonnais» — ризотто из полбы с вёшенками и сыром конте.",
-    "phone": "+33142966504"
+    "phone": "+33142966504",
+    "onlinePhotos": 3
   },
   {
     "id": "paris-marsan-par-helene-darroze-bc3e0a",
@@ -276591,7 +276826,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Филе говядины с чёрным перцем и грушей",
     "review": "Ориентир для первого визита в «Pavyllon Paris» — филе говядины с чёрным перцем и грушей. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+33153051010"
+    "phone": "+33153051010",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-le-matre-e82bf7",
@@ -279668,7 +279904,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Блюда дня из сезонных продуктов с рынка",
     "review": "Наш выбор в «Pianovins» — блюда дня из сезонных продуктов с рынка.",
-    "phone": "+33981689405"
+    "phone": "+33981689405",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-mache-c30bfa",
@@ -280083,7 +280320,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Вегетарианские блюда из местных продуктов",
     "review": "В центре внимания в «À Table» — вегетарианские блюда из местных продуктов. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+33147343026"
+    "phone": "+33147343026",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-es-aab65f",
@@ -281056,7 +281294,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Мороженое с пьемонтским фундуком или фисташками из Бронте",
     "review": "В центре внимания в «Mori Venice Bar» — мороженое с пьемонтским фундуком или фисташками из Бронте. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+33144555155"
+    "phone": "+33144555155",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-comice-b50ab4",
@@ -282137,7 +282376,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто из однозернянки с сельдереем, фундуком и сыром бофор",
     "review": "В центре внимания в «Dame Augustine» — ризотто из однозернянки с сельдереем, фундуком и сыром бофор. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+33183928598"
+    "phone": "+33183928598",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-fugue-03a440",
@@ -283565,7 +283805,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Дегустация икры дома Petrossian",
     "review": "Ориентир для первого визита в «Petrossian» — дегустация икры дома Petrossian. Спросите про сегодняшний улов и как его готовят. Цену целой рыбы лучше уточнить с учётом веса.",
-    "phone": "+33144113232"
+    "phone": "+33144113232",
+    "onlinePhotos": 1
   },
   {
     "id": "paris-le-baudelaire-6fb22e",
@@ -285321,7 +285562,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Томлёная свинина карнитас со свежими тортильями",
     "review": "Наш выбор в «Fonda» — томлёная свинина карнитас со свежими тортильями.",
-    "phone": "+442039948888"
+    "phone": "+442039948888",
+    "onlinePhotos": 1
   },
   {
     "id": "london-tamila-443926",
@@ -286006,7 +286248,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Хайбол с лимоном и клубникой",
     "review": "Наш выбор в «Apricity» — хайбол с лимоном и клубникой.",
-    "phone": "+442080172780"
+    "phone": "+442080172780",
+    "onlinePhotos": 1
   },
   {
     "id": "london-sune-c495c1",
@@ -286271,7 +286514,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Лук-порей на углях",
     "review": "Ориентир для первого визита в «Holy Carrot» — лук-порей на углях.",
-    "phone": "+442045801425"
+    "phone": "+442045801425",
+    "onlinePhotos": 1
   },
   {
     "id": "london-clio-5a8146",
@@ -288175,7 +288419,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Шотландский копчёный лосось",
     "review": "Ориентир для первого визита в «The Ritz Restaurant» — шотландский копчёный лосось.",
-    "phone": "+442073002370"
+    "phone": "+442073002370",
+    "onlinePhotos": 2
   },
   {
     "id": "london-restaurant-st-barts-9dd319",
@@ -288588,7 +288833,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Тартар из говядины с муссом из ржаного хлеба",
     "review": "В центре внимания в «Tatar Bunar» — тартар из говядины с муссом из ржаного хлеба. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+447771013190"
+    "phone": "+447771013190",
+    "onlinePhotos": 1
   },
   {
     "id": "london-bellanger-1ee391",
@@ -289153,7 +289399,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Паппарделле с рагу из говядины вагю",
     "review": "В центре внимания в «Dovetale» — паппарделле с рагу из говядины вагю. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
-    "phone": "+442031374983"
+    "phone": "+442031374983",
+    "onlinePhotos": 1
   },
   {
     "id": "london-mazi-cfdaf4",
@@ -289493,7 +289740,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Коктейль из морепродуктов с крупными креветками",
     "review": "В центре внимания в «Corrigan's Mayfair» — коктейль из морепродуктов с крупными креветками.",
-    "phone": "+442074999943"
+    "phone": "+442074999943",
+    "onlinePhotos": 3
   },
   {
     "id": "london-la-trompette-20664b",
@@ -289569,7 +289817,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Телятина с соусом из тунца",
     "review": "В центре внимания в «Macellaio» — телятина с соусом из тунца. Уточните вес отруба и способ приготовления. У мяса на кости в общий вес порции входит и кость.",
-    "phone": "+442038481030"
+    "phone": "+442038481030",
+    "onlinePhotos": 1
   },
   {
     "id": "london-mauro-colagreco-at-raffles-london-at-the-owo-641510",
@@ -290209,7 +290458,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Мачли калия, пряное карри с морским чёртом",
     "review": "Ориентир для первого визита в «Oudh 1722» — мачли калия, пряное карри с морским чёртом. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
-    "phone": "+442031791722"
+    "phone": "+442031791722",
+    "onlinePhotos": 1
   },
   {
     "id": "london-pippin-s-4004c6",
@@ -290659,7 +290909,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Запечённая треска с густым супом из мидий",
     "review": "Ориентир для первого визита в «The Wigmore» — запечённая треска с густым супом из мидий. Уточните, какое блюдо здесь готовят по местному рецепту и какой гарнир к нему принято заказывать.",
-    "phone": "+442079650198"
+    "phone": "+442079650198",
+    "onlinePhotos": 1
   },
   {
     "id": "london-pinna-792aed",
@@ -291141,7 +291392,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Морской язык с анчоусами и фенхелем",
     "review": "Ориентир для первого визита в «Toklas» — морской язык с анчоусами и фенхелем. Уточните, какие овощи сейчас в сезоне. Начать можно с нескольких небольших тарелок на весь стол.",
-    "phone": "+442039308592"
+    "phone": "+442039308592",
+    "onlinePhotos": 1
   },
   {
     "id": "london-himi-850155",
@@ -291396,7 +291648,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Пирог с оркнейскими гребешками, креветкой, ндуей и соусом из омара",
-    "review": "Наш выбор в «Kerridge's» — пирог с оркнейскими гребешками, креветкой, ндуей и соусом из омара."
+    "review": "Наш выбор в «Kerridge's» — пирог с оркнейскими гребешками, креветкой, ндуей и соусом из омара.",
+    "onlinePhotos": 1
   },
   {
     "id": "london-chutney-mary-110283",
@@ -291804,7 +292057,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Фиш-энд-чипс из морского языка с муссом из омара",
     "review": "В центре внимания в «Corenucopia by Clare Smyth» — фиш-энд-чипс из морского языка с муссом из омара. Уточните, какое блюдо здесь готовят по местному рецепту и какой гарнир к нему принято заказывать.",
-    "phone": "+442080165752"
+    "phone": "+442080165752",
+    "onlinePhotos": 1
   },
   {
     "id": "london-the-sea-the-sea-3aba05",
@@ -292142,7 +292396,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Темаки с острым тунцом в хрустящей нори",
     "review": "Наш выбор в «Kumori» — темаки с острым тунцом в хрустящей нори.",
-    "phone": "+442037616167"
+    "phone": "+442037616167",
+    "onlinePhotos": 1
   },
   {
     "id": "london-zoilo-b368d0",
@@ -292329,7 +292584,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Цукунэ, куриные тефтели на шпажках в сладкой глазури",
     "review": "Ориентир для первого визита в «Mitsu» — цукунэ, куриные тефтели на шпажках в сладкой глазури. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+442076836722"
+    "phone": "+442076836722",
+    "onlinePhotos": 1
   },
   {
     "id": "london-teal-by-sally-abe-5babd6",
@@ -293241,7 +293497,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Рисовые рулетики с уткой и зелёным луком",
     "review": "Наш выбор в «Dim Sum Go Go» — рисовые рулетики с уткой и зелёным луком.",
-    "phone": "+12127320797"
+    "phone": "+12127320797",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-la-dong-6c4582",
@@ -293792,7 +294049,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Йеменская баранина ханиз с рисом",
     "review": "Наш выбор в «Yemenat» — йеменская баранина ханиз с рисом.",
-    "phone": "+17184915600"
+    "phone": "+17184915600",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-zaab-zaab-677241",
@@ -297777,7 +298035,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Насыщенный бульон из говяжьих костей",
     "review": "Ориентир для первого визита в «Genesis House Restaurant» — насыщенный бульон из говяжьих костей. Прежде чем заказывать дополнительные закуски, узнайте, какие панчханы уже входят в подачу.",
-    "phone": "+18554440836"
+    "phone": "+18554440836",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-humm-45b2cf",
@@ -299287,7 +299546,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Утиное конфи с чечевицей",
     "review": "В центре внимания в «Raoul's» — утиное конфи с чечевицей. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+12129663518"
+    "phone": "+12129663518",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-kjun-90b27e",
@@ -299980,7 +300240,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Цена и качество",
     "reason": "Гёдза со свининой и имбирём",
-    "review": "Наш выбор в «Tonchin» — гёдза со свининой и имбирём."
+    "review": "Наш выбор в «Tonchin» — гёдза со свининой и имбирём.",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-al-badawi-a7ed32",
@@ -301152,7 +301413,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Торт «Три молока»",
-    "review": "Ориентир для первого визита в «Casa Enrique» — торт «Три молока». Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду."
+    "review": "Ориентир для первого визита в «Casa Enrique» — торт «Три молока». Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду.",
+    "onlinePhotos": 1
   },
   {
     "id": "new-york-ci-siamo-54895f",
@@ -301716,7 +301978,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Вегетарианское меню Avatara Experience",
-    "review": "Наш выбор в «avatāra» — вегетарианское меню Avatara Experience."
+    "review": "Наш выбор в «avatāra» — вегетарианское меню Avatara Experience.",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-al-khayma-heritage-restaurant-1f2dd6",
@@ -302118,7 +302381,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Пельмени момо с курицей, сладким луком и чесноком",
-    "review": "Ориентир для первого визита в «Carnival by Trèsind» — пельмени момо с курицей, сладким луком и чесноком. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ."
+    "review": "Ориентир для первого визита в «Carnival by Trèsind» — пельмени момо с курицей, сладким луком и чесноком. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-china-tang-dubai-69feb7",
@@ -302259,7 +302523,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Джалеби-чаат с нутом и тремя видами чатни",
-    "review": "Ориентир для первого визита в «Trèsind» — джалеби-чаат с нутом и тремя видами чатни. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ."
+    "review": "Ориентир для первого визита в «Trèsind» — джалеби-чаат с нутом и тремя видами чатни. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
+    "onlinePhotos": 1
   },
   {
     "id": "dubai-duo-gastrobar-dubai-hills-463c26",
@@ -302491,7 +302756,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сет сатояма по мотивам японской лесной кухни",
     "review": "В центре внимания в «NARISAWA» — сет сатояма по мотивам японской лесной кухни.",
-    "phone": "+81357850799"
+    "phone": "+81357850799",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-seizan-ab2254",
@@ -303390,7 +303656,8 @@ window.PLACES = [
     "note": "Bib Gourmand",
     "reason": "Французский сет, который меняется каждый месяц",
     "review": "В центре внимания в «L'AS» — французский сет, который меняется каждый месяц. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+818033104058"
+    "phone": "+818033104058",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-l-elan-80c816",
@@ -303874,7 +304141,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Охлаждённые устрицы с желе из цитрусовых и морской воды",
     "review": "Наш выбор в «Édition Koji Shimomura» — охлаждённые устрицы с желе из цитрусовых и морской воды.",
-    "phone": "+81355494562"
+    "phone": "+81355494562",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-joel-robuchon-1eb235",
@@ -303996,7 +304264,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Баварский крем на козьем молоке",
     "review": "Наш выбор в «Quintessence» — баварский крем на козьем молоке.",
-    "phone": "+81362770090"
+    "phone": "+81362770090",
+    "onlinePhotos": 2
   },
   {
     "id": "tokyo-sumibikappo-shirosaka-c87ba0",
@@ -306303,7 +306572,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ферментированные грибы и овощи",
     "review": "Ориентир для первого визита в «Sillage» — ферментированные грибы и овощи. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+81357935022"
+    "phone": "+81357935022",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-benoit-922217",
@@ -306380,7 +306650,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Тёртая репа на пару с консоме",
     "review": "В центре внимания в «DEN KUSHI FLORI» — тёртая репа на пару с консоме. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+81364272788"
+    "phone": "+81364272788",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-kagurazaka-ishikawa-ee8ff8",
@@ -307556,7 +307827,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Якитори из «куриных устриц», самых нежных кусочков у основания бёдер",
     "review": "Наш выбор в «Asagaya BIRD LAND» — якитори из «куриных устриц», самых нежных кусочков у основания бёдер.",
-    "phone": "+81333928941"
+    "phone": "+81333928941",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-shunka-nakamura-c28561",
@@ -307789,7 +308061,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Блюда в стиле Киото на керамике кё-яки",
     "review": "В центре внимания в «Oryori Ichiho» — блюда в стиле Киото на керамике кё-яки. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+81363383633"
+    "phone": "+81363383633",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-sushi-ichigo-aef2d8",
@@ -308681,7 +308954,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Итальянские блюда из продуктов японских фермеров",
     "review": "Наш выбор в «JINBO MINAMI AOYAMA» — итальянские блюда из продуктов японских фермеров.",
-    "phone": "+81368045955"
+    "phone": "+81368045955",
+    "onlinePhotos": 1
   },
   {
     "id": "tokyo-negima-e6ec5b",
@@ -316170,7 +316444,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Телятина на гриле на двоих",
     "review": "В центре внимания в «Viride by Carlo Cracco» — телятина на гриле на двоих. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+390600205100"
+    "phone": "+390600205100",
+    "onlinePhotos": 1
   },
   {
     "id": "rome-vimi-aventino-15fa7f",
@@ -317313,7 +317588,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Ризотто с грибами и иберийским хамоном",
     "review": "В центре внимания в «My Way restaurant lounge bar» — ризотто с грибами и иберийским хамоном. Спросите про сегодняшний улов и как его готовят. Цену целой рыбы лучше уточнить с учётом веса.",
-    "phone": "+34934125279"
+    "phone": "+34934125279",
+    "onlinePhotos": 1
   },
   {
     "id": "barcelona-eldelmar-hermanos-torres-e6f842",
@@ -317652,7 +317928,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Свежая рыба и сезонные овощи",
     "review": "Наш выбор в «Arcano Restaurant Barcelona» — свежая рыба и сезонные овощи.",
-    "phone": "+34932956467"
+    "phone": "+34932956467",
+    "onlinePhotos": 1
   },
   {
     "id": "barcelona-velada-772839",
@@ -319441,7 +319718,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Паштет из свинины и утки с фисташками в корочке из теста",
     "review": "В центре внимания в «1929 by Guillaume Galliot» — паштет из свинины и утки с фисташками в корочке из теста. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+862160707029"
+    "phone": "+862160707029",
+    "onlinePhotos": 2
   },
   {
     "id": "shanghai-mercato-0e4254",
@@ -320049,7 +320327,8 @@ window.PLACES = [
     "reason": "Пирожное из клейкого риса с османтусом",
     "review": "Ориентир для первого визита в «Lu Bo Lang» — пирожное из клейкого риса с османтусом.",
     "guideLink": true,
-    "phone": "+862163280602"
+    "phone": "+862163280602",
+    "onlinePhotos": 1
   },
   {
     "id": "shanghai-lao-di-fang-mian-guan-5533f7",
@@ -323443,7 +323722,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Утиные лапки с печенью и свининой чар сиу по предзаказу",
     "review": "В центре внимания в «Man Wah» — утиные лапки с печенью и свининой чар сиу по предзаказу. Если есть димсамы, начните с одной корзинки на пару и одной жареной, так проще сравнить текстуры.",
-    "phone": "+85228254003"
+    "phone": "+85228254003",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-racines-72af3e",
@@ -326953,7 +327233,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Витые рулетики с маслинами и пеной из солёной капусты",
     "review": "Ориентир для первого визита в «Yuan» — витые рулетики с маслинами и пеной из солёной капусты. Спросите, какой овощ шеф выбрал главным в этом сезоне и как меняет его вкус при приготовлении.",
-    "phone": "+85246293560"
+    "phone": "+85246293560",
+    "onlinePhotos": 1
   },
   {
     "id": "hong-kong-spice-bazaar-edf555",
@@ -327222,7 +327503,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Лапша со свининой, сушёной камбалой, шкварками и печенью",
     "review": "Ориентир для первого визита в «Hill Street Tai Hwa Pork Noodle» — лапша со свининой, сушёной камбалой, шкварками и печенью.",
-    "phone": "+6592723920"
+    "phone": "+6592723920",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-buona-terra-1a0120",
@@ -327378,7 +327660,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Белая спаржа в сезон",
     "review": "В центре внимания в «Gunther's» — белая спаржа в сезон. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+6590103075"
+    "phone": "+6590103075",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-ushidoki-wagyu-kaiseki-779bb8",
@@ -327768,7 +328051,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Суп из чёрной курицы с травами",
-    "review": "Наш выбор в «Seng Kee Black Chicken Herbal Soup» — суп из чёрной курицы с травами."
+    "review": "Наш выбор в «Seng Kee Black Chicken Herbal Soup» — суп из чёрной курицы с травами.",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-mustard-seed-57410f",
@@ -328044,7 +328328,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сет по мотивам сингапурского детства шефа Эла Джи Хана",
     "review": "Ориентир для первого визита в «Labyrinth» — сет по мотивам сингапурского детства шефа Эла Джи Хана.",
-    "phone": "+6562234098"
+    "phone": "+6562234098",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-summer-palace-6b3988",
@@ -328560,7 +328845,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Анг ку куэ, рисовое пирожное с начинкой из чёрного кунжута",
     "review": "В центре внимания в «Poh Cheu (KPT Coffee Shop)» — анг ку куэ, рисовое пирожное с начинкой из чёрного кунжута.",
-    "phone": "+6562762287"
+    "phone": "+6562762287",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-ishizawa-26ce52",
@@ -331459,7 +331745,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Камамэси, тайваньский рис с сезонной рыбой в чугунке",
     "review": "Ориентир для первого визита в «Iru Den» — камамэси, тайваньский рис с сезонной рыбой в чугунке. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+6589231127"
+    "phone": "+6589231127",
+    "onlinePhotos": 1
   },
   {
     "id": "singapore-ce-soir-13b89d",
@@ -333417,7 +333704,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Спагетти с лимоном и хлебной крошкой",
-    "review": "Ориентир для первого визита в «Jon & Vinny’s» — спагетти с лимоном и хлебной крошкой. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi."
+    "review": "Ориентир для первого визита в «Jon & Vinny’s» — спагетти с лимоном и хлебной крошкой. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
+    "onlinePhotos": 1
   },
   {
     "id": "los-angeles-zira-uzbek-kitchen-e9cba0",
@@ -334078,7 +334366,8 @@ window.PLACES = [
     "reason": "Салат шифонад с лобстером, тихоокеанским крабом и креветками",
     "review": "Наш выбор в «Musso & Frank» — салат шифонад с лобстером, тихоокеанским крабом и креветками.",
     "phone": "+13234677788",
-    "photoPage": "https://www.theinfatuation.com/los-angeles/reviews/musso-frank-grill"
+    "photoPage": "https://www.theinfatuation.com/los-angeles/reviews/musso-frank-grill",
+    "onlinePhotos": 1
   },
   {
     "id": "los-angeles-sushi-kaneyoshi-d69fa3",
@@ -334114,7 +334403,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Печень морского чёрта",
-    "review": "В центре внимания в «Sushi Kaneyoshi» — печень морского чёрта. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета."
+    "review": "В центре внимания в «Sushi Kaneyoshi» — печень морского чёрта. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
+    "onlinePhotos": 1
   },
   {
     "id": "los-angeles-encanto-0b9fe2",
@@ -334191,7 +334481,8 @@ window.PLACES = [
     "reason": "Рыба в пивном кляре с картофелем фри и соусом тартар",
     "review": "В центре внимания в «The Black Cat» — рыба в пивном кляре с картофелем фри и соусом тартар.",
     "phone": "+13236616369",
-    "photoPage": "https://www.theblackcatla.com/"
+    "photoPage": "https://www.theblackcatla.com/",
+    "onlinePhotos": 2
   },
   {
     "id": "los-angeles-cafe-stella-e81d19",
@@ -334346,7 +334637,8 @@ window.PLACES = [
     "reason": "Корейская лепёшка из тофу с креветками и кальмаром",
     "review": "Наш выбор в «Soban» — корейская лепёшка из тофу с креветками и кальмаром.",
     "phone": "+13239369106",
-    "photoPage": "https://www.sobanla.com/gallery"
+    "photoPage": "https://www.sobanla.com/gallery",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-blue-by-alain-ducasse-80e5b8",
@@ -334385,7 +334677,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "The Delight Collection, серия миниатюрных французских десертов",
     "review": "В центре внимания в «Blue by Alain Ducasse» — the Delight Collection, серия миниатюрных французских десертов. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
-    "phone": "+66657312346"
+    "phone": "+66657312346",
+    "onlinePhotos": 2
   },
   {
     "id": "bangkok-elements-inspired-by-ciel-bleu-20875f",
@@ -334777,7 +335070,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Сезонный сет с показом местных трав и фруктов перед подачами",
     "review": "Ориентир для первого визита в «Baan Tepa» — сезонный сет с показом местных трав и фруктов перед подачами. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
-    "phone": "+66986969074"
+    "phone": "+66986969074",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-resonance-b3497c",
@@ -336177,7 +336471,8 @@ window.PLACES = [
     "reason": "Тайский сет Heritage с несладкими канапе на закуску",
     "review": "В центре внимания в «Nahm» — тайский сет Heritage с несладкими канапе на закуску. Для заказа на компанию подберите блюда разной остроты и возьмите к ним рис.",
     "guideLink": true,
-    "phone": "+6626253388"
+    "phone": "+6626253388",
+    "onlinePhotos": 1
   },
   {
     "id": "bangkok-duet-by-david-toutain-851799",
@@ -340567,7 +340862,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Дегустационное меню",
     "review": "В центре внимания в «DiverXO» — дегустационное меню. Спросите, с какой подачи шеф советует начинать знакомство с меню и какую деталь в ней стоит заметить.",
-    "phone": "+34915700766"
+    "phone": "+34915700766",
+    "onlinePhotos": 3
   },
   {
     "id": "madrid-fisgon-e07011",
@@ -341883,7 +342179,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Цена и качество",
     "reason": "Рыбное севиче с соком лайма",
-    "review": "Наш выбор в «Kausa Madrid – Bordadores» — рыбное севиче с соком лайма."
+    "review": "Наш выбор в «Kausa Madrid – Bordadores» — рыбное севиче с соком лайма.",
+    "onlinePhotos": 1
   },
   {
     "id": "madrid-ebisu-by-kobos-987ad5",
@@ -342374,7 +342671,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Севиче, закуска в цитрусовом маринаде",
     "review": "Ориентир для первого визита в «Cantina Caliente» — севиче, закуска в цитрусовом маринаде. Если выбираете закуски к общему столу, уточните разницу между tapa и ración. Вторая порция обычно заметно больше.",
-    "phone": "+31611283215"
+    "phone": "+31611283215",
+    "onlinePhotos": 1
   },
   {
     "id": "amsterdam-lucius-c4ef1c",
@@ -343773,7 +344071,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Венский шницель",
     "review": "В центре внимания в «Huth Gastwirtschaft» — венский шницель.",
-    "phone": "+4315135644"
+    "phone": "+4315135644",
+    "onlinePhotos": 1
   },
   {
     "id": "vienna-figoletta-1ad2d0",
@@ -344001,7 +344300,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Буррата с пармской ветчиной и вялеными томатами",
     "review": "Ориентир для первого визита в «Pizzeria il mercato» — буррата с пармской ветчиной и вялеными томатами. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+436601231288"
+    "phone": "+436601231288",
+    "onlinePhotos": 1
   },
   {
     "id": "vienna-minante-3d7ba7",
@@ -344227,7 +344527,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Телятина с соусом из тунца",
     "review": "Ориентир для первого визита в «da Moritz Huth» — телятина с соусом из тунца. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+4315124444"
+    "phone": "+4315124444",
+    "onlinePhotos": 1
   },
   {
     "id": "vienna-le-bistrot-e9c810",
@@ -345894,7 +346195,8 @@ window.PLACES = [
     "note": "Необычные концепции",
     "reason": "Сет с акцентом на ароматные травы",
     "review": "Наш выбор в «[bu:r]» — сет с акцентом на ароматные травы.",
-    "phone": "+390262065383"
+    "phone": "+390262065383",
+    "onlinePhotos": 1
   },
   {
     "id": "milan-sciue-3644b3",
@@ -348000,7 +348302,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Запечённая цветная капуста",
     "review": "Наш выбор в «Katz Orange» — запечённая цветная капуста.",
-    "phone": "+4930983208430"
+    "phone": "+4930983208430",
+    "onlinePhotos": 1
   },
   {
     "id": "berlin-treffpunkt-berlin-3e0fc9",
@@ -349208,7 +349511,8 @@ window.PLACES = [
     "note": "Цена и качество",
     "reason": "Веганский тирамису с миндальным кремом, какао и ромом",
     "review": "В центре внимания в «La Tecia Vegana» — веганский тирамису с миндальным кремом, какао и ромом.",
-    "phone": "+390415246244"
+    "phone": "+390415246244",
+    "onlinePhotos": 1
   },
   {
     "id": "venice-trattoria-dai-tosi-d337d4",
@@ -350657,7 +350961,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Картофель с острым соусом брава",
     "review": "Ориентир для первого визита в «Bar Tapas» — картофель с острым соусом брава. Если выбираете закуски к общему столу, уточните разницу между tapa и ración. Вторая порция обычно заметно больше.",
-    "phone": "+4989390919"
+    "phone": "+4989390919",
+    "onlinePhotos": 1
   },
   {
     "id": "munich-raya-b9f072",
@@ -352100,7 +352405,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Карбонара",
     "review": "Ориентир для первого визита в «Ape Regina» — карбонара. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+36307797545"
+    "phone": "+36307797545",
+    "onlinePhotos": 1
   },
   {
     "id": "budapest-buda-gourmet-bistro-1a72a5",
@@ -352362,7 +352668,8 @@ window.PLACES = [
     "note": "Локальная гастрономия",
     "reason": "Паприкаш из курицы",
     "review": "Ориентир для первого визита в «Százéves Étterem» — паприкаш из курицы.",
-    "phone": "+3612300329"
+    "phone": "+3612300329",
+    "onlinePhotos": 1
   },
   {
     "id": "budapest-i55-american-bar-restaurant-83dce4",
@@ -352842,7 +353149,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Рис из традиционной печи окудо",
     "review": "Ориентир для первого визита в «Sojiki Nakahigashi» — рис из традиционной печи окудо. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+81757523500"
+    "phone": "+81757523500",
+    "onlinePhotos": 3
   },
   {
     "id": "kyoto-kyokaiseki-kichisen-4b3b46",
@@ -353604,7 +353912,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Угорь и омлет-рулет с густым соусом",
     "review": "Наш выбор в «Gion Nishimura» — угорь и омлет-рулет с густым соусом.",
-    "phone": "+81755252727"
+    "phone": "+81755252727",
+    "onlinePhotos": 3
   },
   {
     "id": "kyoto-mokubei-c56a46",
@@ -354070,7 +354379,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Традиционные киотские блюда из местных продуктов",
     "review": "Наш выбор в «Shimogamo Saryo» — традиционные киотские блюда из местных продуктов.",
-    "phone": "+81757015185"
+    "phone": "+81757015185",
+    "onlinePhotos": 2
   },
   {
     "id": "kyoto-nishijin-hashimoto-762b92",
@@ -354666,7 +354976,8 @@ window.PLACES = [
     "reason": "Ванмоно, лёгкий суп с водорослью макомбу",
     "review": "Наш выбор в «Gion Nishikawa» — ванмоно, лёгкий суп с водорослью макомбу.",
     "guideLink": true,
-    "phone": "+81755251776"
+    "phone": "+81755251776",
+    "onlinePhotos": 2
   },
   {
     "id": "kyoto-kyo-seika-8465de",
@@ -357317,7 +357628,8 @@ window.PLACES = [
     "reason": "Одэн в лёгком даси с зелёным луком кудзё",
     "review": "Наш выбор в «Takocho» — одэн в лёгком даси с зелёным луком кудзё.",
     "guideLink": true,
-    "phone": "+81755250170"
+    "phone": "+81755250170",
+    "onlinePhotos": 1
   },
   {
     "id": "kyoto-ryo-kawashima-aeab3f",
@@ -358894,7 +359206,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Японский морской лещ в тесте",
     "review": "Наш выбор в «YUNiCO» — японский морской лещ в тесте.",
-    "phone": "+81662258007"
+    "phone": "+81662258007",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-via-del-emme-397565",
@@ -359014,7 +359327,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Какигори, десерт из ледяной стружки с добавками на выбор",
     "review": "Ориентир для первого визита в «Terada» — какигори, десерт из ледяной стружки с добавками на выбор. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+81661913237"
+    "phone": "+81661913237",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-nishitemma-ichigaya-abced9",
@@ -359408,7 +359722,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Суп со щукорылым угрём и грибами самацу",
     "review": "Ориентир для первого визита в «Oryori Nonohara» — суп со щукорылым угрём и грибами самацу. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+81676501955"
+    "phone": "+81676501955",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-naniwakappo-noboru-2631cd",
@@ -360226,7 +360541,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Испанские блюда с японскими ингредиентами кудзу и соба",
-    "review": "Наш выбор в «DuKKAh» — испанские блюда с японскими ингредиентами кудзу и соба."
+    "review": "Наш выбор в «DuKKAh» — испанские блюда с японскими ингредиентами кудзу и соба.",
+    "onlinePhotos": 1
   },
   {
     "id": "osaka-taian-fcd917",
@@ -364278,7 +364594,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Куриные шашлычки с солью или соусом тарэ",
     "review": "В центре внимания в «Yakitori TOKI» — куриные шашлычки с солью или соусом тарэ.",
-    "phone": "+81666488899"
+    "phone": "+81666488899",
+    "onlinePhotos": 1
   },
   {
     "id": "ho-chi-minh-banh-xeo-46a-ca6136",
@@ -367112,7 +367429,8 @@ window.PLACES = [
     "reason": "Креветки масала в кисло-сладком соусе",
     "review": "В центре внимания в «Passage Thru India» — креветки масала в кисло-сладком соусе. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
     "guideLink": true,
-    "phone": "+60179989427"
+    "phone": "+60179989427",
+    "onlinePhotos": 2
   },
   {
     "id": "kuala-lumpur-entier-16edcd",
@@ -368273,7 +368591,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Морские черенки с сельдереем",
     "review": "Наш выбор в «Verjus» — морские черенки с сельдереем.",
-    "phone": "+14159444600"
+    "phone": "+14159444600",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-zuni-cafe-78df54",
@@ -368532,7 +368851,8 @@ window.PLACES = [
     "note": "Высокая гастрономия",
     "reason": "Данженесский краб с бататом",
     "review": "Наш выбор в «Wolfsbane» — данженесский краб с бататом.",
-    "phone": "+14159614017"
+    "phone": "+14159614017",
+    "onlinePhotos": 2
   },
   {
     "id": "san-francisco-ernest-b5e6e8",
@@ -368935,7 +369255,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Высокая гастрономия",
     "reason": "Голубь с жжёным мёдом и трюфельным соусом",
-    "review": "Ориентир для первого визита в «Kiln» — голубь с жжёным мёдом и трюфельным соусом. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "Ориентир для первого визита в «Kiln» — голубь с жжёным мёдом и трюфельным соусом. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-a16-c3c489",
@@ -368971,7 +369292,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Пицца с колбасой сопрессата, сыром скаморца и чили",
-    "review": "Ориентир для первого визита в «A16» — пицца с колбасой сопрессата, сыром скаморца и чили. Обратите внимание на край пиццы. По нему проще всего сравнить, как тесто поднялось и пропеклось в печи."
+    "review": "Ориентир для первого визита в «A16» — пицца с колбасой сопрессата, сыром скаморца и чили. Обратите внимание на край пиццы. По нему проще всего сравнить, как тесто поднялось и пропеклось в печи.",
+    "onlinePhotos": 1
   },
   {
     "id": "san-francisco-copra-8cf963",
@@ -370322,7 +370644,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Рыба с квашеными овощами по-сычуаньски",
     "review": "В центре внимания в «Yao Yao» — рыба с квашеными овощами по-сычуаньски. Для общего стола удобно выбрать одно блюдо на пару и одно из вока. О размере порций лучше спросить заранее.",
-    "phone": "+13129294279"
+    "phone": "+13129294279",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-feld-74089b",
@@ -370464,7 +370787,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Куриные «устрицы» на гриле",
-    "review": "Ориентир для первого визита в «Momotaro» — куриные «устрицы» на гриле. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета."
+    "review": "Ориентир для первого визита в «Momotaro» — куриные «устрицы» на гриле. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-omakase-yume-855992",
@@ -370609,7 +370933,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Севиче из устриц и моллюсков",
-    "review": "В центре внимания в «Valhalla» — севиче из устриц и моллюсков. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "В центре внимания в «Valhalla» — севиче из устриц и моллюсков. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-avec-1d8be3",
@@ -371444,7 +371769,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Домашнее мороженое",
-    "review": "В центре внимания в «Obélix» — домашнее мороженое. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего."
+    "review": "В центре внимания в «Obélix» — домашнее мороженое. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
+    "onlinePhotos": 1
   },
   {
     "id": "chicago-haisous-ce6228",
@@ -372362,7 +372688,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Сэндвич с томлёной бараниной",
     "review": "В центре внимания в «Residents Cafe & Bar» — сэндвич с томлёной бараниной. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
-    "phone": "+12023734748"
+    "phone": "+12023734748",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-balos-estiatorio-63ba24",
@@ -372579,7 +372906,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Паста с моллюсками и диким луком",
-    "review": "В центре внимания в «Maison Bar à Vins» — паста с моллюсками и диким луком. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего."
+    "review": "В центре внимания в «Maison Bar à Vins» — паста с моллюсками и диким луком. Сравните дневное предложение с основным меню. Иногда закуска и основное блюдо вместе стоят лишь немного дороже одного горячего.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-pascual-90b9f9",
@@ -372615,7 +372943,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Барбакоа из бараньей шеи",
-    "review": "Наш выбор в «Pascual» — барбакоа из бараньей шеи."
+    "review": "Наш выбор в «Pascual» — барбакоа из бараньей шеи.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-rasika-943c83",
@@ -372800,7 +373129,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Баранья лопатка на компанию",
-    "review": "Наш выбор в «The Saga» — баранья лопатка на компанию."
+    "review": "Наш выбор в «The Saga» — баранья лопатка на компанию.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-timber-pizza-co-e2aa62",
@@ -372873,7 +373203,8 @@ window.PLACES = [
     "note": "Для особенного вечера",
     "reason": "Сладкая креветка в соусе из морского ежа",
     "review": "Ориентир для первого визита в «Omakase at Barracks Row» — сладкая креветка в соусе из морского ежа. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
-    "phone": "+12024811640"
+    "phone": "+12024811640",
+    "onlinePhotos": 2
   },
   {
     "id": "washington-causa-17de14",
@@ -372909,7 +373240,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Вагю с перечным соусом по-перуански",
-    "review": "Ориентир для первого визита в «Causa» — вагю с перечным соусом по-перуански."
+    "review": "Ориентир для первого визита в «Causa» — вагю с перечным соусом по-перуански.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-oyamel-8a093d",
@@ -373243,7 +373575,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Шоколадный кремё с мороженым из лаврового листа",
-    "review": "В центре внимания в «Seven Reasons» — шоколадный кремё с мороженым из лаврового листа."
+    "review": "В центре внимания в «Seven Reasons» — шоколадный кремё с мороженым из лаврового листа.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-elcielo-washington-dc-f1c673",
@@ -373498,7 +373831,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Курица в мексиканском соусе моле поблано",
-    "review": "Наш выбор в «Taqueria Habanero» — курица в мексиканском соусе моле поблано."
+    "review": "Наш выбор в «Taqueria Habanero» — курица в мексиканском соусе моле поблано.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-toki-underground-35feca",
@@ -373534,7 +373868,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Рамен и пельмени со свининой",
-    "review": "В центре внимания в «Toki Underground» — рамен и пельмени со свининой. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета."
+    "review": "В центре внимания в «Toki Underground» — рамен и пельмени со свининой. Уточните, что можно заказать по отдельности и какие блюда готовят только в составе сета.",
+    "onlinePhotos": 1
   },
   {
     "id": "washington-family-ethiopian-ea4b09",
@@ -374318,7 +374653,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Тыквенные оладьи латкес с красной икрой",
-    "review": "В центре внимания в «SARA» — тыквенные оладьи латкес с красной икрой. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе."
+    "review": "В центре внимания в «SARA» — тыквенные оладьи латкес с красной икрой. Обратите внимание на сезонные предложения. Спросите, какой новый продукт появился на кухне на этой неделе.",
+    "onlinePhotos": 1
   },
   {
     "id": "toronto-sammarco-1ed348",
@@ -375615,7 +375951,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Карри с креветками и шпинатом",
-    "review": "В центре внимания в «Karma Indian Bistro» — карри с креветками и шпинатом. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ."
+    "review": "В центре внимания в «Karma Indian Bistro» — карри с креветками и шпинатом. К густому соусу удобно взять лепёшку, к более жидкому — рис. Уточните, что входит в заказ.",
+    "onlinePhotos": 1
   },
   {
     "id": "vancouver-motonobu-udon-df9bd1",
@@ -376293,7 +376630,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Bib Gourmand",
     "reason": "Тако аль пастор с ананасом",
-    "review": "Наш выбор в «El Vilsito» — тако аль пастор с ананасом."
+    "review": "Наш выбор в «El Vilsito» — тако аль пастор с ананасом.",
+    "onlinePhotos": 3
   },
   {
     "id": "mexico-city-molino-el-pujol-bd19f8",
@@ -376546,7 +376884,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Сериола на гриле с зелёным соусом пипиан",
-    "review": "Ориентир для первого визита в «Xuna» — сериола на гриле с зелёным соусом пипиан. Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду."
+    "review": "Ориентир для первого визита в «Xuna» — сериола на гриле с зелёным соусом пипиан. Уточните, какие сальсы подают отдельно, и попробуйте каждую по капле перед тем, как добавлять к блюду.",
+    "onlinePhotos": 1
   },
   {
     "id": "mexico-city-comedor-jacinta-5d8f8b",
@@ -377347,7 +377686,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Кухни мира",
     "reason": "Оссобуко из говядины",
-    "review": "Наш выбор в «Vinheria Percussi» — оссобуко из говядины."
+    "review": "Наш выбор в «Vinheria Percussi» — оссобуко из говядины.",
+    "onlinePhotos": 1
   },
   {
     "id": "sao-paulo-zena-cucina-bccfee",
@@ -377533,7 +377873,8 @@ window.PLACES = [
     "reason": "Колбаса калабреза с жареным луком",
     "review": "Наш выбор в «Degas Pompéia» — колбаса калабреза с жареным луком.",
     "phone": "+551138730150",
-    "photoPage": "https://degaspompeia.com.br/"
+    "photoPage": "https://degaspompeia.com.br/",
+    "onlinePhotos": 1
   },
   {
     "id": "sao-paulo-jardineira-grill-dd7b85",
@@ -381653,7 +381994,8 @@ window.PLACES = [
     "checked": "2026-12-27",
     "note": "Для особенного вечера",
     "reason": "Баранина из Верхней Луары с перцем с острова Фукуок и артишоками конфи",
-    "review": "В центре внимания в «La Table de la Villa Florentine» — баранина из Верхней Луары с перцем с острова Фукуок и артишоками конфи. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона."
+    "review": "В центре внимания в «La Table de la Villa Florentine» — баранина из Верхней Луары с перцем с острова Фукуок и артишоками конфи. При выборе между сетом и отдельными блюдами уточните, где можно попробовать главную новинку сезона.",
+    "onlinePhotos": 1
   },
   {
     "id": "lyon-becbec-8f0c12",
@@ -382949,7 +383291,8 @@ window.PLACES = [
     "note": "Кухни мира",
     "reason": "Тирамису",
     "review": "В центре внимания в «Trattoria Cento Lire» — тирамису. Если решили попробовать и пасту, и основное блюдо, уточните размер порции в разделе primi.",
-    "phone": "+494041359177"
+    "phone": "+494041359177",
+    "onlinePhotos": 1
   },
   {
     "id": "hamburg-cantinetta-ristorante-bar-b8ad7e",

@@ -721,3 +721,6 @@ dialog.album-full.leaving{animation:albumFade .21s ease both reverse}
 .walk-offer:hover b,.walk-offer:focus-visible b{text-decoration:underline;text-underline-offset:.18em}
 .album-credit{max-height:5.1em;overflow:auto;line-height:1.4}
 .album-credit .photo-licence{white-space:nowrap}
+/* Keep the space around uncut photographs continuous with the viewer. */
+dialog.album-full .album-stage:not(.loading){background:transparent}
+#venue-photos[hidden]{display:none}

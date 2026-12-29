@@ -34,7 +34,7 @@ for(const f of fs.readdirSync(path.join(site,'assets'))){
 patch('index.html',[
  ['<script src="js/seo.js?v=4a"></script>',''],
  ['<link rel="manifest" href="site.webmanifest">',''],
- ['<script>window.PORTABLE=true;window.GALLERY_VARIANT="inline";window.MEDIA={}</script>','<script src="js/mobile.js"></script>']
+ ['<script>window.PORTABLE=true;window.GALLERY_VARIANT="inline";window.MEDIA={}</script>','<script src="js/mobile.js"></script><script src="js/albums.js"></script>']
 ]);
 // Ship the version advertised on the install page inside each signed content update.
 // The WebView never fetches a release feed or accepts a download URL from a query.
@@ -59,7 +59,27 @@ patch('js/account.js',[
  ['данных сайта','данных приложения']
 ]);
 patch('js/catalog.js',[['в этом браузере','в приложении'],['in this browser','in the app']]);
-patch('js/gallery.js',[['Could not open the photos. Try again or view the originals.','You need an internet connection to load photos. Try again or view the originals.'],['Не удалось открыть снимки. Попробуйте ещё раз или перейдите к оригиналам.','Для загрузки фотографий нужен интернет. Проверьте соединение и попробуйте ещё раз.']]);
+// The signed index supplies both the viewer and the native image request allowlist.
+const albums=Object.create(null),byId=new Map(places.map(p=>[p.id,p]));
+for(const folder of fs.readdirSync(path.join(site,'venue-photos')).sort()){
+ assert(/^[a-z0-9_-]+\.json$/.test(folder),folder);
+ for(const [id,pics] of Object.entries(JSON.parse(read('venue-photos/'+folder)))){
+  const p=byId.get(id);
+  assert(p&&p.city+'.json'===folder&&!albums[id]&&Array.isArray(pics)&&pics.length===p.onlinePhotos&&pics.length>0&&pics.length<=3,id);
+  for(const entry of pics){
+   for(const link of entry.slice(0,2)){
+    const u=new URL(link);
+    assert(u.protocol==='https:'&&!u.port&&!u.username&&!u.password&&u.hostname.includes('.')&&
+      !/^(?:localhost|.*\.local|.*\.internal|.*\.localhost|[0-9.]+|\[.*\]|appassets\.androidplatform\.net)$/.test(u.hostname),id);
+   }
+   const img=new URL(entry[0]);img.hash='';
+   entry[0]=img.href;
+  }
+  albums[id]=pics;
+ }
+}
+for(const p of places)assert(!p.onlinePhotos||albums[p.id],p.id);
+save('js/albums.js','window.GTAlbums='+JSON.stringify(albums)+';\n');
 const photos=json('js/data/photos.js');
 for(const img of Object.values(photos).flat()){
  assert(/^assets\/photos\/[^/]+\.webp$/.test(img.file),img.file);

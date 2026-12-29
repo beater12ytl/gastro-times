@@ -12,10 +12,10 @@ const Install=(()=>{
  }
  function page(){
    const home=link('',gtL('На главную',"Go home"),'btn primary');
-   const apk='downloads/Gastro-Times-1.3.1.apk';
+   const apk='downloads/Gastro-Times-1.3.2.apk';
    const direct=ios?'':`<div class="gt-apk">
-    <a class="btn primary" href="${apk}" download="Gastro-Times-1.3.1.apk">${icon('install',20)}${gtL("Скачать","Download")} APK ${gtL("для","for")} Android</a>
-    <small>Android ${gtL("8.0 и новее · 1.3.1 · 64,5 МБ","8.0 and up · 1.3.1 · 64.5 MB")}</small>
+    <a class="btn primary" href="${apk}" download="Gastro-Times-1.3.2.apk">${icon('install',20)}${gtL("Скачать","Download")} APK ${gtL("для","for")} Android</a>
+    <small>Android ${gtL("8.0 и новее · 1.3.2 · 74,3 МБ","8.0 and up · 1.3.2 · 74.3 MB")}</small>
    </div>`;
    const methods=`<button type="button" class="btn ${ios?'primary':''}" data-action="install-go" ${promptEvent?'':'hidden'}>${icon('install',20)}${ios?gtL('Установить',"Install"):gtL('На главный экран',"Add to Home Screen")}</button>${btn('install-copy',icon('copy',18)+gtL('Скопировать ссылку',"Copy link"),'btn')}`;
    const iPhone=`<article><h2>iPhone ${gtL("и","and")} iPad</h2><ol>
