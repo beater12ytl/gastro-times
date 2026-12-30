@@ -61,6 +61,8 @@ jobs:
         run: |
           node tools/paper.cjs seal
           node tools/indexnow.cjs public --pack
+      - name: Point existing public guide URLs to the international edition
+        run: node tools/relocate.cjs public
       - uses: actions/upload-artifact@v4
         with:
           name: index-data
@@ -101,8 +103,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .gt-index-state.json
-          key: gt-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: gt-index-v1-
+          key: gt-relocation-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: gt-relocation-v1-
       - uses: actions/download-artifact@v4
         with:
           name: index-data
@@ -113,4 +115,4 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .gt-index-state.json
-          key: gt-index-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: gt-relocation-v1-${{ github.run_id }}-${{ github.run_attempt }}
