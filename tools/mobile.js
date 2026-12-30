@@ -7,8 +7,8 @@ window.setTimeout(function(){
   var mainView=document.querySelector('main');
   if(mainView&&!mainView.firstElementChild){
     mainView.innerHTML=document.documentElement.lang==='en'
-      ?'<h1>Couldn’t open the guide</h1><p>Check for updates to Android System WebView and Chrome on your phone.</p><p><a class="btn primary" href="https://gastrotimes.ru/">Open website</a></p>'
-      :'<h1>Гид пока не открылся</h1><p>Проверьте обновления Android System WebView и Chrome на телефоне.</p><p><a class="btn primary" href="https://gastrotimes.ru/">Открыть сайт</a></p>';
+      ?'<h1>Couldn’t open the guide</h1><p>Check for updates to Android System WebView and Chrome on your phone.</p><p><a class="btn primary" href="https://gastrotimes.site/">Open website</a></p>'
+      :'<h1>Гид пока не открылся</h1><p>Проверьте обновления Android System WebView и Chrome на телефоне.</p><p><a class="btn primary" href="https://gastrotimes.site/">Открыть сайт</a></p>';
   }
 },12500);
 const GTPhone=window.GTPhone=(()=>{
@@ -16,7 +16,7 @@ const GTPhone=window.GTPhone=(()=>{
   const release='__GT_APK_VERSION__';
   const device=/\bGastroTimes\/(\d+\.\d+(?:\.\d+)?)(?=\s|$)/.exec(navigator.userAgent)?.[1];
   const installed=device&&device.split('.').length===2?device+'.0':device;
-  const download='https://gastrotimes.ru/downloads/Gastro-Times-'+release+'.apk';
+  const download='https://gastrotimes.site/downloads/Gastro-Times-'+release+'.apk';
   function newer(a,b){
     const left=a.split('.').map(Number),right=b.split('.').map(Number);
     for(let i=0;i<3;i++)if(left[i]!==right[i])return left[i]>right[i];
@@ -119,7 +119,7 @@ const GTPhone=window.GTPhone=(()=>{
      <button type="button" class="btn" id="gt-refresh">${gtL('Проверить обновления каталога','Check for catalogue updates')}</button>
      ${stats?`<p>${gtL('Яндекс Метрика учитывает открытия экранов приложения без записи действий в Вебвизоре. Вы можете отключить статистику на этом устройстве.','Yandex Metrica counts screen views in the app. Session Replay is off. You can turn off analytics on this device.')}</p>
         <label><input id="gt-analytics" type="checkbox" ${stats==='on'?'checked':''}> ${gtL('Отправлять статистику приложения','Share app analytics')}</label>`:''}
-     <p><a class="textlink" href="https://gastrotimes.ru/install/">${gtL('Страница установки','Installation page')} ↗</a></p></section>`;
+     <p><a class="textlink" href="https://gastrotimes.site/install/">${gtL('Страница установки','Installation page')} ↗</a></p></section>`;
   }
   document.addEventListener('click',e=>{
     if(e.target.closest('#gt-share-app'))request('shareApp',window.GTEN?'en':'ru');
